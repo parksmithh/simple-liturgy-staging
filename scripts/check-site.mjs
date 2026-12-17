@@ -780,6 +780,15 @@ await checkAsync("Kindle serves one self-contained day and a script-free calenda
     assert(entry.includes('href="2028.html"'), "year link");
     assert((await read("2028.html")).includes('href="2028-02-29.html"'), "leap day link");
     const day = await read("2026-12-16.html");
+    const calendar = [...bundle.dates.keys()].sort();
+    for (const office of ["", ".morning", ".evening"]) {
+      const page = date => read(`${date}${office}.html`);
+      assert((await page("2026-12-24")).includes('data-next="2026-12-25"')
+        && (await page("2026-12-25")).includes('data-prev="2026-12-24"'), "swipe to Christmas and back");
+      assert((await page("2028-02-29")).includes('data-prev="2028-02-28" data-next="2028-03-01"'), "leap day neighbors");
+      assert((await page(calendar[0])).includes('data-prev=""')
+        && (await page(calendar.at(-1))).includes('data-next=""'), "stop at the calendar limits");
+    }
     const kjv = JSON.parse(await read("2026-12-16.kjv.json"));
     assert(kjv.date === "2026-12-16" && kjv.readings.gospel.includes("The beginning of the gospel of Jesus Christ"),
       "KJV has the same day's Gospel");
@@ -878,7 +887,8 @@ await checkAsync("Kindle serves one self-contained day and a script-free calenda
     assert(icons.length === 1 && icons[0][1] === "lit-21-advent.png", "one seasonal icon for the Advent overview");
     const icon = await readFile(join(output, icons[0][1]));
     assert(icon.toString("ascii", 1, 4) === "PNG" && icon.length < 12 * 1024, "small, standalone PNG");
-    const style = await readText("kindle/reader.css");
+    const style = await read("reader.min.css");
+    assert(entry.includes('href="reader.min.css"') && day.includes('href="reader.min.css"'), "use the compact Kindle styles");
     assert(Buffer.byteLength(entry + day + todayScript + style) + icon.length < 48 * 1024,
       "the sample Simple bookmark stays below 48 KiB including its script, style and icon");
     assert(day.includes('class="weekday">Wed</span>') && day.includes("Week of 3 Advent · Y1"), "regular reader date and year");
@@ -913,6 +923,7 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
   const elements = {
     today: {}, office: {}, readings: { getAttribute: () => null, getElementsByTagName: () => links }, menu: { setAttribute() {} },
     "use-simple": {},
+    overview: { getAttribute: key => key === "data-next" ? "2026-12-17" : "2026-12-15" },
     "settings-page": { getElementsByTagName: () => controls }, "open-reader-button": {},
   };
   const blocks = links.map(link => {
@@ -998,16 +1009,16 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
   next.onclick();
   assert(counter.innerHTML.includes("1/2") && blocks[1].scrollLeft === 0, "next reading starts at the beginning");
   const psalm = elements.morning;
-  function gesture(duration, distance, onHold) {
+  function gesture(duration, distance, onHold, target = psalm, vertical = 0) {
     const start = { clientX: 450, clientY: 180 };
-    psalm.ontouchstart({ touches: [start], timeStamp: 100 });
+    target.ontouchstart({ touches: [start], timeStamp: 100 });
     if (onHold) onHold();
     let prevented = false;
-    psalm.ontouchend({
-      touches: [], changedTouches: [{ ...start, clientX: start.clientX + distance }],
+    target.ontouchend({
+      touches: [], changedTouches: [{ clientX: start.clientX + distance, clientY: start.clientY + vertical }],
       timeStamp: 100 + duration, cancelable: true, preventDefault() { prevented = true; },
     });
-    if (!prevented) psalm.onclick(start);
+    if (!prevented && target.onclick) target.onclick(start);
     return prevented;
   }
   assert(!gesture(900, 0) && blocks[1].scrollLeft === 0, "a long press cannot turn the page on release");
@@ -1072,7 +1083,7 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
   elements.menu.onclick();
   choose("full");
   elements.confession = { ...elements.closing, id: "confession" };
-  const officePage = service => `<body><time datetime="2026-12-16"></time><div data-service="${service}"></div></body>`;
+  const officePage = (service, date = "2026-12-16") => `<body><time datetime="${date}"></time><div data-service="${service}"></div></body>`;
   officeResponse = officePage("morning");
   const shortcuts = [links[0], { hash: "#confession", style: {} }];
   elements.readings.getElementsByTagName = () => shortcuts;
@@ -1092,6 +1103,17 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
   alarm.fn();
   assert(requests.at(-1) === "2026-12-16.evening.html" && begin().innerHTML === "Begin Evening Prayer",
     "the open overview switches to Evening Prayer without needing to refocus");
+  const beforeSwipe = requests.length;
+  assert(!gesture(100, -90, null, elements.overview, 150) && !gesture(600, 90, null, elements.overview)
+    && requests.length === beforeSwipe, "vertical scrolling and holds leave the day alone");
+  assert(gesture(150, -90, null, elements.overview) && requests.at(-1) === "2026-12-17.evening.html",
+    "swiping left on the overview requests the next day in the same office");
+  assert(elements.today.innerHTML.includes("Unable to load") && document.body.innerHTML.includes('datetime="2026-12-16"'),
+    "a wrong-date response leaves the original day available");
+  officeResponse = officePage("evening", "2026-12-15");
+  assert(gesture(150, 90, null, elements.overview) && document.body.innerHTML.includes('datetime="2026-12-15"')
+    && requests.slice(-2).join() === "2026-12-15.evening.html,2026-12-15.kjv.json",
+    "swiping right displays the previous office and requests its own translation");
 });
 
 await checkAsync("icon catalog files exist", async () => {

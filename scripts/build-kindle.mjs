@@ -30,7 +30,7 @@ function page(title, body, { dated = false } = {}) {
   <meta name="robots" content="noindex, nofollow">
   <title>${escapeHtml(title)} · Simple Liturgy</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="reader.css">${dated ? '\n  <script defer src="today.min.js"></script>' : ""}
+  <link rel="stylesheet" href="reader.min.css">${dated ? '\n  <script defer src="today.min.js"></script>' : ""}
 </head>
 <body>
 ${body}
@@ -201,7 +201,7 @@ ${content}
 
   const day = new Date(date);
   return page(title, `<div id="today" role="status"></div>
-<div id="overview"${service ? ' class="traditional"' : ""}>
+<div id="overview" data-prev="${view.prev}" data-next="${view.next}"${service ? ' class="traditional"' : ""}>
 <a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
 <h1 id="top"><a href="./" aria-label="Today"><span class="weekday">${weekday.format(day)}</span>${feast ? `<span class="feast">${escapeHtml(feast)}</span>` : ""}
 <br><time datetime="${date}">${shortDate.format(day)}</time><span id="office">${service ? " · Rite II" : ""}</span></a></h1>
@@ -241,7 +241,9 @@ export async function buildKindle(output = join(root, "kindle")) {
   const script = (await read("kindle/today.js")).split("\n").map(line => line.trimStart())
     .filter(line => line && !line.startsWith("//")).join("\n");
   await writeFile(join(output, "today.min.js"), script);
-  for (const date of dates) {
+  const style = (await read("kindle/reader.css")).replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*([{};])\s*/g, "$1");
+  await writeFile(join(output, "reader.min.css"), style);
+  for (const [index, date] of dates.entries()) {
     const view = model(bundle, createState(), date, collects);
     if (view.error || !view.prayer?.text) throw new Error(`Incomplete Simple Prayer for ${date}`);
     // Reuse one small PNG per occasion. Early browsers need no SVG or canvas.
@@ -260,7 +262,8 @@ export async function buildKindle(output = join(root, "kindle")) {
       }
       await writeFile(join(output, date + suffix), content);
     }
-    const render = document => dailyPrayer(view, readPassage, icons.get(asset), settings, translations, document);
+    const dated = { ...view, prev: dates[index - 1] || "", next: dates[index + 1] || "" };
+    const render = document => dailyPrayer(dated, readPassage, icons.get(asset), settings, translations, document);
     await writeDay(".html", render());
     const day = bundle.dates.get(date);
     const morning = [view.values.OT, view.values.NT, view.values.GS].filter(value => value && value !== "-");
