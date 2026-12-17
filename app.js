@@ -1,46 +1,46 @@
-import { initializeAnalytics } from "./analytics.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { controlModel, createState, dateWithOffset, focusPageCounts, focusSwipeEvent, handle, keyboardEvent, LORDS_PRAYER_TEXT, model, numberedLiturgicalTextHtml, paginatePrayerByFit, paginateTimedOfficeByFit, parseBundle, parseCollects, prayerAvailableHeight, prayerLineationHtml, remapFocusPageAfterLayout, resolvePrayer, screenClickDecision, screenHtml, scriptureCitationPresentation, stateAfterDateChange, stateForDate, swipeEvent, timedOfficeAvailableHeight, timedOfficeTextHtml, upcomingFeastDays, usesNumberedVerseLayout } from "./bookmark-engine.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { bindComplinePreference, complinePreviewMarkerAt, complinePreviewRelation, createComplineBoundaryTimer, initializeComplinePreference, refreshComplinePreview, setComplineEnabled, shouldShowComplinePreview } from "./compline-preference.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { createDailyOfficeDayLoader, mergeDailyOfficeContent } from "./daily-office-content.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { composeDailyOffice } from "./daily-office.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { bindFeastLinksPreference, initializeFeastLinks } from "./feast-link-preference.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { createFullOfficePreviewController, fullOfficeLoadingHtml, fullOfficeLoadingService, isFullOfficeService } from "./full-office-lifecycle.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { bindNoondayPreference, createNoondayBoundaryTimer, initializeNoondayPreference, noondayPreviewMarkerAt, noondayPreviewRelation, refreshNoondayPreview, setNoondayEnabled, shouldShowNoondayPreview } from "./noonday-preference.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { localIsoDate, officePeriodAt, scheduledServiceAt, timedOfficePreviewToExit } from "./office-schedule.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { calendarEventIconAssetPath, paintPixelArtStack } from "./pixel-art.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { bindPrayerFormatPreference, initializePrayerFormatPreference } from "./prayer-format-preference.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { bindPsalmPreference, createPsalmBoundaryTimer, initializePsalmPreference, psalmOfficeAt, refreshPsalmDisplay } from "./psalm-preference.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { bindPrayerReminderSettings } from "./prayer-calendar.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { createReadingPackLoader, loadAroundToday, mergeReadingBundle } from "./reading-pack-loader.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { createScripturePackLoader } from "./scripture-pack-loader.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
+import { initializeAnalytics } from "./analytics.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { controlModel, createState, dateWithOffset, focusPageCounts, focusSwipeEvent, handle, keyboardEvent, LORDS_PRAYER_TEXT, model, numberedLiturgicalTextHtml, paginatePrayerByFit, paginateTimedOfficeByFit, parseBundle, parseCollects, prayerAvailableHeight, prayerLineationHtml, remapFocusPageAfterLayout, resolvePrayer, screenClickDecision, screenHtml, scriptureCitationPresentation, stateAfterDateChange, stateForDate, swipeEvent, timedOfficeAvailableHeight, timedOfficeTextHtml, upcomingFeastDays, usesNumberedVerseLayout } from "./bookmark-engine.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { bindComplinePreference, complinePreviewMarkerAt, complinePreviewRelation, createComplineBoundaryTimer, initializeComplinePreference, refreshComplinePreview, setComplineEnabled, shouldShowComplinePreview } from "./compline-preference.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { createDailyOfficeDayLoader, mergeDailyOfficeContent } from "./daily-office-content.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { composeDailyOffice } from "./daily-office.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { bindFeastLinksPreference, initializeFeastLinks } from "./feast-link-preference.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { createFullOfficePreviewController, fullOfficeLoadingHtml, fullOfficeLoadingService, isFullOfficeService } from "./full-office-lifecycle.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { bindNoondayPreference, createNoondayBoundaryTimer, initializeNoondayPreference, noondayPreviewMarkerAt, noondayPreviewRelation, refreshNoondayPreview, setNoondayEnabled, shouldShowNoondayPreview } from "./noonday-preference.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { localIsoDate, officePeriodAt, scheduledServiceAt, timedOfficePreviewToExit } from "./office-schedule.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { calendarEventIconAssetPath, liturgicalColor, paintPixelArtStack } from "./pixel-art.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { bindPrayerFormatPreference, initializePrayerFormatPreference } from "./prayer-format-preference.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { bindPsalmPreference, createPsalmBoundaryTimer, initializePsalmPreference, psalmOfficeAt, refreshPsalmDisplay } from "./psalm-preference.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { bindPrayerReminderSettings } from "./prayer-calendar.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { createReadingPackLoader, loadAroundToday, mergeReadingBundle } from "./reading-pack-loader.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { createScripturePackLoader } from "./scripture-pack-loader.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
 import {
   bindScripturePreference,
   editionForMode,
   initializeScripturePreference,
-} from "./scripture-preference.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
+} from "./scripture-preference.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
 import {
   applyScriptureToSimpleView,
   applyScriptureToTimedOffice,
   paginateScriptureVersesByFit,
   scripturePageShowsCitation,
-} from "./scripture-reading.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { initializeTheme, setThemeMode, syncSystemTheme } from "./theme.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { createTimedOfficeOnboardingController } from "./timed-office-onboarding.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { appVersionLabel } from "./version.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
+} from "./scripture-reading.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { initializeTheme, setThemeMode, syncSystemTheme } from "./theme.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { createTimedOfficeOnboardingController } from "./timed-office-onboarding.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { appVersionLabel } from "./version.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
 
 const APP_ROOT = new URL(".", window.location.href);
 const CONTENT_ROOT = APP_ROOT.pathname.endsWith("/web/") ? new URL("../", APP_ROOT) : APP_ROOT;
-const PACK_URL = new URL("firmware/circuitpython/readings.active.jsonl?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472", CONTENT_ROOT);
-const PACK_INDEX_URL = new URL("firmware/circuitpython/readings.active.idx?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472", CONTENT_ROOT);
-const COLLECTS_URL = new URL("data/collects/collects.json?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472", CONTENT_ROOT);
+const PACK_URL = new URL("firmware/circuitpython/readings.active.jsonl?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993", CONTENT_ROOT);
+const PACK_INDEX_URL = new URL("firmware/circuitpython/readings.active.idx?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993", CONTENT_ROOT);
+const COLLECTS_URL = new URL("data/collects/collects.json?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993", CONTENT_ROOT);
 const SCRIPTURE_PACK_URLS = {
-  engwebp: new URL("data/scripture/engwebp.json?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472", CONTENT_ROOT),
-  "eng-kjv": new URL("data/scripture/eng-kjv.json?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472", CONTENT_ROOT),
+  engwebp: new URL("data/scripture/engwebp.json?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993", CONTENT_ROOT),
+  "eng-kjv": new URL("data/scripture/eng-kjv.json?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993", CONTENT_ROOT),
 };
 const FULL_OFFICE_URLS = {
-  riteTwo: new URL("data/daily-office/rite-two.json?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472", CONTENT_ROOT),
-  index: new URL("dor-engine/daily-office-content.index.json?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472", APP_ROOT),
-  pack: new URL("dor-engine/daily-office-content.active.jsonl?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472", APP_ROOT),
+  riteTwo: new URL("data/daily-office/rite-two.json?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993", CONTENT_ROOT),
+  index: new URL("dor-engine/daily-office-content.index.json?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993", APP_ROOT),
+  pack: new URL("dor-engine/daily-office-content.active.jsonl?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993", APP_ROOT),
 };
 const DOUBLE_KEY_WINDOW_MS = 500;
 const INSTALL_TOOLTIP_SESSION_KEY = "simple-liturgy.install-tooltip-dismissed";
@@ -137,6 +137,7 @@ syncInstallTooltip();
 const previousControl = document.querySelector("#previous-control");
 const centerControl = document.querySelector("#center-control");
 const nextControl = document.querySelector("#next-control");
+const readerControls = [previousControl, centerControl, nextControl];
 let state = createState();
 let bundle = null;
 let collects = null;
@@ -144,6 +145,9 @@ let deferredInstall = null;
 let pointerStart = null;
 let pointerActivated = false;
 let suppressReadingTap = false;
+let lastFocusedHtml = null;
+let displayedDate = null;
+let pendingLastPage = null;
 let prayerLayout = null;
 let lordsPrayerLayout = null;
 let timedOfficeLayout = null;
@@ -786,7 +790,12 @@ function currentView() {
   return baseView;
 }
 
+function readingFullOffice(date) {
+  return state.focus && isFullOfficeService(activeService) && activeLocalDate === localIsoDate(date);
+}
+
 function requestedServiceAt(date = new Date()) {
+  if (readingFullOffice(date)) return activeService;
   return fullOfficePreview || (simpleOfficePreview
     ? "daily"
     : noondayPreview
@@ -798,17 +807,23 @@ function requestedServiceAt(date = new Date()) {
 
 function paint(view) {
   reader.classList.toggle("focus-mode", Boolean(view.focus));
-  deviceScreen.classList.toggle("has-feast", Boolean(view.feast));
+  reader.dataset.liturgicalColor = liturgicalColor(view);
   const feastLinksEnabled = feastLinksControl.checked;
   const psalmOffice = currentPsalmOffice();
   const previousArtStack = screen.querySelector(".pixel-art-stack");
-  screen.innerHTML = screenHtml(view, {
+  const html = screenHtml(view, {
     feastLinksEnabled,
     // Overview grouping follows Together / by-time preference; scripture attach
     // separately office-scopes Psalm body text when a translation is on.
     psalmDisplayMode,
     psalmOffice,
   });
+  // Replacing identical text nodes destroys the browser's selection.
+  if (view.focus && html === lastFocusedHtml && hasReadingSelection()) return false;
+  lastFocusedHtml = view.focus ? html : null;
+  screen.innerHTML = html;
+  if (displayedDate !== view.date) screen.scrollTop = 0;
+  displayedDate = view.date;
   const loadingService = fullOfficeLoadingService({
     focus: view.focus,
     requestedService: requestedServiceAt(),
@@ -816,9 +831,6 @@ function paint(view) {
     loading: Boolean(fullOfficeLoad),
   });
   reader.classList.toggle("full-office-loading-active", Boolean(loadingService));
-  [previousControl, centerControl, nextControl].forEach(button => {
-    button.disabled = Boolean(loadingService);
-  });
   if (loadingService) {
     screen.insertAdjacentHTML("beforeend", fullOfficeLoadingHtml(loadingService));
   }
@@ -838,12 +850,13 @@ function paint(view) {
   }
   paintPixelArtStack(screen, view, previousArtStack);
   controlModel(view).forEach((control, index) => {
-    const button = [previousControl, centerControl, nextControl][index];
+    const button = readerControls[index];
+    button.disabled = Boolean(loadingService);
     button.dataset.event = control.event;
-    button.querySelector("kbd").textContent = control.key;
-    button.querySelector("span").textContent = control.label;
+    if (button === centerControl) button.querySelector("span").textContent = control.label;
     button.setAttribute("aria-label", control.label);
   });
+  return true;
 }
 
 function appendMeasuredContent(probe, candidate) {
@@ -879,7 +892,7 @@ function largestWholePrayerFont(
   allowGrow = true,
 ) {
   const floor = Math.min(minimumFontSize, preferredFontSize);
-  const grownCeiling = Math.max(Math.floor(preferredFontSize), Math.min(52, Math.floor(availableHeight / 2)));
+  const grownCeiling = Math.max(Math.floor(preferredFontSize), Math.min(36, Math.floor(availableHeight / 2)));
   const maximumFontSize = allowGrow ? grownCeiling : Math.floor(preferredFontSize);
   for (let fontSize = maximumFontSize; fontSize >= floor; fontSize -= 1) {
     probe.style.fontSize = `${fontSize}px`;
@@ -1280,7 +1293,7 @@ function render({ previousTimedOfficePages = null } = {}) {
   if (!bundle || !collects) return;
   resetForNewLocalDate();
   let view = currentView();
-  paint(view);
+  if (!paint(view)) return;
   if (view.focus === "LORDS_PRAYER") {
     const layout = measuredLordsPrayerLayout();
     if (!layout?.fontSize) return;
@@ -1312,6 +1325,8 @@ function render({ previousTimedOfficePages = null } = {}) {
       ? measuredScriptureSimpleLayout(view)
       : measuredTimedOfficeLayout(view);
   if (!layout?.pages.length) return;
+  const enterFromEnd = pendingLastPage === state;
+  pendingLastPage = null;
   const { pages } = layout;
   const section = measuringPrayer
     ? view.prayer
@@ -1337,21 +1352,30 @@ function render({ previousTimedOfficePages = null } = {}) {
   } else {
     timedOfficeLayout = { service: view.service, focus: view.focus, ...measuredLayout };
   }
-  if (!changed && !fontChanged) return;
+  if (!changed && !fontChanged && (!enterFromEnd || state.focusPage === pages.length - 1)) return;
   state.focusPage = remapFocusPageAfterLayout(
     state.focusPage,
     previousTimedOfficePages || section.pages,
     pages,
     section.closingPage,
+    enterFromEnd,
   );
   view = currentView();
   paint(view);
 }
 
-function dispatch(event) {
+function dispatch(event, section) {
+  if (!bundle || !collects) return;
+  if (event === "TODAY") {
+    exitFullOfficePreview();
+    exitSimpleOfficePreview();
+    exitNoondayPreview();
+    exitComplinePreview();
+  }
   if (resetForNewLocalDate()) return render();
   const view = currentView();
   const nextState = handle(state, event, {
+    section,
     focusPageCounts: focusPageCounts(view, {
       ...measuredTimedOfficePages(view),
       ...measuredScripturePages(view),
@@ -1360,6 +1384,9 @@ function dispatch(event) {
   });
   if (nextState === state) return;
   state = nextState;
+  // Keep the direction until a delayed lesson can be measured. Each
+  // navigation produces a new state, so a later tap cancels this request.
+  pendingLastPage = event === "PREV_READING" && state.focus !== view.focus ? state : null;
   const targetDate = dateWithOffset(localIsoDate(), state.offset);
   const requestedService = requestedServiceAt();
   const needsReadings = !bundle.dates.has(targetDate);
@@ -1390,7 +1417,9 @@ function dispatch(event) {
 
 function showLoadError(error) {
   reader.classList.remove("focus-mode");
-  deviceScreen.classList.remove("has-feast");
+  const canChangeDate = Boolean(bundle && collects);
+  previousControl.disabled = nextControl.disabled = !canChangeDate;
+  centerControl.disabled = true;
   const title = document.createElement("b");
   const detail = document.createElement("div");
   const retry = document.createElement("button");
@@ -1401,7 +1430,11 @@ function showLoadError(error) {
   retry.id = "retry-load";
   retry.type = "button";
   retry.textContent = "RETRY";
-  retry.addEventListener("click", loadPack);
+  retry.addEventListener("click", event => {
+    event.stopPropagation();
+    if (canChangeDate) dispatch("OVERVIEW");
+    else loadPack();
+  });
   screen.replaceChildren(title, detail, retry);
 }
 
@@ -1514,16 +1547,20 @@ async function loadPack() {
   }
 }
 
-[previousControl, nextControl].forEach(button => {
+for (const button of readerControls) {
   button.addEventListener("click", () => dispatch(button.dataset.event));
-});
+}
 
-centerControl.addEventListener("click", () => dispatch(centerControl.dataset.event));
+function hasReadingSelection() {
+  const selection = window.getSelection();
+  return selection && !selection.isCollapsed && screen.contains(selection.anchorNode);
+}
 
 window.addEventListener("keydown", event => {
   if (!settingsPage.hidden || !bundle || !collects || reader.classList.contains("full-office-loading-active") || installDialog.open || timedOfficeOnboarding.isOpen() || event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey) return;
   if (event.target instanceof Element && event.target.closest("input, textarea, select, [contenteditable]")) return;
   if (event.key === "Enter" && event.target instanceof Element && event.target.closest("button, a")) return;
+  if (hasReadingSelection() || event.shiftKey) return;
   const verticalKey = event.key === "ArrowUp" || event.key === "ArrowDown";
   const now = performance.now();
   const doublePress = verticalKey && !event.repeat && event.key === lastVerticalKey && now - lastVerticalKeyAt <= DOUBLE_KEY_WINDOW_MS;
@@ -1554,7 +1591,7 @@ deviceScreen.addEventListener("click", event => {
     screenLeft: bounds.left,
     screenWidth: bounds.width,
   }, {
-    suppressed: suppressReadingTap,
+    suppressed: (event.detail > 0 && suppressReadingTap) || (!control && !link && hasReadingSelection()),
     link: Boolean(link),
     controlEvent: control?.dataset.event,
     detail: event.detail,
@@ -1562,32 +1599,42 @@ deviceScreen.addEventListener("click", event => {
     reading: Boolean(reading),
   });
   if (decision.preventDefault) event.preventDefault();
-  if (decision.action === "TODAY" && fullOfficePreview) exitFullOfficePreview();
-  if (decision.action === "TODAY" && simpleOfficePreview) exitSimpleOfficePreview();
-  if (decision.action === "TODAY" && noondayPreview) exitNoondayPreview();
-  if (decision.action === "TODAY" && complinePreview) exitComplinePreview();
-  if (decision.action) dispatch(decision.action);
+  if (decision.action === "SWITCH_OFFICE") {
+    const office = control.dataset.office;
+    if (!isFullOfficeService(office) || office === activeService) return;
+    setFullOfficePreview(office);
+    render();
+    return;
+  }
+  if (decision.action) dispatch(decision.action, reading?.dataset.reading);
 });
 
 deviceScreen.addEventListener("pointerdown", event => {
   if (event.target.closest(".full-office-loading")) return;
   pointerActivated = true;
-  pointerStart = { x: event.clientX, y: event.clientY };
+  suppressReadingTap = !event.isPrimary || hasReadingSelection();
+  pointerStart = { x: event.clientX, y: event.clientY, time: event.timeStamp };
 });
 
 deviceScreen.addEventListener("pointerup", event => {
-  if (pointerStart === null) return;
-  const swipe = swipeEvent(pointerStart.x, event.clientX, pointerStart.y, event.clientY);
+  if (!pointerStart) return;
+  const start = pointerStart;
   pointerStart = null;
+  // The browser owns a long press, a selection drag, and its dismissal tap.
+  if (suppressReadingTap || hasReadingSelection() || event.timeStamp - start.time >= 450) {
+    suppressReadingTap = true;
+    return;
+  }
+  const swipe = swipeEvent(start.x, event.clientX, start.y, event.clientY);
   if (!swipe) return;
   suppressReadingTap = true;
   dispatch(focusSwipeEvent(state.focus, swipe));
-  requestAnimationFrame(() => { suppressReadingTap = false; });
 });
 
 deviceScreen.addEventListener("pointercancel", () => {
   pointerActivated = false;
   pointerStart = null;
+  suppressReadingTap = true;
 });
 
 themeControls.forEach(control => control.addEventListener("change", () => {
@@ -1654,9 +1701,15 @@ function commitFullOfficePreview(office, activatedAt) {
   if (bundle && collects) render();
 }
 
-function beginFullOfficePreview(office, activatedAt) {
+function setFullOfficePreview(office, activatedAt) {
   fullOfficePreview = office;
-  fullOfficePreviewMarker = fullOfficeMarkerAt(activatedAt);
+  // The overview tabs stay selected for the day. Settings previews follow
+  // the shorter office period in which they were requested.
+  fullOfficePreviewMarker = activatedAt ? fullOfficeMarkerAt(activatedAt) : localIsoDate();
+}
+
+function beginFullOfficePreview(office, activatedAt) {
+  setFullOfficePreview(office, activatedAt);
   activeLocalDate = localIsoDate(activatedAt);
   state = createState();
   activateService(office);
@@ -1833,10 +1886,15 @@ function rescheduleTimeBoundaries(date) {
 function refreshAt(date, rescheduleTimer = true) {
   syncNoondayPreviewButton(date);
   syncComplinePreviewButton(date);
+  if (readingFullOffice(date)) {
+    if (rescheduleTimer) rescheduleTimeBoundaries(date);
+    return;
+  }
   const scheduledService = scheduleAt(date);
   if (isFullOfficeService(scheduledService)) prepareScheduledFullOffice(date);
   if (fullOfficePreview || simpleOfficePreview) {
-    const previewExpired = (fullOfficePreviewMarker || simpleOfficePreviewMarker) !== fullOfficeMarkerAt(date);
+    const marker = fullOfficePreviewMarker || simpleOfficePreviewMarker;
+    const previewExpired = marker !== fullOfficeMarkerAt(date) && marker !== localIsoDate(date);
     if (previewExpired) exitFullOfficePreview(date);
     if (previewExpired) exitSimpleOfficePreview(date);
     resetForNewLocalDate(date);

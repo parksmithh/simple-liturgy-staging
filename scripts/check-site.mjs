@@ -145,11 +145,18 @@ function overviewSectionButtons(html) {
   return [...html.matchAll(/<button class="reading\b[^>]*>/g)].map(match => match[0]);
 }
 
-function assertReaderHints(view, label) {
-  const overview = screenHtml({ ...view, focus: null, focusPage: 0 });
-  const focused = screenHtml({ ...view, focus: view.focusOrder[0], focusPage: 0 });
-  assert(overview.includes('class="overview-focus-hint">Tap to focus'), `${label} overview shows Tap to focus`);
-  assert(focused.includes('class="focus-continue-hint">Continue'), `${label} focus shows Continue`);
+function assertReaderControls(view, label) {
+  const controls = controlModel(view);
+  assert(controls.map(item => item.event).join() === "PREV_DAY,FOCUS,NEXT_DAY", `${label} day controls`);
+  const first = { ...view, focus: view.focusOrder[0], focusPage: 0 };
+  const focused = screenHtml(first);
+  const pager = controlModel(first);
+  assert(pager.map(item => item.event).join() === "PREV_READING,OVERVIEW,NEXT_READING", `${label} page controls`);
+  assert(!focused.includes("focus-toolbar") && !focused.includes("focus-continue-hint"), `${label} has only one pager`);
+  assert(!focused.includes('<button class="reading focus') && !focused.includes('<button class="prayer-content'), `${label} prose allows selection`);
+  assert(handle({ offset: 3, focus: first.focus }, pager[0].event, view).focus === null, `${label} back from first page`);
+  const contents = handle({ offset: 3, focus: first.focus, focusPage: 1 }, pager[1].event, view);
+  assert(contents.offset === 3 && !contents.focus && !contents.focusPage, `${label} returns to the chosen date`);
 }
 
 function assertOverviewStartsFocusAtBeginning(html, label) {
@@ -288,6 +295,7 @@ const {
   appVersionLabel,
 } = await import("../version.js");
 const {
+  controlModel,
   DAILY_FOCUS_ORDER,
   dateWithOffset,
   handle,
@@ -299,6 +307,7 @@ const {
   parseBundle,
   parseCollects,
   prayerLineationHtml,
+  remapFocusPageAfterLayout,
   resolvePrayer,
   screenHtml,
   stateForDate,
@@ -309,7 +318,7 @@ const { composeDailyOffice } = await import("../daily-office.js");
 const { createDailyOfficeDayLoader } = await import("../daily-office-content.js");
 const { lessonCitation } = await import("../lectionary.js");
 const { parseReadingIndex } = await import("../reading-pack-loader.js");
-const { ALL_ICON_ASSET_PATHS, liturgicalPixelIsRed } = await import("../pixel-art.js");
+const { ALL_ICON_ASSET_PATHS, liturgicalColor, liturgicalPixelIsRed } = await import("../pixel-art.js");
 const { scheduledServiceAt, officePeriodAt } = await import("../office-schedule.js");
 const { buildPrayerCalendar } = await import("../prayer-calendar.js");
 const { resolveCitation, unavailableNote } = await import("../scripture-resolve.js");
@@ -612,9 +621,8 @@ await checkAsync("versioned assets use APP_VERSION", async () => {
   assert(appJs.includes("controllerchange"), "the reader must reload when a new service worker takes control");
 });
 
-await checkAsync("reader footer is Tap to focus or Continue on one screen", async () => {
+await checkAsync("single bottom pager fits the visible reader on mobile and desktop", async () => {
   const css = await readText("app.css");
-  const engine = await readText("bookmark-engine.js");
   const settingsEnd = indexHtml.indexOf("</main>");
   const readerAt = indexHtml.indexOf('<section class="reader"');
   const footerAt = indexHtml.indexOf('<footer class="app-footer">');
@@ -628,16 +636,12 @@ await checkAsync("reader footer is Tap to focus or Continue on one screen", asyn
     lockedReader.every(block => /overflow:\s*hidden/.test(block) && /height:\s*100%/.test(block)),
     "reader page does not scroll to reach a footer",
   );
-  assert(engine.includes(">Tap to focus</span>"), "overview reader footer is Tap to focus");
-  assert(engine.includes(">Continue</span>"), "focus reader footer is Continue");
-  assert(
-    /\.overview-focus-hint,\s*\.focus-continue-hint \{[^}]*position:\s*absolute/.test(css),
-    "Tap to focus and Continue stay pinned on the reader",
-  );
-  assert(
-    /\.overview-focus-hint,\s*\.focus-continue-hint \{[^}]*color:\s*var\(--ink\)/.test(css),
-    "reader footer uses ink, which stays light on dark paper",
-  );
+  const pager = indexHtml.indexOf('<nav class="navigation-controls"');
+  assert(pager > indexHtml.indexOf('id="screen"') && pager < indexHtml.indexOf("</section>", readerAt), "one navigation row below the reading");
+  assert(/\.navigation-controls \{[^}]*flex:\s*none/.test(css), "pager keeps its own space");
+  assert(!/\.navigation-controls \{[^}]*display:\s*none/.test(css), "pager stays available on mobile");
+  assert(/\.screen-copy \{[^}]*touch-action:\s*pan-y pinch-zoom/.test(css), "horizontal swipes reach the reader on its scrollable surface");
+  assert(/\.reading\.focus \{[^}]*user-select:\s*text/.test(css), "can select words in reader");
   assert(
     !/\.installed-pwa \.reader \{[^}]*height:\s*100vh/.test(css),
     "installed reader must not use 100vh, which clips the footer past the standalone webview",
@@ -645,10 +649,6 @@ await checkAsync("reader footer is Tap to focus or Continue on one screen", asyn
   assert(
     /:root\[data-standalone\] \.reader,\s*\.installed-pwa \.reader \{[^}]*height:\s*var\(--standalone-viewport-height,\s*100dvh\)/.test(css),
     "standalone reader is pinned to the measured visible height",
-  );
-  assert(
-    /html\.install-tooltip-active:not\(\.installed-pwa\):not\(\[data-standalone\]\) \.overview-focus-hint \{[^}]*display:\s*none/.test(css),
-    "only the browser install tip hides Tap to focus",
   );
   assert(indexHtml.includes("--standalone-viewport-height"), "standalone shell measures the visible height before paint");
   assert(indexHtml.includes("window.innerHeight"), "visible height comes from innerHeight");
@@ -1292,10 +1292,42 @@ check("timed-office schedule helpers stay coherent", () => {
   assert(scheduledServiceAt(evening, { format: "full", noondayEnabled: false, complineEnabled: false }) === "evening");
 });
 
+await checkAsync("reader accents follow the displayed office date and its feast", async () => {
+  const bundle = parseBundle(await readText("firmware/circuitpython/readings.active.jsonl"));
+  const today = "2026-12-17";
+  for (const [date, expected] of [
+    ["2026-12-17", "violet"], ["2026-12-21", "red"], ["2026-12-25", "gold"],
+    ["2026-12-26", "red"], ["2027-01-06", "gold"], ["2027-01-12", "green"],
+    ["2027-02-10", "violet"], ["2027-03-21", "red"], ["2027-03-25", "gold"],
+    ["2027-03-28", "gold"], ["2027-05-16", "red"], ["2027-05-23", "gold"],
+    ["2027-06-03", "green"], ["2026-07-04", "green"],
+  ]) {
+    const view = model(bundle, stateForDate(today, date), today);
+    assert(view.date === date && liturgicalColor(view) === expected, `${date} (${view.label}, ${view.feast}) should be ${expected}`);
+  }
+});
+
+await checkAsync("Simple Prayer skips unassigned readings in contents and both page directions", async () => {
+  const bundle = parseBundle(await readText("firmware/circuitpython/readings.active.jsonl"));
+  const easter = model(bundle, { offset: 0, focus: null }, "2027-03-28");
+  assert(easter.values.NT === "-" && !screenHtml(easter).includes('data-reading="NT"'), "no empty Epistle on Easter Day");
+  const gospel = handle({ offset: 0, focus: "OT" }, "NEXT_READING", easter);
+  assert(gospel.focus === "GS", "advance to the Gospel");
+  assert(handle(gospel, "PREV_READING", easter).focus === "OT", "go back to Exodus");
+});
+
+check("back into an unmeasured canticle uses its last fitted page", () => {
+  const before = ["whole canticle"];
+  const fitted = ["first half", "second half"];
+  assert(remapFocusPageAfterLayout(0, before, fitted, null, true) === 1, "back to second half");
+  assert(remapFocusPageAfterLayout(0, before, fitted) === 0, "forward to first half");
+});
+
 check("reader navigation helpers still map gestures", () => {
   assert(swipeEvent(200, 80) === "NEXT_DAY", "swipe left should advance");
   assert(swipeEvent(80, 200) === "PREV_DAY", "swipe right should go back");
   assert(keyboardEvent(null, "ArrowRight") === "NEXT_DAY", "right arrow");
+  assert(keyboardEvent("PS", "ArrowUp") === "OVERVIEW" && keyboardEvent("PS", "Escape") === "OVERVIEW", "keyboard returns to contents");
   const next = handle({ offset: 0, focus: null, focusPage: 0 }, "NEXT_DAY");
   assert(next.offset === 1, "NEXT_DAY should increment the date offset");
   assert(dateWithOffset("2026-09-08", 1) === "2026-09-09", "date offset");
@@ -1365,7 +1397,7 @@ await checkAsync("Simple Liturgy Lord's Prayer renders in focus and overview", a
   assert(!noonday.includes("For the kingdom, the power, and the glory are yours"), "Noonday must keep the doxology-free wording");
 });
 
-await checkAsync("overview section taps start focus at the beginning in every office", async () => {
+await checkAsync("Traditional contents jump to each section, short offices start at the beginning", async () => {
   const bundle = parseBundle(await readText("firmware/circuitpython/readings.active.jsonl"));
   const collects = parseCollects(await readText("data/collects/collects.json"));
   const today = localIsoDate();
@@ -1376,7 +1408,7 @@ await checkAsync("overview section taps start focus at the beginning in every of
 
   const simple = model(bundle, idle, today, collects);
   assertOverviewStartsFocusAtBeginning(screenHtml(simple), "Simple Prayer");
-  assertReaderHints(simple, "Simple Prayer");
+  assertReaderControls(simple, "Simple Prayer");
   assert(simple.focusOrder[0] === "PRAYER", "Simple Prayer begins at Opening Prayer");
 
   for (const service of ["morning", "evening"]) {
@@ -1391,19 +1423,24 @@ await checkAsync("overview section taps start focus at the beginning in every of
     });
     const view = model(bundle, idle, today, collects, { service, officeDocument: document });
     assert(!view.error, `${service}: ${view.error}`);
-    assertOverviewStartsFocusAtBeginning(screenHtml(view), service);
-    assertReaderHints(view, service);
-    const laterSection = view.focusOrder.find(key => key !== view.focusOrder[0]);
-    const started = handle(idle, laterSection, { focusOrder: view.focusOrder });
-    assert(started.focus === view.focusOrder[0], `${service} section tap must start at ${view.focusOrder[0]}`);
-    assert(started.focusPage === 0, `${service} section tap must start on page 0`);
+    assertReaderControls(view, service);
+    const buttons = overviewSectionButtons(screenHtml(view));
+    assert(buttons.length === view.focusOrder.length, `${service} lists all sections`);
+    for (const [index, key] of view.focusOrder.entries()) {
+      const button = buttons[index];
+      assert(button.includes(`data-reading="${key}"`) && button.includes('data-event="OPEN_SECTION"'), `${service} links ${key}`);
+      const target = handle(idle, "OPEN_SECTION", { focusOrder: view.focusOrder, section: key });
+      assert(target.focus === key && target.focusPage === 0, `${service} opens ${key} on page one`);
+    }
+    assert(handle(idle, "OPEN_SECTION", { focusOrder: view.focusOrder, section: "bad" }) === idle, "reject missing sections");
+    assert(handle(idle, "FOCUS", view).focus === view.focusOrder[0], "Begin still starts at the beginning");
   }
 
   for (const service of ["noonday", "compline"]) {
     const view = model(bundle, idle, today, collects, { service });
     assert(!view.error, `${service}: ${view.error}`);
     assertOverviewStartsFocusAtBeginning(screenHtml(view), service);
-    assertReaderHints(view, service);
+    assertReaderControls(view, service);
     const laterSection = view.focusOrder.find(key => key !== view.focusOrder[0]);
     const started = handle(idle, laterSection, { focusOrder: view.focusOrder });
     assert(started.focus === view.focusOrder[0], `${service} section tap must start at ${view.focusOrder[0]}`);
@@ -1414,7 +1451,7 @@ await checkAsync("overview section taps start focus at the beginning in every of
 await checkAsync("Lord's Prayer typography inherits the shared prayer token", async () => {
   const css = await readText("app.css");
   assert(
-    /\.grid \{\s*grid-template-columns: 1fr;\s*grid-template-rows: repeat\(7, auto\);/.test(css),
+    /\.grid \{[^}]*grid-template-columns: 1fr;\s*grid-template-rows: repeat\(7, auto\);/.test(css),
     "portrait Simple Liturgy overview must use repeat(7, auto)",
   );
   assert(css.includes(".prayer-amen { display: block; }"), "Amen must use the shared block treatment");
@@ -1627,6 +1664,8 @@ await checkAsync("scripture packs resolve appointed lesson samples", async () =>
   assert(!/SIN AND SHIN/.test(web.books.PSA?.["119"]?.["160"] || ""), "WEB omits SIN AND SHIN acrostic title");
   const css = await readText("app.css");
   assert(css.includes("min-width: 4ch"), "scripture verse numbers reserve 4ch");
+  assert(/\.noonday-psalm-number \{[^}]*color:\s*var\(--reader-accent\)/.test(css),
+    "numbered readings use the selected day's liturgical accent");
 
   const ecclus = resolveCitation("Ecclus. 2:1-11", kjv);
   assert(ecclus.ok, `Ecclus. alias: ${ecclus.reason || "ok"}`);

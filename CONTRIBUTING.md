@@ -37,6 +37,14 @@ When updating `dor-engine/office-appointments.json`, run `node scripts/build-eve
 
 Run `node scripts/check-site.mjs` after a data refresh. It checks both editions, Psalm alternatives, and feast eves. The [Daily Office Lectionary](https://www.bcponline.org/DOLectionary/concerndolect.html) explains the two-year cycle and optional verses.
 
+### Web reader
+
+Check the reader in portrait and landscape, with light and dark themes. The bottom arrows change dates on the overview and turn pages inside a service. Swipe in both places and check that a long press, text selection and dismissal all leave the page in place. Return to contents with the center icon, Escape or the up arrow. Tap the date to return to today.
+
+In Traditional, switch between Morning and Evening on a future date. The date stays selected. Open a numbered section directly and go back into the previous section. A long canticle should reopen at its last page. In Simple, try Easter Day 2027. No empty Epistle should appear between Exodus and the Gospel.
+
+Check the [seasonal colors](https://www.churchpublishing.org/siteassets/pdf/excerpts/prryearb_introduction.pdf#page=3) against the date in the header. Try December 17, 21 and 25, 2026 for violet Advent, red St. Thomas and gold Christmas. Gold represents white feasts so the text stays readable on light paper. In both themes, check that verse numbers in lessons, Psalms and canticles match the section label and pager. Kindle retains its own red and ink palette.
+
 ### Kindle reader
 
 Both publish workflows run `node scripts/build-kindle.mjs` in the site copy. For a local preview, run it in a disposable copy and serve that directory over HTTP. Keep generated pages, icons and daily KJV files out of the source commit.

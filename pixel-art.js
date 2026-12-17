@@ -220,6 +220,34 @@ function principalArtNameFor(view) {
   return null;
 }
 
+const RED_FEASTS = new Set([
+  ...APOSTLE_FEASTS, "Holy Cross Day", "The Holy Innocents", "St. Stephen",
+  "St. Andrew", "St. Bartholomew", "St. James", "St. James of Jerusalem",
+  "St. Mark", "St. Matthew", "St. Matthias", "St. Peter and St. Paul", "St. Thomas",
+]);
+
+// Gold stands in for liturgical white so labels are legible on light paper.
+export function liturgicalColor(view) {
+  if (RED_FEASTS.has(view.feast)) return "red";
+  if (view.feast && view.occasionType === "church") return "gold";
+  const principal = principalArtNameFor(view);
+  if (["christmas-eve", "maundy-thursday", "trinity"].includes(principal)) return "gold";
+  if (weekdayFor(view) === 0 && ["Week of 1 Epiphany", "Week of Last Epiphany"].includes(view.label)) return "gold";
+  switch (seasonArtNameFor(view)) {
+    case "season-advent":
+    case "season-lent":
+      return "violet";
+    case "season-pentecost":
+    case "season-holy-week":
+      return "red";
+    case "season-christmas":
+    case "season-easter":
+      return "gold";
+    default:
+      return "green";
+  }
+}
+
 function feastArtNameFor(feast) {
   if (!feast || feast === "Christmas Day" || feast === "The Epiphany") return null;
   if (FEAST_ASSET_PATHS[feast]) return `feast:${feast}`;
@@ -273,11 +301,11 @@ export function liturgicalPixelIsRed(red, green, blue) {
   return chroma >= 0.2;
 }
 
-function paletteColor(expression) {
+function paletteColor(container, expression) {
   const probe = document.createElement("span");
   probe.hidden = true;
   probe.style.color = expression;
-  document.documentElement.append(probe);
+  container.append(probe);
   const resolved = getComputedStyle(probe).color;
   probe.remove();
   const match = resolved.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)/);
@@ -285,9 +313,9 @@ function paletteColor(expression) {
   return [Number(match[1]), Number(match[2]), Number(match[3])];
 }
 
-function currentPalette() {
-  const ink = paletteColor("var(--screen-ink)");
-  const red = paletteColor("var(--red)");
+function currentPalette(container) {
+  const ink = paletteColor(container, "var(--screen-ink)");
+  const red = paletteColor(container, "var(--reader-accent, var(--red))");
   return { ink, red, key: `${ink.join(".")}/${red.join(".")}` };
 }
 
@@ -353,7 +381,7 @@ function paintIconCanvas(canvas) {
   const assetPath = canvas.dataset.asset;
   return loadLiturgicalPng(assetPath).then(image => {
     if (canvas.dataset.asset !== assetPath || !canvas.isConnected) return;
-    const { ink, red } = currentPalette();
+    const { ink, red } = currentPalette(canvas);
     drawRecoloredIcon(canvas, image, ink, red);
   }).catch(() => {
     // Leave the tile blank. A filtered <img> is what iOS was painting as a black square.
@@ -370,7 +398,7 @@ export function renderPixelArtStack(container, view) {
     return true;
   });
   const iconKey = [...seenAssets].join("\n");
-  const palette = currentPalette();
+  const palette = currentPalette(container);
   if (container.dataset.icons === iconKey && container.dataset.palette === palette.key && container.childElementCount === distinctNames.length) return;
   const sameIcons = container.dataset.icons === iconKey && container.childElementCount === distinctNames.length;
   container.dataset.count = String(distinctNames.length);

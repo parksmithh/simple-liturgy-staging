@@ -1,5 +1,5 @@
-import { complineServiceAt } from "./compline-preference.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { noondayServiceAt } from "./noonday-preference.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
+import { complineServiceAt } from "./compline-preference.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { noondayServiceAt } from "./noonday-preference.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
 
 export function localIsoDate(date = new Date()) {
   const year = date.getFullYear();

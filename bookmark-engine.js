@@ -1,11 +1,12 @@
-import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { EVE_PSALMS } from "./eve-psalms.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
+import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { isFullOfficeService } from "./full-office-lifecycle.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { EVE_PSALMS } from "./eve-psalms.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
 import {
   adaptLegacyTimedOffice,
   officeDocumentToViewSections,
-} from "./office-document.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
-import { scripturePageBodyText, scripturePageShowsCitation } from "./scripture-reading.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
+} from "./office-document.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { scripturePageBodyText, scripturePageShowsCitation } from "./scripture-reading.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
 
 export function parseBundle(text) {
   const readings = new Map();
@@ -396,10 +397,16 @@ export function handle(state, event, context = {}) {
     next.focus = null;
     next.focusPage = 0;
   } else if (event === "NEXT_READING" || event === "PREV_READING") {
-    if (event === "PREV_READING" && next.focus === "PRAYER" && (next.focusPage || 0) === 0) {
+    const firstSection = context.focusOrder?.[0] || DAILY_FOCUS_ORDER[0];
+    if (event === "PREV_READING" && next.focus === firstSection && (next.focusPage || 0) === 0) {
       next.focus = null;
       next.focusPage = 0;
     } else if (!moveFocus(next, event === "NEXT_READING" ? 1 : -1, context)) return state;
+  }
+  else if (event === "OPEN_SECTION") {
+    if (!context.focusOrder?.includes(context.section)) return state;
+    next.focus = context.section;
+    next.focusPage = 0;
   }
   else if (event === "FOCUS") {
     if (!next.focus) {
@@ -432,51 +439,20 @@ export function handle(state, event, context = {}) {
   return next;
 }
 
-export function controlModel(viewOrFocus) {
-  const focus = typeof viewOrFocus === "string" ? viewOrFocus : viewOrFocus?.focus;
-  if (focus) {
-    const prayer = typeof viewOrFocus === "object" ? viewOrFocus.prayer : null;
-    const timedOfficeSection = typeof viewOrFocus === "object"
-      ? (
-        viewOrFocus[viewOrFocus.service]
-        || viewOrFocus.office
-        || viewOrFocus.noonday
-        || viewOrFocus.compline
-      )?.sections?.[focus]
-      : null;
-    const scriptureBuilt = typeof viewOrFocus === "object" ? viewOrFocus.scripturePages?.[focus] : null;
-    const paginatedSection = focus === "PRAYER"
-      ? prayer
-      : timedOfficeSection || (scriptureBuilt ? {
-        page: Math.min(viewOrFocus.focusPage || 0, Math.max(0, (scriptureBuilt.pages?.length || 1) - 1)),
-        pages: scriptureBuilt.pages || [""],
-      } : null);
-    const focusOrder = typeof viewOrFocus === "object" && Array.isArray(viewOrFocus.focusOrder)
-      ? viewOrFocus.focusOrder
-      : DAILY_FOCUS_ORDER;
-    const currentPage = paginatedSection?.page || 0;
-    const pageCount = paginatedSection?.pages?.length || 1;
-    const firstFocus = focus === focusOrder[0] && currentPage === 0;
-    const lastFocus = focus === focusOrder[focusOrder.length - 1] && currentPage === pageCount - 1;
-    const previousLabel = firstFocus && focus === "PRAYER"
-      ? "Overview"
-      : firstFocus ? "start of focus" : currentPage > 0 ? "previous page" : "previous reading";
-    const nextLabel = lastFocus ? "exit focus" : currentPage < pageCount - 1 ? "next page" : "next reading";
-    const centerLabel = lastFocus ? "Overview" : nextLabel;
+export function controlModel(view) {
+  if (view.focus) {
+    const first = view.focus === view.focusOrder[0] && !view.focusPage;
     return [
-      { event: "PREV_READING", key: "←", label: previousLabel },
-      { event: "CENTER", key: "↵", label: centerLabel },
-      { event: "NEXT_READING", key: "→", label: nextLabel },
+      { event: "PREV_READING", label: first ? "Return to overview" : "Previous page or reading" },
+      { event: "OVERVIEW", label: "Return to contents" },
+      { event: "NEXT_READING", label: "Next page or reading" },
     ];
   }
-  const todayRelation = typeof viewOrFocus === "object" ? viewOrFocus?.todayRelation || "today" : "today";
-  const centerControl = todayRelation !== "today"
-    ? { event: "TODAY", key: "↵", label: "Today" }
-    : { event: "FOCUS", key: "↵", label: "Focus" };
+  const begin = { morning: "Begin Morning Prayer", evening: "Begin Evening Prayer" }[view.service];
   return [
-    { event: "PREV_DAY", key: "←", label: "previous day" },
-    centerControl,
-    { event: "NEXT_DAY", key: "→", label: "next day" },
+    { event: "PREV_DAY", label: "Previous day" },
+    { event: "FOCUS", label: begin || "Tap to focus" },
+    { event: "NEXT_DAY", label: "Next day" },
   ];
 }
 
@@ -498,7 +474,8 @@ export function keyboardEvent(focus, key, doublePress = false) {
   if (key === "ArrowLeft") return focus ? "PREV_READING" : "PREV_DAY";
   if (key === "ArrowRight") return focus ? "NEXT_READING" : "NEXT_DAY";
   if (key === "Enter") return focus ? "CENTER" : "FOCUS";
-  if (key === "ArrowUp") return focus ? null : doublePress ? "TODAY" : "OVERVIEW";
+  if (key === "ArrowUp") return doublePress && !focus ? "TODAY" : "OVERVIEW";
+  if (key === "Escape" && focus) return "OVERVIEW";
   if (key === "ArrowDown") return doublePress && focus ? "OPEN_PRAYER" : "FOCUS";
   return null;
 }
@@ -938,7 +915,7 @@ export function model(bundle, state, today, collects = null, options = {}) {
   if (!day) return { date, todayRelation, error: "DATE OUTSIDE INSTALLED PACK" };
   if (["morning", "evening", "noonday", "compline"].includes(options.service)) {
     const service = options.service;
-    const fullOffice = service === "morning" || service === "evening";
+    const fullOffice = isFullOfficeService(service);
     let document = options.officeDocument;
     if (!fullOffice) {
       const legacyOffice = service === "compline" ? complineOffice(day) : noondayOffice(day);
@@ -979,6 +956,7 @@ export function model(bundle, state, today, collects = null, options = {}) {
       feast: day.feast,
       occasionType: day.occasion_type || null,
       focus: state.focus,
+      focusPage: state.focusPage || 0,
       focusOrder: document.sections.map(section => section.key || section.id),
       service,
       officeDocument: document,
@@ -1015,6 +993,7 @@ export function model(bundle, state, today, collects = null, options = {}) {
   const lessons = lessonValues(reading.lessons, day.key);
   return {
     ...dayView,
+    focusOrder: DAILY_FOCUS_ORDER.filter(key => lessons[key] !== "-"),
     psalms: { morning: morningPsalms, evening: eveningPsalms },
     values: { PS: `${morningPsalms}\n${eveningPsalms}`, OT: lessons.OT, NT: lessons.NT, GS: lessons.GS },
   };
@@ -1037,8 +1016,9 @@ export function focusPageCounts(view, measuredPages = {}) {
   return pageCounts;
 }
 
-export function remapFocusPageAfterLayout(page, previousPages, nextPages, closingPage = null) {
+export function remapFocusPageAfterLayout(page, previousPages, nextPages, closingPage = null, enterFromEnd = false) {
   const lastPage = Math.max(0, nextPages.length - 1);
+  if (enterFromEnd) return lastPage;
   const previousPage = previousPages?.[page];
   const matchingPage = previousPage ? nextPages.indexOf(previousPage) : -1;
   if (matchingPage >= 0) return matchingPage;
@@ -1290,34 +1270,38 @@ function timedOfficeFocusHtml(section, key) {
       : (isScriptureCitation && isContinuation && section.citation)
         ? `${normalizedCitation(section.citation)}${pageIndex}`
         : `${section.label}${pageIndex}`;
-  return `<button class="reading focus prayer-focus noonday-focus" data-reading="${key}" type="button"><span class="label">${escapeHtml(pageLabel)}</span>${header}${scriptureHeading}${content}${scriptureFootnote}${response}</button>`;
+  return `<div class="reading focus prayer-focus noonday-focus" data-reading="${key}"><span class="label">${escapeHtml(pageLabel)}</span>${header}${scriptureHeading}${content}${scriptureFootnote}${response}</div>`;
 }
 
 function timedOfficeOverviewHtml(sections, service = "noonday") {
-  const fullOffice = ["morning", "evening"].includes(service);
+  const fullOffice = isFullOfficeService(service);
   const serviceClass = service === "compline"
     ? " compline-grid"
     : fullOffice
       ? " full-office-grid"
       : "";
-  return `<div class="grid noonday-grid${serviceClass}">${Object.entries(sections).map(([key, section]) => {
+  const entries = Object.entries(sections);
+  const rows = fullOffice ? ` style="--section-rows: ${Math.ceil(entries.length / 2)}"` : "";
+  return `<div class="grid noonday-grid${serviceClass}"${rows}>${entries.map(([key, section], index) => {
     const lesson = fullOffice && isScriptureLesson(key, section);
     const lessonCitation = lesson ? normalizedCitation(section.citation) : "";
     const label = lesson ? READING_LABELS[scriptureKeyForNormalizedCitation(lessonCitation)] : section.label;
-    const summaryText = fullOffice ? "" : lesson ? lessonCitation : section.summary;
+    const summaryText = fullOffice ? lessonCitation : section.summary;
     const summary = summaryText ? `<span class="cite">${escapeHtml(summaryText)}</span>` : "";
-    return `<button class="reading" data-reading="${key}" data-event="FOCUS" type="button"><span class="label">${escapeHtml(label)}</span>${summary}</button>`;
+    const number = fullOffice ? `<span class="section-number" aria-hidden="true">${String(index + 1).padStart(2, "0")}</span>` : "";
+    const action = fullOffice ? "OPEN_SECTION" : "FOCUS";
+    return `<button class="reading" data-reading="${key}" data-event="${action}" type="button">${number}<span class="label">${escapeHtml(label)}</span>${summary}</button>`;
   }).join("")}</div>`;
 }
 
-function readerLeadHtml(view, serviceLabel, occasionType) {
-  if (view.focus) {
-    const backLabel = view.focus === "PRAYER" && (view.prayer?.page || 0) === 0
-      ? "Return to overview"
-      : "Previous page or reading";
-    return `<div class="focus-toolbar" aria-label="Focus navigation"><button class="focus-back" data-event="PREV_READING" type="button" aria-label="${backLabel}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="focus-service-label" data-event="OVERVIEW" type="button" aria-label="Return to overview">${escapeHtml(serviceLabel)}</button><button class="focus-next" data-event="NEXT_READING" type="button" aria-label="Next page or reading"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>`;
-  }
+function officeSwitchHtml(service) {
+  return `<div class="office-switch" role="group" aria-label="Traditional prayer">${["morning", "evening"].map(office =>
+    `<button type="button" data-event="SWITCH_OFFICE" data-office="${office}" aria-pressed="${office === service}">${office === "morning" ? "Morning" : "Evening"}</button>`
+  ).join("")}</div>`;
+}
 
+function readerLeadHtml(view, serviceLabel, occasionType) {
+  if (view.focus) return "";
   const date = new Date(`${view.date}T12:00:00Z`);
   const weekday = new Intl.DateTimeFormat("en-US", { weekday: "short", timeZone: "UTC" }).format(date);
   const mediumDate = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }).format(date);
@@ -1348,11 +1332,6 @@ function readerLeadHtml(view, serviceLabel, occasionType) {
   return `<div class="screen-header-copy"><div class="header-summary">${dateLine}</div></div><span class="pixel-art-stack" aria-label="Liturgical calendar artwork"></span>`;
 }
 
-function readerProgressHintHtml(focus) {
-  if (!focus) return '<span class="overview-focus-hint">Tap to focus</span>';
-  return '<span class="focus-continue-hint">Continue</span>';
-}
-
 export function screenHtml(view, { feastLinksEnabled = true, psalmDisplayMode = "together", psalmOffice = "morning" } = {}) {
   const psalmPresentation = {
     byTime: psalmDisplayMode === "by-time-of-day",
@@ -1360,8 +1339,8 @@ export function screenHtml(view, { feastLinksEnabled = true, psalmDisplayMode = 
   };
   const occasionType = view.occasionType || null;
   const timedOfficeLabel = {
-    morning: "Morning Prayer",
-    evening: "Evening Prayer",
+    morning: "Rite II",
+    evening: "Rite II",
     noonday: "Noonday",
     compline: "Compline",
   }[view.service];
@@ -1373,24 +1352,25 @@ export function screenHtml(view, { feastLinksEnabled = true, psalmDisplayMode = 
     const body = view.focus && sections[view.focus]
       ? timedOfficeFocusHtml(sections[view.focus], view.focus)
       : timedOfficeOverviewHtml(sections, view.service);
-    return `${screenLead}${body}${readerProgressHintHtml(view.focus)}`;
+    const switcher = !view.focus && isFullOfficeService(view.service) ? officeSwitchHtml(view.service) : "";
+    return `${screenLead}${switcher}${body}`;
   }
   if (view.error && !(view.focus === "PRAYER" && view.prayer)) return `${screenLead}<h2 class="warning">${escapeHtml(view.error)}</h2>`;
   const prayerIndex = view.prayer?.pages.length > 1 ? ` (${view.prayer.page + 1}/${view.prayer.pages.length})` : "";
   const prayerFocus = view.focus === "PRAYER" && view.prayer
-    ? `<div class="reading focus prayer-focus"><button class="prayer-content" data-reading="PRAYER" type="button"><span class="label">${escapeHtml(prayerHeading(view.prayer))}${prayerIndex}</span><span class="prayer-text">${prayerPageHtml(view.prayer)}</span></button>${feastAboutHtml(view.feast, occasionType, feastLinksEnabled)}</div>`
+    ? `<div class="reading focus prayer-focus"><div class="prayer-content" data-reading="PRAYER"><span class="label">${escapeHtml(prayerHeading(view.prayer))}${prayerIndex}</span><span class="prayer-text">${prayerPageHtml(view.prayer)}</span></div>${feastAboutHtml(view.feast, occasionType, feastLinksEnabled)}</div>`
     : null;
   const gloriaFocus = view.focus === "GLORIA"
-    ? `<button class="reading focus prayer-focus" data-reading="GLORIA" type="button"><span class="label">Gloria</span><span class="prayer-text gloria-text">${escapeHtml(GLORIA_TEXT)}</span></button>`
+    ? `<div class="reading focus prayer-focus" data-reading="GLORIA"><span class="label">Gloria</span><span class="prayer-text gloria-text">${escapeHtml(GLORIA_TEXT)}</span></div>`
     : null;
   const lordsPrayerFocus = view.focus === "LORDS_PRAYER"
-    ? `<button class="reading focus prayer-focus" data-reading="LORDS_PRAYER" type="button"><span class="label">${escapeHtml(LORDS_PRAYER_HEADING)}</span><span class="prayer-text lords-prayer-text">${prayerLineationHtml(LORDS_PRAYER_TEXT)}</span></button>`
+    ? `<div class="reading focus prayer-focus" data-reading="LORDS_PRAYER"><span class="label">${escapeHtml(LORDS_PRAYER_HEADING)}</span><span class="prayer-text lords-prayer-text">${prayerLineationHtml(LORDS_PRAYER_TEXT)}</span></div>`
     : null;
   const openingPrayerOverview = '<button class="reading overview-marker opening-prayer-marker" data-event="FOCUS" type="button"><span class="label">Opening Prayer</span></button>';
   const lordsPrayerOverview = `<button class="reading overview-marker lords-prayer-marker" data-event="FOCUS" type="button"><span class="label">${escapeHtml(LORDS_PRAYER_HEADING)}</span></button>`;
   const gloriaOverview = '<button class="reading overview-marker gloria-marker" data-event="FOCUS" type="button"><span class="label">Gloria</span></button>';
   const body = view.focus
-    ? prayerFocus || lordsPrayerFocus || gloriaFocus || `<button class="reading focus" data-reading="${view.focus}" type="button">${readingContentHtml(view, view.focus, "focus-cite", psalmPresentation)}</button>`
-    : `<div class="grid">${openingPrayerOverview}${Object.keys(view.values).map(key => `<button class="reading" data-reading="${key}" data-event="FOCUS" type="button">${readingContentHtml(view, key, "cite", psalmPresentation)}</button>`).join("")}${lordsPrayerOverview}${gloriaOverview}</div>`;
-  return `${screenLead}${body}${readerProgressHintHtml(view.focus)}`;
+    ? prayerFocus || lordsPrayerFocus || gloriaFocus || `<div class="reading focus" data-reading="${view.focus}">${readingContentHtml(view, view.focus, "focus-cite", psalmPresentation)}</div>`
+    : `<div class="grid">${openingPrayerOverview}${Object.keys(view.values).filter(key => view.focusOrder.includes(key)).map(key => `<button class="reading" data-reading="${key}" data-event="FOCUS" type="button">${readingContentHtml(view, key, "cite", psalmPresentation)}</button>`).join("")}${lordsPrayerOverview}${gloriaOverview}</div>`;
+  return `${screenLead}${body}`;
 }

@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <!--
+?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993
+?v=staging-fbd7e690893b1e15e0aa45fcf161ba9882ca565e
 ?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472
 ?v=staging-34856ff9446f09305b811902528a60dbc6cb7e3a
 ?v=staging-5fb116b1cc202b4b95172aae7d0d3118dc2d4c0a
@@ -186,14 +188,14 @@
   <meta name="twitter:image" content="https://simpleliturgy.com/assets/og-simple-liturgy.png?v=3">
   <meta name="twitter:image:alt" content="Simplified Simple Liturgy reader showing Psalms, Old Testament, New Testament, and Gospel citations">
   <title>Simple Liturgy | BCP 1979 Daily Office Reader</title>
-  <link rel="manifest" href="./manifest.webmanifest?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472">
-  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472">
-  <link rel="icon" href="./icon.svg?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993">
+  <link rel="icon" href="./icon.svg?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993" type="image/svg+xml">
   <!-- Keep the preload scanner from downloading the app during a Kindle redirect. -->
   <template id="app-assets">
-    <link rel="stylesheet" blocking="render" href="./design-tokens.css?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472">
-    <link rel="stylesheet" blocking="render" href="./app.css?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472">
-    <link rel="modulepreload" href="./app.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472">
+    <link rel="stylesheet" blocking="render" href="./design-tokens.css?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993">
+    <link rel="stylesheet" blocking="render" href="./app.css?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993">
+    <link rel="modulepreload" href="./app.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993">
   </template>
   <script>
     if (!useKindleReader) document.head.appendChild(document.getElementById("app-assets").content);
@@ -393,6 +395,8 @@
         <div><strong>Tap left or right edge</strong><span>Move backward or forward</span></div>
         <div><strong>Swipe left or right</strong><span>Move between days or focused readings</span></div>
         <div><strong>Tap the middle</strong><span>Start or advance focus mode</span></div>
+        <div><strong>Tap ☰</strong><span>Return to the contents for this day</span></div>
+        <div><strong>Press and hold</strong><span>Select text in a reading</span></div>
         <div><strong>Tap the date</strong><span>Return to today and overview</span></div>
       </div>
     </section>
@@ -510,11 +514,18 @@
       <span>then <strong>Add to Home Screen</strong></span>
     </button>
 
-    <div class="navigation-controls" aria-label="Reader controls">
-      <button id="previous-control" data-event="PREV_DAY" type="button"><kbd aria-hidden="true">←</kbd><span>previous day</span></button>
-      <button id="center-control" data-event="FOCUS" type="button" aria-label="Enter focus mode"><kbd aria-hidden="true">↵</kbd><span>Focus</span></button>
-      <button id="next-control" data-event="NEXT_DAY" type="button"><kbd aria-hidden="true">→</kbd><span>next day</span></button>
-    </div>
+    <nav class="navigation-controls" aria-label="Reader controls">
+      <button id="previous-control" type="button" aria-label="Previous day" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <button id="center-control" type="button" disabled>
+        <span>Tap to focus</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <button id="next-control" type="button" aria-label="Next day" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+    </nav>
   </section>
 
   <dialog class="onboarding-sheet" id="timed-office-onboarding" aria-labelledby="timed-office-onboarding-title" aria-describedby="timed-office-onboarding-description">
@@ -542,7 +553,7 @@
   </dialog>
 
   <script type="module">
-    if (!useKindleReader) import("./app.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472");
+    if (!useKindleReader) import("./app.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993");
   </script>
 </body>
 </html>
