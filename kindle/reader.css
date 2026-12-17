@@ -1,0 +1,52 @@
+/* Single-column print layout, also usable on early Kindle WebKit. */
+body {
+  margin: 0 auto;
+  padding: 0 5% 2em;
+  max-width: 32em;
+  background: white;
+  color: black;
+  font: 125%/1.5 Georgia, "Times New Roman", serif;
+  word-wrap: break-word;
+}
+a, a:visited { color: black; }
+a:focus { outline: 2px solid; }
+p { margin: .5em 0; }
+.masthead {
+  padding: .85em 0;
+  border-bottom: 3px double;
+  font: 85%/1.5 Arial, sans-serif;
+}
+.masthead strong { text-transform: uppercase; letter-spacing: .12em; }
+.masthead a { float: right; padding: .85em 0 .85em .6em; margin-top: -.85em; }
+h1 { font-size: 1.45em; line-height: 1.2; margin: .8em 0 .2em; }
+.occasion { margin: 0; font-style: italic; }
+h2 {
+  font: bold 80%/1.4 Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  padding-top: 1.35em;
+  margin: 0 0 .4em;
+}
+h3 { font-size: 1.2em; margin: .5em 0 0; }
+.links { border-top: 2px solid; }
+.links a { display: block; padding: .45em 0; border-bottom: 1px solid; }
+.links a, .calendar a { text-underline-offset: .15em; }
+.links span { display: inline-block; width: 46%; font-size: .9em; }
+.passage h2 { padding-top: 1em; }
+.passage b { font-size: .75em; padding-right: .25em; }
+.edition { margin: .2em 0 1em; font-size: .85em; font-style: italic; }
+.back, .end, .calendar a {
+  display: inline-block;
+  padding: .65em .35em;
+  text-align: center;
+}
+.back { padding-left: 0; }
+.end { display: block; margin-top: 1.5em; border-top: 3px double; }
+.end a { padding: .5em; }
+.calendar a { min-width: 1.5em; }
+.months { border-bottom: 1px solid; }
+.version { font: 75%/1.5 Arial, sans-serif; text-align: center; }
+@media (max-width: 26em) {
+  .links span { display: block; width: auto; }
+  .masthead strong { letter-spacing: .05em; }
+}

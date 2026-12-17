@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <!--
+?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce
+?v=staging-1350ba8cdd9d2121579f7a91d5cea4bd9c25dcba
 ?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347
 ?v=staging-192500eca3bc7d54f54e51e5814bbf3333d756e9
 ?v=staging-b77cace0c8357079ceb4ae20fdddab29b7c2dcc5
@@ -106,6 +108,16 @@
 -->
   <meta name="robots" content="noindex, nofollow">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <script>
+    // Run before the module app, including on older Kindle WebKit.
+    var useKindleReader = (function () {
+      var agent = navigator.userAgent;
+      var kindle = /\bKindle\b/i.test(agent) && !/Silk\/|Kindle Fire/i.test(agent);
+      return kindle || !("noModule" in document.createElement("script"));
+    }());
+    if (useKindleReader) location.replace("./kindle/");
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=./kindle/"></noscript>
   <meta name="theme-color" content="#171716">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
@@ -151,11 +163,18 @@
   <meta name="twitter:image" content="https://simpleliturgy.com/assets/og-simple-liturgy.png?v=3">
   <meta name="twitter:image:alt" content="Simplified Simple Liturgy reader showing Psalms, Old Testament, New Testament, and Gospel citations">
   <title>Simple Liturgy | BCP 1979 Daily Office Reader</title>
-  <link rel="manifest" href="./manifest.webmanifest?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347">
-  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347">
-  <link rel="icon" href="./icon.svg?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347" type="image/svg+xml">
-  <link rel="stylesheet" href="./design-tokens.css?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347">
-  <link rel="stylesheet" href="./app.css?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347">
+  <link rel="manifest" href="./manifest.webmanifest?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce">
+  <link rel="icon" href="./icon.svg?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce" type="image/svg+xml">
+  <!-- Keep the preload scanner from downloading the app during a Kindle redirect. -->
+  <template id="app-assets">
+    <link rel="stylesheet" blocking="render" href="./design-tokens.css?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce">
+    <link rel="stylesheet" blocking="render" href="./app.css?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce">
+    <link rel="modulepreload" href="./app.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce">
+  </template>
+  <script>
+    if (!useKindleReader) document.head.appendChild(document.getElementById("app-assets").content);
+  </script>
 </head>
 <body>
   <div class="ios-pwa-status-strip" aria-hidden="true"></div>
@@ -419,6 +438,10 @@
         <h2 id="faq-guide-title">Frequently Asked Questions</h2>
         <div class="faq-list">
           <article>
+            <h3>Can I read on a Kindle?</h3>
+            <p>Bookmark the <a href="./kindle/">Kindle reader</a> to open today’s Simple Prayer. It loads one day at a time over Wi-Fi.</p>
+          </article>
+          <article>
             <h3>Where is the Scripture text?</h3>
             <p>Appointed lesson citations always appear. In Settings, Scripture text can stay Off (citation only), or show public-domain World English Bible (WEB) or King James Version (KJV) body text for Morning and Evening lessons. Some deuterocanonical lessons are absent from WEB; those keep the citation with a short note.</p>
           </article>
@@ -452,7 +475,7 @@
       </svg>
     </button>
     <div class="device-screen" id="device-screen">
-      <div class="screen-copy" id="screen" aria-live="polite">Loading readings…</div>
+      <div class="screen-copy" id="screen" aria-live="polite">Loading readings… <a href="./kindle/">Open the Kindle reader</a></div>
     </div>
 
     <button class="install-tooltip" id="install-tooltip" type="button" aria-label="Dismiss Add to Home Screen instructions">
@@ -495,6 +518,8 @@
     </form>
   </dialog>
 
-  <script type="module" src="./app.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347"></script>
+  <script type="module">
+    if (!useKindleReader) import("./app.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce");
+  </script>
 </body>
 </html>

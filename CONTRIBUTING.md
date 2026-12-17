@@ -29,6 +29,14 @@ node scripts/ingest-scripture.mjs
 
 Downloaded ZIPs cache under `.cache/ebible/` (not committed). Shipping pack or reader changes requires an `APP_VERSION` bump like other PWA assets.
 
+### Kindle reader
+
+Both publish workflows run `node scripts/build-kindle.mjs` in the site copy. For a local preview, run it in a disposable copy and serve that directory over HTTP. Keep the generated `kindle/*.html` pages out of the source commit.
+
+Open `/kindle/` to check today's Simple Prayer. The bookmark uses the device's local date. Without JavaScript, choose a year and day. The build resolves the readings from the existing Scripture packs, preferring WEB and labeling KJV where it supplies a missing passage. A citation stays visible if neither pack resolves it.
+
+When testing the homepage with a Kindle user agent, check the actual network requests. A redirect alone can still let the browser preload the full app. Keep the app styles and module behind the browser check and the Kindle pages outside the service worker's navigation fallback.
+
 ### Look at stacked `main`
 
 After merge, `main` publishes to [staging.simpleliturgy.com](https://staging.simpleliturgy.com). Give the tester the staging URL for each surface the change touches. Do not use localhost or [simpleliturgy.com](https://simpleliturgy.com) for this look.

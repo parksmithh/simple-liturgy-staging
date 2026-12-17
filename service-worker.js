@@ -1,15 +1,16 @@
-const CACHE = "daily-office-reader-staging-c5744f6edb6c4a6bc144deea655b461a571a6347";
+const CACHE = "daily-office-reader-staging-9e20aca485bc3680acce23ba6ab5242111b433ce";
 const CACHE_PREFIX = "daily-office-reader-";
 const RELEASE_MARKER = `?v=${CACHE.slice(CACHE_PREFIX.length)}`;
+const KINDLE_PATH = new URL("./kindle", self.registration.scope).pathname;
 const CONTENT_ROOT = self.registration.scope.endsWith("/web/") ? "../" : "./";
-const PACK_URL = `${CONTENT_ROOT}firmware/circuitpython/readings.active.jsonl?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347`;
-const PACK_INDEX_URL = `${CONTENT_ROOT}firmware/circuitpython/readings.active.idx?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347`;
-const COLLECTS_URL = `${CONTENT_ROOT}data/collects/collects.json?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347`;
-const SCRIPTURE_WEB_URL = `${CONTENT_ROOT}data/scripture/engwebp.json?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347`;
-const SCRIPTURE_KJV_URL = `${CONTENT_ROOT}data/scripture/eng-kjv.json?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347`;
-const RITE_TWO_URL = `${CONTENT_ROOT}data/daily-office/rite-two.json?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347`;
-const FULL_OFFICE_INDEX_URL = "./dor-engine/daily-office-content.index.json?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347";
-const FULL_OFFICE_PACK_URL = "./dor-engine/daily-office-content.active.jsonl?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347";
+const PACK_URL = `${CONTENT_ROOT}firmware/circuitpython/readings.active.jsonl?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce`;
+const PACK_INDEX_URL = `${CONTENT_ROOT}firmware/circuitpython/readings.active.idx?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce`;
+const COLLECTS_URL = `${CONTENT_ROOT}data/collects/collects.json?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce`;
+const SCRIPTURE_WEB_URL = `${CONTENT_ROOT}data/scripture/engwebp.json?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce`;
+const SCRIPTURE_KJV_URL = `${CONTENT_ROOT}data/scripture/eng-kjv.json?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce`;
+const RITE_TWO_URL = `${CONTENT_ROOT}data/daily-office/rite-two.json?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce`;
+const FULL_OFFICE_INDEX_URL = "./dor-engine/daily-office-content.index.json?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce";
+const FULL_OFFICE_PACK_URL = "./dor-engine/daily-office-content.active.jsonl?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce";
 const FULL_OFFICE_CONTENT = [
   RITE_TWO_URL,
   FULL_OFFICE_INDEX_URL,
@@ -31,38 +32,38 @@ const SHELL = [
   "./LICENSE.md",
   "./NOTICE",
   "./CONTRIBUTING.md",
-  "./design-tokens.css?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./app.css?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./app.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./analytics.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./bookmark-engine.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./boundary-timer.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./compline-preference.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./daily-office-content.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./daily-office.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./feast-link-preference.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./feast-wikipedia.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./full-office-lifecycle.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./noonday-preference.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./office-schedule.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./office-document.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./pixel-art.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./prayer-calendar.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./prayer-format-preference.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./psalm-preference.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./reading-pack-loader.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./scripture-pack-loader.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./scripture-preference.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./scripture-reading.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./scripture-resolve.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./theme.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./timed-office-onboarding.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./version.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./manifest.webmanifest?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./icon.svg?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./apple-touch-icon.png?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./icon-192.png?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
-  "./icon-512.png?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347",
+  "./design-tokens.css?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./app.css?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./app.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./analytics.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./bookmark-engine.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./boundary-timer.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./compline-preference.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./daily-office-content.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./daily-office.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./feast-link-preference.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./feast-wikipedia.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./full-office-lifecycle.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./noonday-preference.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./office-schedule.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./office-document.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./pixel-art.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./prayer-calendar.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./prayer-format-preference.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./psalm-preference.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./reading-pack-loader.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./scripture-pack-loader.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./scripture-preference.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./scripture-reading.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./scripture-resolve.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./theme.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./timed-office-onboarding.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./version.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./manifest.webmanifest?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./icon.svg?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./apple-touch-icon.png?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./icon-192.png?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./icon-512.png?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
   "./assets/og-simple-liturgy.png?v=3",
   "./assets/liturgical-icons/liturgical-calendar/lit-01-solemnity.svg",
   "./assets/liturgical-icons/liturgical-calendar/lit-02-feast.svg",
@@ -325,6 +326,9 @@ async function stagingNavigation(request) {
 self.addEventListener("fetch", event => {
   if (event.request.method !== "GET") return;
   const url = new URL(event.request.url);
+  // The daily HTML pages must never fall back to the installed app shell.
+  if (url.origin === self.location.origin &&
+      (url.pathname === KINDLE_PATH || url.pathname.startsWith(KINDLE_PATH + "/"))) return;
 
   if ((url.pathname === PACK_PATH || url.pathname === FULL_OFFICE_PACK_PATH)
     && event.request.headers.has("range")) {

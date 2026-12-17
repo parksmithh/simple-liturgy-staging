@@ -1,9 +1,9 @@
-import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347";
+import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce";
 import {
   adaptLegacyTimedOffice,
   officeDocumentToViewSections,
-} from "./office-document.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347";
-import { scripturePageBodyText, scripturePageShowsCitation } from "./scripture-reading.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347";
+} from "./office-document.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce";
+import { scripturePageBodyText, scripturePageShowsCitation } from "./scripture-reading.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce";
 
 export function parseBundle(text) {
   const readings = new Map();
@@ -307,7 +307,7 @@ const COMPLINE_FOCUS_ORDER = [
   "COMPLINE_COLLECT",
   "COMPLINE_CONCLUSION",
 ];
-const GLORIA_TEXT = "Glory to the Father, to the Son, and to the Holy Spirit. Amen.";
+export const GLORIA_TEXT = "Glory to the Father, to the Son, and to the Holy Spirit. Amen.";
 const READING_LABELS = { OT: "Old Testament", PS: "Psalms", NT: "New Testament", GS: "Gospel", PRAYER: "Prayer", GLORIA: "Gloria" };
 const PSALM_OFFICE_LABELS = { morning: "Morning", evening: "Evening" };
 const GOSPEL_BOOKS = ["matthew", "mark", "luke", "john"];
@@ -1042,7 +1042,7 @@ export function remapFocusPageAfterLayout(page, previousPages, nextPages, closin
   return wasOnClosingPage ? lastPage : Math.min(page, lastPage);
 }
 
-function escapeHtml(value) {
+export function escapeHtml(value) {
   return String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 }
 

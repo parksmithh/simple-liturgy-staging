@@ -1,4 +1,4 @@
-import { createBoundaryTimer } from "./boundary-timer.js?v=staging-c5744f6edb6c4a6bc144deea655b461a571a6347";
+import { createBoundaryTimer } from "./boundary-timer.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce";
 
 const STORAGE_KEY = "simple-liturgy.psalm-display";
 const BY_TIME_OF_DAY = "by-time-of-day";

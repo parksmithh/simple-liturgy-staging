@@ -8,6 +8,7 @@ import { register } from "node:module";
 import { tmpdir } from "node:os";
 import { extname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { runInNewContext } from "node:vm";
 import { prepareStagingTree, stagingBuildId } from "./prepare-staging-tree.mjs";
 import { redactStagingAuth, stagingAuthorizationHeader, stagingGitEnv } from "./publish-staging-repo.mjs";
 import { syncStagingTree } from "./sync-staging-tree.mjs";
@@ -699,10 +700,129 @@ check("index.html has the reader shell and settings controls", () => {
     assert(indexHtml.includes(`id="${id}"`), `missing #${id}`);
   }
   assert(indexHtml.includes('class="reader"'), "missing reader root");
-  assert(indexHtml.includes('src="./app.js'), "missing app module");
+  assert(indexHtml.includes(`import("./app.js?v=${APP_VERSION}")`), "missing app module");
   const referenced = new Set(extractIds(appJs));
   const absent = [...referenced].filter(id => !indexHtml.includes(`id="${id}"`));
   assert(absent.length === 0, `app.js selectors missing from index.html: ${absent.join(", ")}`);
+});
+
+check("Kindle opens the light reader before the app starts", () => {
+  const firstScript = indexHtml.match(/<script>([\s\S]*?)<\/script>/);
+  function redirect(userAgent, script = { noModule: false }) {
+    let target;
+    runInNewContext(firstScript[1], {
+      navigator: { userAgent },
+      document: { createElement: () => script },
+      location: { replace: url => { target = url; } },
+    });
+    return target;
+  }
+  assert(redirect("Mozilla/5.0 (Linux) AppleWebKit/531.2+ Kindle/3.0+") === "./kindle/", "Kindle redirect");
+  assert(redirect("Legacy WebKit", {}) === "./kindle/", "browser without modules");
+  assert(!redirect("Mozilla/5.0 (Kindle Fire) Silk/130.0"), "Fire tablet should keep the app");
+  assert(!redirect("Mozilla/5.0 (iPhone) Mobile Safari"), "phones should keep the app");
+  assert(/<noscript>[\s\S]*?\.\/kindle\//.test(indexHtml), "script-free Kindle entry");
+});
+
+await checkAsync("installed app leaves Kindle pages to the browser", async () => {
+  const scope = "https://example.org/site/";
+  const listeners = {};
+  runInNewContext(workerSource, {
+    URL,
+    self: {
+      registration: { scope }, location: new URL(scope),
+      addEventListener(type, listener) { listeners[type] = listener; },
+    },
+    caches: { open: async () => ({ match: async key => key === "./" ? "cached shell" : null }) },
+    fetch: async () => ({ ok: false }),
+  });
+  async function navigate(path) {
+    let response;
+    listeners.fetch({
+      request: { method: "GET", url: new URL(path, scope).href, mode: "navigate" },
+      waitUntil() {},
+      respondWith(value) { response = value; },
+    });
+    return response;
+  }
+  assert(await navigate("./") === "cached shell", "ordinary navigation retains the app fallback");
+  for (const path of ["kindle", "kindle/", "kindle/?calendar", "kindle/2026-12-16.html"]) {
+    assert(await navigate(path) === undefined, `worker intercepted ${path}`);
+  }
+});
+
+await checkAsync("Kindle serves one self-contained day and a script-free calendar", async () => {
+  const { buildKindle } = await import("./build-kindle.mjs");
+  const output = await mkdtemp(join(tmpdir(), "kindle-check-"));
+  try {
+    await buildKindle(output);
+    const read = file => readFile(join(output, file), "utf8");
+    const bundle = parseBundle(await readText("firmware/circuitpython/readings.active.jsonl"));
+    const dates = (await readdir(output)).filter(file => /^\d{4}-\d\d-\d\d\.html$/.test(file));
+    assert(dates.length === bundle.dates.size, "every date has a page");
+    const entry = await read("index.html");
+    assert(entry.includes('href="2028.html"'), "year link");
+    assert((await read("2028.html")).includes('href="2028-02-29.html"'), "leap day link");
+    const day = await read("2026-12-16.html");
+    const todayScript = await readText("kindle/today.js");
+    assert(entry.includes('src="today.js"'), "automatic date entry");
+    const requests = [];
+    const reader = { getAttribute: key => entry.match(new RegExp(key + '="([^"]+)"'))[1] };
+    const status = {};
+    let response = { status: 200, responseText: day };
+    const window = { XMLHttpRequest: class {
+      open(method, file) { requests.push([method, file]); }
+      send() {
+        Object.assign(this, { readyState: 4 }, response);
+        this.onreadystatechange();
+      }
+    } };
+    const clock = new Date(2026, 11, 16, 23, 59);
+    let destination;
+    const browser = {
+      window, XMLHttpRequest: window.XMLHttpRequest,
+      Date: class { constructor() { return clock; } },
+      document: { getElementById: id => id === "reader" ? reader : status },
+      location: { search: "?calendar=&staging-shell=123", replace: target => { destination = target; } },
+    };
+    runInNewContext(todayScript, browser);
+    assert(requests.length === 0 && !destination, "calendar stays open across a staging worker update");
+    browser.location.search = "";
+    runInNewContext(todayScript, browser);
+    assert(requests.length === 1 && requests[0].join(" ") === "GET 2026-12-16.html", "only today is fetched");
+    assert(reader.innerHTML.includes("Stir up your power"), "today displays without following a link");
+    window.onfocus();
+    assert(!destination, "same-day focus keeps the current reading");
+    clock.setMinutes(60);
+    window.onpageshow();
+    assert(destination === "./", "returning tomorrow refreshes the date");
+    clock.setMinutes(1);
+    for (response of [{ status: 503, responseText: day }, { status: 200, responseText: indexHtml },
+      { status: 200, responseText: await read("2026-12-18.html") }]) {
+      reader.innerHTML = entry;
+      status.innerHTML = "";
+      runInNewContext(todayScript, browser);
+      assert(reader.innerHTML === entry && status.innerHTML.includes('href="2026-12-17.html"'),
+        "a failed or stale download preserves the calendar and direct link");
+    }
+    delete window.XMLHttpRequest;
+    runInNewContext(todayScript, browser);
+    assert(destination === "2026-12-17.html", "browsers without XHR open the dated page directly");
+    for (const text of ["December 16, 2026", "Stir up your power", "119:49-72", "49, [53]", "Isaiah 9:8-17",
+      "2 Peter 2:1-10a", "Mark 1:1-8", "The beginning of the Good News", "Our Father in heaven", "Glory to the Father"]) {
+      assert(day.includes(text), `Kindle is missing ${text}`);
+    }
+    assert((await read("2026-12-25.html")).includes("Christmas Day"), "feast name");
+    assert(!/<script|<img|<iframe|<link[^>]+manifest/i.test(day), "day requires only HTML and CSS");
+    for (const match of day.matchAll(/href="#([^"]+)"/g)) {
+      assert(day.includes(`id="${match[1]}"`), `broken jump to ${match[1]}`);
+    }
+    for (const workflow of ["staging.yml", "publish-pages.yml"]) {
+      assert((await readText(".github/workflows", workflow)).includes("node scripts/build-kindle.mjs"), `Kindle missing from ${workflow}`);
+    }
+  } finally {
+    await rm(output, { recursive: true, force: true });
+  }
 });
 
 await checkAsync("icon catalog files exist", async () => {

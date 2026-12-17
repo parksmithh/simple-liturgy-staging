@@ -1,6 +1,6 @@
-export const APP_VERSION = "0.3.170";
+export const APP_VERSION = "0.3.171";
 export const APP_CHANNEL = "staging";
 
 export function appVersionLabel() {
-  return `Version staging-c5744f6edb6c4a6bc144deea655b461a571a6347 · Staging`;
+  return `Version staging-9e20aca485bc3680acce23ba6ab5242111b433ce · Staging`;
 }
