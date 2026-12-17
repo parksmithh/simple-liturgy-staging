@@ -1,6 +1,14 @@
 // Keep the bookmark on /kindle/. Everything linked from here also works
 // without scripts, including the dated page we load into the reader.
 (function () {
+  // Use the saved paper color while the selected day is still loading.
+  var systemDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)");
+  function darkMode(theme) {
+    return theme === "dark" || (theme !== "light" && systemDark && systemDark.matches);
+  }
+  var savedTheme;
+  try { savedTheme = window.localStorage.getItem("daily-office-theme"); } catch (ignored) {}
+  if (document.documentElement) document.documentElement.className = darkMode(savedTheme) ? "dark" : "light";
   if (/[?&]calendar(?:=|&|$)/.test(location.search)) return;
 
   function two(n) {
@@ -71,10 +79,8 @@
     };
     var prefs = {};
     var inputs = panel.getElementsByTagName("input");
-    var dark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)");
     function apply() {
-      var night = prefs.theme === "dark" || (prefs.theme === "system" && dark && dark.matches);
-      root.className = (night ? "dark " : "") + prefs["psalm-display"] + " " + prefs["scripture-mode"];
+      root.className = (darkMode(prefs.theme) ? "dark " : "") + prefs["psalm-display"] + " " + prefs["scripture-mode"];
     }
     function change() {
       if (!this.checked) return;
@@ -91,7 +97,7 @@
       input.onchange = change;
     }
     for (i = 0; i < inputs.length; i++) inputs[i].checked = prefs[inputs[i].name] === inputs[i].value;
-    if (dark && dark.addListener) dark.addListener(apply);
+    if (systemDark && systemDark.addListener) systemDark.addListener(apply);
     apply();
     return prefs;
   }
@@ -118,19 +124,19 @@
     var bar = document.createElement("div");
     bar.id = "turns";
     bar.innerHTML = '<button aria-label="Previous page or reading">‹</button>' +
-      '<button aria-label="Return to overview"></button>' +
+      '<button aria-label="Return to overview" title="Overview"><span class="contents"></span></button>' +
       '<button aria-label="Next page or reading">›</button>';
     var buttons = bar.getElementsByTagName("button");
     var hint = document.createElement("button");
     hint.id = "hint";
+    hint.innerHTML = "Tap to focus";
 
     // Only one office is read. Together still shows both Psalm citations.
     function sequence(target) {
       var morning = new Date().getHours() < 12;
       if (target === "#morning" || target === "#evening") morning = target === "#morning";
       var service = morning ? "Morning" : "Evening";
-      office.innerHTML = " · " + service;
-      buttons[1].innerHTML = "<span>" + service + "</span>";
+      if (office.innerHTML !== " · " + service) office.innerHTML = " · " + service;
       parts = [];
       for (var i = 0; i < links.length; i++) {
         var key = links[i].hash.slice(1);
@@ -194,7 +200,6 @@
 
     function showPage(index) {
       current = Math.max(0, Math.min(index, count - 1));
-      hint.innerHTML = section === parts.length - 1 && current === count - 1 ? "Overview" : "Continue";
       number.innerHTML = count > 1 ? " (" + (current + 1) + "/" + count + ")" : "";
       if (!text) return;
       text.scrollLeft = stride * current;
@@ -209,14 +214,14 @@
           break;
         }
       }
-      label.innerHTML = heading;
+      if (label.innerHTML !== heading) label.innerHTML = heading;
     }
 
     function fit(last) {
       if (section < 0) return;
       var part = parts[section];
       part.className = "passage current";
-      var bottom = (window.innerHeight || root.clientHeight) - hint.offsetHeight - 2;
+      var bottom = (window.innerHeight || root.clientHeight) - bar.offsetHeight - 2;
       part.style.minHeight = Math.max(0, bottom - part.offsetTop) + "px";
       count = 1;
       if (!text) return showPage(0);
@@ -260,14 +265,12 @@
       if (index < 0 || index >= parts.length) {
         section = -1;
         document.body.className = "paged";
-        hint.innerHTML = "Tap to focus";
         sequence();
         return;
       }
       section = index;
       var part = parts[index];
       document.body.className = "paged reading";
-      hint.innerHTML = index === parts.length - 1 ? "Overview" : "Continue";
       var header = part.getElementsByTagName("h2")[0];
       label = header.firstChild;
       title = label.innerHTML;
@@ -312,9 +315,9 @@
       open(-1);
       if (prefs["scripture-mode"] === "kjv") loadKjv();
     };
-    document.body.insertBefore(bar, document.body.firstChild);
     document.body.appendChild(hint);
-    hint.onclick = function () { if (section < 0) start(); else turn(1); };
+    document.body.appendChild(bar);
+    hint.onclick = start;
     buttons[0].onclick = function () { turn(-1); };
     buttons[1].onclick = function () { open(-1); };
     buttons[2].onclick = function () { turn(1); };

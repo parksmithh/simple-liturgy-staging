@@ -890,16 +890,22 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
     return block;
   });
   const saved = new Map([["daily-office-theme", "dark"]]);
+  const children = [elements.readings];
   const window = {
     innerHeight: 720, scrollTo() {}, JSON,
     localStorage: { getItem: key => saved.get(key), setItem: (key, value) => saved.set(key, value) },
   };
   const document = {
     documentElement: { style: { webkitColumnCount: "" }, clientWidth: 540 },
-    body: { insertBefore() {}, appendChild() {} },
+    body: {
+      insertBefore(node) { children.unshift(node); },
+      appendChild(node) { children.push(node); },
+    },
     getElementsByTagName: () => [{ getAttribute: () => "2026-12-16" }],
     getElementById: id => elements[id],
-    createElement: tag => tag === "span" ? counter : { offsetHeight: 40, getElementsByTagName: () => buttons },
+    createElement: tag => tag === "span" ? counter : {
+      offsetHeight: tag === "div" ? 56 : 40, getElementsByTagName: () => buttons,
+    },
   };
   const clock = new Date(2026, 11, 16, 9);
   const requests = [];
@@ -926,6 +932,12 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
   assert(document.documentElement.className === "dark together off", "restore the theme and default to citations");
   links[2].onclick();
   assert(elements.opening.className.includes("current"), "tapping a citation starts the opening prayer");
+  const footer = children.find(node => node.id === "turns");
+  assert(children.indexOf(footer) > children.indexOf(elements.readings), "page controls follow the reading");
+  assert(elements.office.innerHTML.includes("Morning") && !/Morning|Evening/.test(footer.innerHTML + overview.innerHTML),
+    "the service name stays on the overview only");
+  assert(parseFloat(blocks[0].style.height) + blocks[0].offsetTop + footer.offsetHeight <= window.innerHeight,
+    "page height reserves room for the whole footer");
   next.onclick();
   assert(elements.morning.className.includes("current") && !counter.innerHTML, "one page of Psalm citations");
   next.onclick();
@@ -952,7 +964,7 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
   document.onkeydown({ keyCode: 37 });
   assert(blocks[1].scrollLeft === 0, "arrow key returns to the first page");
   overview.onclick();
-  assert(document.body.className === "paged", "office button returns to the overview");
+  assert(document.body.className === "paged", "contents button returns to the overview");
   clock.setHours(12);
   elements.menu.onclick();
   choose("kjv");

@@ -33,7 +33,9 @@ Downloaded ZIPs cache under `.cache/ebible/` (not committed). Shipping pack or r
 
 Both publish workflows run `node scripts/build-kindle.mjs` in the site copy. For a local preview, run it in a disposable copy and serve that directory over HTTP. Keep generated pages, icons and daily KJV files out of the source commit.
 
-Open `/kindle/` to check today's Simple Prayer. The bookmark uses the device's local date. Tap any overview entry to begin with the opening prayer. Turn pages in both directions, check that the center button returns to the overview and finish the Gloria to get back to the overview. Browsers without CSS columns can scroll within a reading.
+Open `/kindle/` to check today's Simple Prayer. The bookmark uses the device's local date. Tap any overview entry to begin with the opening prayer. Use the bottom arrows to turn pages in both directions. The center contents button returns to the overview, as does finishing the Gloria. Check that the last line clears the controls in portrait and landscape. Browsers without CSS columns can scroll to the controls after the reading.
+
+Keep the Kindle page solid white in Light and solid black in Dark. Use local fonts so a late font download cannot shift a page break.
 
 The three-dot menu shares the web reader's appearance, Scripture and Psalm preferences. Check that Off shows only citations and Together shows both Psalm appointments in a single step. With WEB or KJV, the Psalm text follows local time, switching to Evening at noon. KJV loads one extra file for the selected date. Page turns should make no network requests.
 
