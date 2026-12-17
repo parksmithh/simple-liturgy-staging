@@ -5,8 +5,10 @@ import { basename, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import {
   createState, escapeHtml, GLORIA_TEXT, LORDS_PRAYER_HEADING, LORDS_PRAYER_TEXT,
-  model, parseBundle, parseCollects,
+  model, parseBundle, parseCollects, usesNumberedVerseLayout,
 } from "../bookmark-engine.js";
+import { composeDailyOffice } from "../daily-office.js";
+import { officeDocumentToViewSections } from "../office-document.js";
 import { calendarEventIconAssetPath } from "../pixel-art.js";
 import { decorateScriptureVerses, psalmTokensToCitation, scripturePageShowsCitation } from "../scripture-reading.js";
 import { resolveCitation, unavailableNote } from "../scripture-resolve.js";
@@ -28,7 +30,7 @@ function page(title, body, { dated = false } = {}) {
   <meta name="robots" content="noindex, nofollow">
   <title>${escapeHtml(title)} · Simple Liturgy</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="reader.css">${dated ? '\n  <script defer src="today.js"></script>' : ""}
+  <link rel="stylesheet" href="reader.css">${dated ? '\n  <script defer src="today.min.js"></script>' : ""}
 </head>
 <body>
 ${body}
@@ -68,25 +70,77 @@ function passage(citation, pack) {
 
 // Use the app's actual controls, including their defaults and stored values.
 function readerSettings(index) {
-  function card(key, eyebrow, title, note) {
+  function card(key, title, note) {
     const start = index.indexOf(`<fieldset class="settings-options ${key}-options">`);
     const end = index.indexOf("</fieldset>", start);
     if (start < 0 || end < 0) throw new Error(`Missing ${key} settings`);
-    return `<div class="card"><p class="eyebrow">${eyebrow}</p><h2>${title}</h2>
+    return `<div class="card ${key}-card"><h2>${title}</h2>
 ${index.slice(start, end + "</fieldset>".length)}
 <p>${note}</p></div>`;
   }
   return `<div id="settings-page">
 <button id="open-reader-button">Open reader</button>
 <p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
-${card("theme", "Preferences", "Appearance", "System follows your device appearance automatically.")}
-${card("scripture", "Reader", "Scripture text", "Off keeps the citation only. WEB and KJV show the full text.")}
-${card("psalm", "Reader", "Simple Liturgy Psalms", "Psalm text always follows the time of day.")}
+${card("theme", "Appearance", "System follows your device.")}
+${card("prayer-format", "Morning and Evening Prayer", "Traditional includes the full Rite II office.")}
+${card("scripture", "Scripture text", "Off shows lesson citations. WEB and KJV include the text.")}
+${card("psalm", "Simple Liturgy Psalms", "Psalm text follows the time of day.")}
 <a href="./?calendar">Calendar</a>
 </div>`;
 }
 
-function dailyPrayer(view, readPassage, icon, settings) {
+function officeProse(key, section) {
+  const { heading, subtitle, citation, footnote, closingPage, numberedVerses } = section;
+  const numbered = usesNumberedVerseLayout(section, key);
+  const lines = section.text.split(/\n{2,}/).map(line => {
+    if (numbered && /^Psalm \d/.test(line)) return `<h3>${escapeHtml(line)}</h3>`;
+    const verse = numbered && line.match(/^(\d[\d:–,a-z-]*)\s+/);
+    if ((numberedVerses && !verse && !line.includes("*")) || /^\[.*\]$/.test(line)) {
+      return `<p class="rubric">${escapeHtml(line)}</p>`;
+    }
+    const number = verse ? `<b>${verse[1]}</b> ` : "";
+    const body = escapeHtml(verse ? line.slice(verse[0].length) : line);
+    return `<p>${number}${body.replace(/\s*\*\s*(.+)/s, "<strong>$1</strong>")}</p>`;
+  });
+  if (closingPage) lines.push(`<h3>Gloria</h3><p class="gloria">${escapeHtml(closingPage.replace(/\s*\*\s*/g, " "))}</p>`);
+  if (footnote) lines.push(`<p class="source">${escapeHtml(footnote)}</p>`);
+  const title = heading ? `<h4>${escapeHtml(heading)}</h4>` : "";
+  const source = [subtitle, !key.endsWith("_PSALMS") && citation].filter(Boolean).join(" · ");
+  const note = source ? `<p class="source">${escapeHtml(source)}</p>` : "";
+  const style = numberedVerses ? "canticle" : numbered ? "psalter" : "prose";
+  return `<div class="text rite ${style}">${title}${note}${lines.join("")}</div>`;
+}
+
+function traditionalParts(document, scripture) {
+  return Object.entries(officeDocumentToViewSections(document)).map(([key, section]) => {
+    const id = section.documentSectionId.split(".")[1];
+    if (/_LESSON_\d+$/.test(key)) return scripture(id, section.label, section.citation);
+    return [id, section.label, "", officeProse(key, section)];
+  });
+}
+
+function traditionalLinks(parts) {
+  const middle = Math.ceil(parts.length / 2);
+  return [parts.slice(0, middle), parts.slice(middle)].map((group, column) => {
+    const links = group.map(([key, name, citation], index) => {
+      const position = String(column * middle + index + 1).padStart(2, "0");
+      const ref = citation ? `<small>${escapeHtml(citation)}</small>` : "";
+      return `<a href="#${key}"><i>${position}</i>${escapeHtml(name)}${ref}</a>`;
+    });
+    return `<div>${links.join("")}</div>`;
+  }).join("");
+}
+
+function officeTabs(date, service) {
+  return '<div class="offices">' + ["morning", "evening"].map(key => {
+    const name = key === "morning" ? "Morning Prayer" : "Evening Prayer";
+    return key === service ? `<strong aria-current="true">${name}</strong>`
+      : `<a href="${date}.${key}.html" id="other-office">${name}</a>`;
+  }).join("") + "</div>";
+}
+
+function dailyPrayer(view, readPassage, icon, settings, kjv, document) {
+  const service = document?.service;
   const { date, feast, label, year, prayer, psalms, values } = view;
   const title = dateFormat.format(new Date(date));
   const readings = [
@@ -98,35 +152,38 @@ function dailyPrayer(view, readPassage, icon, settings) {
   ].filter(([, , text]) => text && text !== "-");
   const prayerText = value => `<div class="text prayer"><p>${escapeHtml(value).replaceAll("\n", "<br>")}</p></div>`;
   const heading = prayer.saintName ? `Prayer of ${prayer.saintName}` : `Prayer for ${prayer.title}`;
-  const kjv = {};
   const isPsalm = key => key === "morning" || key === "evening";
-  const parts = [
+  function scripture(key, name, text, citation = text) {
+    const verses = readPassage(citation);
+    function formatted(passage) {
+      const focus = isPsalm(key) ? "PS" : key;
+      const show = scripturePageShowsCitation({ focus, chapterHeadings: passage?.chapterHeadings });
+      const heading = show ? `<h3 class="cite">${isPsalm(key) ? "Psalm " : ""}${escapeHtml(text)}</h3>` : "";
+      return heading + (passage?.html || escapeHtml(unavailableNote()));
+    }
+    // A Traditional lesson often has the same reading as Simple. Keep just one
+    // copy in the day's translation file, including any separate evening lesson.
+    const slot = service ? readings.find(row => row[2] === citation)?.[0] || service + "-" + key : key;
+    kjv[slot] = formatted(verses.kjv);
+    const edition = verses.web ? "World English Bible" : verses.kjv ? "King James Version" : "";
+    const content = formatted(verses.web || verses.kjv);
+    const source = verses.web ? "web" : "kjv";
+    const ref = service ? ` data-reading="${slot}"` : "";
+    return [key, name, text, `<p class="edition">${edition}</p><div class="text" data-source="${source}"${ref}>${content}</div>`];
+  }
+  const parts = document ? traditionalParts(document, scripture) : [
     ["opening", "Opening Prayer", "", prayerText(prayer.text), heading],
-    ...readings.map(([key, name, text, citation = text]) => {
-      const verses = readPassage(citation);
-      function formatted(passage) {
-        const focus = isPsalm(key) ? "PS" : key;
-        const show = scripturePageShowsCitation({ focus, chapterHeadings: passage?.chapterHeadings });
-        const heading = show ? `<h3 class="cite">${isPsalm(key) ? "Psalm " : ""}${escapeHtml(text)}</h3>` : "";
-        return heading + (passage?.html || escapeHtml(unavailableNote()));
-      }
-      kjv[key] = formatted(verses.kjv);
-      // The continuous, script-free page still includes the best available text.
-      const edition = verses.web ? "World English Bible" : verses.kjv ? "King James Version" : "";
-      const content = formatted(verses.web || verses.kjv);
-      const source = verses.web ? "web" : "kjv";
-      return [key, name, text, `<p class="edition">${edition}</p><div class="text" data-source="${source}">${content}</div>`];
-    }),
+    ...readings.map(row => scripture(...row)),
     ["closing", LORDS_PRAYER_HEADING, "", prayerText(LORDS_PRAYER_TEXT)],
     ["gloria", "Gloria", "", prayerText(GLORIA_TEXT)],
   ];
-  const links = parts.map(([key, name, text]) => {
+  const links = document ? traditionalLinks(parts) : parts.map(([key, name, text]) => {
     const symbol = key === "morning" ? "☀" : key === "evening" ? "☾" : "";
     const label = !symbol ? name : `<span class="single">${name}</span>` +
       (key === "morning" || !psalms.morning ? '<span class="both">Psalms</span>' : "");
     const value = text ? `<strong>${symbol ? `<i>${symbol}</i>` : ""}${escapeHtml(text)}</strong>` : "";
     return `<a href="#${key}" aria-label="${escapeHtml([name, text].join(" ").trim())}">${label}${value}</a>`;
-  });
+  }).join("\n");
   const psalmPair = [["☀", psalms.morning], ["☾", psalms.evening]]
     .filter(([, text]) => text && text !== "-")
     .map(([symbol, text]) => `<span><i>${symbol}</i>${escapeHtml(text)}</span>`).join("");
@@ -143,20 +200,22 @@ ${content}
   });
 
   const day = new Date(date);
-  const html = page(title, `<div id="overview">
+  return page(title, `<div id="today" role="status"></div>
+<div id="overview"${service ? ' class="traditional"' : ""}>
 <a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
 <h1 id="top"><a href="./" aria-label="Today"><span class="weekday">${weekday.format(day)}</span>${feast ? `<span class="feast">${escapeHtml(feast)}</span>` : ""}
-<br><time datetime="${date}">${shortDate.format(day)}</time><span id="office"></span></a></h1>
+<br><time datetime="${date}">${shortDate.format(day)}</time><span id="office">${service ? " · Rite II" : ""}</span></a></h1>
 <p class="occasion">${escapeHtml(label)} · ${year === "Year One" ? "Y1" : "Y2"}</p>
 ${icon ? `<img class="icon" src="${icon}" alt="">` : ""}
-<div id="readings" class="links">
-${links.join("\n")}
+${service ? officeTabs(date, service) : ""}
+<div id="readings" class="links"${service ? ` data-service="${service}"` : ""}>
+${links}
 </div>
 </div>
 ${sections.join("\n")}
-<div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a><br>
+<a href="${date}.html#readings">Simple</a> · <a href="${date}.morning.html">Morning Prayer</a> · <a href="${date}.evening.html">Evening Prayer</a></div>
 ${settings}`, { dated: true });
-  return { html, kjv: JSON.stringify({ date, readings: kjv }) };
 }
 
 // Run on the publishing host. No corpus, module loader or offline cache is
@@ -164,6 +223,9 @@ ${settings}`, { dated: true });
 export async function buildKindle(output = join(root, "kindle")) {
   const bundle = parseBundle(await read("firmware/circuitpython/readings.active.jsonl"));
   const collects = parseCollects(await read("data/collects/collects.json"));
+  const riteTwo = JSON.parse(await read("data/daily-office/rite-two.json"));
+  const psalter = JSON.parse(await read("data/daily-office/psalter.json"));
+  const appointments = JSON.parse(await read("dor-engine/office-appointments.json"));
   const settings = readerSettings(await read("index.html"));
   const web = JSON.parse(await read("data/scripture/engwebp.json"));
   const kjv = JSON.parse(await read("data/scripture/eng-kjv.json"));
@@ -176,6 +238,9 @@ export async function buildKindle(output = join(root, "kindle")) {
     return passages.get(citation);
   }
   await mkdir(output, { recursive: true });
+  const script = (await read("kindle/today.js")).split("\n").map(line => line.trimStart())
+    .filter(line => line && !line.startsWith("//")).join("\n");
+  await writeFile(join(output, "today.min.js"), script);
   for (const date of dates) {
     const view = model(bundle, createState(), date, collects);
     if (view.error || !view.prayer?.text) throw new Error(`Incomplete Simple Prayer for ${date}`);
@@ -188,12 +253,25 @@ export async function buildKindle(output = join(root, "kindle")) {
       await writeFile(join(output, filename), Buffer.from(png[1], "base64"));
       icons.set(asset, filename);
     }
-    const { html, kjv: extra } = dailyPrayer(view, readPassage, icons.get(asset), settings);
-    if (Math.max(Buffer.byteLength(html), Buffer.byteLength(extra)) > 32 * 1024) {
-      throw new Error(`Kindle page exceeds 32 KiB for ${date}`);
+    const translations = {};
+    async function writeDay(suffix, content) {
+      if (Buffer.byteLength(content) > 32 * 1024) {
+        throw new Error(`Kindle file ${date}${suffix} exceeds 32 KiB (${Buffer.byteLength(content)} bytes)`);
+      }
+      await writeFile(join(output, date + suffix), content);
     }
-    await writeFile(join(output, `${date}.html`), html);
-    await writeFile(join(output, `${date}.kjv.json`), extra);
+    const render = document => dailyPrayer(view, readPassage, icons.get(asset), settings, translations, document);
+    await writeDay(".html", render());
+    const day = bundle.dates.get(date);
+    const morning = [view.values.OT, view.values.NT, view.values.GS].filter(value => value && value !== "-");
+    for (const service of ["morning", "evening"]) {
+      const document = composeDailyOffice({
+        service, date, day, collect: view.prayer, riteTwo, psalter, appointments,
+        lessonCitations: service === "morning" ? morning : null,
+      });
+      await writeDay(`.${service}.html`, render(document));
+    }
+    await writeDay(".kjv.json", JSON.stringify({ date, readings: translations }));
     const year = date.slice(0, 4);
     if (!years.has(year)) years.set(year, []);
     years.get(year).push(date);
@@ -204,14 +282,14 @@ export async function buildKindle(output = join(root, "kindle")) {
     await writeFile(join(output, `${year}.html`), calendar(year, days));
     links.push(`<a href="${year}.html">${year}</a>`);
   }
-  const index = page("Simple Prayer", `<div id="reader" data-first="${dates[0]}" data-last="${dates.at(-1)}">
+  const index = page("Daily Prayer", `<div id="reader" data-first="${dates[0]}" data-last="${dates.at(-1)}">
 ${masthead("./", "Today")}
 <p id="today"></p>
 <h1>Choose a year</h1>
 <div class="calendar">${links.join(" ")}</div>
 </div>
 <p class="version">${appVersionLabel()}</p>
-<script src="today.js"></script>`);
+<script src="today.min.js"></script>`);
   await writeFile(join(output, "index.html"), index);
 }
 

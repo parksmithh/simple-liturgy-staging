@@ -1,5 +1,5 @@
-import { editionForMode } from "./scripture-preference.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe";
-import { resolveCitation, unavailableNote } from "./scripture-resolve.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe";
+import { editionForMode } from "./scripture-preference.js?v=staging-dd297ef07c4d6d7918b31310a8db78607d61c372";
+import { resolveCitation, unavailableNote } from "./scripture-resolve.js?v=staging-dd297ef07c4d6d7918b31310a8db78607d61c372";
 
 /** Unicode ellipsis used when a verse is split across pages. */
 export const VERSE_ELLIPSIS = "\u2026";

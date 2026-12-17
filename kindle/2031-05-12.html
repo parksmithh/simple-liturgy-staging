@@ -7,15 +7,17 @@
   <title>Monday, May 12, 2031 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
-  <script defer src="today.js"></script>
+  <script defer src="today.min.js"></script>
 </head>
 <body>
+<div id="today" role="status"></div>
 <div id="overview">
 <a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
 <h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
 <br><time datetime="2031-05-12">May 12, 2031</time><span id="office"></span></a></h1>
 <p class="occasion">Week of 5 Easter · Y1</p>
 <img class="icon" src="lit-09-easter-season.png" alt="">
+
 <div id="readings" class="links">
 <a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
 <a href="#morning" aria-label="Morning Psalms 56, 57, [58]"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>56, 57, [58]</strong></a>
@@ -189,33 +191,41 @@
 <div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a><br>
+<a href="2031-05-12.html#readings">Simple</a> · <a href="2031-05-12.morning.html">Morning Prayer</a> · <a href="2031-05-12.evening.html">Evening Prayer</a></div>
 <div id="settings-page">
 <button id="open-reader-button">Open reader</button>
 <p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
-<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<div class="card theme-card"><h2>Appearance</h2>
 <fieldset class="settings-options theme-options">
         <legend>Color theme</legend>
         <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
         <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
         <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
       </fieldset>
-<p>System follows your device appearance automatically.</p></div>
-<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<p>System follows your device.</p></div>
+<div class="card prayer-format-card"><h2>Morning and Evening Prayer</h2>
+<fieldset class="settings-options prayer-format-options">
+            <legend>Morning and Evening Prayer format</legend>
+            <label><input type="radio" name="prayer-format" value="simple" checked> <span>Simple</span></label>
+            <label><input type="radio" name="prayer-format" value="full"> <span>Traditional</span></label>
+          </fieldset>
+<p>Traditional includes the full Rite II office.</p></div>
+<div class="card scripture-card"><h2>Scripture text</h2>
 <fieldset class="settings-options scripture-options">
         <legend>Scripture translation</legend>
         <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
         <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
         <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
       </fieldset>
-<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
-<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<p>Off shows lesson citations. WEB and KJV include the text.</p></div>
+<div class="card psalm-card"><h2>Simple Liturgy Psalms</h2>
 <fieldset class="settings-options psalm-options">
         <legend>Psalm display</legend>
         <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
         <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
       </fieldset>
-<p>Psalm text always follows the time of day.</p></div>
+<p>Psalm text follows the time of day.</p></div>
 <a href="./?calendar">Calendar</a>
 </div>
 </body>

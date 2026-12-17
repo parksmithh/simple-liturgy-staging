@@ -33,7 +33,11 @@ Downloaded ZIPs cache under `.cache/ebible/` (not committed). Shipping pack or r
 
 Both publish workflows run `node scripts/build-kindle.mjs` in the site copy. For a local preview, run it in a disposable copy and serve that directory over HTTP. Keep generated pages, icons and daily KJV files out of the source commit.
 
-Open `/kindle/` to check today's Simple Prayer. The bookmark uses the device's local date. Tap any overview entry to begin with the opening prayer. Use the bottom arrows to turn pages in both directions. The center contents button returns to the overview, as does finishing the Gloria. Check that the last line clears the controls in portrait and landscape. Browsers without CSS columns can scroll to the controls after the reading.
+Open `/kindle/` to check today's prayer. The bookmark uses the device's local date and the web reader's saved Simple or Traditional setting. Simple is the default. Tap any Simple overview entry to begin with the opening prayer.
+
+Choose Traditional in the three-dot menu, then open the reader. Check Morning Prayer before 2 pm local time and Evening Prayer from 2 pm. Switch offices using the two tabs. Begin starts at the opening sentence, and each numbered link opens that part of the service directly. Check that a time change leaves an active reading in place. Switching formats from a calendar date should keep that date.
+
+Use the bottom arrows to turn pages in both directions. The center contents button returns to the overview, as does finishing the service. Check that the last line clears the controls in portrait and landscape. Browsers without CSS columns can scroll to the controls after the reading.
 
 Keep the Kindle page solid white in Light and solid black in Dark. Use local fonts so a late font download cannot shift a page break.
 
@@ -41,9 +45,9 @@ Check a wrapped verse in WEB and KJV. The number should line up with the top of 
 
 Press and hold a word in a prayer or a reading. Check that selecting text, dragging the selection and tapping to dismiss it keep the same page. The browser controls the selection menu. Check that a quick tap or swipe still turns one page, and that using a footer arrow releases the previous selection.
 
-The three-dot menu shares the web reader's appearance, Scripture and Psalm preferences. Check that Off shows only citations and Together shows both Psalm appointments in a single step. With WEB or KJV, the Psalm text follows local time, switching to Evening at noon. KJV loads one extra file for the selected date. Page turns should make no network requests.
+Check that Scripture Off shows only lesson citations. In Simple, Together shows both Psalm appointments in a single step. With WEB or KJV, the Simple Psalm text switches to Evening at noon. Traditional always includes the appointed Rite II Psalter. Check that the bookmark loads only the selected service and that KJV loads one extra file for the selected date. Each dated file must fit within 32 KiB. Page turns should make no network requests.
 
-Without JavaScript, choose a year and day. The dated document includes both Psalm appointments, direct links and full readings, preferring WEB and labeling KJV where it supplies a missing passage. A citation stays visible if neither pack resolves it.
+Without JavaScript, choose a year and day. Check the links to Simple, Morning Prayer and Evening Prayer at the end of the page. Each dated document includes direct links and full readings, preferring WEB and labeling KJV where it supplies a missing passage. A citation stays visible if neither pack resolves it.
 
 When testing the homepage with a Kindle user agent, check the actual network requests. A redirect alone can still let the browser preload the full app. Keep the app styles and module behind the browser check and the Kindle pages outside the service worker's navigation fallback.
 

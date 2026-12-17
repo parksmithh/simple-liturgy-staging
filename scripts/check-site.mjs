@@ -783,19 +783,38 @@ await checkAsync("Kindle serves one self-contained day and a script-free calenda
     const kjv = JSON.parse(await read("2026-12-16.kjv.json"));
     assert(kjv.date === "2026-12-16" && kjv.readings.gospel.includes("The beginning of the gospel of Jesus Christ"),
       "KJV has the same day's Gospel");
+    assert(kjv.readings["evening-lesson-1"].includes("And he shewed me Joshua"),
+      "KJV also includes the separate evening appointment");
     assert(!day.includes("Remember the word unto thy servant"), "KJV is separate from the initial page");
-    for (const key of ["theme", "scripture", "psalm"]) {
+    for (const key of ["theme", "prayer-format", "scripture", "psalm"]) {
       const start = indexHtml.indexOf(`<fieldset class="settings-options ${key}-options">`);
       assert(start !== -1 && day.includes(indexHtml.slice(start, indexHtml.indexOf("</fieldset>", start))),
         `Kindle shares the app's ${key} options`);
     }
-    const todayScript = await readText("kindle/today.js");
-    assert(entry.includes('src="today.js"'), "automatic date entry");
+    for (const service of ["morning", "evening"]) {
+      const full = await read(`2026-12-16.${service}.html`);
+      assert(full.includes(`data-service="${service}"`) && full.includes("Rite II"), "Traditional office identifies the service");
+      assert(full.includes("In the wilderness prepare the way") && full.includes("Isaiah 40:3")
+        && full.includes("Most merciful God") && full.includes("The Apostles’ Creed")
+        && full.includes("Let us bless the Lord.") && full.includes("Romans 15:13"), "complete Rite II office");
+      const sections = [...full.matchAll(/class="passage" id="([^"]+)"/g)].map(match => match[1]);
+      const links = [...full.matchAll(/<a href="#([^"]+)"[^>]*>/g)].map(match => match[1])
+        .filter(key => key !== "readings" && key !== "top");
+      assert(sections.length === (service === "morning" ? 15 : 13) && links.join() === sections.join()
+        && new Set(sections).size === sections.length, "Traditional overview matches reading order");
+      assert(full.includes(service === "morning" ? "Jubilate" : "O Gracious Light")
+        && full.includes(service === "morning" ? "Psalm 119 ·" : "Psalm 49 ·"), "appointed invitatory and Psalter");
+      assert(full.includes(service === "morning" ? "2 Peter 2:1-10a" : "Zechariah 3:1-10")
+        && full.includes("Mark 1:1-8"), "lessons match the web reader");
+      assert(!full.includes(service === "morning" ? "Zechariah 3:1-10" : "2 Peter 2:1-10a"), "one office only");
+    }
+    const todayScript = await read("today.min.js");
+    assert(entry.includes('src="today.min.js"'), "automatic date entry");
     const requests = [];
     const reader = { getAttribute: key => entry.match(new RegExp(key + '="([^"]+)"'))[1] };
     const status = {};
     let response = { status: 200, responseText: day };
-    const window = { XMLHttpRequest: class {
+    const window = { scrollTo() {}, setTimeout() {}, clearTimeout() {}, XMLHttpRequest: class {
       open(method, file) { requests.push([method, file]); }
       send() {
         Object.assign(this, { readyState: 4 }, response);
@@ -818,6 +837,22 @@ await checkAsync("Kindle serves one self-contained day and a script-free calenda
     assert(reader.innerHTML.includes("Stir up your power"), "today displays without following a link");
     window.onfocus();
     assert(!destination, "same-day focus keeps the current reading");
+    window.localStorage = { getItem: key => key === "simple-liturgy.prayer-format" ? "full" : null };
+    for (const [hour, service] of [[13, "morning"], [14, "evening"]]) {
+      clock.setHours(hour);
+      const file = `2026-12-16.${service}.html`;
+      response = { status: 200, responseText: await read(file) };
+      const before = requests.length;
+      runInNewContext(todayScript, browser);
+      assert(requests.length === before + 1 && requests.at(-1)[1] === file
+        && reader.innerHTML.includes(`data-service="${service}"`), "bookmark opens only the scheduled Traditional office");
+    }
+    reader.innerHTML = entry;
+    response = { status: 200, responseText: await read("2026-12-16.morning.html") };
+    runInNewContext(todayScript, browser);
+    assert(reader.innerHTML === entry && status.innerHTML.includes("2026-12-16.evening.html"), "a wrong office leaves the dated fallback available");
+    delete window.localStorage;
+    clock.setHours(23);
     clock.setMinutes(60);
     window.onpageshow();
     assert(destination === "./", "returning tomorrow refreshes the date");
@@ -843,8 +878,11 @@ await checkAsync("Kindle serves one self-contained day and a script-free calenda
     assert(icons.length === 1 && icons[0][1] === "lit-21-advent.png", "one seasonal icon for the Advent overview");
     const icon = await readFile(join(output, icons[0][1]));
     assert(icon.toString("ascii", 1, 4) === "PNG" && icon.length < 12 * 1024, "small, standalone PNG");
+    const style = await readText("kindle/reader.css");
+    assert(Buffer.byteLength(entry + day + todayScript + style) + icon.length < 48 * 1024,
+      "the sample Simple bookmark stays below 48 KiB including its script, style and icon");
     assert(day.includes('class="weekday">Wed</span>') && day.includes("Week of 3 Advent · Y1"), "regular reader date and year");
-    assert(day.includes('src="today.js"') && day.match(/<script/g).length === 1, "dated pages use the same light reader");
+    assert(day.includes('src="today.min.js"') && day.match(/<script/g).length === 1, "dated pages use the same light reader");
     assert(!/<script/i.test(await read("2028.html")), "year calendar still needs no script");
     const order = ["opening", "morning", "evening", "first", "second", "gospel", "closing", "gloria"];
     const sections = [...day.matchAll(/class="passage" id="([^"]+)"/g)].map(match => match[1]);
@@ -870,10 +908,11 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
   const buttons = [{}, {}, {}];
   const counter = { setAttribute() {} };
   const links = ["opening", "morning", "evening", "closing"].map(id => ({ hash: "#" + id, style: {} }));
-  const controls = [...indexHtml.matchAll(/<input type="radio" name="(theme|psalm-display|scripture-mode)" value="([^"]+)"( checked)?>/g)]
+  const controls = [...indexHtml.matchAll(/<input type="radio" name="(theme|prayer-format|psalm-display|scripture-mode)" value="([^"]+)"( checked)?>/g)]
     .map(([, name, value, checked]) => ({ name, value, defaultChecked: Boolean(checked) }));
   const elements = {
-    office: {}, readings: { getElementsByTagName: () => links }, menu: { setAttribute() {} },
+    today: {}, office: {}, readings: { getAttribute: () => null, getElementsByTagName: () => links }, menu: { setAttribute() {} },
+    "use-simple": {},
     "settings-page": { getElementsByTagName: () => controls }, "open-reader-button": {},
   };
   const blocks = links.map(link => {
@@ -891,8 +930,11 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
   });
   const saved = new Map([["daily-office-theme", "dark"]]);
   const children = [elements.readings];
+  let alarm, officeResponse;
   const window = {
     innerHeight: 720, scrollTo() {}, JSON,
+    setTimeout(fn, delay) { alarm = { fn, delay }; return 1; },
+    clearTimeout() { alarm = null; },
     localStorage: { getItem: key => saved.get(key), setItem: (key, value) => saved.set(key, value) },
   };
   const document = {
@@ -914,13 +956,13 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
     send() {
       this.status = 200;
       this.readyState = 4;
-      this.responseText = JSON.stringify({ date: "2026-12-16", readings: { evening: "KJV" } });
+      this.responseText = officeResponse || JSON.stringify({ date: "2026-12-16", readings: { evening: "KJV" } });
       this.onreadystatechange();
     }
   };
   runInNewContext(script, {
     document, window, location: { search: "" }, XMLHttpRequest: window.XMLHttpRequest,
-    Date: class { constructor() { return clock; } },
+    Date: class extends Date { constructor() { super(clock.getTime()); } },
   });
   window.onload();
   const [previous, overview, next] = buttons;
@@ -1014,6 +1056,42 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
   window.innerHeight = 180;
   window.onresize();
   assert(elements.evening.className.includes("continuous"), "short viewports keep the reading scrollable");
+  overview.onclick();
+  elements.menu.onclick();
+  choose("full");
+  elements["open-reader-button"].onclick();
+  assert(saved.get("simple-liturgy.prayer-format") === "full" && requests.at(-1) === "2026-12-16.morning.html",
+    "switching to Traditional saves the format and opens Morning Prayer at noon");
+  assert(elements.today.innerHTML.includes("2026-12-16.html#readings"), "a failed switch offers Simple Prayer");
+  elements["use-simple"].onclick();
+  assert(document.body.className === "paged" && controls.find(input => input.value === "simple").checked,
+    "the Simple fallback reopens the existing calendar overview without a reload");
+
+  clock.setHours(13, 59);
+  window.innerHeight = 720;
+  elements.menu.onclick();
+  choose("full");
+  elements.confession = { ...elements.closing, id: "confession" };
+  const officePage = service => `<body><time datetime="2026-12-16"></time><div data-service="${service}"></div></body>`;
+  officeResponse = officePage("morning");
+  const shortcuts = [links[0], { hash: "#confession", style: {} }];
+  elements.readings.getElementsByTagName = () => shortcuts;
+  const begin = () => children.findLast(node => node.id === "hint");
+  elements["open-reader-button"].onclick();
+  assert(document.body.className === "paged" && begin().innerHTML === "Begin Morning Prayer",
+    "a successful switch closes settings and offers Morning Prayer");
+  shortcuts[1].onclick();
+  assert(elements.confession.className.includes("current"), "a numbered link opens its own section");
+  overview.onclick();
+  begin().onclick();
+  assert(elements.opening.className.includes("current"), "Begin starts at the opening sentence");
+  overview.onclick();
+  assert(alarm.delay === 60000, "the overview schedules a single update at 2 pm");
+  clock.setHours(14, 0);
+  officeResponse = officePage("evening");
+  alarm.fn();
+  assert(requests.at(-1) === "2026-12-16.evening.html" && begin().innerHTML === "Begin Evening Prayer",
+    "the open overview switches to Evening Prayer without needing to refocus");
 });
 
 await checkAsync("icon catalog files exist", async () => {
