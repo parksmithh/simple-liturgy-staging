@@ -43,6 +43,8 @@ Use the bottom arrows to turn pages in both directions. The center contents butt
 
 Keep the Kindle page solid white in Light and solid black in Dark. Use local fonts so a late font download cannot shift a page break.
 
+On Christmas Day, check the red banner, manger rays, labels and verse numbers. Light uses the web red. Dark uses a slightly brighter red so small numbers stay legible in grayscale. Screens with 16 or more grays can show these accents as tones. On a one-bit screen the filled banner, bold numbers and thick selection borders must still work in plain ink.
+
 Check a wrapped verse in WEB and KJV. The number should line up with the top of the first line, and wrapped lines should start under the first word. Hold that word and check that the selection excludes the number. Both arrows should be level with the center of the contents icon in portrait and landscape.
 
 Press and hold a word in a prayer or a reading. Check that selecting text, dragging the selection and tapping to dismiss it keep the same page. The browser controls the selection menu. Check that a quick tap or swipe still turns one page, and that using a footer arrow releases the previous selection.

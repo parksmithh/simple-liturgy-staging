@@ -889,6 +889,14 @@ await checkAsync("Kindle serves one self-contained day and a script-free calenda
     assert(icon.toString("ascii", 1, 4) === "PNG" && icon.length < 12 * 1024, "small, standalone PNG");
     const style = await read("reader.min.css");
     assert(entry.includes('href="reader.min.css"') && day.includes('href="reader.min.css"'), "use the compact Kindle styles");
+    const webRed = (await readText("design-tokens.css")).match(/--color-bwr-red:\s*(#[a-f0-9]+)/i)?.[1];
+    assert(webRed && style.includes(`--red: ${webRed}`), "Kindle shares the light web red");
+    const darkRed = style.match(/--dark-red:\s*#([a-f0-9]{6})/i)?.[1];
+    assert(darkRed && style.includes("var(--dark-red)"), "Kindle has a dark mode accent");
+    const [r, g, b] = darkRed.match(/../g).map(hex => parseInt(hex, 16));
+    assert(.2126 * r + .7152 * g + .0722 * b >= 128, "dark mode accent stays light after grayscale conversion");
+    assert(style.includes("@media (color), (min-monochrome: 4)") && !style.includes("@import"),
+      "the Kindle palette keeps a solid ink fallback without another stylesheet");
     assert(Buffer.byteLength(entry + day + todayScript + style) + icon.length < 48 * 1024,
       "the sample Simple bookmark stays below 48 KiB including its script, style and icon");
     assert(day.includes('class="weekday">Wed</span>') && day.includes("Week of 3 Advent · Y1"), "regular reader date and year");

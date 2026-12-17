@@ -1,9 +1,9 @@
-import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-fe7fe5036be7546c379d6388b846b943993f440b";
+import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-361e5796ccf4b15fbf8eb9bfacfcc3660ceab6a7";
 import {
   adaptLegacyTimedOffice,
   officeDocumentToViewSections,
-} from "./office-document.js?v=staging-fe7fe5036be7546c379d6388b846b943993f440b";
-import { scripturePageBodyText, scripturePageShowsCitation } from "./scripture-reading.js?v=staging-fe7fe5036be7546c379d6388b846b943993f440b";
+} from "./office-document.js?v=staging-361e5796ccf4b15fbf8eb9bfacfcc3660ceab6a7";
+import { scripturePageBodyText, scripturePageShowsCitation } from "./scripture-reading.js?v=staging-361e5796ccf4b15fbf8eb9bfacfcc3660ceab6a7";
 
 export function parseBundle(text) {
   const readings = new Map();

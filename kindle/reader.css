@@ -1,9 +1,22 @@
 /* Solid ink and paper, including the space around a short reading. */
-html { background: #fff; color: #000; }
-html.dark { background: #000; color: #fff; }
+html {
+  background: #fff; color: #000;
+  --ink: #000; --red: #b3181e; --art: none;
+  /* Slightly brighter than the web red so small numbers survive grayscale. */
+  --dark-red: #ff626a;
+  /* Invert black ink and rotate the inverted red back toward red. */
+  --dark-art: invert(1) hue-rotate(180deg) saturate(2);
+}
+html.dark {
+  background: #000; color: #fff;
+  --ink: #fff; --red: var(--dark-red); --art: var(--dark-art);
+}
 /* On script-free pages there is no explicit appearance choice. */
 @media (prefers-color-scheme: dark) {
-  html:not([class]) { background: #000; color: #fff; }
+  html:not([class]) {
+    background: #000; color: #fff;
+    --ink: #fff; --red: var(--dark-red); --art: var(--dark-art);
+  }
   html:not([class]) .feast, html:not([class]) .offices strong { color: #000; background: #fff; border-color: #fff; }
   html:not([class]) .icon { -webkit-filter: brightness(0) invert(1); filter: brightness(0) invert(1); }
 }
@@ -162,6 +175,17 @@ h3 { font-size: 2.4em; line-height: 1.12; margin-top: .32em; }
 .settings-options legend, .settings-options input { position: absolute; width: 1px; height: 1px; opacity: 0; }
 .settings-options input:checked + span { border-width: 2px 2px 6px; padding: 12px 5px 8px; }
 .settings-options input:focus-visible + span { outline: 2px solid; }
+
+/* Use the web accents in color or as tones on screens with at least 16 grays.
+   One-bit screens and older browsers keep the solid ink rules above. */
+@media (color), (min-monochrome: 4) {
+  #office, .weekday:before, .weekday:after, .links > a, .links i, .pair i,
+  .passage h2, .text b, .rubric, #turns button:last-child { color: var(--red); }
+  .links strong { color: var(--ink); }
+  #top .feast { background: var(--red); border-color: var(--red); }
+  .settings-options input:checked + span { border-color: var(--red); }
+  #overview .icon { -webkit-filter: var(--art); filter: var(--art); }
+}
 
 @media (max-width: 500px), (max-height: 700px) {
   body { font-size: 15px; }
