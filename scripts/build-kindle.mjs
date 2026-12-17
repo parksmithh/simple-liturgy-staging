@@ -241,7 +241,8 @@ export async function buildKindle(output = join(root, "kindle")) {
   const script = (await read("kindle/today.js")).split("\n").map(line => line.trimStart())
     .filter(line => line && !line.startsWith("//")).join("\n");
   await writeFile(join(output, "today.min.js"), script);
-  const style = (await read("kindle/reader.css")).replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*([{};])\s*/g, "$1");
+  const style = (await read("kindle/reader.css")).replace(/\/\*[\s\S]*?\*\//g, "")
+    .replace(/\s*([{};,])\s*/g, "$1").replace(/;}/g, "}");
   await writeFile(join(output, "reader.min.css"), style);
   for (const [index, date] of dates.entries()) {
     const view = model(bundle, createState(), date, collects);

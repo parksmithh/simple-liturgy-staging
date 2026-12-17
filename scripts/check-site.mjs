@@ -895,7 +895,7 @@ await checkAsync("Kindle serves one self-contained day and a script-free calenda
     assert(darkRed && style.includes("var(--dark-red)"), "Kindle has a dark mode accent");
     const [r, g, b] = darkRed.match(/../g).map(hex => parseInt(hex, 16));
     assert(.2126 * r + .7152 * g + .0722 * b >= 128, "dark mode accent stays light after grayscale conversion");
-    assert(style.includes("@media (color), (min-monochrome: 4)") && !style.includes("@import"),
+    assert(/@media \(color\),\s*\(min-monochrome: 4\)/.test(style) && !style.includes("@import"),
       "the Kindle palette keeps a solid ink fallback without another stylesheet");
     assert(Buffer.byteLength(entry + day + todayScript + style) + icon.length < 48 * 1024,
       "the sample Simple bookmark stays below 48 KiB including its script, style and icon");
@@ -931,7 +931,7 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
   const elements = {
     today: {}, office: {}, readings: { getAttribute: () => null, getElementsByTagName: () => links }, menu: { setAttribute() {} },
     "use-simple": {},
-    overview: { getAttribute: key => key === "data-next" ? "2026-12-17" : "2026-12-15" },
+    overview: { style: {}, offsetTop: 16, getAttribute: key => key === "data-next" ? "2026-12-17" : "2026-12-15" },
     "settings-page": { getElementsByTagName: () => controls }, "open-reader-button": {},
   };
   const blocks = links.map(link => {
@@ -952,6 +952,7 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
   let alarm, officeResponse;
   const window = {
     innerHeight: 720, scrollTo() {}, JSON,
+    visualViewport: { height: 680, scale: 1 },
     setTimeout(fn, delay) { alarm = { fn, delay }; return 1; },
     clearTimeout() { alarm = null; },
     localStorage: { getItem: key => saved.get(key), setItem: (key, value) => saved.set(key, value) },
@@ -985,6 +986,24 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
   });
   window.onload();
   const [previous, overview, next] = buttons;
+  const begin = () => children.findLast(node => node.id === "hint");
+  function checkHomeButton(height) {
+    const home = elements.overview;
+    const bottom = home.offsetTop + parseFloat(home.style.height) + begin().offsetHeight;
+    assert(bottom > height - 20 && bottom <= height, `${begin().innerHTML} must fit the visible screen before scrolling`);
+  }
+  checkHomeButton(680);
+  elements.overview.scrollHeight = 660;
+  elements.overview.clientHeight = 540;
+  window.visualViewport.height = 610;
+  window.visualViewport.onresize();
+  checkHomeButton(610);
+  assert(elements.readings.className.includes("compact"), "tighten the list when space runs out");
+  elements.overview.scrollHeight = elements.overview.clientHeight = 650;
+  window.visualViewport.height = 800;
+  window.onresize();
+  checkHomeButton(720);
+  assert(!elements.readings.className.includes("compact"), "restore normal spacing when there is room");
   function choose(value) {
     const input = controls.find(control => control.value === value);
     input.checked = true;
@@ -1088,6 +1107,7 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
 
   clock.setHours(13, 59);
   window.innerHeight = 720;
+  delete window.visualViewport;
   elements.menu.onclick();
   choose("full");
   elements.confession = { ...elements.closing, id: "confession" };
@@ -1095,10 +1115,10 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
   officeResponse = officePage("morning");
   const shortcuts = [links[0], { hash: "#confession", style: {} }];
   elements.readings.getElementsByTagName = () => shortcuts;
-  const begin = () => children.findLast(node => node.id === "hint");
   elements["open-reader-button"].onclick();
   assert(document.body.className === "paged" && begin().innerHTML === "Begin Morning Prayer",
     "a successful switch closes settings and offers Morning Prayer");
+  checkHomeButton(720);
   shortcuts[1].onclick();
   assert(elements.confession.className.includes("current"), "a numbered link opens its own section");
   overview.onclick();
@@ -1114,10 +1134,12 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
   const beforeSwipe = requests.length;
   assert(!gesture(100, -90, null, elements.overview, 150) && !gesture(600, 90, null, elements.overview)
     && requests.length === beforeSwipe, "vertical scrolling and holds leave the day alone");
+  elements.overview.offsetTop += 40;
   assert(gesture(150, -90, null, elements.overview) && requests.at(-1) === "2026-12-17.evening.html",
     "swiping left on the overview requests the next day in the same office");
   assert(elements.today.innerHTML.includes("Unable to load") && document.body.innerHTML.includes('datetime="2026-12-16"'),
     "a wrong-date response leaves the original day available");
+  checkHomeButton(720);
   officeResponse = officePage("evening", "2026-12-15");
   assert(gesture(150, 90, null, elements.overview) && document.body.innerHTML.includes('datetime="2026-12-15"')
     && requests.slice(-2).join() === "2026-12-15.evening.html,2026-12-15.kjv.json",

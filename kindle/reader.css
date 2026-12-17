@@ -47,6 +47,7 @@ h1 a, .links a { text-decoration: none; }
 .dark .icon { -webkit-filter: brightness(0) invert(1); filter: brightness(0) invert(1); }
 .links { margin: 1em 0; }
 .links a { display: block; padding: .65em 0; letter-spacing: .04em; }
+.links.compact > a { padding: .34em 0; }
 .links strong, h3, .text { font-family: Bookerly, Georgia, serif; }
 .links strong { display: block; font-size: 1.95em; line-height: 1.14; margin-top: .1em; letter-spacing: normal; text-transform: none; }
 .links i, .pair i { display: inline-block; width: 1.45em; text-align: center; font: normal .82em/1 monospace; }
@@ -88,10 +89,10 @@ h3 { font-size: 2.4em; line-height: 1.12; margin-top: .32em; }
   min-height: 3.1em; font: bold 1.16em/1.22 Bookerly, Georgia, serif;
   letter-spacing: normal; text-transform: none;
 }
+.traditional .compact a { min-height: 2.4em; }
 .traditional .links i { position: absolute; top: .76em; left: 0; font-size: .68em; text-align: left; }
 .traditional .links small { display: block; font-weight: normal; margin-top: .12em; }
-.full .paged #hint { height: 48px; font-size: 1em; font-weight: bold; border-top: 1px solid; }
-.full .paged #overview { min-height: calc(100vh - 64px); }
+.full .paged #hint { font-size: 1em; font-weight: bold; border-top: 1px solid; }
 .rite h4 { font-size: 1.3em; line-height: 1.1; margin: 0 0 .25em; }
 .rite h4, .rite .source:first-child, .rite h4 + .source, .rite .rubric { -webkit-column-break-after: avoid; break-after: avoid; }
 .rite .source, .rite .rubric { padding: 0; font-size: .85em; font-style: italic; }
@@ -105,7 +106,8 @@ h3 { font-size: 2.4em; line-height: 1.12; margin-top: .32em; }
 #turns, #hint, #settings-page, .paged .back, .paged .end, .paged .passage,
 .reading #overview, .paged .version, .reading .edition, .settings #overview { display: none; }
 .reading { padding: 22px 4% 0; }
-.paged #overview { min-height: calc(100vh - 56px); }
+.paged #overview { overflow: auto; }
+.paged .links { margin-bottom: 0; }
 .paged #overview, #hint { touch-action: pan-y pinch-zoom; }
 .future .weekday:before { content: "‹ "; }
 .past .weekday:after { content: " ›"; }
@@ -140,7 +142,7 @@ h3 { font-size: 2.4em; line-height: 1.12; margin-top: .32em; }
 #turns button:last-child:before { content: ""; right: 12px; border-width: 0 3px 3px 0; }
 .contents { left: 0; right: 0; width: 22px; height: 2px; padding: 5px 0; border-top: 2px solid; border-bottom: 2px solid; }
 .contents:before { content: ""; display: block; border-top: 2px solid; }
-.paged #hint { display: block; height: 40px; width: 100%; text-align: center; }
+.paged #hint { display: block; min-height: 48px; width: 100%; text-align: center; }
 .reading #hint, .settings #hint { display: none; }
 .settings .version { display: block; text-align: center; margin: .8em auto; }
 .masthead { padding: .6em 0 1em; }

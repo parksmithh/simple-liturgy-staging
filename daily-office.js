@@ -2,7 +2,7 @@ import {
   OFFICE_DOCUMENT_SCHEMA,
   structuralPageAnchor,
   validateOfficeDocument,
-} from "./office-document.js?v=staging-361e5796ccf4b15fbf8eb9bfacfcc3660ceab6a7";
+} from "./office-document.js?v=staging-36bb8fa4273e513ccaab4cc143c9fdfe6c310eb1";
 
 const OFFICE_SOURCE = Object.freeze({
   morning: {
