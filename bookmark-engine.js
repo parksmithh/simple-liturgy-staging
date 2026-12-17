@@ -1,12 +1,12 @@
-import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
-import { isFullOfficeService } from "./full-office-lifecycle.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
-import { EVE_PSALMS } from "./eve-psalms.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
-import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-10475017bd08417d015f7554030bd29c9ad06c20";
+import { isFullOfficeService } from "./full-office-lifecycle.js?v=staging-10475017bd08417d015f7554030bd29c9ad06c20";
+import { EVE_PSALMS } from "./eve-psalms.js?v=staging-10475017bd08417d015f7554030bd29c9ad06c20";
+import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-10475017bd08417d015f7554030bd29c9ad06c20";
 import {
   adaptLegacyTimedOffice,
   officeDocumentToViewSections,
-} from "./office-document.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
-import { scripturePageBodyText, scripturePageShowsCitation } from "./scripture-reading.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+} from "./office-document.js?v=staging-10475017bd08417d015f7554030bd29c9ad06c20";
+import { scripturePageBodyText, scripturePageShowsCitation } from "./scripture-reading.js?v=staging-10475017bd08417d015f7554030bd29c9ad06c20";
 
 export function parseBundle(text) {
   const readings = new Map();

@@ -2,8 +2,8 @@ import {
   OFFICE_DOCUMENT_SCHEMA,
   structuralPageAnchor,
   validateOfficeDocument,
-} from "./office-document.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
-import { christmasEveningPsalms, lessonCitation, psalmChoices } from "./lectionary.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+} from "./office-document.js?v=staging-10475017bd08417d015f7554030bd29c9ad06c20";
+import { christmasEveningPsalms, lessonCitation, psalmChoices } from "./lectionary.js?v=staging-10475017bd08417d015f7554030bd29c9ad06c20";
 
 const OFFICE_SOURCE = Object.freeze({
   morning: {
@@ -340,10 +340,11 @@ export function selectAppointedPsalms(officeAppointment, date, service) {
 }
 
 function psalmBlocks(service, tokens, psalter) {
-  let psalms = PSALTER_INDEXES.get(psalter);
+  // Loading another day replaces the Psalm array on the same Psalter object.
+  let psalms = PSALTER_INDEXES.get(psalter.psalms);
   if (!psalms) {
     psalms = new Map(psalter.psalms.map(psalm => [psalm.number, psalm]));
-    PSALTER_INDEXES.set(psalter, psalms);
+    PSALTER_INDEXES.set(psalter.psalms, psalms);
   }
   const blocks = [];
   for (const token of tokens) {

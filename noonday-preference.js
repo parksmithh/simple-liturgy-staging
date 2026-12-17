@@ -1,4 +1,4 @@
-import { createBoundaryTimer } from "./boundary-timer.js?v=staging-2cf1799da6399a1021e28db2341517f6b6c8c993";
+import { createBoundaryTimer } from "./boundary-timer.js?v=staging-10475017bd08417d015f7554030bd29c9ad06c20";
 
 const STORAGE_KEY = "simple-liturgy.noonday-enabled";
 

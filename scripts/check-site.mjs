@@ -315,7 +315,7 @@ const {
   upcomingFeastDays,
 } = await import("../bookmark-engine.js");
 const { composeDailyOffice } = await import("../daily-office.js");
-const { createDailyOfficeDayLoader } = await import("../daily-office-content.js");
+const { createDailyOfficeDayLoader, mergeDailyOfficeContent } = await import("../daily-office-content.js");
 const { lessonCitation } = await import("../lectionary.js");
 const { parseReadingIndex } = await import("../reading-pack-loader.js");
 const { ALL_ICON_ASSET_PATHS, liturgicalColor, liturgicalPixelIsRed } = await import("../pixel-art.js");
@@ -1760,6 +1760,16 @@ await checkAsync("Simple and Traditional use the appointed Psalms and collects",
       return new Response(bytes.subarray(Number(start), Number(end) + 1), { status: 206 });
     },
   });
+  // Turn to St. Thomas before the full Psalter finishes downloading.
+  const partialOffice = await loader.loadDay("2026-12-20");
+  const psalmTitle = (date, service) => office(date, service, partialOffice)
+    .sections.find(section => section.key.endsWith("_PSALMS")).view.citation;
+  assert(psalmTitle("2026-12-20", "morning") === "Psalms 24, 29", "Advent before loading the next day");
+  mergeDailyOfficeContent(partialOffice, await loader.loadDay("2026-12-21"));
+  assert(psalmTitle("2026-12-21", "morning") === "Psalms 23, 121", "next morning uses the newly loaded Psalms");
+  assert(psalmTitle("2026-12-21", "evening") === "Psalm 27", "evening uses the newly loaded Psalm");
+  assert(psalmTitle("2026-12-20", "morning") === "Psalms 24, 29", "previous day retains its Psalms");
+
   for (const [date, morning, evening] of [
     ["2026-01-03", "68", "136"], ["2029-12-29", "18:1-20", "23, 27"],
     ["2027-09-23", "83", "85, 86"], ["2027-09-29", "8, 148", "34, 150"],
