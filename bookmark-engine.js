@@ -1,12 +1,12 @@
-import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-2f1bcf5902c44f7791b25b3503ed765e6e258236";
-import { isFullOfficeService } from "./full-office-lifecycle.js?v=staging-2f1bcf5902c44f7791b25b3503ed765e6e258236";
-import { EVE_PSALMS } from "./eve-psalms.js?v=staging-2f1bcf5902c44f7791b25b3503ed765e6e258236";
-import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-2f1bcf5902c44f7791b25b3503ed765e6e258236";
+import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
+import { isFullOfficeService } from "./full-office-lifecycle.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
+import { EVE_PSALMS } from "./eve-psalms.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
+import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
 import {
   adaptLegacyTimedOffice,
   officeDocumentToViewSections,
-} from "./office-document.js?v=staging-2f1bcf5902c44f7791b25b3503ed765e6e258236";
-import { scripturePageBodyText, scripturePageShowsCitation } from "./scripture-reading.js?v=staging-2f1bcf5902c44f7791b25b3503ed765e6e258236";
+} from "./office-document.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
+import { scripturePageBodyText, scripturePageShowsCitation, VERSE_CONTINUATION } from "./scripture-reading.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
 
 export function parseBundle(text) {
   const readings = new Map();
@@ -166,10 +166,14 @@ export function paginatePrayerByFit(text, fits) {
 
 const RESPONSE_FRAGMENT_MARKER = "\u001e";
 
-function numberedVerseParts(value) {
-  return String(value || "").match(
-    /^((?:\u2026|\.\.\.)?\d+(?::\d+)?[a-z]?(?:(?:[-–—]|,)\d+(?::\d+)?[a-z]*)*(?:\u2026|\.\.\.)?)(?:\s+([\s\S]*))?$/i,
+function numberedVerseParts(verse) {
+  if (verse.startsWith(VERSE_CONTINUATION)) {
+    return { number: "", body: verse.slice(VERSE_CONTINUATION.length) };
+  }
+  const match = verse.match(
+    /^(\d+(?::\d+)?[a-z]?(?:(?:[-–—]|,)\d+(?::\d+)?[a-z]*)*)(?:\s+([\s\S]*))?$/i,
   );
+  return match ? { number: match[1], body: match[2] } : { number: "", body: verse };
 }
 
 function markedNumberedResponseWords(block) {
@@ -1049,9 +1053,8 @@ export function numberedLiturgicalTextHtml(text) {
         : "";
       return `<span class="timed-office-psalm-heading"><span>${escapeHtml(`${heading[1]} ${heading[2]}`)}</span>${subtitle}</span>`;
     }
-    const match = numberedVerseParts(verse);
-    const number = match?.[1] || "";
-    const { call, response } = callResponseParts(match?.[2] || verse);
+    const { number, body } = numberedVerseParts(verse);
+    const { call, response } = callResponseParts(body);
     return `<span class="noonday-psalm-verse"><span class="noonday-psalm-number">${escapeHtml(number)}</span><span class="noonday-call-response"><span class="noonday-psalm-call">${escapeHtml(call)}</span><strong class="noonday-psalm-response">${escapeHtml(response)}</strong></span></span>`;
   }).join("")}</span>`;
 }

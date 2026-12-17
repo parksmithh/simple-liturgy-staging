@@ -3,7 +3,7 @@
  * Pack shape: data/scripture/{edition}.json (scripture-pack-v1).
  */
 
-import { lessonCitation } from "./lectionary.js?v=staging-2f1bcf5902c44f7791b25b3503ed765e6e258236";
+import { lessonCitation } from "./lectionary.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
 
 const MISS = Object.freeze({
   UNKNOWN_BOOK: "unknown_book",

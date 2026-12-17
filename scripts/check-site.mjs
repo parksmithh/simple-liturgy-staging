@@ -326,13 +326,12 @@ const {
   applyScriptureToSimpleView,
   applyScriptureToTimedOffice,
   decorateScriptureVerses,
-  formatVerseMarker,
   paginateScriptureVersesByFit,
   psalmTokensToCitation,
   scriptureLessonPages,
   scripturePageBodyText,
   scripturePageShowsCitation,
-  VERSE_ELLIPSIS,
+  VERSE_CONTINUATION,
   versesToPageText,
   withChapterHeadings,
   withPsalmChapterHeadings,
@@ -1599,15 +1598,21 @@ check("product copy no longer claims Scripture is absent", () => {
   assert(indexHtml.includes("King James Version (KJV)") || indexHtml.includes("KJV"), "FAQ mentions KJV");
 });
 
-check("scripture verse markers encode split pages", () => {
-  assert(formatVerseMarker(7) === "7", "complete verse number stays clean");
-  assert(formatVerseMarker(7, { starts: true, ends: false }) === `7${VERSE_ELLIPSIS}`, "split start puts ellipsis after the number");
-  assert(formatVerseMarker(7, { starts: false, ends: true }) === `${VERSE_ELLIPSIS}7`, "continuation puts ellipsis before the number");
-  assert(formatVerseMarker(7, { starts: false, ends: false }) === `${VERSE_ELLIPSIS}7${VERSE_ELLIPSIS}`, "middle fragment has both ellipses");
-  const html = numberedLiturgicalTextHtml(`${VERSE_ELLIPSIS}16 that he gave his one and only son`);
-  assert(html.includes(`>${VERSE_ELLIPSIS}16<`), "continuation ellipsis stays on the verse number");
-  assert(html.includes("that he gave his one and only son"), "continuation text has no ellipsis");
-  assert(!html.includes(`${VERSE_ELLIPSIS}that`), "ellipsis is not inside the verse text");
+check("a split verse is numbered only where it begins", () => {
+  const { pages } = paginateScriptureVersesByFit([
+    { verse: 11, text: "They gathered together 12 baskets of bread that day." },
+    { verse: 12, text: "Afterward" },
+  ], candidate => candidate.split(/\s+/).length <= 4);
+  assert(pages.length === 3, "verse 11 spans three pages and finishes alongside verse 12");
+  const html = pages.map(numberedLiturgicalTextHtml);
+  const numbers = html.map(page => [...page.matchAll(/class="noonday-psalm-number">([^<]*)</g)].map(m => m[1]));
+  assert(JSON.stringify(numbers) === '[["11"],[""],["","12"]]', "only verse starts have a number");
+  assert(html[1].includes(">12 baskets of bread<"), "a numeral in the continuation stays in the verse text");
+  assert(html[2].includes(">that day.<"), "the last words of verse 11 precede verse 12");
+  assert(!html.some(page => /…|\.\.\./.test(page) || page.includes(VERSE_CONTINUATION)), "no visible continuation markers");
+});
+
+check("scripture citations match the measured page", () => {
   assert(scripturePageShowsCitation({ focus: "OT", chapterHeadings: true, page: 0 }), "multi-chapter lesson page 1 keeps its citation");
   assert(!scripturePageShowsCitation({ focus: "PS", chapterHeadings: true, page: 0 }), "multi-chapter Psalms omit the combined citation");
   assert(!scripturePageShowsCitation({ focus: "NT", chapterHeadings: true, page: 1 }), "continuation pages omit the citation");
@@ -1631,26 +1636,15 @@ await checkAsync("scripture packs resolve appointed lesson samples", async () =>
   assert(webIsaiah.ok && webIsaiah.verses.length === 9, "WEB Isaiah 1:1-9");
   assert(kjvIsaiah.ok && kjvIsaiah.verses.length === 9, "KJV Isaiah 1:1-9");
 
-  // Tiny height forces mid-verse splits so markers appear.
+  // Tiny height forces mid-verse splits.
   let call = 0;
   const { pages } = paginateScriptureVersesByFit(webIsaiah.verses, candidate => {
     call += 1;
-    const words = candidate.split(/\s+/).length;
-    return words <= 12;
+    return candidate.split(/\s+/).length <= 12;
   });
-  assert(pages.length > 1, "auto-fit yields multiple pages");
-  assert(pages.some(page => page.includes(VERSE_ELLIPSIS)), "split pages keep an ellipsis");
-  assert(
-    pages.some(page => new RegExp(`(?:^|\\n\\n)(?:${VERSE_ELLIPSIS})?\\d+${VERSE_ELLIPSIS}?\\s`).test(page)),
-    "split ellipsis stays on the verse number",
-  );
-  assert(
-    !pages.some(page => page.includes(`${VERSE_ELLIPSIS}`) && page.split(/\n{2,}/).some(block => {
-      const body = block.replace(/^(?:\u2026)?\d+(?:\u2026)?\s+/, "");
-      return body.includes(VERSE_ELLIPSIS);
-    })),
-    "split ellipsis is not inside the verse text",
-  );
+  assert(pages.some(page => page.startsWith(VERSE_CONTINUATION)), "auto-fit splits at least one verse");
+  const numbers = pages.flatMap(page => [...numberedLiturgicalTextHtml(page).matchAll(/class="noonday-psalm-number">([^<]+)</g)].map(m => m[1]));
+  assert(numbers.join() === "1,2,3,4,5,6,7,8,9", "every Isaiah verse number appears once");
   assert(call > 0, "fit callback used");
   assert(versesToPageText(webIsaiah.verses).includes("1 "), "full page text includes verse 1");
 
@@ -1882,14 +1876,18 @@ await checkAsync("page breaks keep every verse character once", async () => {
   const recover = (pages, headings) => {
     const markers = [];
     for (const page of pages) {
-      for (const block of String(page || "").split(/\n{2,}/)) {
+      for (const [index, block] of page.split(/\n{2,}/).entries()) {
         const line = block.trim();
         if (!line || headings.has(line)) continue;
-        const match = line.match(/^(\u2026|\.\.\.)?(\d+[a-z]?)(\u2026|\.\.\.)?(?:\s+([\s\S]*))?$/iu);
+        if (line.startsWith(VERSE_CONTINUATION)) {
+          assert(index === 0 && markers.length, "only a page opening can continue a verse");
+          markers.at(-1).parts.push(line.slice(VERSE_CONTINUATION.length));
+          splits += 1;
+          continue;
+        }
+        const match = line.match(/^(\d+[a-z]?)(?:\s+([\s\S]*))?$/iu);
         assert(match, `unparsed scripture block: ${line.slice(0, 90)}`);
-        const text = match[4] || "";
-        assert(!text.includes(VERSE_ELLIPSIS), `ellipsis leaked into verse text: ${line.slice(0, 90)}`);
-        markers.push({ verse: match[2], starts: !match[1], ends: !match[3], text });
+        markers.push({ verse: match[1], parts: [match[2] || ""] });
       }
     }
     return markers;
@@ -1902,25 +1900,9 @@ await checkAsync("page breaks keep every verse character once", async () => {
       let cursor = 0;
       for (const verse of verses) {
         if (verse?.kind === "heading") continue;
-        const number = String(verse.verse);
-        const parts = [];
-        assert(markerList[cursor]?.verse === number, `${label} missing verse ${number}`);
-        while (cursor < markerList.length && markerList[cursor].verse === number) {
-          parts.push(markerList[cursor]);
-          cursor += 1;
-          if (parts.at(-1).ends) break;
-        }
-        assert(parts.at(-1)?.ends, `${label} verse ${number} does not finish`);
-        parts.forEach((part, index) => {
-          const starts = index === 0;
-          const ends = index === parts.length - 1;
-          assert(
-            part.starts === starts && part.ends === ends,
-            `${label} verse ${number} ellipsis is not on the number at the page transition`,
-          );
-        });
-        same(label, normalize(parts.map(part => part.text).join(" ")), normalize(verse.text));
-        if (parts.length > 1) splits += 1;
+        const marker = markerList[cursor++];
+        assert(marker?.verse === String(verse.verse), `${label} missing verse ${verse.verse}`);
+        same(label, normalize(marker.parts.join(" ")), normalize(verse.text));
         for (const character of String(verse.text || "")) {
           if (character.codePointAt(0) > 127) seen.add(character);
         }
@@ -1946,7 +1928,7 @@ await checkAsync("page breaks keep every verse character once", async () => {
       const decorated = decorateScriptureVerses(resolved.verses);
       for (const budget of budgets) {
         const fitted = paginateScriptureVersesByFit(decorated.verses, candidate => (
-          candidate.replaceAll(VERSE_ELLIPSIS, "").split(/\s+/).filter(Boolean).length <= budget
+          candidate.split(/\s+/).filter(Boolean).length <= budget
         ));
         assert(fitted.pages.length > 0, `${packName} ${citation} produced no pages`);
         assertConserved(`${packName} ${citation} @${budget}`, decorated.verses, fitted.pages, fitted.pageHeadings);
@@ -1962,15 +1944,11 @@ await checkAsync("page breaks keep every verse character once", async () => {
 
   const john = resolveCitation("John 3:16", web);
   const split = paginateScriptureVersesByFit(john.verses, candidate => (
-    candidate.replaceAll(VERSE_ELLIPSIS, "").split(/\s+/).filter(Boolean).length <= 4
+    candidate.split(/\s+/).filter(Boolean).length <= 4
   ));
   assert(split.pages.length >= 3, "John 3:16 splits into a middle fragment");
-  assert(split.pages[0].startsWith(`16${VERSE_ELLIPSIS} `), "opening fragment ellipsis follows the number");
-  assert(split.pages.at(-1).startsWith(`${VERSE_ELLIPSIS}16 `), "closing fragment ellipsis precedes the number");
-  assert(
-    split.pages.slice(1, -1).every(page => page.startsWith(`${VERSE_ELLIPSIS}16${VERSE_ELLIPSIS} `)),
-    "middle fragment ellipsis flanks the number",
-  );
+  assert(split.pages[0].startsWith("16 "), "opening fragment has the plain verse number");
+  assert(split.pages.slice(1).every(page => page.startsWith(VERSE_CONTINUATION)), "later fragments are unnumbered");
 });
 
 await checkAsync("scripture preference remaps Simple and Traditional lesson focus", async () => {

@@ -1,32 +1,17 @@
-import { editionForMode } from "./scripture-preference.js?v=staging-2f1bcf5902c44f7791b25b3503ed765e6e258236";
-import { resolveCitation, unavailableNote } from "./scripture-resolve.js?v=staging-2f1bcf5902c44f7791b25b3503ed765e6e258236";
-import { psalmChoices } from "./lectionary.js?v=staging-2f1bcf5902c44f7791b25b3503ed765e6e258236";
+import { editionForMode } from "./scripture-preference.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
+import { resolveCitation, unavailableNote } from "./scripture-resolve.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
+import { psalmChoices } from "./lectionary.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
 
-/** Unicode ellipsis used when a verse is split across pages. */
-export const VERSE_ELLIPSIS = "\u2026";
-
-/**
- * Verse number for a page fragment. The ellipsis sits on the number, at the
- * side where the verse crosses the page:
- * - starts && ends → "7"
- * - starts && !ends → "7…" (continues onto the next page)
- * - !starts && ends → "…7" (continued from the previous page)
- * - !starts && !ends → "…7…" (a middle fragment)
- */
-export function formatVerseMarker(verse, { starts = true, ends = true } = {}) {
-  const n = String(verse);
-  if (starts && ends) return n;
-  if (starts && !ends) return `${n}${VERSE_ELLIPSIS}`;
-  if (!starts && ends) return `${VERSE_ELLIPSIS}${n}`;
-  return `${VERSE_ELLIPSIS}${n}${VERSE_ELLIPSIS}`;
-}
+// Internal prefix so a continuation starting with a numeral or chapter
+// name stays in the text column. The renderer consumes it before display.
+export const VERSE_CONTINUATION = "\u001f";
 
 export function versesToPageText(verses) {
   return (verses || [])
     .map(verse => {
       if (verse?.kind === "heading") return String(verse.text || "").trim();
       const text = String(verse.text || "").trim();
-      return `${formatVerseMarker(verse.verse)} ${text}`.trim();
+      return `${verse.verse} ${text}`.trim();
     })
     .filter(Boolean)
     .join("\n\n");
@@ -187,8 +172,7 @@ function sliceWords(text, spans, start, end) {
 /**
  * Pack verse fragments into pages that fill available height.
  * `fits(pageText, pageIndex)` returns true when the candidate fits.
- * Mid-verse splits keep the original characters in order and put the
- * ellipsis on the verse number.
+ * Only the first fragment of a verse carries its number.
  * @returns {{ pages: string[], pageHeadings: (string|null)[] }}
  *   pageHeadings[i] is the chapter title in force at the start of page i
  *   (leading heading on that page, else the chapter continued from prior pages).
@@ -200,50 +184,38 @@ export function paginateScriptureVersesByFit(verses, fits) {
   let blocks = [];
   let currentHeading = null;
 
-  const pageText = list => list.map(block => `${block.marker} ${block.text}`.trim()).join("\n\n");
+  const pageText = list => list.map(block => block.text).join("\n\n");
   const tryFit = list => fits(pageText(list), pages.length);
   const commit = () => {
     if (!blocks.length) return;
-    const leading = blocks[0]?.heading ? blocks[0].marker : null;
+    const leading = blocks[0].heading ? blocks[0].text : null;
     pageHeadings.push(leading || currentHeading);
     for (const block of blocks) {
-      if (block.heading) currentHeading = block.marker;
+      if (block.heading) currentHeading = block.text;
     }
     pages.push(pageText(blocks));
     blocks = [];
   };
 
   for (const verse of verses) {
-    if (verse?.kind === "heading") {
-      const marker = String(verse.text || "").trim();
-      if (!marker) continue;
-      const next = [...blocks, { marker, text: "", heading: true }];
-      if (blocks.length && !tryFit(next)) commit();
-      blocks.push({ marker, text: "", heading: true });
-      continue;
-    }
-
     const source = String(verse.text || "").trim();
-    const spans = whitespaceWordSpans(source);
-    if (spans.length === 0) {
-      const marker = formatVerseMarker(verse.verse);
-      const next = [...blocks, { marker, text: "" }];
-      if (blocks.length && !tryFit(next)) commit();
-      blocks.push({ marker, text: "" });
+    const heading = verse?.kind === "heading";
+    if (heading || !source) {
+      if (heading && !source) continue;
+      const block = { text: heading ? source : String(verse.verse), heading };
+      if (blocks.length && !tryFit([...blocks, block])) commit();
+      blocks.push(block);
       continue;
     }
 
+    const spans = whitespaceWordSpans(source);
     let start = 0;
-    let isStart = true;
     while (start < spans.length) {
+      const prefix = start === 0 ? `${verse.verse} ` : VERSE_CONTINUATION;
       let bestEnd = start;
       for (let end = start + 1; end <= spans.length; end += 1) {
-        const marker = formatVerseMarker(verse.verse, {
-          starts: isStart,
-          ends: end === spans.length,
-        });
-        const text = sliceWords(source, spans, start, end);
-        if (tryFit([...blocks, { marker, text }])) bestEnd = end;
+        const text = prefix + sliceWords(source, spans, start, end);
+        if (tryFit([...blocks, { text }])) bestEnd = end;
         else break;
       }
 
@@ -254,23 +226,11 @@ export function paginateScriptureVersesByFit(verses, fits) {
         }
         // Empty page still cannot fit the next word — emit it to guarantee progress.
         bestEnd = start + 1;
-      } else if (bestEnd < spans.length) {
-        // Dropping the trailing ellipsis can make the finished verse shorter
-        // than the candidate that just failed. Take the whole remainder when
-        // that shorter marker actually fits.
-        const marker = formatVerseMarker(verse.verse, { starts: isStart, ends: true });
-        const text = sliceWords(source, spans, start, spans.length);
-        if (tryFit([...blocks, { marker, text }])) bestEnd = spans.length;
       }
 
-      const ends = bestEnd === spans.length;
-      blocks.push({
-        marker: formatVerseMarker(verse.verse, { starts: isStart, ends }),
-        text: sliceWords(source, spans, start, bestEnd),
-      });
+      blocks.push({ text: prefix + sliceWords(source, spans, start, bestEnd) });
       start = bestEnd;
-      isStart = false;
-      if (!ends) commit();
+      if (start < spans.length) commit();
     }
   }
   commit();
