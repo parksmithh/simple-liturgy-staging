@@ -5,7 +5,7 @@ import { basename, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import {
   createState, escapeHtml, GLORIA_TEXT, LORDS_PRAYER_HEADING, LORDS_PRAYER_TEXT,
-  model, parseBundle, parseCollects, usesNumberedVerseLayout,
+  model, parseBundle, parseCollects, psalmOfficeIcon, usesNumberedVerseLayout,
 } from "../bookmark-engine.js";
 import { composeDailyOffice } from "../daily-office.js";
 import { officeDocumentToViewSections } from "../office-document.js";
@@ -22,6 +22,7 @@ const weekday = new Intl.DateTimeFormat("en-US", { weekday: "short", timeZone: "
 const monthFormat = new Intl.DateTimeFormat("en-US", { month: "long", timeZone: "UTC" });
 
 function page(title, body, { dated = false } = {}) {
+  // Drop indentation between tags to leave room for the inline Psalm icons.
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -36,7 +37,7 @@ function page(title, body, { dated = false } = {}) {
 ${body}
 </body>
 </html>
-`;
+`.replace(/>\n\s*</g, "><");
 }
 
 function masthead(href, label) {
@@ -178,15 +179,16 @@ function dailyPrayer(view, readPassage, icon, settings, kjv, document) {
     ["gloria", "Gloria", "", prayerText(GLORIA_TEXT)],
   ];
   const links = document ? traditionalLinks(parts) : parts.map(([key, name, text]) => {
-    const symbol = key === "morning" ? "☀" : key === "evening" ? "☾" : "";
+    const symbol = isPsalm(key) ? psalmOfficeIcon(key) : "";
     const label = !symbol ? name : `<span class="single">${name}</span>` +
       (key === "morning" || !psalms.morning ? '<span class="both">Psalms</span>' : "");
-    const value = text ? `<strong>${symbol ? `<i>${symbol}</i>` : ""}${escapeHtml(text)}</strong>` : "";
-    return `<a href="#${key}" aria-label="${escapeHtml([name, text].join(" ").trim())}">${label}${value}</a>`;
+    const value = text ? `<strong>${symbol}${escapeHtml(text)}</strong>` : "";
+    // Only grouped Psalms need a label beyond the visible link text.
+    const description = symbol ? ` aria-label="${escapeHtml(name)} ${escapeHtml(text)}"` : "";
+    return `<a href="#${key}"${description}>${label}${value}</a>`;
   }).join("\n");
-  const psalmPair = [["☀", psalms.morning], ["☾", psalms.evening]]
-    .filter(([, text]) => text && text !== "-")
-    .map(([symbol, text]) => `<span><i>${symbol}</i>${escapeHtml(text)}</span>`).join("");
+  const psalmPair = readings.filter(([key]) => isPsalm(key))
+    .map(([key, , text]) => `<span>${psalmOfficeIcon(key)}${escapeHtml(text)}</span>`).join("");
   const sections = parts.map(([key, name, text, content, title = name]) => {
     const office = value => `<span class="one">${escapeHtml(value)}</span>`;
     const label = isPsalm(key) ? '<span class="pair">Psalms</span>' + office(name) : escapeHtml(title);
@@ -242,7 +244,7 @@ export async function buildKindle(output = join(root, "kindle")) {
     .filter(line => line && !line.startsWith("//")).join("\n");
   await writeFile(join(output, "today.min.js"), script);
   const style = (await read("kindle/reader.css")).replace(/\/\*[\s\S]*?\*\//g, "")
-    .replace(/\s*([{};,])\s*/g, "$1").replace(/;}/g, "}");
+    .replace(/\s*([{};,])\s*/g, "$1").replace(/: /g, ":").replace(/;}/g, "}");
   await writeFile(join(output, "reader.min.css"), style);
   for (const [index, date] of dates.entries()) {
     const view = model(bundle, createState(), date, collects);

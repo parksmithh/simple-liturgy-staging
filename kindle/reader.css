@@ -50,10 +50,13 @@ h1 a, .links a { text-decoration: none; }
 .links.compact > a { padding: .34em 0; }
 .links strong, h3, .text { font-family: Bookerly, Georgia, serif; }
 .links strong { display: block; font-size: 1.95em; line-height: 1.14; margin-top: .1em; letter-spacing: normal; text-transform: none; }
-.links i, .pair i { display: inline-block; width: 1.45em; text-align: center; font: normal .82em/1 monospace; }
+.links svg, .pair svg {
+  width: .82em; height: .82em; margin: 0 .19em; vertical-align: -.12em;
+  fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+}
 .links a[href="#morning"] { padding-bottom: 0; }
 .links a[href="#evening"] { padding-top: 0; }
-.pair, .single, .by-time-of-day .both, .by-time-of-day .links strong i,
+.pair, .single, .by-time-of-day .both, .by-time-of-day .links svg,
 .off.together .one, .reference, .off .reading .edition + .text { display: none; }
 .by-time-of-day .single, .off.together .pair, .pair > span, .off .reading .reference { display: block; }
 .by-time-of-day .links a[href="#morning"] { padding-bottom: .5em; }
@@ -90,7 +93,7 @@ h3 { font-size: 2.4em; line-height: 1.12; margin-top: .32em; }
   letter-spacing: normal; text-transform: none;
 }
 .traditional .compact a { min-height: 2.4em; }
-.traditional .links i { position: absolute; top: .76em; left: 0; font-size: .68em; text-align: left; }
+.traditional .links i { position: absolute; top: .76em; left: 0; font: normal .68em/1 monospace; }
 .traditional .links small { display: block; font-weight: normal; margin-top: .12em; }
 .full .paged #hint { font-size: 1em; font-weight: bold; border-top: 1px solid; }
 .rite h4 { font-size: 1.3em; line-height: 1.1; margin: 0 0 .25em; }
@@ -181,7 +184,7 @@ h3 { font-size: 2.4em; line-height: 1.12; margin-top: .32em; }
 /* Use the web accents in color or as tones on screens with at least 16 grays.
    One-bit screens and older browsers keep the solid ink rules above. */
 @media (color), (min-monochrome: 4) {
-  #office, .weekday:before, .weekday:after, .links > a, .links i, .pair i,
+  #office, .weekday:before, .weekday:after, .links > a, .links i, .links svg, .pair svg,
   .passage h2, .text b, .rubric, #turns button:last-child { color: var(--red); }
   .links strong { color: var(--ink); }
   #top .feast { background: var(--red); border-color: var(--red); }

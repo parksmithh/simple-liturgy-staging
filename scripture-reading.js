@@ -1,6 +1,6 @@
-import { editionForMode } from "./scripture-preference.js?v=staging-10475017bd08417d015f7554030bd29c9ad06c20";
-import { resolveCitation, unavailableNote } from "./scripture-resolve.js?v=staging-10475017bd08417d015f7554030bd29c9ad06c20";
-import { psalmChoices } from "./lectionary.js?v=staging-10475017bd08417d015f7554030bd29c9ad06c20";
+import { editionForMode } from "./scripture-preference.js?v=staging-2f1bcf5902c44f7791b25b3503ed765e6e258236";
+import { resolveCitation, unavailableNote } from "./scripture-resolve.js?v=staging-2f1bcf5902c44f7791b25b3503ed765e6e258236";
+import { psalmChoices } from "./lectionary.js?v=staging-2f1bcf5902c44f7791b25b3503ed765e6e258236";
 
 /** Unicode ellipsis used when a verse is split across pages. */
 export const VERSE_ELLIPSIS = "\u2026";

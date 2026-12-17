@@ -1,12 +1,12 @@
-import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-10475017bd08417d015f7554030bd29c9ad06c20";
-import { isFullOfficeService } from "./full-office-lifecycle.js?v=staging-10475017bd08417d015f7554030bd29c9ad06c20";
-import { EVE_PSALMS } from "./eve-psalms.js?v=staging-10475017bd08417d015f7554030bd29c9ad06c20";
-import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-10475017bd08417d015f7554030bd29c9ad06c20";
+import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-2f1bcf5902c44f7791b25b3503ed765e6e258236";
+import { isFullOfficeService } from "./full-office-lifecycle.js?v=staging-2f1bcf5902c44f7791b25b3503ed765e6e258236";
+import { EVE_PSALMS } from "./eve-psalms.js?v=staging-2f1bcf5902c44f7791b25b3503ed765e6e258236";
+import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-2f1bcf5902c44f7791b25b3503ed765e6e258236";
 import {
   adaptLegacyTimedOffice,
   officeDocumentToViewSections,
-} from "./office-document.js?v=staging-10475017bd08417d015f7554030bd29c9ad06c20";
-import { scripturePageBodyText, scripturePageShowsCitation } from "./scripture-reading.js?v=staging-10475017bd08417d015f7554030bd29c9ad06c20";
+} from "./office-document.js?v=staging-2f1bcf5902c44f7791b25b3503ed765e6e258236";
+import { scripturePageBodyText, scripturePageShowsCitation } from "./scripture-reading.js?v=staging-2f1bcf5902c44f7791b25b3503ed765e6e258236";
 
 export function parseBundle(text) {
   const readings = new Map();
@@ -1127,9 +1127,18 @@ export function timedOfficeTextHtml(text) {
   }).join("")}</span>`;
 }
 
+export function psalmOfficeIcon(office) {
+  const shape = office === "morning"
+    ? '<circle cx="12" cy="12" r="5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>'
+    : '<path d="M21 14A9 9 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z"/>';
+  return `<svg role="img" aria-label="${PSALM_OFFICE_LABELS[office]}" viewBox="0 0 24 24">${shape}</svg>`;
+}
+
 function citationHtml(view, key, className) {
   if (key !== "PS" || !view.psalms) return `<span class="${className}">${escapeHtml(view.values[key])}</span>`;
-  return `<span class="${className} psalm-cite"><span class="psalm-office"><span class="office-icon" aria-label="Morning">☀</span><span>${escapeHtml(view.psalms.morning)}</span></span><span class="psalm-office"><span class="office-icon" aria-label="Evening">☾</span><span>${escapeHtml(view.psalms.evening)}</span></span></span>`;
+  const rows = ["morning", "evening"].map(office =>
+    `<span class="psalm-office">${psalmOfficeIcon(office)}<span>${escapeHtml(view.psalms[office])}</span></span>`);
+  return `<span class="${className} psalm-cite">${rows.join("")}</span>`;
 }
 
 function readingContentHtml(view, key, className, psalmPresentation) {

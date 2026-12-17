@@ -789,6 +789,17 @@ await checkAsync("installed app leaves Kindle pages to the browser", async () =>
   }
 });
 
+function checkPsalmIcons(html, context) {
+  const icons = [...html.matchAll(/<svg\b([^>]*)>([\s\S]*?)<\/svg>/g)];
+  assert(icons.length === 2, `${context} has both Psalm icons`);
+  for (const [index, label] of ["Morning", "Evening"].entries()) {
+    const [, attributes, shape] = icons[index];
+    assert(attributes.includes('role="img"') && attributes.includes(`aria-label="${label}"`)
+      && shape.includes("<path"), `${context} has a labeled ${label} vector icon`);
+  }
+  assert(!/[\u2600\u263e]/.test(html), `${context} does not depend on font or emoji rendering`);
+}
+
 await checkAsync("Kindle serves one self-contained day and a script-free calendar", async () => {
   const { buildKindle } = await import("./build-kindle.mjs");
   const output = await mkdtemp(join(tmpdir(), "kindle-check-"));
@@ -802,6 +813,11 @@ await checkAsync("Kindle serves one self-contained day and a script-free calenda
     assert(entry.includes('href="2028.html"'), "year link");
     assert((await read("2028.html")).includes('href="2028-02-29.html"'), "leap day link");
     const day = await read("2026-12-16.html");
+    checkPsalmIcons(day.split('<div class="passage"')[0], "Kindle overview");
+    for (const office of ["morning", "evening"]) {
+      const section = day.split(`class="passage" id="${office}"`)[1].split("</h3>")[0];
+      checkPsalmIcons(section, `Kindle ${office} citations`);
+    }
     const calendar = [...bundle.dates.keys()].sort();
     for (const office of ["", ".morning", ".evening"]) {
       const page = date => read(`${date}${office}.html`);
@@ -817,9 +833,10 @@ await checkAsync("Kindle serves one self-contained day and a script-free calenda
     assert(kjv.readings["evening-lesson-1"].includes("And he shewed me Joshua"),
       "KJV also includes the separate evening appointment");
     assert(!day.includes("Remember the word unto thy servant"), "KJV is separate from the initial page");
+    const compact = html => html.replace(/>\s+</g, "><").trim();
     for (const key of ["theme", "prayer-format", "scripture", "psalm"]) {
       const start = indexHtml.indexOf(`<fieldset class="settings-options ${key}-options">`);
-      assert(start !== -1 && day.includes(indexHtml.slice(start, indexHtml.indexOf("</fieldset>", start))),
+      assert(start !== -1 && compact(day).includes(compact(indexHtml.slice(start, indexHtml.indexOf("</fieldset>", start)))),
         `Kindle shares the app's ${key} options`);
     }
     for (const service of ["morning", "evening"]) {
@@ -917,12 +934,12 @@ await checkAsync("Kindle serves one self-contained day and a script-free calenda
     const style = await read("reader.min.css");
     assert(entry.includes('href="reader.min.css"') && day.includes('href="reader.min.css"'), "use the compact Kindle styles");
     const webRed = (await readText("design-tokens.css")).match(/--color-bwr-red:\s*(#[a-f0-9]+)/i)?.[1];
-    assert(webRed && style.includes(`--red: ${webRed}`), "Kindle shares the light web red");
+    assert(webRed && style.match(/--red:\s*(#[a-f0-9]{6})/i)?.[1] === webRed, "Kindle shares the light web red");
     const darkRed = style.match(/--dark-red:\s*#([a-f0-9]{6})/i)?.[1];
     assert(darkRed && style.includes("var(--dark-red)"), "Kindle has a dark mode accent");
     const [r, g, b] = darkRed.match(/../g).map(hex => parseInt(hex, 16));
     assert(.2126 * r + .7152 * g + .0722 * b >= 128, "dark mode accent stays light after grayscale conversion");
-    assert(/@media \(color\),\s*\(min-monochrome: 4\)/.test(style) && !style.includes("@import"),
+    assert(/@media \(color\),\s*\(min-monochrome:\s*4\)/.test(style) && !style.includes("@import"),
       "the Kindle palette keeps a solid ink fallback without another stylesheet");
     assert(Buffer.byteLength(entry + day + todayScript + style) + icon.length < 48 * 1024,
       "the sample Simple bookmark stays below 48 KiB including its script, style and icon");
@@ -2108,6 +2125,7 @@ await checkAsync("scripture preference remaps Simple and Traditional lesson focu
   assert(singleLesson.verses[0]?.kind !== "heading", "single-chapter lessons do not insert body headings");
   const offPsalmHtml = screenHtml(psalmFocus);
   assert(!offPsalmHtml.includes("scripture-lesson-text"), "Off Psalm focus stays citation-only");
+  checkPsalmIcons(offPsalmHtml, "Psalm focus");
   assert(
     appJs.includes("effectivePsalmDisplayMode")
     && appJs.includes('scriptureMode !== "off"')
@@ -2130,8 +2148,7 @@ await checkAsync("scripture preference remaps Simple and Traditional lesson focu
     { ...togetherWeb, focus: null, focusPage: 0 },
     { psalmDisplayMode: "together", psalmOffice: "morning" },
   );
-  assert(togetherOverview.includes('aria-label="Morning"'), "Together overview keeps morning Psalms");
-  assert(togetherOverview.includes('aria-label="Evening"'), "Together overview keeps evening Psalms");
+  checkPsalmIcons(togetherOverview, "Together overview");
   assert(!togetherOverview.includes("Morning Psalms"), "Together overview does not collapse to Morning Psalms");
   assert(!togetherOverview.includes("scripture-lesson-text"), "overview stays citation-only");
   const togetherFocus = screenHtml(togetherWeb, { psalmDisplayMode: "together", psalmOffice: "morning" });

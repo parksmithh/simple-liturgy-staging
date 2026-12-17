@@ -344,8 +344,19 @@ html:not(.settings-open), html:not(.settings-open) body {
 }
 .psalm-cite { display: flex !important; flex-direction: column; justify-content: flex-end; gap: .08em; }
 .psalm-cite-single { min-height: 0; }
-.psalm-office { display: grid !important; grid-template-columns: 1.2em minmax(0, 1fr); align-items: baseline; }
-.office-icon { color: var(--reader-accent); font-size: var(--type-reader-symbol); font-weight: var(--font-weight-regular); text-align: center; }
+.psalm-office { display: grid !important; grid-template-columns: 1.2em minmax(0, 1fr); align-items: start; }
+.psalm-office svg {
+  justify-self: center;
+  width: var(--type-reader-symbol);
+  height: var(--type-reader-symbol);
+  margin-top: .19em;
+  color: var(--reader-accent);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
 .reading.focus {
   flex: 1;
   min-height: 0;
