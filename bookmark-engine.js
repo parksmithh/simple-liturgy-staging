@@ -1,12 +1,12 @@
-import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { isFullOfficeService } from "./full-office-lifecycle.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { EVE_PSALMS } from "./eve-psalms.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
+import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { isFullOfficeService } from "./full-office-lifecycle.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { EVE_PSALMS } from "./eve-psalms.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-63086943420a54a1a04888c74462f39564855076";
 import {
   adaptLegacyTimedOffice,
   officeDocumentToViewSections,
-} from "./office-document.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { scripturePageBodyText, scripturePageShowsCitation, VERSE_CONTINUATION } from "./scripture-reading.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
+} from "./office-document.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { scripturePageBodyText, scripturePageShowsCitation, VERSE_CONTINUATION } from "./scripture-reading.js?v=staging-63086943420a54a1a04888c74462f39564855076";
 
 export function parseBundle(text) {
   const readings = new Map();
@@ -1144,6 +1144,13 @@ function citationHtml(view, key, className) {
   return `<span class="${className} psalm-cite">${rows.join("")}</span>`;
 }
 
+function scriptureNoticeHtml(message, retryable) {
+  const retry = retryable
+    ? '<button type="button" class="scripture-retry" data-event="RETRY_SCRIPTURE">Try again</button>'
+    : "";
+  return `<span role="status" class="prayer-text scripture-unavailable-note">${escapeHtml(message)}</span>${retry}`;
+}
+
 function readingContentHtml(view, key, className, psalmPresentation) {
   const built = view.scripturePages?.[key];
   const showingScriptureBody = Boolean(built && view.focus === key);
@@ -1160,7 +1167,7 @@ function readingContentHtml(view, key, className, psalmPresentation) {
     const citationText = built.citation || view.values[key] || "";
     const pageText = scripturePageBodyText(built, page);
     const body = built.unavailable
-      ? `<span class="prayer-text scripture-unavailable-note">${escapeHtml(built.pages[page] || "")}</span>`
+      ? scriptureNoticeHtml(built.pages[page], built.retryable)
       : `<span class="prayer-text noonday-text timed-office-numbered-verses scripture-lesson-text">${numberedLiturgicalTextHtml(pageText)}</span>`;
     // Scripture Psalm body is always one office; label that office even when the
     // overview still groups morning and evening together.
@@ -1253,7 +1260,7 @@ function timedOfficeFocusHtml(section, key) {
   const renderedPageText = isGloriaPage ? String(pageText || "").replace(/\s*\*\s*/g, " ") : pageText;
   const content = isScriptureCitation
     ? (section.scriptureUnavailable
-      ? `<span class="prayer-text scripture-unavailable-note">${escapeHtml(rawPageText || "")}</span>`
+      ? scriptureNoticeHtml(rawPageText, section.scriptureRetryable)
       : section.numberedVerses
         ? `<span class="${textClass} scripture-lesson-text">${numberedLiturgicalTextHtml(renderedPageText)}</span>`
         : "")

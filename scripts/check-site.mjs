@@ -322,6 +322,7 @@ const { ALL_ICON_ASSET_PATHS, liturgicalColor, liturgicalPixelIsRed } = await im
 const { scheduledServiceAt, officePeriodAt } = await import("../office-schedule.js");
 const { buildPrayerCalendar } = await import("../prayer-calendar.js");
 const { resolveCitation, unavailableNote } = await import("../scripture-resolve.js");
+const { createScripturePackLoader } = await import("../scripture-pack-loader.js");
 const {
   applyScriptureToSimpleView,
   applyScriptureToTimedOffice,
@@ -1951,6 +1952,88 @@ await checkAsync("page breaks keep every verse character once", async () => {
   assert(split.pages.slice(1).every(page => page.startsWith(VERSE_CONTINUATION)), "later fragments are unnumbered");
 });
 
+await checkAsync("Psalm 50 distinguishes a slow or failed download from a missing passage", async () => {
+  const bundle = parseBundle(await readText("firmware/circuitpython/readings.active.jsonl"));
+  const collects = parseCollects(await readText("data/collects/collects.json"));
+  const view = model(bundle, { offset: 0, focus: "PS", focusPage: 0 }, "2026-12-17", collects);
+  const options = { scriptureMode: "web", psalmDisplayMode: "by-time-of-day", psalmOffice: "morning" };
+  const html = extra => screenHtml(applyScriptureToSimpleView(view, { ...options, ...extra }), options);
+  const loading = html({ pack: null });
+  assert(loading.includes("Psalm 50") && loading.includes("Loading Scripture"), "keep the citation while loading");
+  assert(!loading.includes(unavailableNote()), "a pending download is not a missing Psalm");
+  const failure = html({ pack: null, packFailed: true });
+  assert(failure.includes("Psalm 50") && failure.includes('data-event="RETRY_SCRIPTURE"'), "offer an in-place retry");
+  assert(!failure.includes(unavailableNote()), "a failed download is not a missing Psalm");
+
+  let attempts = 0;
+  const loader = createScripturePackLoader({
+    urls: { engwebp: "web" },
+    fetchImpl: async () => {
+      attempts += 1;
+      if (attempts === 1) return { ok: false, status: 503 };
+      return { ok: true, json: async () => JSON.parse(await readText("data/scripture/engwebp.json")) };
+    },
+  });
+  const failed = await loader.loadEdition("engwebp").catch(error => error);
+  assert(failed.message.includes("503") && !loader.getCached("engwebp"), "failed requests must not poison the cache");
+  await Promise.all([loader.loadEdition("engwebp"), loader.loadEdition("engwebp")]);
+  const recovered = html({ pack: loader.getCached("engwebp") });
+  assert(attempts === 2 && recovered.includes("The Mighty One") && recovered.includes(">23<"), "one retry restores all 23 verses");
+  assert(!recovered.includes("RETRY_SCRIPTURE"), "retry disappears after recovery");
+});
+
+await checkAsync("a stalled Scripture download times out and frees the request for retry", async () => {
+  let attempts = 0;
+  const loader = createScripturePackLoader({
+    urls: { "eng-kjv": "kjv" },
+    timeoutMs: 10,
+    fetchImpl: async (_, { signal }) => {
+      if (++attempts > 1) return Response.json({ schema: "scripture-pack-v1", books: { PSA: { 50: { 1: "The mighty God" } } } });
+      return new Promise((_, reject) => signal.addEventListener("abort", () => reject(signal.reason)));
+    },
+  });
+  const error = await loader.loadEdition("eng-kjv").catch(reason => reason);
+  assert(error.name === "AbortError", "stalled request must end");
+  await loader.loadEdition("eng-kjv");
+  assert(loader.getCached("eng-kjv") && attempts === 2, "retry starts a fresh request");
+});
+
+await checkAsync("a Scripture retry replaces a damaged offline copy", async () => {
+  const scope = "https://example.org/site/";
+  const listeners = {};
+  let saved = new Response("truncated");
+  let downloads = 0;
+  runInNewContext(workerSource, {
+    URL,
+    self: {
+      registration: { scope }, location: new URL(scope),
+      addEventListener(type, listener) { listeners[type] = listener; },
+    },
+    caches: {
+      match: async () => saved.clone(),
+      open: async () => ({ put: async (_, response) => { saved = response; } }),
+    },
+    fetch: async () => {
+      downloads += 1;
+      return Response.json({ schema: "scripture-pack-v1", books: { PSA: { 50: { 1: "The Mighty One" } } } });
+    },
+  });
+  const loader = createScripturePackLoader({
+    urls: { engwebp: new URL(`data/scripture/engwebp.json?v=${APP_VERSION}`, scope).href },
+    fetchImpl(url, options) {
+      let response;
+      listeners.fetch({ request: new Request(url, options), respondWith(value) { response = value; } });
+      return response;
+    },
+  });
+  const error = await loader.loadEdition("engwebp").catch(reason => reason);
+  assert(error instanceof SyntaxError && !downloads, "start with an unreadable cached file");
+  await loader.loadEdition("engwebp", { reload: true });
+  loader.clear();
+  const pack = await loader.loadEdition("engwebp");
+  assert(downloads === 1 && pack.books.PSA[50][1] === "The Mighty One", "one retry repairs the offline copy");
+});
+
 await checkAsync("scripture preference remaps Simple and Traditional lesson focus", async () => {
   const web = JSON.parse(await readText("data/scripture/engwebp.json"));
   const kjv = JSON.parse(await readText("data/scripture/eng-kjv.json"));
@@ -2162,6 +2245,12 @@ await checkAsync("scripture preference remaps Simple and Traditional lesson focu
   });
   const lessonKey = Object.keys(withKjv.sections).find(key => /_LESSON_1$/.test(key));
   assert(lessonKey, "morning has lesson 1");
+  for (const packFailed of [false, true]) {
+    const office = applyScriptureToTimedOffice(morning.office, { scriptureMode: "kjv", pack: null, packFailed });
+    const html = screenHtml({ ...morning, office, morning: office, focus: lessonKey });
+    assert(!html.includes(unavailableNote()), "unloaded KJV must not report a missing Traditional lesson");
+    assert(html.includes(packFailed ? "RETRY_SCRIPTURE" : "Loading Scripture"), "Traditional lesson reflects download state");
+  }
   assert(withKjv.sections[lessonKey].scriptureVerses?.length >= 1, "KJV lesson has verses for fit");
   assert(withKjv.sections[lessonKey].preservePages !== true, "available lessons are auto-fit, not preservePages");
   const kjvFocus = screenHtml({
@@ -2198,6 +2287,7 @@ await checkAsync("scripture preference remaps Simple and Traditional lesson focu
   });
   assert(webMissing.sections.MORNING_LESSON_1.scriptureUnavailable, "unknown book stays unavailable");
   assert(webMissing.sections.MORNING_LESSON_1.pages[0] === unavailableNote(), "R8 note text");
+  assert(!screenHtml({ ...morning, office: webMissing, morning: webMissing, focus: lessonKey }).includes("RETRY_SCRIPTURE"), "no network retry for an unknown book");
   assert(webMissing.sections.MORNING_LESSON_1.preservePages === true, "unavailable note preserves pages");
 });
 

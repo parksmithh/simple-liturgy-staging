@@ -1,6 +1,6 @@
-import { editionForMode } from "./scripture-preference.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { resolveCitation, unavailableNote } from "./scripture-resolve.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { psalmChoices } from "./lectionary.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
+import { editionForMode } from "./scripture-preference.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { resolveCitation, unavailableNote } from "./scripture-resolve.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { psalmChoices } from "./lectionary.js?v=staging-63086943420a54a1a04888c74462f39564855076";
 
 // Internal prefix so a continuation starting with a numeral or chapter
 // name stays in the text column. The renderer consumes it before display.
@@ -270,13 +270,15 @@ export function scriptureLessonPages({
   citation,
   scriptureMode,
   pack,
+  packFailed = false,
 }) {
   if (!scriptureMode || scriptureMode === "off") return null;
   const edition = editionForMode(scriptureMode);
   if (!edition) return null;
   if (!pack) {
     return {
-      pages: [unavailableNote()],
+      pages: [packFailed ? "Couldn’t load Scripture." : "Loading Scripture…"],
+      retryable: packFailed,
       verses: null,
       citation: String(citation || ""),
       unavailable: true,
@@ -307,6 +309,7 @@ export function scriptureLessonPages({
 export function applyScriptureToSimpleView(view, {
   scriptureMode,
   pack,
+  packFailed,
   psalmDisplayMode = "together",
   psalmOffice = "morning",
 }) {
@@ -319,6 +322,7 @@ export function applyScriptureToSimpleView(view, {
       citation,
       scriptureMode,
       pack,
+      packFailed,
     });
     if (built) scripturePages[key] = built;
   }
@@ -330,6 +334,7 @@ export function applyScriptureToSimpleView(view, {
       citation: psalms,
       scriptureMode,
       pack,
+      packFailed,
     });
     if (built) scripturePages.PS = built;
   }
@@ -339,6 +344,7 @@ export function applyScriptureToSimpleView(view, {
 export function applyScriptureToTimedOffice(office, {
   scriptureMode,
   pack,
+  packFailed,
 }) {
   if (!office?.sections || scriptureMode === "off") return office;
   const sections = { ...office.sections };
@@ -348,6 +354,7 @@ export function applyScriptureToTimedOffice(office, {
       citation: section.citation,
       scriptureMode,
       pack,
+      packFailed,
     });
     if (!built) continue;
     sections[key] = {
@@ -355,6 +362,7 @@ export function applyScriptureToTimedOffice(office, {
       pages: built.pages,
       scriptureVerses: built.verses,
       scriptureUnavailable: built.unavailable,
+      scriptureRetryable: built.retryable,
       numberedVerses: !built.unavailable,
       preservePages: built.unavailable,
       chapterHeadings: Boolean(built.chapterHeadings),

@@ -1,46 +1,46 @@
-import { initializeAnalytics } from "./analytics.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { controlModel, createState, dateWithOffset, focusPageCounts, focusSwipeEvent, handle, keyboardEvent, LORDS_PRAYER_TEXT, model, numberedLiturgicalTextHtml, paginatePrayerByFit, paginateTimedOfficeByFit, parseBundle, parseCollects, prayerAvailableHeight, prayerLineationHtml, remapFocusPageAfterLayout, resolvePrayer, screenClickDecision, screenHtml, scriptureCitationPresentation, stateAfterDateChange, stateForDate, swipeEvent, timedOfficeAvailableHeight, timedOfficeTextHtml, upcomingFeastDays, usesNumberedVerseLayout } from "./bookmark-engine.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { bindComplinePreference, complinePreviewMarkerAt, complinePreviewRelation, createComplineBoundaryTimer, initializeComplinePreference, refreshComplinePreview, setComplineEnabled, shouldShowComplinePreview } from "./compline-preference.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { createDailyOfficeDayLoader, mergeDailyOfficeContent } from "./daily-office-content.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { composeDailyOffice } from "./daily-office.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { bindFeastLinksPreference, initializeFeastLinks } from "./feast-link-preference.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { createFullOfficePreviewController, fullOfficeLoadingHtml, fullOfficeLoadingService, isFullOfficeService } from "./full-office-lifecycle.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { bindNoondayPreference, createNoondayBoundaryTimer, initializeNoondayPreference, noondayPreviewMarkerAt, noondayPreviewRelation, refreshNoondayPreview, setNoondayEnabled, shouldShowNoondayPreview } from "./noonday-preference.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { localIsoDate, officePeriodAt, scheduledServiceAt, timedOfficePreviewToExit } from "./office-schedule.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { calendarEventIconAssetPath, liturgicalColor, paintPixelArtStack } from "./pixel-art.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { bindPrayerFormatPreference, initializePrayerFormatPreference } from "./prayer-format-preference.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { bindPsalmPreference, createPsalmBoundaryTimer, initializePsalmPreference, psalmOfficeAt, refreshPsalmDisplay } from "./psalm-preference.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { bindPrayerReminderSettings } from "./prayer-calendar.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { createReadingPackLoader, loadAroundToday, mergeReadingBundle } from "./reading-pack-loader.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { createScripturePackLoader } from "./scripture-pack-loader.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
+import { initializeAnalytics } from "./analytics.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { controlModel, createState, dateWithOffset, focusPageCounts, focusSwipeEvent, handle, keyboardEvent, LORDS_PRAYER_TEXT, model, numberedLiturgicalTextHtml, paginatePrayerByFit, paginateTimedOfficeByFit, parseBundle, parseCollects, prayerAvailableHeight, prayerLineationHtml, remapFocusPageAfterLayout, resolvePrayer, screenClickDecision, screenHtml, scriptureCitationPresentation, stateAfterDateChange, stateForDate, swipeEvent, timedOfficeAvailableHeight, timedOfficeTextHtml, upcomingFeastDays, usesNumberedVerseLayout } from "./bookmark-engine.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { bindComplinePreference, complinePreviewMarkerAt, complinePreviewRelation, createComplineBoundaryTimer, initializeComplinePreference, refreshComplinePreview, setComplineEnabled, shouldShowComplinePreview } from "./compline-preference.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { createDailyOfficeDayLoader, mergeDailyOfficeContent } from "./daily-office-content.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { composeDailyOffice } from "./daily-office.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { bindFeastLinksPreference, initializeFeastLinks } from "./feast-link-preference.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { createFullOfficePreviewController, fullOfficeLoadingHtml, fullOfficeLoadingService, isFullOfficeService } from "./full-office-lifecycle.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { bindNoondayPreference, createNoondayBoundaryTimer, initializeNoondayPreference, noondayPreviewMarkerAt, noondayPreviewRelation, refreshNoondayPreview, setNoondayEnabled, shouldShowNoondayPreview } from "./noonday-preference.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { localIsoDate, officePeriodAt, scheduledServiceAt, timedOfficePreviewToExit } from "./office-schedule.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { calendarEventIconAssetPath, liturgicalColor, paintPixelArtStack } from "./pixel-art.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { bindPrayerFormatPreference, initializePrayerFormatPreference } from "./prayer-format-preference.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { bindPsalmPreference, createPsalmBoundaryTimer, initializePsalmPreference, psalmOfficeAt, refreshPsalmDisplay } from "./psalm-preference.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { bindPrayerReminderSettings } from "./prayer-calendar.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { createReadingPackLoader, loadAroundToday, mergeReadingBundle } from "./reading-pack-loader.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { createScripturePackLoader } from "./scripture-pack-loader.js?v=staging-63086943420a54a1a04888c74462f39564855076";
 import {
   bindScripturePreference,
   editionForMode,
   initializeScripturePreference,
-} from "./scripture-preference.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
+} from "./scripture-preference.js?v=staging-63086943420a54a1a04888c74462f39564855076";
 import {
   applyScriptureToSimpleView,
   applyScriptureToTimedOffice,
   paginateScriptureVersesByFit,
   scripturePageShowsCitation,
-} from "./scripture-reading.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { initializeTheme, setThemeMode, syncSystemTheme } from "./theme.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { createTimedOfficeOnboardingController } from "./timed-office-onboarding.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
-import { appVersionLabel } from "./version.js?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9";
+} from "./scripture-reading.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { initializeTheme, setThemeMode, syncSystemTheme } from "./theme.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { createTimedOfficeOnboardingController } from "./timed-office-onboarding.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { appVersionLabel } from "./version.js?v=staging-63086943420a54a1a04888c74462f39564855076";
 
 const APP_ROOT = new URL(".", window.location.href);
 const CONTENT_ROOT = APP_ROOT.pathname.endsWith("/web/") ? new URL("../", APP_ROOT) : APP_ROOT;
-const PACK_URL = new URL("firmware/circuitpython/readings.active.jsonl?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9", CONTENT_ROOT);
-const PACK_INDEX_URL = new URL("firmware/circuitpython/readings.active.idx?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9", CONTENT_ROOT);
-const COLLECTS_URL = new URL("data/collects/collects.json?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9", CONTENT_ROOT);
+const PACK_URL = new URL("firmware/circuitpython/readings.active.jsonl?v=staging-63086943420a54a1a04888c74462f39564855076", CONTENT_ROOT);
+const PACK_INDEX_URL = new URL("firmware/circuitpython/readings.active.idx?v=staging-63086943420a54a1a04888c74462f39564855076", CONTENT_ROOT);
+const COLLECTS_URL = new URL("data/collects/collects.json?v=staging-63086943420a54a1a04888c74462f39564855076", CONTENT_ROOT);
 const SCRIPTURE_PACK_URLS = {
-  engwebp: new URL("data/scripture/engwebp.json?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9", CONTENT_ROOT),
-  "eng-kjv": new URL("data/scripture/eng-kjv.json?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9", CONTENT_ROOT),
+  engwebp: new URL("data/scripture/engwebp.json?v=staging-63086943420a54a1a04888c74462f39564855076", CONTENT_ROOT),
+  "eng-kjv": new URL("data/scripture/eng-kjv.json?v=staging-63086943420a54a1a04888c74462f39564855076", CONTENT_ROOT),
 };
 const FULL_OFFICE_URLS = {
-  riteTwo: new URL("data/daily-office/rite-two.json?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9", CONTENT_ROOT),
-  index: new URL("dor-engine/daily-office-content.index.json?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9", APP_ROOT),
-  pack: new URL("dor-engine/daily-office-content.active.jsonl?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9", APP_ROOT),
+  riteTwo: new URL("data/daily-office/rite-two.json?v=staging-63086943420a54a1a04888c74462f39564855076", CONTENT_ROOT),
+  index: new URL("dor-engine/daily-office-content.index.json?v=staging-63086943420a54a1a04888c74462f39564855076", APP_ROOT),
+  pack: new URL("dor-engine/daily-office-content.active.jsonl?v=staging-63086943420a54a1a04888c74462f39564855076", APP_ROOT),
 };
 const DOUBLE_KEY_WINDOW_MS = 500;
 const INSTALL_TOOLTIP_SESSION_KEY = "simple-liturgy.install-tooltip-dismissed";
@@ -266,12 +266,14 @@ appVersion.textContent = appVersionLabel();
 let psalmDisplayMode = initializePsalmPreference(psalmContext);
 psalmBoundary.setMode("by-time-of-day");
 let scriptureMode = initializeScripturePreference(scriptureContext);
+let scripturePackFailed = false;
 let noondayEnabled = initializeNoondayPreference(noondayContext);
 let complineEnabled = initializeComplinePreference(complineContext);
 prayerFormat = initializePrayerFormatPreference(prayerFormatContext);
-scripturePackLoader.prefetchAll().then(() => {
-  if (bundle && collects) render();
-});
+// The selected edition can render while the other downloads for offline use.
+// The loader shares any request already in progress.
+loadSelectedScripture();
+scripturePackLoader.prefetchAll();
 prayerSchedule.setNoondayEnabled(noondayEnabled);
 prayerSchedule.setComplineEnabled(complineEnabled);
 
@@ -671,12 +673,31 @@ function scripturePackForMode(mode = scriptureMode) {
   return edition ? scripturePackLoader.getCached(edition) : null;
 }
 
+async function loadSelectedScripture(options) {
+  const edition = editionForMode(scriptureMode);
+  scripturePackFailed = false;
+  if (!edition || scripturePackLoader.getCached(edition)) return;
+  const pack = await scripturePackLoader.loadEdition(edition, options).catch(() => null);
+  if (edition !== editionForMode(scriptureMode)) return;
+  scripturePackFailed = !pack;
+  if (screen.querySelector(".scripture-unavailable-note")) render();
+}
+
+function retryScripture() {
+  if (!scripturePackFailed) return;
+  loadSelectedScripture({ reload: true });
+  if (screen.querySelector(".scripture-unavailable-note")) render();
+}
+
+window.addEventListener("online", retryScripture);
+
 function withScripture(view) {
   if (!view || view.error) return view;
   const pack = scripturePackForMode();
   const options = {
     scriptureMode,
     pack,
+    packFailed: scripturePackFailed,
     psalmDisplayMode: effectivePsalmDisplayMode(),
     psalmOffice: currentPsalmOffice(),
   };
@@ -1599,6 +1620,7 @@ deviceScreen.addEventListener("click", event => {
     reading: Boolean(reading),
   });
   if (decision.preventDefault) event.preventDefault();
+  if (decision.action === "RETRY_SCRIPTURE") return retryScripture();
   if (decision.action === "SWITCH_OFFICE") {
     const office = control.dataset.office;
     if (!isFullOfficeService(office) || office === activeService) return;
@@ -1668,9 +1690,7 @@ bindScripturePreference({
   onChange: mode => {
     scriptureMode = mode;
     invalidateLayouts();
-    if (mode !== "off") {
-      scripturePackLoader.prefetchAll().then(() => remapFocusAfterScriptureChange());
-    }
+    loadSelectedScripture();
     remapFocusAfterScriptureChange();
   },
 });
