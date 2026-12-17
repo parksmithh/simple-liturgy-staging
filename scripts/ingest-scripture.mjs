@@ -6,21 +6,31 @@
  *   node scripts/ingest-scripture.mjs
  *   node scripts/ingest-scripture.mjs --cache-dir /tmp/ebible
  *
- * Downloads engwebp + eng-kjv USFX from eBible when missing from --cache-dir,
- * parses verses, writes data/scripture/{engwebp,eng-kjv}.json.
+ * Downloads engwebp, engwebu, and eng-kjv USFX from eBible when missing
+ * from --cache-dir, parses verses, and writes
+ * data/scripture/{engwebp,eng-kjv}.json.
+ *
+ * The WEB pack keeps the Protestant canon from engwebp and adds the
+ * deuterocanonical books from engwebu (World English Bible Updated).
+ * eng-kjv already includes the Apocrypha.
  */
 
 import { createWriteStream, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { pipeline } from "node:stream/promises";
-import { createGunzip } from "node:zlib";
 import { Readable } from "node:stream";
 import { execFileSync } from "node:child_process";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT_DIR = join(ROOT, "data", "scripture");
 const EBIBLE = "https://ebible.org/Scriptures";
+
+const WEB_DEUTEROCANON = {
+  id: "engwebu",
+  zip: "engwebu_usfx.zip",
+  xml: "engwebu_usfx.xml",
+};
 
 const EDITIONS = [
   {
@@ -98,7 +108,7 @@ function stripMarkup(fragment) {
     .trim();
 }
 
-function parseUsfx(xml) {
+export function parseUsfx(xml) {
   const books = Object.create(null);
   let bookId = null;
   let chapter = 0;
@@ -203,6 +213,19 @@ function assertSmoke(books, editionId) {
     const w = books.WIS?.[1]?.[1];
     if (!w) throw new Error("eng-kjv: expected Wisdom 1:1 (Apocrypha)");
   }
+  if (editionId === "engwebp") {
+    for (const id of ["WIS", "SIR", "BAR", "1MA", "2ES"]) {
+      if (!books[id]) throw new Error(`engwebp: missing deuterocanon book ${id} from engwebu`);
+    }
+    const wisdom = books.WIS?.[1]?.[1] || "";
+    if (!/righteousness/i.test(wisdom)) {
+      throw new Error(`engwebp: Wisdom 1:1 unexpected: ${wisdom.slice(0, 80)}`);
+    }
+    const simon = books.SIR?.[50]?.[1] || "";
+    if (!/Simon/i.test(simon)) {
+      throw new Error(`engwebp: Ecclesiasticus 50:1 unexpected: ${simon.slice(0, 80)}`);
+    }
+  }
 }
 
 function filterEditionBooks(editionId, books) {
@@ -214,25 +237,35 @@ function filterEditionBooks(editionId, books) {
   return filtered;
 }
 
-async function buildEdition(cacheDir, edition) {
+async function loadUsfxBooks(cacheDir, edition) {
   const zipPath = await ensureZip(cacheDir, edition);
   const workDir = join(cacheDir, "extracted", edition.id);
   mkdirSync(workDir, { recursive: true });
   const xmlPath = unzipXml(zipPath, edition.xml, workDir);
-  const xml = readFileSync(xmlPath, "utf8");
-  let books = parseUsfx(xml);
-  books = filterEditionBooks(edition.id, books);
-  const bookIds = Object.keys(books);
-  if (bookIds.length < edition.expectMinBooks) {
-    throw new Error(`${edition.id}: only ${bookIds.length} books (expected >= ${edition.expectMinBooks})`);
+  return parseUsfx(readFileSync(xmlPath, "utf8"));
+}
+
+async function buildEdition(cacheDir, edition) {
+  const books = filterEditionBooks(edition.id, await loadUsfxBooks(cacheDir, edition));
+  const baseCount = Object.keys(books).length;
+  if (baseCount < edition.expectMinBooks) {
+    throw new Error(`${edition.id}: only ${baseCount} books (expected >= ${edition.expectMinBooks})`);
+  }
+  if (edition.id === "engwebp") {
+    const dcBooks = await loadUsfxBooks(cacheDir, WEB_DEUTEROCANON);
+    for (const [id, chapters] of Object.entries(dcBooks)) {
+      if (!PROTESTANT_66.has(id)) books[id] = chapters;
+    }
   }
   assertSmoke(books, edition.id);
   const pack = {
     schema: "scripture-pack-v1",
     edition: edition.id,
     label: edition.label,
-    source: `eBible ${edition.id} USFX`,
-    book_count: bookIds.length,
+    source: edition.id === "engwebp"
+      ? "eBible engwebp USFX + engwebu deuterocanon"
+      : `eBible ${edition.id} USFX`,
+    book_count: Object.keys(books).length,
     verse_count: countVerses(books),
     books,
   };
@@ -252,7 +285,10 @@ async function main() {
   }
 }
 
-main().catch(err => {
-  console.error(err.message || err);
-  process.exit(1);
-});
+const invokedDirectly = process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1];
+if (invokedDirectly) {
+  main().catch(err => {
+    console.error(err.message || err);
+    process.exit(1);
+  });
+}

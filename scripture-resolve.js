@@ -3,6 +3,8 @@
  * Pack shape: data/scripture/{edition}.json (scripture-pack-v1).
  */
 
+import { lessonCitation } from "./lectionary.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
+
 const MISS = Object.freeze({
   UNKNOWN_BOOK: "unknown_book",
   MISSING_VERSES: "missing_verses",
@@ -78,7 +80,7 @@ const BOOK_ALIASES = Object.freeze({
   "3 john": "3JN", "3 jn": "3JN", "3jn": "3JN", "iii john": "3JN",
   jude: "JUD", jud: "JUD",
   revelation: "REV", rev: "REV", apocalypse: "REV",
-  // Deuterocanon / Apocrypha (KJV / BCP)
+  // Deuterocanon / Apocrypha (WEB engwebu, KJV, BCP)
   wisdom: "WIS", wis: "WIS", "wisdom of solomon": "WIS",
   ecclus: "SIR", "ecclus.": "SIR", sirach: "SIR", sir: "SIR", ecclesiasticus: "SIR",
   baruch: "BAR", bar: "BAR",
@@ -97,61 +99,25 @@ export function normalizeCitation(citation) {
   let s = String(citation || "").trim();
   s = s.replace(/\*+\s*$/g, "");
   s = s.replace(/^or\s+/i, "");
+  s = lessonCitation(s);
   // Prefer the first alternative when Simple packs embed "A, or B" / "A or B".
   const orSplit = s.split(/\s*,\s*or\s+|\s+or\s+/i);
   if (orSplit.length > 1) s = orSplit[0].trim();
-  s = s.replace(/--+/g, "–").replace(/—/g, "–").replace(/-/g, "–");
+  s = s.replace(/[—-]/g, "–");
   s = s.replace(/\s+/g, " ").trim();
   return s;
 }
 
-function expandOptionals(citation) {
-  // Include parenthetical optional material by default.
-  // Mid-verse: "18-28(29-30)31-35" → "18-28,29-30,31-35"
-  // Leading chapter range: "Colossians (3:18-4:1)2-18" → "Colossians 3:18-4:1,2-18"
+const SINGLE_CHAPTER_BOOKS = new Set(["OBA", "PHM", "2JN", "3JN", "JUD"]);
+
+function citationParts(citation) {
+  // Include optional portions. An opening parenthesis after a book or colon
+  // starts its first range. Within a verse list it separates two ranges.
   return citation
-    .replace(/\(([^)]+)\)/g, (_, inner) => {
-      const t = inner.trim();
-      return /^\d+:/.test(t) ? `${t},` : `,${t},`;
-    })
-    .replace(/,+/g, ",")
-    .replace(/\s+,/g, ",")
-    .replace(/,\s+/g, ",")
-    .replace(/(\d),(\d)/g, "$1,$2")
-    .replace(/,+/g, ",")
-    .replace(/,\s*$/g, "")
-    .replace(/^\s*,/g, "")
-    .replace(/\s{2,}/g, " ")
-    .trim();
-}
-
-function splitSegments(citation) {
-  return citation.split(/\s*;\s*/).map(part => part.trim()).filter(Boolean);
-}
-
-function splitCommaSegments(segment) {
-  const m = segment.match(/^(.+?)\s+(\d+):(.*)$/);
-  if (!m) return [segment];
-  const book = m[1].trim();
-  let chapter = Number(m[2]);
-  const rest = `${m[2]}:${m[3]}`;
-  const pieces = rest.split(/\s*,\s*/).map(p => p.trim()).filter(Boolean);
-  return pieces.map(p => {
-    if (/^\d+:/.test(p)) {
-      const cross = p.match(/^(\d+):(?:\d+[a-z]?)(?:\s*[–-]\s*(?:(\d+):)?(?:\d+[a-z]?))?$/i);
-      if (cross) chapter = cross[2] ? Number(cross[2]) : Number(cross[1]);
-      return `${book} ${p}`;
-    }
-    if (/^\d+[a-z]?(?:\s*[–-]\s*\d+[a-z]?)?$/i.test(p)) return `${book} ${chapter}:${p}`;
-    return `${book} ${p}`;
-  });
-}
-
-function parseVerseToken(token) {
-  // "12", "12a", "12b"
-  const m = String(token).trim().match(/^(\d+)([a-z]?)$/i);
-  if (!m) return null;
-  return { verse: Number(m[1]), half: (m[2] || "").toLowerCase() };
+    .replace(/([a-z.]\s+|:)\((?=\d)/gi, "$1")
+    .split(/[(),;]/)
+    .map(part => part.trim())
+    .filter(Boolean);
 }
 
 function resolveBookId(name) {
@@ -163,85 +129,28 @@ function resolveBookId(name) {
   return null;
 }
 
-/**
- * Parse one segment like "Isaiah 1:1–9" or "Hebrews 11:32–12:2" or "Luke 21:5–19".
- * Also "Isaiah 2" (whole chapter) and continuation "18–23" with prior book/chapter context.
- */
-function parseSegment(raw, context = {}) {
-  let text = String(raw || "").trim();
-  if (!text) return [];
+// A comma or semicolon carries the previous book and ending chapter forward.
+// In Job 32:1-10, 19--33:1, 19-28, the last range belongs to chapter 33.
+function parseSegment(text, context) {
+  const match = text.match(/^(?:(.+?)\s+)?(?:(\d+):)?(\d+)[a-z]?(?:\s*–\s*(?:(\d+):)?(\d+)[a-z]?)?$/i);
+  if (!match) return { error: MISS.MISSING_VERSES };
+  const [, name, chapter, first, toChapter, last] = match;
+  const bookId = name ? resolveBookId(name) : context.bookId;
+  if (!bookId) return { error: MISS.UNKNOWN_BOOK, book: name };
 
-  // Full form: Book chapter:verse[-verse] [– chapter:verse]
-  let m = text.match(/^(.+?)\s+(\d+):(\d+[a-z]?)(?:\s*[–-]\s*(?:(\d+):)?(\d+[a-z]?))?$/i);
-  if (m) {
-    const bookId = resolveBookId(m[1]);
-    if (!bookId) return { error: MISS.UNKNOWN_BOOK, book: m[1] };
-    const startChapter = Number(m[2]);
-    const startVerse = parseVerseToken(m[3]);
-    const endChapter = m[4] ? Number(m[4]) : startChapter;
-    const endVerse = m[5] ? parseVerseToken(m[5]) : startVerse;
-    return {
-      bookId,
-      ranges: [{
-        startChapter,
-        startVerse: startVerse.verse,
-        endChapter,
-        endVerse: endVerse.verse,
-      }],
-      context: { bookId, chapter: endChapter },
-    };
+  // "Psalm 50" is a whole chapter, but "Jude 17-25" cites verses in chapter 1.
+  if (name && !chapter && !SINGLE_CHAPTER_BOOKS.has(bookId)) {
+    if (last) return { error: MISS.MISSING_VERSES };
+    return { bookId, startChapter: Number(first), endChapter: Number(first), startVerse: 1, endVerse: null };
   }
-
-  // Book chapter (whole chapter)
-  m = text.match(/^(.+?)\s+(\d+)$/);
-  if (m && !/^\d/.test(m[1])) {
-    const bookId = resolveBookId(m[1]);
-    if (!bookId) return { error: MISS.UNKNOWN_BOOK, book: m[1] };
-    const chapter = Number(m[2]);
-    return {
-      bookId,
-      ranges: [{ startChapter: chapter, startVerse: 1, endChapter: chapter, endVerse: null }],
-      context: { bookId, chapter },
-    };
-  }
-
-  // Continuation with context: "18–23" or "2:1–3" or "12:1–10"
-  if (context.bookId) {
-    m = text.match(/^(\d+):(\d+[a-z]?)(?:\s*[–-]\s*(?:(\d+):)?(\d+[a-z]?))?$/i);
-    if (m) {
-      const startChapter = Number(m[1]);
-      const startVerse = parseVerseToken(m[2]);
-      const endChapter = m[3] ? Number(m[3]) : startChapter;
-      const endVerse = m[4] ? parseVerseToken(m[4]) : startVerse;
-      return {
-        bookId: context.bookId,
-        ranges: [{
-          startChapter,
-          startVerse: startVerse.verse,
-          endChapter,
-          endVerse: endVerse.verse,
-        }],
-        context: { bookId: context.bookId, chapter: endChapter },
-      };
-    }
-    m = text.match(/^(\d+[a-z]?)(?:\s*[–-]\s*(\d+[a-z]?))?$/i);
-    if (m && context.chapter) {
-      const startVerse = parseVerseToken(m[1]);
-      const endVerse = m[2] ? parseVerseToken(m[2]) : startVerse;
-      return {
-        bookId: context.bookId,
-        ranges: [{
-          startChapter: context.chapter,
-          startVerse: startVerse.verse,
-          endChapter: context.chapter,
-          endVerse: endVerse.verse,
-        }],
-        context: { bookId: context.bookId, chapter: context.chapter },
-      };
-    }
-  }
-
-  return { error: MISS.EMPTY, raw: text };
+  const startChapter = chapter ? Number(chapter) : name ? 1 : context.endChapter;
+  return {
+    bookId,
+    startChapter,
+    startVerse: Number(first),
+    endChapter: toChapter ? Number(toChapter) : startChapter,
+    endVerse: Number(last || first),
+  };
 }
 
 function versesInChapter(pack, bookId, chapter) {
@@ -255,11 +164,12 @@ function expandRange(pack, bookId, range) {
   let { startChapter, startVerse, endChapter, endVerse } = range;
   for (let chapter = startChapter; chapter <= endChapter; chapter += 1) {
     const nums = versesInChapter(pack, bookId, chapter);
-    if (nums.length === 0) continue;
+    if (!nums.length) return [];
     const from = chapter === startChapter ? startVerse : nums[0];
     const to = chapter === endChapter
       ? (endVerse == null ? nums[nums.length - 1] : endVerse)
       : nums[nums.length - 1];
+    if (from > nums.at(-1) || to < from) return [];
     for (const n of nums) {
       if (n < from || n > to) continue;
       const text = pack.books[bookId][chapter]?.[n] || pack.books[bookId][String(chapter)]?.[String(n)];
@@ -279,26 +189,26 @@ export function resolveCitation(citation, pack) {
   if (!normalized) return { ok: false, reason: MISS.EMPTY, citation: String(citation || "") };
   if (!pack?.books) return { ok: false, reason: MISS.PACK_UNAVAILABLE, citation: normalized };
 
-  const topSegments = splitSegments(expandOptionals(normalized));
+  // WEB places the concluding doxology at the end of chapter 14.
+  const lookup = normalized === "Romans 16:17–27" && pack.edition === "engwebp" && !pack.books.ROM?.[16]?.[25]
+    ? "Romans 16:17–24; 14:24–26"
+    : normalized;
   const verses = [];
   let context = {};
-  for (const top of topSegments) {
-    for (const piece of splitCommaSegments(top)) {
-      const parsed = parseSegment(piece, context);
-      if (parsed.error) {
-        if (parsed.error === MISS.UNKNOWN_BOOK) {
-          return { ok: false, reason: MISS.UNKNOWN_BOOK, citation: normalized, detail: parsed.book };
-        }
-        continue;
-      }
-      context = parsed.context || context;
-      if (!pack.books[parsed.bookId]) {
-        return { ok: false, reason: MISS.UNKNOWN_BOOK, citation: normalized, detail: parsed.bookId };
-      }
-      for (const range of parsed.ranges) {
-        verses.push(...expandRange(pack, parsed.bookId, range));
-      }
+  for (const part of citationParts(lookup)) {
+    const range = parseSegment(part, context);
+    if (range.error || !pack.books[range.bookId]) {
+      return { ok: false, reason: range.error || MISS.UNKNOWN_BOOK, citation: normalized, detail: range.book || part };
     }
+    const segment = expandRange(pack, range.bookId, range);
+    if (!segment.length) return { ok: false, reason: MISS.MISSING_VERSES, citation: normalized, detail: part };
+    // Packs store whole verses. The two halves in 48a(48b-56) share one verse.
+    const last = verses.at(-1);
+    if (last?.bookId === range.bookId && last.chapter === segment[0].chapter && last.verse === segment[0].verse) {
+      segment.shift();
+    }
+    verses.push(...segment);
+    context = range;
   }
 
   if (verses.length === 0) {

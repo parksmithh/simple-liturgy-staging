@@ -21,13 +21,21 @@ Require the **verify** status check on `main` in GitHub branch protection so the
 
 ### Scripture packs
 
-Optional WEB and KJV lesson text is built from eBible USFX into `data/scripture/`. Regenerate with:
+Optional WEB and KJV lesson text is built from eBible USFX into `data/scripture/`. The WEB pack is the Protestant canon from `engwebp` plus deuterocanonical books from `engwebu`. KJV is `eng-kjv`, including the Apocrypha. Regenerate with:
 
 ```bash
 node scripts/ingest-scripture.mjs
 ```
 
 Downloaded ZIPs cache under `.cache/ebible/` (not committed). Shipping pack or reader changes requires an `APP_VERSION` bump like other PWA assets.
+
+### Daily Office appointments
+
+Simple Prayer uses the day's readings. Traditional Morning and Evening each use their own appointed lessons. Check both offices when a source row contains more than one set of readings.
+
+When updating `dor-engine/office-appointments.json`, run `node scripts/build-eve-psalms.mjs` to refresh the small evening Psalm lookup used by Simple Prayer. It lets the reader follow feast transfers without downloading the full calendar. Both the indexed day loader and the full office renderer must use the same Psalm selection so the required Psalter text is available on the first visit.
+
+Run `node scripts/check-site.mjs` after a data refresh. It checks both editions, Psalm alternatives, and feast eves. The [Daily Office Lectionary](https://www.bcponline.org/DOLectionary/concerndolect.html) explains the two-year cycle and optional verses.
 
 ### Kindle reader
 

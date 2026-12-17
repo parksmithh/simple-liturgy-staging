@@ -2,7 +2,8 @@ import {
   OFFICE_DOCUMENT_SCHEMA,
   structuralPageAnchor,
   validateOfficeDocument,
-} from "./office-document.js?v=staging-36bb8fa4273e513ccaab4cc143c9fdfe6c310eb1";
+} from "./office-document.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
+import { christmasEveningPsalms, lessonCitation, psalmChoices } from "./lectionary.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
 
 const OFFICE_SOURCE = Object.freeze({
   morning: {
@@ -321,41 +322,21 @@ function invitatoryAntiphonBlock(riteTwo, context) {
   return rawBlock(raw, { text: cleanConditionalAlleluia(raw.text, inEaster) });
 }
 
-function appointedPsalmTokens(officeAppointment, date) {
-  const tokens = [];
-  for (const selection of officeAppointment.psalms) {
-    const choices = selection.alternatives?.length
-      ? selection.alternatives
-      : [selection.appointed || selection.raw];
-    const chosen = choices[rotationIndex(date, choices.length)]
-      .replace(/[\[\]]/g, "")
-      .replace(/(\d+):\d+:(\d+\s*[-–—])/g, "$1:$2")
-      .replace(
-        /(\d+):(\d+)-(\d+)\)(\d+)-(\d+)\)/g,
-        (_, psalm, first, _requiredEnd, _continuationFirst, continuationEnd) => `${psalm}:${first}-${continuationEnd}`,
-      )
-      .replace(
-        /(\d+):(\d+)-(\d+)\)?\((\d+)(?:-(\d+))?\)(\d+)-(\d+)\)?/g,
-        (_, psalm, first, _requiredEnd, _optionalFirst, _optionalEnd, _continuationFirst, continuationEnd) => `${psalm}:${first}-${continuationEnd}`,
-      )
-      .replace(
-        /(\d+):(\d+)-(\d+)\((\d+)(?:-(\d+))?\)/g,
-        (_, psalm, first, _requiredEnd, optionalFirst, optionalEnd) => `${psalm}:${first}-${optionalEnd || optionalFirst}`,
-      );
-    const parsed = [...chosen.matchAll(/(\d+)(?:\s*:\s*(\d+)(?:\s*[-–—]\s*(\d+))?)?\*?/g)]
-      .map(match => ({
-        number: Number(match[1]),
-        firstVerse: match[2] ? Number(match[2]) : null,
-        lastVerse: match[3] ? Number(match[3]) : match[2] ? Number(match[2]) : null,
-        invitatory: Boolean(selection.invitatory_marker && Number(match[1]) === 95),
-      }));
-    tokens.push(...parsed);
-  }
-  return tokens;
-}
-
-export function selectAppointedPsalms(officeAppointment, date) {
-  return appointedPsalmTokens(officeAppointment, date);
+export function selectAppointedPsalms(officeAppointment, date, service) {
+  const saturday = service === "evening" && christmasEveningPsalms(date);
+  const selections = officeAppointment.psalms;
+  const choices = psalmChoices(saturday || selections.map(p => p.raw || p.appointed).join(", "));
+  const chosen = choices[rotationIndex(date, choices.length)]
+    // Include optional verses, even if the required section continues after them.
+    .replace(/(\d+:\d+-)\d+\((\d+)(?:-(\d+))?\)(?:\d+-(\d+))?/g,
+      (_, start, first, last, continuation) => start + (continuation || last || first));
+  return [...chosen.matchAll(/(\d+)(?:\s*:\s*(\d+)(?:\s*[-–—]\s*(\d+))?)?/g)]
+    .map(match => ({
+      number: Number(match[1]),
+      firstVerse: match[2] ? Number(match[2]) : null,
+      lastVerse: match[3] ? Number(match[3]) : match[2] ? Number(match[2]) : null,
+      invitatory: match[1] === "95" && selections.some(p => p.invitatory_marker),
+    }));
 }
 
 function psalmBlocks(service, tokens, psalter) {
@@ -586,7 +567,6 @@ function lessonAndCanticleSections(
   officeAppointment,
   context,
   date,
-  lessonCitations = null,
 ) {
   const source = {
     id: officeAppointment.source.id,
@@ -598,13 +578,10 @@ function lessonAndCanticleSections(
     if (lesson.alternative && lessonGroups.length > 0) lessonGroups.at(-1).push(lesson);
     else lessonGroups.push([lesson]);
   }
-  const appointedLessons = lessonGroups.map(group => group[rotationIndex(date, group.length)]);
-  const selectedLessons = Array.isArray(lessonCitations) && lessonCitations.length > 0
-    ? lessonCitations.map(citation => ({ citation }))
-    : appointedLessons;
+  const selectedLessons = lessonGroups.map(group => group[rotationIndex(date, group.length)]);
   return selectedLessons.flatMap((lesson, index) => {
     const position = index + 1;
-    const citation = lesson.citation;
+    const citation = lessonCitation(lesson.citation, officeAppointment.key);
     const lessonBlock = customBlock(
       `${service}.lesson-${position}`,
       "citation",
@@ -659,7 +636,6 @@ export function composeDailyOffice({
   riteTwo,
   psalter,
   appointments,
-  lessonCitations = null,
 }) {
   if (!["morning", "evening"].includes(service)) throw new TypeError("Full office service must be morning or evening");
   const context = appointments.contexts[date];
@@ -675,7 +651,7 @@ export function composeDailyOffice({
   const prayers = office.sections[service === "morning" ? 7 : 6].blocks;
   const creed = office.sections[service === "morning" ? 6 : 5].blocks;
   const suffrageIndexes = rotationIndex(date, 2) === 0 ? [9, 10] : [12];
-  const appointedTokens = appointedPsalmTokens(appointment[service], date);
+  const appointedTokens = selectAppointedPsalms(appointment[service], date, service);
   const openingSentence = seasonalSentence(riteTwo, context);
   const confessionIndexes = service === "evening" ? [4, 5, 7, 8] : [4, 5, 7];
   const absolutionIndex = service === "evening" ? 10 : 9;
@@ -795,7 +771,6 @@ export function composeDailyOffice({
     appointment,
     context,
     date,
-    lessonCitations,
   ));
   const conclusion = conclusionBlocks(service, riteTwo, context, date);
   sections.push(

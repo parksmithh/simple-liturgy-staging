@@ -1,5 +1,5 @@
-import { selectAppointedPsalms } from "./daily-office.js?v=staging-36bb8fa4273e513ccaab4cc143c9fdfe6c310eb1";
-import { prioritizedDates } from "./reading-pack-loader.js?v=staging-36bb8fa4273e513ccaab4cc143c9fdfe6c310eb1";
+import { selectAppointedPsalms } from "./daily-office.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
+import { prioritizedDates } from "./reading-pack-loader.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
 
 const DEFAULT_CONTENT_URLS = Object.freeze({
   riteTwo: "data/daily-office/rite-two.json",
@@ -385,7 +385,7 @@ export function createDailyOfficeDayLoader({
         ]) {
           const office = keyedAppointments.get(key)?.value?.[service];
           if (!office) throw new Error(`Daily Office appointment ${key} for ${date} is unavailable`);
-          for (const token of selectAppointedPsalms(office, date)) psalmNumbers.add(token.number);
+          for (const token of selectAppointedPsalms(office, date, service)) psalmNumbers.add(token.number);
         }
         const content = emptyDailyOfficeContent(riteTwo);
         content.appointments.contexts[date] = context;

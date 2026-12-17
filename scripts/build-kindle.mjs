@@ -158,7 +158,7 @@ function dailyPrayer(view, readPassage, icon, settings, kjv, document) {
     function formatted(passage) {
       const focus = isPsalm(key) ? "PS" : key;
       const show = scripturePageShowsCitation({ focus, chapterHeadings: passage?.chapterHeadings });
-      const heading = show ? `<h3 class="cite">${isPsalm(key) ? "Psalm " : ""}${escapeHtml(text)}</h3>` : "";
+      const heading = show ? `<h3 class="cite">${escapeHtml(citation)}</h3>` : "";
       return heading + (passage?.html || escapeHtml(unavailableNote()));
     }
     // A Traditional lesson often has the same reading as Simple. Keep just one
@@ -267,11 +267,9 @@ export async function buildKindle(output = join(root, "kindle")) {
     const render = document => dailyPrayer(dated, readPassage, icons.get(asset), settings, translations, document);
     await writeDay(".html", render());
     const day = bundle.dates.get(date);
-    const morning = [view.values.OT, view.values.NT, view.values.GS].filter(value => value && value !== "-");
     for (const service of ["morning", "evening"]) {
       const document = composeDailyOffice({
         service, date, day, collect: view.prayer, riteTwo, psalter, appointments,
-        lessonCitations: service === "morning" ? morning : null,
       });
       await writeDay(`.${service}.html`, render(document));
     }

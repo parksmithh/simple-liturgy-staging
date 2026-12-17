@@ -1,5 +1,6 @@
-import { editionForMode } from "./scripture-preference.js?v=staging-36bb8fa4273e513ccaab4cc143c9fdfe6c310eb1";
-import { resolveCitation, unavailableNote } from "./scripture-resolve.js?v=staging-36bb8fa4273e513ccaab4cc143c9fdfe6c310eb1";
+import { editionForMode } from "./scripture-preference.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
+import { resolveCitation, unavailableNote } from "./scripture-resolve.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
+import { psalmChoices } from "./lectionary.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
 
 /** Unicode ellipsis used when a verse is split across pages. */
 export const VERSE_ELLIPSIS = "\u2026";
@@ -61,7 +62,9 @@ const BOOK_LABELS = Object.freeze({
   HEB: "Hebrews", JAS: "James", "1PE": "1 Peter", "2PE": "2 Peter", "1JN": "1 John",
   "2JN": "2 John", "3JN": "3 John", JUD: "Jude", REV: "Revelation",
   WIS: "Wisdom", SIR: "Ecclesiasticus", BAR: "Baruch", TOB: "Tobit", JDT: "Judith",
-  "1MA": "1 Maccabees", "2MA": "2 Maccabees", "1ES": "1 Esdras", "2ES": "2 Esdras", DAG: "Song of the Three",
+  "1MA": "1 Maccabees", "2MA": "2 Maccabees", "1ES": "1 Esdras", "2ES": "2 Esdras",
+  ESG: "Esther (Greek)", MAN: "Prayer of Manasses", PS2: "Psalm 151",
+  "3MA": "3 Maccabees", "4MA": "4 Maccabees", DAG: "Daniel (Greek)",
 });
 
 export function chapterHeadingLabel(bookId, chapter) {
@@ -122,50 +125,32 @@ export function decorateScriptureVerses(verses) {
   return { verses: withChapterHeadings(verses), chapterHeadings: true };
 }
 
-/**
- * Split joined psalm token strings on commas that are not inside [] or ().
- * e.g. "66, 67" → ["66","67"]; "[59, 60] or 33, 146" → ["[59, 60] or 33","146"]
- */
-function splitPsalmTokenString(value) {
-  const parts = [];
-  let depth = 0;
-  let current = "";
-  for (const ch of String(value || "")) {
-    if (ch === "[" || ch === "(") depth += 1;
-    else if (ch === "]" || ch === ")") depth = Math.max(0, depth - 1);
-    if (ch === "," && depth === 0) {
-      if (current.trim()) parts.push(current.trim());
-      current = "";
-      continue;
-    }
-    current += ch;
-  }
-  if (current.trim()) parts.push(current.trim());
-  return parts;
-}
+// BCP Psalter boundaries that fall on different verse numbers in both
+// bundled Bibles. Keep the printed appointment in the overview and in Rite II.
+const BIBLE_PSALM_RANGES = {
+  "18:1-20": "18:1-19",
+  "18:21-50": "18:20-50",
+  "21:1-7(8-14)": "21:1-13",
+  "37:1-18": "37:1-17",
+  "37:19-42": "37:18-40",
+  "40:1-14(15-19)": "40:1-17",
+  "51:1-18(19-20)": "51:1-19",
+  "68:1-20(21-23)24-36": "68:1-35",
+  "69:1-23": "69:1-21",
+  "69:1-23(24-30)31-38": "69:1-36",
+  "109:1-4(5-19)20-30": "109:1-31",
+  "139:1-17(18-23)": "139:1-24",
+};
 
-/**
- * Convert BCP Simple-liturgy psalm tokens into a resolver-ready citation.
- * Tokens may be an array ("66", "119:1-24") or a joined string ("66, 67").
- * @returns {string} e.g. "Psalm 66; Psalm 67" or "Psalm 119:1-24" (empty if none)
- */
+/** Pick the first complete Psalm alternative for each office before splitting the list. */
 export function psalmTokensToCitation(tokens) {
-  const raw = Array.isArray(tokens)
-    ? tokens.join(", ")
-    : String(tokens || "").replace(/\n+/g, ", ");
-  if (!raw.trim()) return "";
-
-  const citations = [];
-  for (const token of splitPsalmTokenString(raw)) {
-    let cleaned = token.replace(/[\[\]]/g, "").replace(/\*+/g, "").trim();
-    if (!cleaned) continue;
-    const orSplit = cleaned.split(/\s+or\s+/i);
-    if (orSplit.length > 1) cleaned = orSplit[0].trim();
-    for (const piece of cleaned.split(/\s*,\s*/).map(part => part.trim()).filter(Boolean)) {
-      if (/^\d/.test(piece)) citations.push(`Psalm ${piece}`);
-    }
-  }
-  return citations.join("; ");
+  const raw = Array.isArray(tokens) ? tokens.join(", ") : String(tokens || "");
+  return raw.split(/\n+/)
+    .flatMap(line => psalmChoices(line)[0].split(/[,;]/))
+    .map(part => part.trim())
+    .filter(Boolean)
+    .map(part => "Psalm " + (BIBLE_PSALM_RANGES[part] || part))
+    .join("; ");
 }
 
 /** Citation for Simple PS focus given morning/evening token strings and display prefs. */
@@ -178,7 +163,7 @@ export function simplePsalmCitation(psalms, {
     const office = psalmOffice === "evening" ? "evening" : "morning";
     return psalmTokensToCitation(psalms[office] || "");
   }
-  return psalmTokensToCitation([psalms.morning, psalms.evening].filter(Boolean).join(", "));
+  return [psalms.morning, psalms.evening].map(psalmTokensToCitation).filter(Boolean).join("; ");
 }
 
 /** Non-whitespace runs in `text`, as [start, end) indexes into that string. */
@@ -377,11 +362,12 @@ export function applyScriptureToSimpleView(view, {
     });
     if (built) scripturePages[key] = built;
   }
-  const psalmCitation = simplePsalmCitation(view.psalms, { psalmDisplayMode, psalmOffice })
-    || psalmTokensToCitation(view.values.PS);
-  if (psalmCitation) {
+  const psalms = view.psalms
+    ? simplePsalmCitation(view.psalms, { psalmDisplayMode, psalmOffice })
+    : psalmTokensToCitation(view.values.PS);
+  if (psalms) {
     const built = scriptureLessonPages({
-      citation: psalmCitation,
+      citation: psalms,
       scriptureMode,
       pack,
     });

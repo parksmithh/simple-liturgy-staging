@@ -1,9 +1,11 @@
-import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-36bb8fa4273e513ccaab4cc143c9fdfe6c310eb1";
+import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
+import { EVE_PSALMS } from "./eve-psalms.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
+import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
 import {
   adaptLegacyTimedOffice,
   officeDocumentToViewSections,
-} from "./office-document.js?v=staging-36bb8fa4273e513ccaab4cc143c9fdfe6c310eb1";
-import { scripturePageBodyText, scripturePageShowsCitation } from "./scripture-reading.js?v=staging-36bb8fa4273e513ccaab4cc143c9fdfe6c310eb1";
+} from "./office-document.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
+import { scripturePageBodyText, scripturePageShowsCitation } from "./scripture-reading.js?v=staging-97ca6b2131075cb5782ee750dbab2864e6bd8472";
 
 export function parseBundle(text) {
   const readings = new Map();
@@ -36,6 +38,7 @@ const PRAYER_TEXT_STARTS = {
   "Maundy Thursday": "Almighty Father,",
   "Good Friday": "Almighty God,",
   "Holy Saturday": "O God, Creator",
+  "Easter Day": "O God, who for our redemption",
   "The Day of Pentecost: Whitsunday": "Almighty God, on this day",
 };
 
@@ -78,7 +81,7 @@ function prayerTitleForDay(day) {
       "Thursday in Easter Week", "Friday in Easter Week", "Saturday in Easter Week",
     ][weekday];
   }
-  if (day.label === "Week of 6 Easter" && weekday === 4) return "Ascension Day";
+  if (day.label === "Week of 6 Easter" && weekday >= 4) return "Ascension Day";
   if (day.label === "Christmas and Following") return "The Nativity of Our Lord: Christmas Day";
   if (day.label === "First Sunday after Christmas") return "First Sunday after Christmas Day";
   if (day.label === "Second Sunday after Christmas") return "Second Sunday after Christmas Day";
@@ -341,10 +344,10 @@ function scriptureKeyForNormalizedCitation(citation) {
   return "OT";
 }
 
-export function lessonValues(lessons = []) {
+export function lessonValues(lessons = [], readingKey) {
   const values = { OT: "-", NT: "-", GS: "-" };
   for (const citation of lessons) {
-    const normalized = normalizedCitation(citation);
+    const normalized = normalizedCitation(lessonCitation(citation, readingKey));
     const key = scriptureKeyForNormalizedCitation(normalized);
     if (values[key] === "-") values[key] = normalized;
   }
@@ -1006,9 +1009,10 @@ export function model(bundle, state, today, collects = null, options = {}) {
     prayer,
   };
   if (!reading) return { ...dayView, error: "READINGS NOT IN INSTALLED PACK" };
-  const morningPsalms = reading.psalms_morning.join(", ");
-  const eveningPsalms = reading.psalms_evening.join(", ");
-  const lessons = lessonValues(reading.lessons);
+  const morningPsalms = psalmCitation(reading.psalms_morning.join(", "));
+  const eveningPsalms = EVE_PSALMS[date] || christmasEveningPsalms(date)
+    || psalmCitation(reading.psalms_evening.join(", "));
+  const lessons = lessonValues(reading.lessons, day.key);
   return {
     ...dayView,
     psalms: { morning: morningPsalms, evening: eveningPsalms },
