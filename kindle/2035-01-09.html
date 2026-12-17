@@ -7,26 +7,36 @@
   <title>Tuesday, January 9, 2035 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2035-01-09">Tuesday, January 9, 2035</time></h1>
-<p class="occasion">Week of 1 Epiphany · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Father in heaven, who at the baptism of Jesus in the River Jordan proclaimed him your beloved Son and anointed him with the Holy Spirit: Grant that all who are baptized into his Name may keep the covenant they have made, and boldly confess him as Lord and Savior; who with you and the Holy Spirit lives and reigns, one God, in glory everlasting. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>5, 6</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>10, 11</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 40:25-31</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Ephesians 1:15-23</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 1:14-28</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2035-01-09">Jan 9, 2035</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 1 Epiphany · Y1</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 5, 6"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>5, 6</strong></a>
+<a href="#evening" aria-label="Evening Psalms 10, 11"><span class="single">Evening Psalms</span><strong><i>☾</i>10, 11</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 40:25-31">Old Testament<strong>Isaiah 40:25-31</strong></a>
+<a href="#second" aria-label="New Testament Ephesians 1:15-23">New Testament<strong>Ephesians 1:15-23</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 1:14-28">Gospel<strong>Mark 1:14-28</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for First Sunday after the Epiphany: The Baptism of our Lord</span></h2>
+
+<div class="text prayer"><p>Father in heaven, who at the baptism of Jesus in the River Jordan proclaimed him your beloved Son and anointed him with the Holy Spirit: Grant that all who are baptized into his Name may keep the covenant they have made, and boldly confess him as Lord and Savior; who with you and the Holy Spirit lives and reigns, one God, in glory everlasting. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>5, 6</h3>
-<p class="edition">World English Bible</p><h3>Psalm 5</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>5, 6</span><span><i>☾</i>10, 11</span></span><span class="one">5, 6</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 5</h3>
 <p><b>1</b> Give ear to my words, LORD. Consider my meditation.</p>
 <p><b>2</b> Listen to the voice of my cry, my King and my God, for I pray to you.</p>
 <p><b>3</b> LORD, in the morning you will hear my voice. In the morning I will lay my requests before you, and will watch expectantly.</p>
@@ -49,13 +59,13 @@
 <p><b>7</b> My eye wastes away because of grief. It grows old because of all my adversaries.</p>
 <p><b>8</b> Depart from me, all you workers of iniquity, for the LORD has heard the voice of my weeping.</p>
 <p><b>9</b> The LORD has heard my supplication. The LORD accepts my prayer.</p>
-<p><b>10</b> May all my enemies be ashamed and dismayed. They shall turn back, they shall be disgraced suddenly.</p>
+<p><b>10</b> May all my enemies be ashamed and dismayed. They shall turn back, they shall be disgraced suddenly.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>10, 11</h3>
-<p class="edition">World English Bible</p><h3>Psalm 10</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>5, 6</span><span><i>☾</i>10, 11</span></span><span class="one">10, 11</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 10</h3>
 <p><b>1</b> Why do you stand far off, LORD? Why do you hide yourself in times of trouble?</p>
 <p><b>2</b> In arrogance, the wicked hunt down the weak. They are caught in the schemes that they devise.</p>
 <p><b>3</b> For the wicked boasts of his heart’s cravings. He blesses the greedy and condemns the LORD.</p>
@@ -81,25 +91,25 @@
 <p><b>4</b> The LORD is in his holy temple. The LORD is on his throne in heaven. His eyes observe. His eyes examine the children of men.</p>
 <p><b>5</b> The LORD examines the righteous, but his soul hates the wicked and him who loves violence.</p>
 <p><b>6</b> On the wicked he will rain blazing coals; fire, sulfur, and scorching wind shall be the portion of their cup.</p>
-<p><b>7</b> For the LORD is righteous. He loves righteousness. The upright shall see his face.</p>
+<p><b>7</b> For the LORD is righteous. He loves righteousness. The upright shall see his face.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 40:25-31</h3>
-<p class="edition">World English Bible</p><p><b>25</b> “To whom then will you liken me? Who is my equal?” says the Holy One.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 40:25-31</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 40:25-31</h3><p><b>25</b> “To whom then will you liken me? Who is my equal?” says the Holy One.</p>
 <p><b>26</b> Lift up your eyes on high, and see who has created these, who brings out their army by number. He calls them all by name. By the greatness of his might, and because he is strong in power, not one is lacking.</p>
 <p><b>27</b> Why do you say, Jacob, and speak, Israel, “My way is hidden from the LORD, and the justice due me is disregarded by my God”?</p>
 <p><b>28</b> Haven’t you known? Haven’t you heard? The everlasting God, the LORD, the Creator of the ends of the earth, doesn’t faint. He isn’t weary. His understanding is unsearchable.</p>
 <p><b>29</b> He gives power to the weak. He increases the strength of him who has no might.</p>
 <p><b>30</b> Even the youths faint and get weary, and the young men utterly fall;</p>
-<p><b>31</b> but those who wait for the LORD will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.</p>
+<p><b>31</b> but those who wait for the LORD will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Ephesians 1:15-23</h3>
-<p class="edition">World English Bible</p><p><b>15</b> For this cause I also, having heard of the faith in the Lord Jesus which is among you and the love which you have toward all the saints,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Ephesians 1:15-23</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ephesians 1:15-23</h3><p><b>15</b> For this cause I also, having heard of the faith in the Lord Jesus which is among you and the love which you have toward all the saints,</p>
 <p><b>16</b> don’t cease to give thanks for you, making mention of you in my prayers,</p>
 <p><b>17</b> that the God of our Lord Jesus Christ, the Father of glory, may give to you a spirit of wisdom and revelation in the knowledge of him,</p>
 <p><b>18</b> having the eyes of your hearts enlightened, that you may know what is the hope of his calling, and what are the riches of the glory of his inheritance in the saints,</p>
@@ -107,13 +117,13 @@
 <p><b>20</b> which he worked in Christ when he raised him from the dead and made him to sit at his right hand in the heavenly places,</p>
 <p><b>21</b> far above all rule, authority, power, dominion, and every name that is named, not only in this age, but also in that which is to come.</p>
 <p><b>22</b> He put all things in subjection under his feet, and gave him to be head over all things for the assembly,</p>
-<p><b>23</b> which is his body, the fullness of him who fills all in all.</p>
+<p><b>23</b> which is his body, the fullness of him who fills all in all.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 1:14-28</h3>
-<p class="edition">World English Bible</p><p><b>14</b> Now after John was taken into custody, Jesus came into Galilee, preaching the Good News of God’s Kingdom,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 1:14-28</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 1:14-28</h3><p><b>14</b> Now after John was taken into custody, Jesus came into Galilee, preaching the Good News of God’s Kingdom,</p>
 <p><b>15</b> and saying, “The time is fulfilled, and God’s Kingdom is at hand! Repent, and believe in the Good News.”</p>
 <p><b>16</b> Passing along by the sea of Galilee, he saw Simon and Andrew, the brother of Simon, casting a net into the sea, for they were fishermen.</p>
 <p><b>17</b> Jesus said to them, “Come after me, and I will make you into fishers for men.”</p>
@@ -127,13 +137,49 @@
 <p><b>25</b> Jesus rebuked him, saying, “Be quiet, and come out of him!”</p>
 <p><b>26</b> The unclean spirit, convulsing him and crying with a loud voice, came out of him.</p>
 <p><b>27</b> They were all amazed, so that they questioned among themselves, saying, “What is this? What can this new doctrine be? For with authority he commands even the unclean spirits, and they obey him!”</p>
-<p><b>28</b> The report of him went out immediately into all the region of Galilee and its surrounding area.</p>
+<p><b>28</b> The report of him went out immediately into all the region of Galilee and its surrounding area.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

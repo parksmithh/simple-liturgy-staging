@@ -7,26 +7,36 @@
   <title>Tuesday, February 25, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-02-25">Tuesday, February 25, 2025</time></h1>
-<p class="occasion">Week of 7 Epiphany · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O Lord, you have taught us that without love whatever we do is worth nothing; Send your Holy Spirit and pour into our hearts your greatest gift, which is love, the true bond of peace and of all virtue, without which whoever lives is accounted dead before you. Grant this for the sake of your only Son Jesus Christ, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>[120], 121, 122, 123</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>124, 125, 126, [127]</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ruth 1:15-22</strong></a>
-<a href="#second"><span>New Testament</span> <strong>2 Corinthians 1:12-22</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 5:13-20</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2025-02-25">Feb 25, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 7 Epiphany · Y1</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms [120], 121, 122, 123"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>[120], 121, 122, 123</strong></a>
+<a href="#evening" aria-label="Evening Psalms 124, 125, 126, [127]"><span class="single">Evening Psalms</span><strong><i>☾</i>124, 125, 126, [127]</strong></a>
+<a href="#first" aria-label="Old Testament Ruth 1:15-22">Old Testament<strong>Ruth 1:15-22</strong></a>
+<a href="#second" aria-label="New Testament 2 Corinthians 1:12-22">New Testament<strong>2 Corinthians 1:12-22</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 5:13-20">Gospel<strong>Matthew 5:13-20</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Seventh Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>O Lord, you have taught us that without love whatever we do is worth nothing; Send your Holy Spirit and pour into our hearts your greatest gift, which is love, the true bond of peace and of all virtue, without which whoever lives is accounted dead before you. Grant this for the sake of your only Son Jesus Christ, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>[120], 121, 122, 123</h3>
-<p class="edition">World English Bible</p><h3>Psalm 120</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[120], 121, 122, 123</span><span><i>☾</i>124, 125, 126, [127]</span></span><span class="one">[120], 121, 122, 123</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 120</h3>
 <p><b>1</b> In my distress, I cried to the LORD. He answered me.</p>
 <p><b>2</b> Deliver my soul, LORD, from lying lips, from a deceitful tongue.</p>
 <p><b>3</b> What will be given to you, and what will be done more to you, you deceitful tongue?</p>
@@ -57,13 +67,13 @@
 <p><b>1</b> I lift up my eyes to you, you who sit in the heavens.</p>
 <p><b>2</b> Behold, as the eyes of servants look to the hand of their master, as the eyes of a maid to the hand of her mistress, so our eyes look to the LORD, our God, until he has mercy on us.</p>
 <p><b>3</b> Have mercy on us, LORD, have mercy on us, for we have endured much contempt.</p>
-<p><b>4</b> Our soul is exceedingly filled with the scoffing of those who are at ease, with the contempt of the proud.</p>
+<p><b>4</b> Our soul is exceedingly filled with the scoffing of those who are at ease, with the contempt of the proud.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>124, 125, 126, [127]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 124</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[120], 121, 122, 123</span><span><i>☾</i>124, 125, 126, [127]</span></span><span class="one">124, 125, 126, [127]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 124</h3>
 <p><b>1</b> If it had not been the LORD who was on our side, let Israel now say,</p>
 <p><b>2</b> if it had not been the LORD who was on our side, when men rose up against us,</p>
 <p><b>3</b> then they would have swallowed us up alive, when their wrath was kindled against us,</p>
@@ -90,26 +100,26 @@
 <p><b>2</b> It is vain for you to rise up early, to stay up late, eating the bread of toil, for he gives sleep to his loved ones.</p>
 <p><b>3</b> Behold, children are a heritage of the LORD. The fruit of the womb is his reward.</p>
 <p><b>4</b> As arrows in the hand of a mighty man, so are the children of youth.</p>
-<p><b>5</b> Happy is the man who has his quiver full of them. They won’t be disappointed when they speak with their enemies in the gate.</p>
+<p><b>5</b> Happy is the man who has his quiver full of them. They won’t be disappointed when they speak with their enemies in the gate.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ruth 1:15-22</h3>
-<p class="edition">World English Bible</p><p><b>15</b> She said, “Behold, your sister-in-law has gone back to her people and to her god. Follow your sister-in-law.”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ruth 1:15-22</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ruth 1:15-22</h3><p><b>15</b> She said, “Behold, your sister-in-law has gone back to her people and to her god. Follow your sister-in-law.”</p>
 <p><b>16</b> Ruth said, “Don’t urge me to leave you, and to return from following you, for where you go, I will go; and where you stay, I will stay. Your people will be my people, and your God my God.</p>
 <p><b>17</b> Where you die, I will die, and there I will be buried. May the LORD do so to me, and more also, if anything but death parts you and me.”</p>
 <p><b>18</b> When Naomi saw that she was determined to go with her, she stopped urging her.</p>
 <p><b>19</b> So they both went until they came to Bethlehem. When they had come to Bethlehem, all the city was excited about them, and they asked, “Is this Naomi?”</p>
 <p><b>20</b> She said to them, “Don’t call me Naomi. Call me Mara, for the Almighty has dealt very bitterly with me.</p>
 <p><b>21</b> I went out full, and the LORD has brought me home again empty. Why do you call me Naomi, since the LORD has testified against me, and the Almighty has afflicted me?”</p>
-<p><b>22</b> So Naomi returned, and Ruth the Moabitess, her daughter-in-law, with her, who returned out of the country of Moab. They came to Bethlehem in the beginning of barley harvest.</p>
+<p><b>22</b> So Naomi returned, and Ruth the Moabitess, her daughter-in-law, with her, who returned out of the country of Moab. They came to Bethlehem in the beginning of barley harvest.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>2 Corinthians 1:12-22</h3>
-<p class="edition">World English Bible</p><p><b>12</b> For our boasting is this: the testimony of our conscience that in holiness and sincerity of God, not in fleshly wisdom but in the grace of God, we behaved ourselves in the world, and more abundantly toward you.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">2 Corinthians 1:12-22</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Corinthians 1:12-22</h3><p><b>12</b> For our boasting is this: the testimony of our conscience that in holiness and sincerity of God, not in fleshly wisdom but in the grace of God, we behaved ourselves in the world, and more abundantly toward you.</p>
 <p><b>13</b> For we write no other things to you than what you read or even acknowledge, and I hope you will acknowledge to the end—</p>
 <p><b>14</b> as also you acknowledged us in part—that we are your boasting, even as you also are ours, in the day of our Lord Jesus.</p>
 <p><b>15</b> In this confidence, I was determined to come first to you, that you might have a second benefit,</p>
@@ -119,26 +129,62 @@
 <p><b>19</b> For the Son of God, Jesus Christ, who was preached among you by us—by me, Silvanus, and Timothy—was not “Yes and no,” but in him is “Yes.”</p>
 <p><b>20</b> For however many are the promises of God, in him is the “Yes.” Therefore also through him is the “Amen”, to the glory of God through us.</p>
 <p><b>21</b> Now he who establishes us with you in Christ and anointed us is God,</p>
-<p><b>22</b> who also sealed us and gave us the down payment of the Spirit in our hearts.</p>
+<p><b>22</b> who also sealed us and gave us the down payment of the Spirit in our hearts.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 5:13-20</h3>
-<p class="edition">World English Bible</p><p><b>13</b> “You are the salt of the earth, but if the salt has lost its flavor, with what will it be salted? It is then good for nothing, but to be cast out and trodden under the feet of men.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 5:13-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 5:13-20</h3><p><b>13</b> “You are the salt of the earth, but if the salt has lost its flavor, with what will it be salted? It is then good for nothing, but to be cast out and trodden under the feet of men.</p>
 <p><b>14</b> “You are the light of the world. A city located on a hill can’t be hidden.</p>
 <p><b>15</b> Neither do you light a lamp and put it under a measuring basket, but on a stand; and it shines to all who are in the house.</p>
 <p><b>16</b> Even so, let your light shine before men, that they may see your good works and glorify your Father who is in heaven.</p>
 <p><b>17</b> “Don’t think that I came to destroy the law or the prophets. I didn’t come to destroy, but to fulfill.</p>
 <p><b>18</b> For most certainly, I tell you, until heaven and earth pass away, not even one smallest letter or one tiny pen stroke shall in any way pass away from the law, until all things are accomplished.</p>
 <p><b>19</b> Therefore, whoever shall break one of these least commandments and teach others to do so, shall be called least in the Kingdom of Heaven; but whoever shall do and teach them shall be called great in the Kingdom of Heaven.</p>
-<p><b>20</b> For I tell you that unless your righteousness exceeds that of the scribes and Pharisees, there is no way you will enter into the Kingdom of Heaven.</p>
+<p><b>20</b> For I tell you that unless your righteousness exceeds that of the scribes and Pharisees, there is no way you will enter into the Kingdom of Heaven.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

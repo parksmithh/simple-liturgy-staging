@@ -7,26 +7,36 @@
   <title>Saturday, November 27, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-11-27">Saturday, November 27, 2027</time></h1>
-<p class="occasion">Week of Proper 29 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, whose will it is to restore all things in your well-beloved Son, the King of kings and Lord of lords: Mercifully grant that the peoples of the earth, divided and enslaved by sin, may be freed and brought together under his most gracious rule; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>137:1-6(7-9), 144</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>104</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Micah 7:11-20</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Peter 4:7-19</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 20:29-34</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2027-11-27">Nov 27, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 29 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 137:1-6(7-9), 144"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>137:1-6(7-9), 144</strong></a>
+<a href="#evening" aria-label="Evening Psalms 104"><span class="single">Evening Psalms</span><strong><i>☾</i>104</strong></a>
+<a href="#first" aria-label="Old Testament Micah 7:11-20">Old Testament<strong>Micah 7:11-20</strong></a>
+<a href="#second" aria-label="New Testament 1 Peter 4:7-19">New Testament<strong>1 Peter 4:7-19</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 20:29-34">Gospel<strong>Matthew 20:29-34</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 29</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, whose will it is to restore all things in your well-beloved Son, the King of kings and Lord of lords: Mercifully grant that the peoples of the earth, divided and enslaved by sin, may be freed and brought together under his most gracious rule; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>137:1-6(7-9), 144</h3>
-<p class="edition">World English Bible</p><h3>Psalm 137</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>137:1-6(7-9), 144</span><span><i>☾</i>104</span></span><span class="one">137:1-6(7-9), 144</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 137</h3>
 <p><b>1</b> By the rivers of Babylon, there we sat down. Yes, we wept, when we remembered Zion.</p>
 <p><b>2</b> On the willows in that land, we hung up our harps.</p>
 <p><b>3</b> For there, those who led us captive asked us for songs. Those who tormented us demanded songs of joy: “Sing us one of the songs of Zion!”</p>
@@ -51,13 +61,13 @@
 <p><b>12</b> Then our sons will be like well-nurtured plants, our daughters like pillars carved to adorn a palace.</p>
 <p><b>13</b> Our barns are full, filled with all kinds of provision. Our sheep produce thousands and ten thousands in our fields.</p>
 <p><b>14</b> Our oxen will pull heavy loads. There is no breaking in, and no going away, and no outcry in our streets.</p>
-<p><b>15</b> Happy are the people who are in such a situation. Happy are the people whose God is the LORD.</p>
+<p><b>15</b> Happy are the people who are in such a situation. Happy are the people whose God is the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>104</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Bless the LORD, my soul. The LORD, my God, you are very great. You are clothed with honor and majesty.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>137:1-6(7-9), 144</span><span><i>☾</i>104</span></span><span class="one">104</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 104</h3><p><b>1</b> Bless the LORD, my soul. The LORD, my God, you are very great. You are clothed with honor and majesty.</p>
 <p><b>2</b> He covers himself with light as with a garment. He stretches out the heavens like a curtain.</p>
 <p><b>3</b> He lays the beams of his rooms in the waters. He makes the clouds his chariot. He walks on the wings of the wind.</p>
 <p><b>4</b> He makes his messengers winds, and his servants flames of fire.</p>
@@ -91,13 +101,13 @@
 <p><b>32</b> He looks at the earth, and it trembles. He touches the mountains, and they smoke.</p>
 <p><b>33</b> I will sing to the LORD as long as I live. I will sing praise to my God while I have any being.</p>
 <p><b>34</b> Let my meditation be sweet to him. I will rejoice in the LORD.</p>
-<p><b>35</b> Let sinners be consumed out of the earth. Let the wicked be no more. Bless the LORD, my soul. Praise the LORD!</p>
+<p><b>35</b> Let sinners be consumed out of the earth. Let the wicked be no more. Bless the LORD, my soul. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Micah 7:11-20</h3>
-<p class="edition">World English Bible</p><p><b>11</b> A day to build your walls! In that day, he will extend your boundary.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Micah 7:11-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Micah 7:11-20</h3><p><b>11</b> A day to build your walls! In that day, he will extend your boundary.</p>
 <p><b>12</b> In that day they will come to you from Assyria and the cities of Egypt, and from Egypt even to the River, and from sea to sea, and mountain to mountain.</p>
 <p><b>13</b> Yet the land will be desolate because of those who dwell therein, for the fruit of their doings.</p>
 <p><b>14</b> Shepherd your people with your staff, the flock of your heritage, who dwell by themselves in a forest. Let them feed in the middle of fertile pasture land, in Bashan and Gilead, as in the days of old.</p>
@@ -106,13 +116,13 @@
 <p><b>17</b> They will lick the dust like a serpent. Like crawling things of the earth, they will come trembling out of their dens. They will come with fear to the LORD our God, and will be afraid because of you.</p>
 <p><b>18</b> Who is a God like you, who pardons iniquity, and passes over the disobedience of the remnant of his heritage? He doesn’t retain his anger forever, because he delights in loving kindness.</p>
 <p><b>19</b> He will again have compassion on us. He will tread our iniquities under foot. You will cast all their sins into the depths of the sea.</p>
-<p><b>20</b> You will give truth to Jacob, and mercy to Abraham, as you have sworn to our fathers from the days of old.</p>
+<p><b>20</b> You will give truth to Jacob, and mercy to Abraham, as you have sworn to our fathers from the days of old.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Peter 4:7-19</h3>
-<p class="edition">World English Bible</p><p><b>7</b> But the end of all things is near. Therefore be of sound mind, self-controlled, and sober in prayer.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Peter 4:7-19</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Peter 4:7-19</h3><p><b>7</b> But the end of all things is near. Therefore be of sound mind, self-controlled, and sober in prayer.</p>
 <p><b>8</b> And above all things be earnest in your love among yourselves, for love covers a multitude of sins.</p>
 <p><b>9</b> Be hospitable to one another without grumbling.</p>
 <p><b>10</b> As each has received a gift, employ it in serving one another, as good managers of the grace of God in its various forms.</p>
@@ -124,24 +134,60 @@
 <p><b>16</b> But if one of you suffers for being a Christian, let him not be ashamed; but let him glorify God in this matter.</p>
 <p><b>17</b> For the time has come for judgment to begin with the household of God. If it begins first with us, what will happen to those who don’t obey the Good News of God?</p>
 <p><b>18</b> “If it is hard for the righteous to be saved, what will happen to the ungodly and the sinner?”</p>
-<p><b>19</b> Therefore let them also who suffer according to the will of God in doing good entrust their souls to him, as to a faithful Creator.</p>
+<p><b>19</b> Therefore let them also who suffer according to the will of God in doing good entrust their souls to him, as to a faithful Creator.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 20:29-34</h3>
-<p class="edition">World English Bible</p><p><b>29</b> As they went out from Jericho, a great multitude followed him.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 20:29-34</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 20:29-34</h3><p><b>29</b> As they went out from Jericho, a great multitude followed him.</p>
 <p><b>30</b> Behold, two blind men sitting by the road, when they heard that Jesus was passing by, cried out, “Lord, have mercy on us, you son of David!”</p>
 <p><b>31</b> The multitude rebuked them, telling them that they should be quiet, but they cried out even more, “Lord, have mercy on us, you son of David!”</p>
 <p><b>32</b> Jesus stood still and called them, and asked, “What do you want me to do for you?”</p>
 <p><b>33</b> They told him, “Lord, that our eyes may be opened.”</p>
-<p><b>34</b> Jesus, being moved with compassion, touched their eyes; and immediately their eyes received their sight, and they followed him.</p>
+<p><b>34</b> Jesus, being moved with compassion, touched their eyes; and immediately their eyes received their sight, and they followed him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

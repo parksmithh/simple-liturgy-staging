@@ -7,26 +7,36 @@
   <title>Thursday, April 1, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-04-01">Thursday, April 1, 2027</time></h1>
-<p class="occasion">Easter Week · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, who in the Paschal mystery established the new covenant of reconciliation: Grant that all who have been reborn into the fellowship of Christ's Body may show forth in their lives what they profess by their faith; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>146, 147</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>148, 149</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ezekiel 37:1-14</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 3:11-26*</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 15:12-27</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2027-04-01">Apr 1, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Easter Week · Y1</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 146, 147"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>146, 147</strong></a>
+<a href="#evening" aria-label="Evening Psalms 148, 149"><span class="single">Evening Psalms</span><strong><i>☾</i>148, 149</strong></a>
+<a href="#first" aria-label="Old Testament Ezekiel 37:1-14">Old Testament<strong>Ezekiel 37:1-14</strong></a>
+<a href="#second" aria-label="New Testament Acts 3:11-26*">New Testament<strong>Acts 3:11-26*</strong></a>
+<a href="#gospel" aria-label="Gospel John 15:12-27">Gospel<strong>John 15:12-27</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Thursday in Easter Week</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, who in the Paschal mystery established the new covenant of reconciliation: Grant that all who have been reborn into the fellowship of Christ's Body may show forth in their lives what they profess by their faith; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>146, 147</h3>
-<p class="edition">World English Bible</p><h3>Psalm 146</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>146, 147</span><span><i>☾</i>148, 149</span></span><span class="one">146, 147</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 146</h3>
 <p><b>1</b> Praise the LORD! Praise the LORD, my soul.</p>
 <p><b>2</b> While I live, I will praise the LORD. I will sing praises to my God as long as I exist.</p>
 <p><b>3</b> Don’t put your trust in princes, in a son of man in whom there is no help.</p>
@@ -57,13 +67,13 @@
 <p><b>17</b> He hurls down his hail like pebbles. Who can stand before his cold?</p>
 <p><b>18</b> He sends out his word, and melts them. He causes his wind to blow, and the waters flow.</p>
 <p><b>19</b> He shows his word to Jacob, his statutes and his ordinances to Israel.</p>
-<p><b>20</b> He has not done this for just any nation. They don’t know his ordinances. Praise the LORD!</p>
+<p><b>20</b> He has not done this for just any nation. They don’t know his ordinances. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>148, 149</h3>
-<p class="edition">World English Bible</p><h3>Psalm 148</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>146, 147</span><span><i>☾</i>148, 149</span></span><span class="one">148, 149</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 148</h3>
 <p><b>1</b> Praise the LORD! Praise the LORD from the heavens! Praise him in the heights!</p>
 <p><b>2</b> Praise him, all his angels! Praise him, all his army!</p>
 <p><b>3</b> Praise him, sun and moon! Praise him, all you shining stars!</p>
@@ -87,13 +97,13 @@
 <p><b>6</b> May the high praises of God be in their mouths, and a two-edged sword in their hand,</p>
 <p><b>7</b> to execute vengeance on the nations, and punishments on the peoples;</p>
 <p><b>8</b> to bind their kings with chains, and their nobles with fetters of iron;</p>
-<p><b>9</b> to execute on them the written judgment. All his saints have this honor. Praise the LORD!</p>
+<p><b>9</b> to execute on them the written judgment. All his saints have this honor. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ezekiel 37:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The LORD’s hand was on me, and he brought me out in the LORD’s Spirit, and set me down in the middle of the valley; and it was full of bones.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ezekiel 37:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ezekiel 37:1-14</h3><p><b>1</b> The LORD’s hand was on me, and he brought me out in the LORD’s Spirit, and set me down in the middle of the valley; and it was full of bones.</p>
 <p><b>2</b> He caused me to pass by them all around; and behold, there were very many in the open valley, and behold, they were very dry.</p>
 <p><b>3</b> He said to me, “Son of man, can these bones live?” I answered, “Lord GOD, you know.”</p>
 <p><b>4</b> Again he said to me, “Prophesy over these bones, and tell them, ‘You dry bones, hear the LORD’s word.</p>
@@ -106,13 +116,13 @@
 <p><b>11</b> Then he said to me, “Son of man, these bones are the whole house of Israel. Behold, they say, ‘Our bones are dried up, and our hope is lost. We are completely cut off.’</p>
 <p><b>12</b> Therefore prophesy, and tell them, ‘The Lord GOD says: “Behold, I will open your graves, and cause you to come up out of your graves, my people; and I will bring you into the land of Israel.</p>
 <p><b>13</b> You will know that I am the LORD, when I have opened your graves and caused you to come up out of your graves, my people.</p>
-<p><b>14</b> I will put my Spirit in you, and you will live. Then I will place you in your own land; and you will know that I, the LORD, have spoken it and performed it,” says the LORD.’”</p>
+<p><b>14</b> I will put my Spirit in you, and you will live. Then I will place you in your own land; and you will know that I, the LORD, have spoken it and performed it,” says the LORD.’”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 3:11-26*</h3>
-<p class="edition">World English Bible</p><p><b>11</b> As the lame man who was healed held on to Peter and John, all the people ran together to them in the porch that is called Solomon’s, greatly wondering.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 3:11-26*</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 3:11-26*</h3><p><b>11</b> As the lame man who was healed held on to Peter and John, all the people ran together to them in the porch that is called Solomon’s, greatly wondering.</p>
 <p><b>12</b> When Peter saw it, he responded to the people, “You men of Israel, why do you marvel at this man? Why do you fasten your eyes on us, as though by our own power or godliness we had made him walk?</p>
 <p><b>13</b> The God of Abraham, Isaac, and Jacob, the God of our fathers, has glorified his Servant Jesus, whom you delivered up and denied in the presence of Pilate, when he had determined to release him.</p>
 <p><b>14</b> But you denied the Holy and Righteous One and asked for a murderer to be granted to you,</p>
@@ -127,13 +137,13 @@
 <p><b>23</b> It will be that every soul that will not listen to that prophet will be utterly destroyed from among the people.’</p>
 <p><b>24</b> Yes, and all the prophets from Samuel and those who followed after, as many as have spoken, also told of these days.</p>
 <p><b>25</b> You are the children of the prophets, and of the covenant which God made with our fathers, saying to Abraham, ‘All the families of the earth will be blessed through your offspring.’</p>
-<p><b>26</b> God, having raised up his servant Jesus, sent him to you first to bless you, in turning away every one of you from your wickedness.”</p>
+<p><b>26</b> God, having raised up his servant Jesus, sent him to you first to bless you, in turning away every one of you from your wickedness.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 15:12-27</h3>
-<p class="edition">World English Bible</p><p><b>12</b> “This is my commandment, that you love one another, even as I have loved you.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 15:12-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 15:12-27</h3><p><b>12</b> “This is my commandment, that you love one another, even as I have loved you.</p>
 <p><b>13</b> Greater love has no one than this, that someone lay down his life for his friends.</p>
 <p><b>14</b> You are my friends if you do whatever I command you.</p>
 <p><b>15</b> No longer do I call you servants, for the servant doesn’t know what his lord does. But I have called you friends, for everything that I heard from my Father, I have made known to you.</p>
@@ -148,13 +158,49 @@
 <p><b>24</b> If I hadn’t done among them the works which no one else did, they wouldn’t have had sin. But now they have seen and also hated both me and my Father.</p>
 <p><b>25</b> But this happened so that the word may be fulfilled which was written in their law, ‘They hated me without a cause.’</p>
 <p><b>26</b> “When the Counselor has come, whom I will send to you from the Father, the Spirit of truth, who proceeds from the Father, he will testify about me.</p>
-<p><b>27</b> You will also testify, because you have been with me from the beginning.</p>
+<p><b>27</b> You will also testify, because you have been with me from the beginning.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

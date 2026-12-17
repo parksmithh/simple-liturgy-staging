@@ -7,26 +7,36 @@
   <title>Friday, February 6, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-02-06">Friday, February 6, 2032</time></h1>
-<p class="occasion">Week of 4 Epiphany · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, you govern all things both in heaven and on earth: Mercifully hear the supplications of your people, and in our time grant us your peace; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>69:1-23(24-30)31-38</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>73</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 24:1-27</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 12:3-11</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 7:1-13</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2032-02-06">Feb 6, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 4 Epiphany · Y2</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 69:1-23(24-30)31-38"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>69:1-23(24-30)31-38</strong></a>
+<a href="#evening" aria-label="Evening Psalms 73"><span class="single">Evening Psalms</span><strong><i>☾</i>73</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 24:1-27">Old Testament<strong>Genesis 24:1-27</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 12:3-11">New Testament<strong>Hebrews 12:3-11</strong></a>
+<a href="#gospel" aria-label="Gospel John 7:1-13">Gospel<strong>John 7:1-13</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fourth Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, you govern all things both in heaven and on earth: Mercifully hear the supplications of your people, and in our time grant us your peace; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>69:1-23(24-30)31-38</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Save me, God, for the waters have come up to my neck!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>69:1-23(24-30)31-38</span><span><i>☾</i>73</span></span><span class="one">69:1-23(24-30)31-38</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 69:1-23(24-30)31-38</h3><p><b>1</b> Save me, God, for the waters have come up to my neck!</p>
 <p><b>2</b> I sink in deep mire, where there is no foothold. I have come into deep waters, where the floods overflow me.</p>
 <p><b>3</b> I am weary with my crying. My throat is dry. My eyes fail looking for my God.</p>
 <p><b>4</b> Those who hate me without a cause are more than the hairs of my head. Those who want to cut me off, being my enemies wrongfully, are mighty. I have to restore what I didn’t take away.</p>
@@ -61,13 +71,13 @@
 <p><b>33</b> For the LORD hears the needy, and doesn’t despise his captive people.</p>
 <p><b>34</b> Let heaven and earth praise him; the seas, and everything that moves therein!</p>
 <p><b>35</b> For God will save Zion, and build the cities of Judah. They shall settle there, and own it.</p>
-<p><b>36</b> The children also of his servants shall inherit it. Those who love his name shall dwell therein.</p>
+<p><b>36</b> The children also of his servants shall inherit it. Those who love his name shall dwell therein.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>73</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Surely God is good to Israel, to those who are pure in heart.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>69:1-23(24-30)31-38</span><span><i>☾</i>73</span></span><span class="one">73</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 73</h3><p><b>1</b> Surely God is good to Israel, to those who are pure in heart.</p>
 <p><b>2</b> But as for me, my feet were almost gone. My steps had nearly slipped.</p>
 <p><b>3</b> For I was envious of the arrogant, when I saw the prosperity of the wicked.</p>
 <p><b>4</b> For there are no struggles in their death, but their strength is firm.</p>
@@ -94,13 +104,13 @@
 <p><b>25</b> Whom do I have in heaven? There is no one on earth whom I desire besides you.</p>
 <p><b>26</b> My flesh and my heart fails, but God is the strength of my heart and my portion forever.</p>
 <p><b>27</b> For, behold, those who are far from you shall perish. You have destroyed all those who are unfaithful to you.</p>
-<p><b>28</b> But it is good for me to come close to God. I have made the Lord GOD my refuge, that I may tell of all your works.</p>
+<p><b>28</b> But it is good for me to come close to God. I have made the Lord GOD my refuge, that I may tell of all your works.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 24:1-27</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Abraham was old, and well advanced in age. The LORD had blessed Abraham in all things.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 24:1-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 24:1-27</h3><p><b>1</b> Abraham was old, and well advanced in age. The LORD had blessed Abraham in all things.</p>
 <p><b>2</b> Abraham said to his servant, the elder of his house, who ruled over all that he had, “Please put your hand under my thigh.</p>
 <p><b>3</b> I will make you swear by the LORD, the God of heaven and the God of the earth, that you shall not take a wife for my son of the daughters of the Canaanites, among whom I live.</p>
 <p><b>4</b> But you shall go to my country, and to my relatives, and take a wife for my son Isaac.”</p>
@@ -126,13 +136,13 @@
 <p><b>24</b> She said to him, “I am the daughter of Bethuel the son of Milcah, whom she bore to Nahor.”</p>
 <p><b>25</b> She said moreover to him, “We have both straw and feed enough, and room to lodge in.”</p>
 <p><b>26</b> The man bowed his head, and worshiped the LORD.</p>
-<p><b>27</b> He said, “Blessed be the LORD, the God of my master Abraham, who has not forsaken his loving kindness and his truth toward my master. As for me, the LORD has led me on the way to the house of my master’s relatives.”</p>
+<p><b>27</b> He said, “Blessed be the LORD, the God of my master Abraham, who has not forsaken his loving kindness and his truth toward my master. As for me, the LORD has led me on the way to the house of my master’s relatives.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 12:3-11</h3>
-<p class="edition">World English Bible</p><p><b>3</b> For consider him who has endured such contradiction of sinners against himself, that you don’t grow weary, fainting in your souls.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 12:3-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 12:3-11</h3><p><b>3</b> For consider him who has endured such contradiction of sinners against himself, that you don’t grow weary, fainting in your souls.</p>
 <p><b>4</b> You have not yet resisted to blood, striving against sin.</p>
 <p><b>5</b> You have forgotten the exhortation which reasons with you as with children, “My son, don’t take lightly the chastening of the Lord, nor faint when you are reproved by him;</p>
 <p><b>6</b> for whom the Lord loves, he disciplines, and chastises every son whom he receives.”</p>
@@ -140,13 +150,13 @@
 <p><b>8</b> But if you are without discipline, of which all have been made partakers, then you are illegitimate, and not children.</p>
 <p><b>9</b> Furthermore, we had the fathers of our flesh to chasten us, and we paid them respect. Shall we not much rather be in subjection to the Father of spirits and live?</p>
 <p><b>10</b> For they indeed for a few days disciplined us as seemed good to them, but he for our profit, that we may be partakers of his holiness.</p>
-<p><b>11</b> All chastening seems for the present to be not joyous but grievous; yet afterward it yields the peaceful fruit of righteousness to those who have been trained by it.</p>
+<p><b>11</b> All chastening seems for the present to be not joyous but grievous; yet afterward it yields the peaceful fruit of righteousness to those who have been trained by it.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 7:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> After these things, Jesus was walking in Galilee, for he wouldn’t walk in Judea, because the Jews sought to kill him.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 7:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 7:1-13</h3><p><b>1</b> After these things, Jesus was walking in Galilee, for he wouldn’t walk in Judea, because the Jews sought to kill him.</p>
 <p><b>2</b> Now the feast of the Jews, the Feast of Booths, was at hand.</p>
 <p><b>3</b> His brothers therefore said to him, “Depart from here and go into Judea, that your disciples also may see your works which you do.</p>
 <p><b>4</b> For no one does anything in secret while he seeks to be known openly. If you do these things, reveal yourself to the world.”</p>
@@ -158,13 +168,49 @@
 <p><b>10</b> But when his brothers had gone up to the feast, then he also went up, not publicly, but as it were in secret.</p>
 <p><b>11</b> The Jews therefore sought him at the feast, and said, “Where is he?”</p>
 <p><b>12</b> There was much murmuring among the multitudes concerning him. Some said, “He is a good man.” Others said, “Not so, but he leads the multitude astray.”</p>
-<p><b>13</b> Yet no one spoke openly of him for fear of the Jews.</p>
+<p><b>13</b> Yet no one spoke openly of him for fear of the Jews.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

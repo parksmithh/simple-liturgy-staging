@@ -7,26 +7,36 @@
   <title>Monday, March 18, 2030 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2030-03-18">Monday, March 18, 2030</time></h1>
-<p class="occasion">Week of 2 Lent · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, whose glory it is always to have mercy: Be gracious to all who have gone astray from your ways, and bring them again with penitent hearts and steadfast faith to embrace and hold fast the unchangeable truth of your Word, Jesus Christ your Son; who with you and the Holy Spirit lives and reigns, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>56, 57, [58]</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>64, 65</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 41:46-57</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 4:8-20(21)</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 3:7-19a</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2030-03-18">Mar 18, 2030</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 2 Lent · Y2</p>
+<img class="icon" src="lit-37-prayer.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 56, 57, [58]"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>56, 57, [58]</strong></a>
+<a href="#evening" aria-label="Evening Psalms 64, 65"><span class="single">Evening Psalms</span><strong><i>☾</i>64, 65</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 41:46-57">Old Testament<strong>Genesis 41:46-57</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 4:8-20(21)">New Testament<strong>1 Corinthians 4:8-20(21)</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 3:7-19a">Gospel<strong>Mark 3:7-19a</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Second Sunday in Lent</span></h2>
+
+<div class="text prayer"><p>O God, whose glory it is always to have mercy: Be gracious to all who have gone astray from your ways, and bring them again with penitent hearts and steadfast faith to embrace and hold fast the unchangeable truth of your Word, Jesus Christ your Son; who with you and the Holy Spirit lives and reigns, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>56, 57, [58]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 56</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>56, 57, [58]</span><span><i>☾</i>64, 65</span></span><span class="one">56, 57, [58]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 56</h3>
 <p><b>1</b> Be merciful to me, God, for man wants to swallow me up. All day long, he attacks and oppresses me.</p>
 <p><b>2</b> My enemies want to swallow me up all day long, for they are many who fight proudly against me.</p>
 <p><b>3</b> When I am afraid, I will put my trust in you.</p>
@@ -63,13 +73,13 @@
 <p><b>8</b> Let them be like a snail which melts and passes away, like the stillborn child, who has not seen the sun.</p>
 <p><b>9</b> Before your pots can feel the heat of the thorns, he will sweep away the green and the burning alike.</p>
 <p><b>10</b> The righteous shall rejoice when he sees the vengeance. He shall wash his feet in the blood of the wicked,</p>
-<p><b>11</b> so that men shall say, “Most certainly there is a reward for the righteous. Most certainly there is a God who judges the earth.”</p>
+<p><b>11</b> so that men shall say, “Most certainly there is a reward for the righteous. Most certainly there is a God who judges the earth.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>64, 65</h3>
-<p class="edition">World English Bible</p><h3>Psalm 64</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>56, 57, [58]</span><span><i>☾</i>64, 65</span></span><span class="one">64, 65</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 64</h3>
 <p><b>1</b> Hear my voice, God, in my complaint. Preserve my life from fear of the enemy.</p>
 <p><b>2</b> Hide me from the conspiracy of the wicked, from the noisy crowd of the ones doing evil;</p>
 <p><b>3</b> who sharpen their tongue like a sword, and aim their arrows, deadly words,</p>
@@ -93,13 +103,13 @@
 <p><b>10</b> You drench its furrows. You level its ridges. You soften it with showers. You bless it with a crop.</p>
 <p><b>11</b> You crown the year with your bounty. Your carts overflow with abundance.</p>
 <p><b>12</b> The wilderness grasslands overflow. The hills are clothed with gladness.</p>
-<p><b>13</b> The pastures are covered with flocks. The valleys also are clothed with grain. They shout for joy! They also sing.</p>
+<p><b>13</b> The pastures are covered with flocks. The valleys also are clothed with grain. They shout for joy! They also sing.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 41:46-57</h3>
-<p class="edition">World English Bible</p><p><b>46</b> Joseph was thirty years old when he stood before Pharaoh king of Egypt. Joseph went out from the presence of Pharaoh, and went throughout all the land of Egypt.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 41:46-57</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 41:46-57</h3><p><b>46</b> Joseph was thirty years old when he stood before Pharaoh king of Egypt. Joseph went out from the presence of Pharaoh, and went throughout all the land of Egypt.</p>
 <p><b>47</b> In the seven plenteous years the earth produced abundantly.</p>
 <p><b>48</b> He gathered up all the food of the seven years which were in the land of Egypt, and laid up the food in the cities. He stored food in each city from the fields around that city.</p>
 <p><b>49</b> Joseph laid up grain as the sand of the sea, very much, until he stopped counting, for it was without number.</p>
@@ -110,13 +120,13 @@
 <p><b>54</b> The seven years of famine began to come, just as Joseph had said. There was famine in all lands, but in all the land of Egypt there was bread.</p>
 <p><b>55</b> When all the land of Egypt was famished, the people cried to Pharaoh for bread, and Pharaoh said to all the Egyptians, “Go to Joseph. What he says to you, do.”</p>
 <p><b>56</b> The famine was over all the surface of the earth. Joseph opened all the store houses, and sold to the Egyptians. The famine was severe in the land of Egypt.</p>
-<p><b>57</b> All countries came into Egypt, to Joseph, to buy grain, because the famine was severe in all the earth.</p>
+<p><b>57</b> All countries came into Egypt, to Joseph, to buy grain, because the famine was severe in all the earth.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 4:8-20(21)</h3>
-<p class="edition">World English Bible</p><p><b>8</b> You are already filled. You have already become rich. You have come to reign without us. Yes, and I wish that you did reign, that we also might reign with you!</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 4:8-20(21)</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 4:8-20(21)</h3><p><b>8</b> You are already filled. You have already become rich. You have come to reign without us. Yes, and I wish that you did reign, that we also might reign with you!</p>
 <p><b>9</b> For I think that God has displayed us, the apostles, last of all, like men sentenced to death. For we are made a spectacle to the world, both to angels and men.</p>
 <p><b>10</b> We are fools for Christ’s sake, but you are wise in Christ. We are weak, but you are strong. You have honor, but we have dishonor.</p>
 <p><b>11</b> Even to this present hour we hunger, thirst, are naked, are beaten, and have no certain dwelling place.</p>
@@ -129,13 +139,13 @@
 <p><b>18</b> Now some are puffed up, as though I were not coming to you.</p>
 <p><b>19</b> But I will come to you shortly, if the Lord is willing. And I will know, not the word of those who are puffed up, but the power.</p>
 <p><b>20</b> For God’s Kingdom is not in word, but in power.</p>
-<p><b>21</b> What do you want? Shall I come to you with a rod, or in love and a spirit of gentleness?</p>
+<p><b>21</b> What do you want? Shall I come to you with a rod, or in love and a spirit of gentleness?</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 3:7-19a</h3>
-<p class="edition">World English Bible</p><p><b>7</b> Jesus withdrew to the sea with his disciples; and a great multitude followed him from Galilee, from Judea,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 3:7-19a</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 3:7-19a</h3><p><b>7</b> Jesus withdrew to the sea with his disciples; and a great multitude followed him from Galilee, from Judea,</p>
 <p><b>8</b> from Jerusalem, from Idumaea, beyond the Jordan, and those from around Tyre and Sidon. A great multitude, hearing what great things he did, came to him.</p>
 <p><b>9</b> He spoke to his disciples that a little boat should stay near him because of the crowd, so that they wouldn’t press on him.</p>
 <p><b>10</b> For he had healed many, so that as many as had diseases pressed on him that they might touch him.</p>
@@ -147,13 +157,49 @@
 <p><b>16</b> Simon (to whom he gave the name Peter);</p>
 <p><b>17</b> James the son of Zebedee; and John, the brother of James, (whom he called Boanerges, which means, Sons of Thunder);</p>
 <p><b>18</b> Andrew; Philip; Bartholomew; Matthew; Thomas; James, the son of Alphaeus; Thaddaeus; Simon the Zealot;</p>
-<p><b>19</b> and Judas Iscariot, who also betrayed him. Then he came into a house.</p>
+<p><b>19</b> and Judas Iscariot, who also betrayed him. Then he came into a house.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

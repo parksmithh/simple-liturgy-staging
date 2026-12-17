@@ -7,26 +7,36 @@
   <title>Thursday, December 30, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-12-30">Thursday, December 30, 2027</time></h1>
-<p class="occasion">Christmas and Following · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, you make us glad by the yearly festival of the birth of your only Son Jesus Christ: Grant that we, who joyfully receive him as our Redeemer, may with sure confidence behold him when he comes to be our Judge; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>20, 21:1-7(8-14)</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>23, 27</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Kings 17:17-24</strong></a>
-<a href="#second"><span>New Testament</span> <strong>3 John 1-14</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 4:46-54</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2027-12-30">Dec 30, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Christmas and Following · Y2</p>
+<img class="icon" src="lit-23-christmas-day.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 20, 21:1-7(8-14)"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>20, 21:1-7(8-14)</strong></a>
+<a href="#evening" aria-label="Evening Psalms 23, 27"><span class="single">Evening Psalms</span><strong><i>☾</i>23, 27</strong></a>
+<a href="#first" aria-label="Old Testament 1 Kings 17:17-24">Old Testament<strong>1 Kings 17:17-24</strong></a>
+<a href="#second" aria-label="New Testament 3 John 1-14">New Testament<strong>3 John 1-14</strong></a>
+<a href="#gospel" aria-label="Gospel John 4:46-54">Gospel<strong>John 4:46-54</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for The Nativity of Our Lord: Christmas Day</span></h2>
+
+<div class="text prayer"><p>O God, you make us glad by the yearly festival of the birth of your only Son Jesus Christ: Grant that we, who joyfully receive him as our Redeemer, may with sure confidence behold him when he comes to be our Judge; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>20, 21:1-7(8-14)</h3>
-<p class="edition">World English Bible</p><h3>Psalm 20</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>20, 21:1-7(8-14)</span><span><i>☾</i>23, 27</span></span><span class="one">20, 21:1-7(8-14)</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 20</h3>
 <p><b>1</b> May the LORD answer you in the day of trouble. May the name of the God of Jacob set you up on high,</p>
 <p><b>2</b> send you help from the sanctuary, grant you support from Zion,</p>
 <p><b>3</b> remember all your offerings, and accept your burned sacrifice. Selah.</p>
@@ -49,13 +59,13 @@
 <p><b>10</b> You will destroy their descendants from the earth, their posterity from among the children of men.</p>
 <p><b>11</b> For they intended evil against you. They plotted evil against you which cannot succeed.</p>
 <p><b>12</b> For you will make them turn their back, when you aim drawn bows at their face.</p>
-<p><b>13</b> Be exalted, LORD, in your strength, so we will sing and praise your power.</p>
+<p><b>13</b> Be exalted, LORD, in your strength, so we will sing and praise your power.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>23, 27</h3>
-<p class="edition">World English Bible</p><h3>Psalm 23</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>20, 21:1-7(8-14)</span><span><i>☾</i>23, 27</span></span><span class="one">23, 27</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 23</h3>
 <p><b>1</b> The LORD is my shepherd; I shall lack nothing.</p>
 <p><b>2</b> He makes me lie down in green pastures. He leads me beside still waters.</p>
 <p><b>3</b> He restores my soul. He guides me in the paths of righteousness for his name’s sake.</p>
@@ -76,32 +86,32 @@
 <p><b>11</b> Teach me your way, LORD. Lead me in a straight path, because of my enemies.</p>
 <p><b>12</b> Don’t deliver me over to the desire of my adversaries, for false witnesses have risen up against me, such as breathe out cruelty.</p>
 <p><b>13</b> I am still confident of this: I will see the goodness of the LORD in the land of the living.</p>
-<p><b>14</b> Wait for the LORD. Be strong, and let your heart take courage. Yes, wait for the LORD.</p>
+<p><b>14</b> Wait for the LORD. Be strong, and let your heart take courage. Yes, wait for the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Kings 17:17-24</h3>
-<p class="edition">World English Bible</p><p><b>17</b> After these things, the son of the woman, the mistress of the house, became sick; and his sickness was so severe that there was no breath left in him.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Kings 17:17-24</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Kings 17:17-24</h3><p><b>17</b> After these things, the son of the woman, the mistress of the house, became sick; and his sickness was so severe that there was no breath left in him.</p>
 <p><b>18</b> She said to Elijah, “What have I to do with you, you man of God? You have come to me to bring my sin to memory, and to kill my son!”</p>
 <p><b>19</b> He said to her, “Give me your son.” He took him out of her bosom, and carried him up into the room where he stayed, and laid him on his own bed.</p>
 <p><b>20</b> He cried to the LORD and said, “LORD my God, have you also brought evil on the widow with whom I am staying, by killing her son?”</p>
 <p><b>21</b> He stretched himself on the child three times, and cried to the LORD and said, “LORD my God, please let this child’s soul come into him again.”</p>
 <p><b>22</b> The LORD listened to the voice of Elijah; and the soul of the child came into him again, and he revived.</p>
 <p><b>23</b> Elijah took the child and brought him down out of the room into the house, and delivered him to his mother; and Elijah said, “Behold, your son lives.”</p>
-<p><b>24</b> The woman said to Elijah, “Now I know that you are a man of God, and that the LORD’s word in your mouth is truth.”</p>
+<p><b>24</b> The woman said to Elijah, “Now I know that you are a man of God, and that the LORD’s word in your mouth is truth.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>3 John 1-14</h3>
-<p>Only the citation is available for this reading.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">3 John 1-14</h3>
+<p class="edition"></p><div class="text" data-source="kjv"><h3 class="cite">3 John 1-14</h3>This passage is not in this translation.</div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 4:46-54</h3>
-<p class="edition">World English Bible</p><p><b>46</b> Jesus came therefore again to Cana of Galilee, where he made the water into wine. There was a certain nobleman whose son was sick at Capernaum.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 4:46-54</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 4:46-54</h3><p><b>46</b> Jesus came therefore again to Cana of Galilee, where he made the water into wine. There was a certain nobleman whose son was sick at Capernaum.</p>
 <p><b>47</b> When he heard that Jesus had come out of Judea into Galilee, he went to him and begged him that he would come down and heal his son, for he was at the point of death.</p>
 <p><b>48</b> Jesus therefore said to him, “Unless you people see signs and wonders, you will in no way believe.”</p>
 <p><b>49</b> The nobleman said to him, “Sir, come down before my child dies.”</p>
@@ -109,13 +119,49 @@
 <p><b>51</b> As he was going down, his servants met him and reported, saying “Your child lives!”</p>
 <p><b>52</b> So he inquired of them the hour when he began to get better. They said therefore to him, “Yesterday at the seventh hour, the fever left him.”</p>
 <p><b>53</b> So the father knew that it was at that hour in which Jesus said to him, “Your son lives.” He believed, as did his whole house.</p>
-<p><b>54</b> This is again the second sign that Jesus did, having come out of Judea into Galilee.</p>
+<p><b>54</b> This is again the second sign that Jesus did, having come out of Judea into Galilee.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

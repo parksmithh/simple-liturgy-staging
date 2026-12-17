@@ -7,26 +7,36 @@
   <title>Tuesday, October 31, 2028 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2028-10-31">Tuesday, October 31, 2028</time></h1>
-<p class="occasion">Week of Proper 25 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, increase in us the gifts of faith, hope, and charity; and, that we may obtain what you promise, make us love what you command; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>45</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>47, 48</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ecclus. 24:1-12</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 11:14-19</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 11:27-36</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2028-10-31">Oct 31, 2028</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 25 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 45"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>45</strong></a>
+<a href="#evening" aria-label="Evening Psalms 47, 48"><span class="single">Evening Psalms</span><strong><i>☾</i>47, 48</strong></a>
+<a href="#first" aria-label="Old Testament Ecclus. 24:1-12">Old Testament<strong>Ecclus. 24:1-12</strong></a>
+<a href="#second" aria-label="New Testament Revelation 11:14-19">New Testament<strong>Revelation 11:14-19</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 11:27-36">Gospel<strong>Luke 11:27-36</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 25</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, increase in us the gifts of faith, hope, and charity; and, that we may obtain what you promise, make us love what you command; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>45</h3>
-<p class="edition">World English Bible</p><p><b>1</b> My heart overflows with a noble theme. I recite my verses for the king. My tongue is like the pen of a skillful writer.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>45</span><span><i>☾</i>47, 48</span></span><span class="one">45</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 45</h3><p><b>1</b> My heart overflows with a noble theme. I recite my verses for the king. My tongue is like the pen of a skillful writer.</p>
 <p><b>2</b> You are the most excellent of the sons of men. Grace has anointed your lips, therefore God has blessed you forever.</p>
 <p><b>3</b> Strap your sword on your thigh, O mighty one, in your splendor and your majesty.</p>
 <p><b>4</b> In your majesty ride on victoriously on behalf of truth, humility, and righteousness. Let your right hand display awesome deeds.</p>
@@ -42,13 +52,13 @@
 <p><b>14</b> She shall be led to the king in embroidered work. The virgins, her companions who follow her, shall be brought to you.</p>
 <p><b>15</b> With gladness and rejoicing they shall be led. They shall enter into the king’s palace.</p>
 <p><b>16</b> Your sons will take the place of your fathers. You shall make them princes in all the earth.</p>
-<p><b>17</b> I will make your name to be remembered in all generations. Therefore the peoples shall give you thanks forever and ever.</p>
+<p><b>17</b> I will make your name to be remembered in all generations. Therefore the peoples shall give you thanks forever and ever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>47, 48</h3>
-<p class="edition">World English Bible</p><h3>Psalm 47</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>45</span><span><i>☾</i>47, 48</span></span><span class="one">47, 48</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 47</h3>
 <p><b>1</b> Oh clap your hands, all you nations. Shout to God with the voice of triumph!</p>
 <p><b>2</b> For the LORD Most High is awesome. He is a great King over all the earth.</p>
 <p><b>3</b> He subdues nations under us, and peoples under our feet.</p>
@@ -72,13 +82,13 @@
 <p><b>11</b> Let Mount Zion be glad! Let the daughters of Judah rejoice because of your judgments.</p>
 <p><b>12</b> Walk about Zion, and go around her. Number its towers.</p>
 <p><b>13</b> Notice her bulwarks. Consider her palaces, that you may tell it to the next generation.</p>
-<p><b>14</b> For this God is our God forever and ever. He will be our guide even to death.</p>
+<p><b>14</b> For this God is our God forever and ever. He will be our guide even to death.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ecclus. 24:1-12</h3>
-<p class="edition">King James Version</p><p><b>1</b> Wisdom shall praise herself, and shall glory in the midst of her people.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ecclus. 24:1-12</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">Ecclus. 24:1-12</h3><p><b>1</b> Wisdom shall praise herself, and shall glory in the midst of her people.</p>
 <p><b>2</b> In the congregation of the most High shall she open her mouth, and triumph before his power.</p>
 <p><b>3</b> I came out of the mouth of the most High, and covered the earth as a cloud.</p>
 <p><b>4</b> I dwelt in high places, and my throne is in a cloudy pillar.</p>
@@ -89,24 +99,24 @@
 <p><b>9</b> He created me from the beginning before the world, and I shall never fail.</p>
 <p><b>10</b> In the holy tabernacle I served before him; and so was I established in Sion.</p>
 <p><b>11</b> Likewise in the beloved city he gave me rest, and in Jerusalem was my power.</p>
-<p><b>12</b> And I took root in an honourable people, even in the portion of the Lord’s inheritance.</p>
+<p><b>12</b> And I took root in an honourable people, even in the portion of the Lord’s inheritance.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 11:14-19</h3>
-<p class="edition">World English Bible</p><p><b>14</b> The second woe is past. Behold, the third woe comes quickly.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 11:14-19</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 11:14-19</h3><p><b>14</b> The second woe is past. Behold, the third woe comes quickly.</p>
 <p><b>15</b> The seventh angel sounded, and great voices in heaven followed, saying, “The kingdom of the world has become the Kingdom of our Lord and of his Christ. He will reign forever and ever!”</p>
 <p><b>16</b> The twenty-four elders, who sit on their thrones before God’s throne, fell on their faces and worshiped God,</p>
 <p><b>17</b> saying: “We give you thanks, Lord God, the Almighty, the one who is and who was, because you have taken your great power and reigned.</p>
 <p><b>18</b> The nations were angry, and your wrath came, as did the time for the dead to be judged, and to give your bondservants the prophets, their reward, as well as to the saints and those who fear your name, to the small and the great, and to destroy those who destroy the earth.”</p>
-<p><b>19</b> God’s temple that is in heaven was opened, and the ark of the Lord’s covenant was seen in his temple. Lightnings, sounds, thunders, an earthquake, and great hail followed.</p>
+<p><b>19</b> God’s temple that is in heaven was opened, and the ark of the Lord’s covenant was seen in his temple. Lightnings, sounds, thunders, an earthquake, and great hail followed.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 11:27-36</h3>
-<p class="edition">World English Bible</p><p><b>27</b> It came to pass, as he said these things, a certain woman out of the multitude lifted up her voice and said to him, “Blessed is the womb that bore you, and the breasts which nursed you!”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 11:27-36</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 11:27-36</h3><p><b>27</b> It came to pass, as he said these things, a certain woman out of the multitude lifted up her voice and said to him, “Blessed is the womb that bore you, and the breasts which nursed you!”</p>
 <p><b>28</b> But he said, “On the contrary, blessed are those who hear the word of God, and keep it.”</p>
 <p><b>29</b> When the multitudes were gathering together to him, he began to say, “This is an evil generation. It seeks after a sign. No sign will be given to it but the sign of Jonah the prophet.</p>
 <p><b>30</b> For even as Jonah became a sign to the Ninevites, so the Son of Man will also be to this generation.</p>
@@ -115,13 +125,49 @@
 <p><b>33</b> “No one, when he has lit a lamp, puts it in a cellar or under a basket, but on a stand, that those who come in may see the light.</p>
 <p><b>34</b> The lamp of the body is the eye. Therefore when your eye is good, your whole body is also full of light; but when it is evil, your body also is full of darkness.</p>
 <p><b>35</b> Therefore see whether the light that is in you isn’t darkness.</p>
-<p><b>36</b> If therefore your whole body is full of light, having no part dark, it will be wholly full of light, as when the lamp with its bright shining gives you light.”</p>
+<p><b>36</b> If therefore your whole body is full of light, having no part dark, it will be wholly full of light, as when the lamp with its bright shining gives you light.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

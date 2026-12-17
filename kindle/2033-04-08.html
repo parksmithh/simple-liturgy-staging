@@ -7,32 +7,42 @@
   <title>Friday, April 8, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-04-08">Friday, April 8, 2033</time></h1>
-<p class="occasion">Week of 5 Lent · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, you alone can bring into order the unruly wills and affections of sinners: Grant your people grace to love what you command and desire what you promise; that, among the swift and varied changes of the world, our hearts may surely there be fixed where true joys are to be found; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>95* &amp; 22</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>141, 143:1-11(12)</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Jeremiah 29:1, 4-13</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Romans 11:13-24</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 11:1-27, or 12:1-10</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2033-04-08">Apr 8, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 5 Lent · Y1</p>
+<img class="icon" src="lit-37-prayer.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 95* &amp; 22"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>95* &amp; 22</strong></a>
+<a href="#evening" aria-label="Evening Psalms 141, 143:1-11(12)"><span class="single">Evening Psalms</span><strong><i>☾</i>141, 143:1-11(12)</strong></a>
+<a href="#first" aria-label="Old Testament Jeremiah 29:1, 4-13">Old Testament<strong>Jeremiah 29:1, 4-13</strong></a>
+<a href="#second" aria-label="New Testament Romans 11:13-24">New Testament<strong>Romans 11:13-24</strong></a>
+<a href="#gospel" aria-label="Gospel John 11:1-27, or 12:1-10">Gospel<strong>John 11:1-27, or 12:1-10</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fifth Sunday in Lent</span></h2>
+
+<div class="text prayer"><p>Almighty God, you alone can bring into order the unruly wills and affections of sinners: Grant your people grace to love what you command and desire what you promise; that, among the swift and varied changes of the world, our hearts may surely there be fixed where true joys are to be found; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>95* &amp; 22</h3>
-<p>Only the citation is available for this reading.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>95* &amp; 22</span><span><i>☾</i>141, 143:1-11(12)</span></span><span class="one">95* &amp; 22</span></h3>
+<p class="edition"></p><div class="text" data-source="kjv"><h3 class="cite">Psalm 95* &amp; 22</h3>This passage is not in this translation.</div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>141, 143:1-11(12)</h3>
-<p class="edition">World English Bible</p><h3>Psalm 141</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>95* &amp; 22</span><span><i>☾</i>141, 143:1-11(12)</span></span><span class="one">141, 143:1-11(12)</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 141</h3>
 <p><b>1</b> LORD, I have called on you. Come to me quickly! Listen to my voice when I call to you.</p>
 <p><b>2</b> Let my prayer be set before you like incense; the lifting up of my hands like the evening sacrifice.</p>
 <p><b>3</b> Set a watch, LORD, before my mouth. Keep the door of my lips.</p>
@@ -55,13 +65,13 @@
 <p><b>9</b> Deliver me, LORD, from my enemies. I flee to you to hide me.</p>
 <p><b>10</b> Teach me to do your will, for you are my God. Your Spirit is good. Lead me in the land of uprightness.</p>
 <p><b>11</b> Revive me, LORD, for your name’s sake. In your righteousness, bring my soul out of trouble.</p>
-<p><b>12</b> In your loving kindness, cut off my enemies, and destroy all those who afflict my soul, for I am your servant.</p>
+<p><b>12</b> In your loving kindness, cut off my enemies, and destroy all those who afflict my soul, for I am your servant.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Jeremiah 29:1, 4-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now these are the words of the letter that Jeremiah the prophet sent from Jerusalem to the residue of the elders of the captivity, and to the priests, to the prophets, and to all the people whom Nebuchadnezzar had carried away captive from Jerusalem to Babylon,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Jeremiah 29:1, 4-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Jeremiah 29:1, 4-13</h3><p><b>1</b> Now these are the words of the letter that Jeremiah the prophet sent from Jerusalem to the residue of the elders of the captivity, and to the priests, to the prophets, and to all the people whom Nebuchadnezzar had carried away captive from Jerusalem to Babylon,</p>
 <p><b>4</b> The LORD of Armies, the God of Israel, says to all the captives whom I have caused to be carried away captive from Jerusalem to Babylon:</p>
 <p><b>5</b> “Build houses and dwell in them. Plant gardens and eat their fruit.</p>
 <p><b>6</b> Take wives and father sons and daughters. Take wives for your sons, and give your daughters to husbands, that they may bear sons and daughters. Multiply there, and don’t be diminished.</p>
@@ -71,13 +81,13 @@
 <p><b>10</b> For the LORD says, “After seventy years are accomplished for Babylon, I will visit you and perform my good word toward you, in causing you to return to this place.</p>
 <p><b>11</b> For I know the thoughts that I think toward you,” says the LORD, “thoughts of peace, and not of evil, to give you hope and a future.</p>
 <p><b>12</b> You shall call on me, and you shall go and pray to me, and I will listen to you.</p>
-<p><b>13</b> You shall seek me and find me, when you search for me with all your heart.</p>
+<p><b>13</b> You shall seek me and find me, when you search for me with all your heart.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Romans 11:13-24</h3>
-<p class="edition">World English Bible</p><p><b>13</b> For I speak to you who are Gentiles. Since then as I am an apostle to Gentiles, I glorify my ministry,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Romans 11:13-24</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Romans 11:13-24</h3><p><b>13</b> For I speak to you who are Gentiles. Since then as I am an apostle to Gentiles, I glorify my ministry,</p>
 <p><b>14</b> if by any means I may provoke to jealousy those who are my flesh, and may save some of them.</p>
 <p><b>15</b> For if the rejection of them is the reconciling of the world, what would their acceptance be, but life from the dead?</p>
 <p><b>16</b> If the first fruit is holy, so is the lump. If the root is holy, so are the branches.</p>
@@ -88,13 +98,13 @@
 <p><b>21</b> for if God didn’t spare the natural branches, neither will he spare you.</p>
 <p><b>22</b> See then the goodness and severity of God. Toward those who fell, severity; but toward you, goodness, if you continue in his goodness; otherwise you also will be cut off.</p>
 <p><b>23</b> They also, if they don’t continue in their unbelief, will be grafted in, for God is able to graft them in again.</p>
-<p><b>24</b> For if you were cut out of that which is by nature a wild olive tree, and were grafted contrary to nature into a good olive tree, how much more will these, which are the natural branches, be grafted into their own olive tree?</p>
+<p><b>24</b> For if you were cut out of that which is by nature a wild olive tree, and were grafted contrary to nature into a good olive tree, how much more will these, which are the natural branches, be grafted into their own olive tree?</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 11:1-27, or 12:1-10</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now a certain man was sick, Lazarus from Bethany, of the village of Mary and her sister, Martha.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 11:1-27, or 12:1-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 11:1-27, or 12:1-10</h3><p><b>1</b> Now a certain man was sick, Lazarus from Bethany, of the village of Mary and her sister, Martha.</p>
 <p><b>2</b> It was that Mary who had anointed the Lord with ointment and wiped his feet with her hair, whose brother Lazarus was sick.</p>
 <p><b>3</b> The sisters therefore sent to him, saying, “Lord, behold, he for whom you have great affection is sick.”</p>
 <p><b>4</b> But when Jesus heard it, he said, “This sickness is not to death, but for the glory of God, that God’s Son may be glorified by it.”</p>
@@ -120,13 +130,49 @@
 <p><b>24</b> Martha said to him, “I know that he will rise again in the resurrection at the last day.”</p>
 <p><b>25</b> Jesus said to her, “I am the resurrection and the life. He who believes in me will still live, even if he dies.</p>
 <p><b>26</b> Whoever lives and believes in me will never die. Do you believe this?”</p>
-<p><b>27</b> She said to him, “Yes, Lord. I have come to believe that you are the Christ, God’s Son, he who comes into the world.”</p>
+<p><b>27</b> She said to him, “Yes, Lord. I have come to believe that you are the Christ, God’s Son, he who comes into the world.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Sunday, August 28, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-08-28">Sunday, August 28, 2033</time></h1>
-<p class="occasion">Week of Proper 17 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Lord of all power and might, the author and giver of all good things: Graft in our hearts the love of your Name; increase in us true religion; nourish us with all goodness; and bring forth in us the fruit of good works; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>148, 149, 150</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>114, 115</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Kings 8:22-30(31-40)</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Timothy 4:7b-16</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 8:47-59</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2033-08-28">Aug 28, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 17 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 148, 149, 150"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>148, 149, 150</strong></a>
+<a href="#evening" aria-label="Evening Psalms 114, 115"><span class="single">Evening Psalms</span><strong><i>☾</i>114, 115</strong></a>
+<a href="#first" aria-label="Old Testament 1 Kings 8:22-30(31-40)">Old Testament<strong>1 Kings 8:22-30(31-40)</strong></a>
+<a href="#second" aria-label="New Testament 1 Timothy 4:7b-16">New Testament<strong>1 Timothy 4:7b-16</strong></a>
+<a href="#gospel" aria-label="Gospel John 8:47-59">Gospel<strong>John 8:47-59</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 17</span></h2>
+
+<div class="text prayer"><p>Lord of all power and might, the author and giver of all good things: Graft in our hearts the love of your Name; increase in us true religion; nourish us with all goodness; and bring forth in us the fruit of good works; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>148, 149, 150</h3>
-<p class="edition">World English Bible</p><h3>Psalm 148</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>148, 149, 150</span><span><i>☾</i>114, 115</span></span><span class="one">148, 149, 150</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 148</h3>
 <p><b>1</b> Praise the LORD! Praise the LORD from the heavens! Praise him in the heights!</p>
 <p><b>2</b> Praise him, all his angels! Praise him, all his army!</p>
 <p><b>3</b> Praise him, sun and moon! Praise him, all you shining stars!</p>
@@ -57,13 +67,13 @@
 <p><b>3</b> Praise him with the sounding of the trumpet! Praise him with harp and lyre!</p>
 <p><b>4</b> Praise him with tambourine and dancing! Praise him with stringed instruments and flute!</p>
 <p><b>5</b> Praise him with loud cymbals! Praise him with resounding cymbals!</p>
-<p><b>6</b> Let everything that has breath praise the LORD! Praise the LORD!</p>
+<p><b>6</b> Let everything that has breath praise the LORD! Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>114, 115</h3>
-<p class="edition">World English Bible</p><h3>Psalm 114</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>148, 149, 150</span><span><i>☾</i>114, 115</span></span><span class="one">114, 115</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 114</h3>
 <p><b>1</b> When Israel went out of Egypt, the house of Jacob from a people of foreign language,</p>
 <p><b>2</b> Judah became his sanctuary, Israel his dominion.</p>
 <p><b>3</b> The sea saw it, and fled. The Jordan was driven back.</p>
@@ -90,13 +100,13 @@
 <p><b>15</b> Blessed are you by the LORD, who made heaven and earth.</p>
 <p><b>16</b> The heavens are the LORD’s heavens, but he has given the earth to the children of men.</p>
 <p><b>17</b> The dead don’t praise the LORD, nor any who go down into silence,</p>
-<p><b>18</b> but we will bless the LORD, from this time forward and forever more. Praise the LORD!</p>
+<p><b>18</b> but we will bless the LORD, from this time forward and forever more. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Kings 8:22-30(31-40)</h3>
-<p class="edition">World English Bible</p><p><b>22</b> Solomon stood before the LORD’s altar in the presence of all the assembly of Israel, and spread out his hands toward heaven;</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Kings 8:22-30(31-40)</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Kings 8:22-30(31-40)</h3><p><b>22</b> Solomon stood before the LORD’s altar in the presence of all the assembly of Israel, and spread out his hands toward heaven;</p>
 <p><b>23</b> and he said, “LORD, the God of Israel, there is no God like you, in heaven above, or on earth beneath; who keeps covenant and loving kindness with your servants who walk before you with all their heart;</p>
 <p><b>24</b> who has kept with your servant David my father that which you promised him. Yes, you spoke with your mouth, and have fulfilled it with your hand, as it is today.</p>
 <p><b>25</b> Now therefore, may LORD, the God of Israel, keep with your servant David my father that which you have promised him, saying, ‘There shall not fail from you a man in my sight to sit on the throne of Israel, if only your children take heed to their way, to walk before me as you have walked before me.’</p>
@@ -114,13 +124,13 @@
 <p><b>37</b> “If there is famine in the land, if there is pestilence, if there is blight, mildew, locust or caterpillar; if their enemy besieges them in the land of their cities, whatever plague, whatever sickness there is,</p>
 <p><b>38</b> whatever prayer and supplication is made by any man, or by all your people Israel, who shall each know the plague of his own heart, and spread out his hands toward this house,</p>
 <p><b>39</b> then hear in heaven, your dwelling place, and forgive, and act, and give to every man according to all his ways, whose heart you know (for you, even you only, know the hearts of all the children of men);</p>
-<p><b>40</b> that they may fear you all the days that they live in the land which you gave to our fathers.</p>
+<p><b>40</b> that they may fear you all the days that they live in the land which you gave to our fathers.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Timothy 4:7b-16</h3>
-<p class="edition">World English Bible</p><p><b>7</b> But refuse profane and old wives’ fables. Exercise yourself toward godliness.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Timothy 4:7b-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Timothy 4:7b-16</h3><p><b>7</b> But refuse profane and old wives’ fables. Exercise yourself toward godliness.</p>
 <p><b>8</b> For bodily exercise has some value, but godliness has value in all things, having the promise of the life which is now and of that which is to come.</p>
 <p><b>9</b> This saying is faithful and worthy of all acceptance.</p>
 <p><b>10</b> For to this end we both labor and suffer reproach, because we have set our trust in the living God, who is the Savior of all men, especially of those who believe.</p>
@@ -129,13 +139,13 @@
 <p><b>13</b> Until I come, pay attention to reading, to exhortation, and to teaching.</p>
 <p><b>14</b> Don’t neglect the gift that is in you, which was given to you by prophecy with the laying on of the hands of the elders.</p>
 <p><b>15</b> Be diligent in these things. Give yourself wholly to them, that your progress may be revealed to all.</p>
-<p><b>16</b> Pay attention to yourself and to your teaching. Continue in these things, for in doing this you will save both yourself and those who hear you.</p>
+<p><b>16</b> Pay attention to yourself and to your teaching. Continue in these things, for in doing this you will save both yourself and those who hear you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 8:47-59</h3>
-<p class="edition">World English Bible</p><p><b>47</b> He who is of God hears the words of God. For this cause you don’t hear, because you are not of God.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 8:47-59</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 8:47-59</h3><p><b>47</b> He who is of God hears the words of God. For this cause you don’t hear, because you are not of God.”</p>
 <p><b>48</b> Then the Jews answered him, “Don’t we say well that you are a Samaritan, and have a demon?”</p>
 <p><b>49</b> Jesus answered, “I don’t have a demon, but I honor my Father and you dishonor me.</p>
 <p><b>50</b> But I don’t seek my own glory. There is one who seeks and judges.</p>
@@ -147,13 +157,49 @@
 <p><b>56</b> Your father Abraham rejoiced to see my day. He saw it and was glad.”</p>
 <p><b>57</b> The Jews therefore said to him, “You are not yet fifty years old! Have you seen Abraham?”</p>
 <p><b>58</b> Jesus said to them, “Most certainly, I tell you, before Abraham came into existence, I AM.”</p>
-<p><b>59</b> Therefore they took up stones to throw at him, but Jesus hid himself and went out of the temple, having gone through the middle of them, and so passed by.</p>
+<p><b>59</b> Therefore they took up stones to throw at him, but Jesus hid himself and went out of the temple, having gone through the middle of them, and so passed by.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

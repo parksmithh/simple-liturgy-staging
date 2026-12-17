@@ -7,26 +7,36 @@
   <title>Thursday, September 28, 2028 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2028-09-28">Thursday, September 28, 2028</time></h1>
-<p class="occasion">Week of Proper 20 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Grant us, Lord, not to be anxious about earthly things, but to love things heavenly; and even now, while we are placed among things that are passing away, to hold fast to those that shall endure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>[83] or 116, 117</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>85, 86</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Esther 7:1-10*</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 19:11-20</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 4:14-30</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2028-09-28">Sep 28, 2028</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 20 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms [83] or 116, 117"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>[83] or 116, 117</strong></a>
+<a href="#evening" aria-label="Evening Psalms 85, 86"><span class="single">Evening Psalms</span><strong><i>☾</i>85, 86</strong></a>
+<a href="#first" aria-label="Old Testament Esther 7:1-10*">Old Testament<strong>Esther 7:1-10*</strong></a>
+<a href="#second" aria-label="New Testament Acts 19:11-20">New Testament<strong>Acts 19:11-20</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 4:14-30">Gospel<strong>Luke 4:14-30</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 20</span></h2>
+
+<div class="text prayer"><p>Grant us, Lord, not to be anxious about earthly things, but to love things heavenly; and even now, while we are placed among things that are passing away, to hold fast to those that shall endure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>[83] or 116, 117</h3>
-<p class="edition">World English Bible</p><h3>Psalm 83</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[83] or 116, 117</span><span><i>☾</i>85, 86</span></span><span class="one">[83] or 116, 117</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 83</h3>
 <p><b>1</b> God, don’t keep silent. Don’t keep silent, and don’t be still, God.</p>
 <p><b>2</b> For, behold, your enemies are stirred up. Those who hate you have lifted up their heads.</p>
 <p><b>3</b> They conspire with cunning against your people. They plot against your cherished ones.</p>
@@ -47,13 +57,13 @@
 <p><b>18</b> that they may know that you alone, whose name is the LORD, are the Most High over all the earth.</p>
 <h3>Psalm 117</h3>
 <p><b>1</b> Praise the LORD, all you nations! Extol him, all you peoples!</p>
-<p><b>2</b> For his loving kindness is great toward us. The LORD’s faithfulness endures forever. Praise the LORD!</p>
+<p><b>2</b> For his loving kindness is great toward us. The LORD’s faithfulness endures forever. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>85, 86</h3>
-<p class="edition">World English Bible</p><h3>Psalm 85</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[83] or 116, 117</span><span><i>☾</i>85, 86</span></span><span class="one">85, 86</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 85</h3>
 <p><b>1</b> LORD, you have been favorable to your land. You have restored the fortunes of Jacob.</p>
 <p><b>2</b> You have forgiven the iniquity of your people. You have covered all their sin. Selah.</p>
 <p><b>3</b> You have taken away all your wrath. You have turned from the fierceness of your anger.</p>
@@ -84,13 +94,13 @@
 <p><b>14</b> God, the proud have risen up against me. A company of violent men have sought after my soul, and they don’t hold regard for you before them.</p>
 <p><b>15</b> But you, Lord, are a merciful and gracious God, slow to anger, and abundant in loving kindness and truth.</p>
 <p><b>16</b> Turn to me, and have mercy on me! Give your strength to your servant. Save the son of your servant.</p>
-<p><b>17</b> Show me a sign of your goodness, that those who hate me may see it, and be shamed, because you, LORD, have helped me, and comforted me.</p>
+<p><b>17</b> Show me a sign of your goodness, that those who hate me may see it, and be shamed, because you, LORD, have helped me, and comforted me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Esther 7:1-10*</h3>
-<p class="edition">World English Bible</p><p><b>1</b> So the king and Haman came to banquet with Esther the queen.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Esther 7:1-10*</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Esther 7:1-10*</h3><p><b>1</b> So the king and Haman came to banquet with Esther the queen.</p>
 <p><b>2</b> The king said again to Esther on the second day at the banquet of wine, “What is your petition, queen Esther? It shall be granted you. What is your request? Even to the half of the kingdom it shall be performed.”</p>
 <p><b>3</b> Then Esther the queen answered, “If I have found favor in your sight, O king, and if it pleases the king, let my life be given me at my petition, and my people at my request.</p>
 <p><b>4</b> For we are sold, I and my people, to be destroyed, to be slain, and to perish. But if we had been sold for male and female slaves, I would have held my peace, although the adversary could not have compensated for the king’s loss.”</p>
@@ -99,13 +109,13 @@
 <p><b>7</b> The king arose in his wrath from the banquet of wine and went into the palace garden. Haman stood up to make request for his life to Esther the queen, for he saw that there was evil determined against him by the king.</p>
 <p><b>8</b> Then the king returned out of the palace garden into the place of the banquet of wine; and Haman had fallen on the couch where Esther was. Then the king said, “Will he even assault the queen in front of me in the house?” As the word went out of the king’s mouth, they covered Haman’s face.</p>
 <p><b>9</b> Then Harbonah, one of the eunuchs who were with the king, said, “Behold, the gallows fifty cubits high, which Haman has made for Mordecai, who spoke good for the king, is standing at Haman’s house.” The king said, “Hang him on it!”</p>
-<p><b>10</b> So they hanged Haman on the gallows that he had prepared for Mordecai. Then the king’s wrath was pacified.</p>
+<p><b>10</b> So they hanged Haman on the gallows that he had prepared for Mordecai. Then the king’s wrath was pacified.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 19:11-20</h3>
-<p class="edition">World English Bible</p><p><b>11</b> God worked special miracles by the hands of Paul,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 19:11-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 19:11-20</h3><p><b>11</b> God worked special miracles by the hands of Paul,</p>
 <p><b>12</b> so that even handkerchiefs or aprons were carried away from his body to the sick, and the diseases departed from them, and the evil spirits went out.</p>
 <p><b>13</b> But some of the itinerant Jews, exorcists, took on themselves to invoke over those who had the evil spirits the name of the Lord Jesus, saying, “We adjure you by Jesus whom Paul preaches.”</p>
 <p><b>14</b> There were seven sons of one Sceva, a Jewish chief priest, who did this.</p>
@@ -114,13 +124,13 @@
 <p><b>17</b> This became known to all, both Jews and Greeks, who lived at Ephesus. Fear fell on them all, and the name of the Lord Jesus was magnified.</p>
 <p><b>18</b> Many also of those who had believed came, confessing and declaring their deeds.</p>
 <p><b>19</b> Many of those who practiced magical arts brought their books together and burned them in the sight of all. They counted their price, and found it to be fifty thousand pieces of silver.</p>
-<p><b>20</b> So the word of the Lord was growing and becoming mighty.</p>
+<p><b>20</b> So the word of the Lord was growing and becoming mighty.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 4:14-30</h3>
-<p class="edition">World English Bible</p><p><b>14</b> Jesus returned in the power of the Spirit into Galilee, and news about him spread through all the surrounding area.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 4:14-30</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 4:14-30</h3><p><b>14</b> Jesus returned in the power of the Spirit into Galilee, and news about him spread through all the surrounding area.</p>
 <p><b>15</b> He taught in their synagogues, being glorified by all.</p>
 <p><b>16</b> He came to Nazareth, where he had been brought up. He entered, as was his custom, into the synagogue on the Sabbath day, and stood up to read.</p>
 <p><b>17</b> The book of the prophet Isaiah was handed to him. He opened the book, and found the place where it was written,</p>
@@ -136,13 +146,49 @@
 <p><b>27</b> There were many lepers in Israel in the time of Elisha the prophet, yet not one of them was cleansed, except Naaman, the Syrian.”</p>
 <p><b>28</b> They were all filled with wrath in the synagogue as they heard these things.</p>
 <p><b>29</b> They rose up, threw him out of the city, and led him to the brow of the hill that their city was built on, that they might throw him off the cliff.</p>
-<p><b>30</b> But he, passing through the middle of them, went his way.</p>
+<p><b>30</b> But he, passing through the middle of them, went his way.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

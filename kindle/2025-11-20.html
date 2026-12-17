@@ -7,26 +7,36 @@
   <title>Thursday, November 20, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-11-20">Thursday, November 20, 2025</time></h1>
-<p class="occasion">Week of Proper 28 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Blessed Lord, who caused all holy Scriptures to be written for our learning: Grant us so to hear them, read, mark, learn, and inwardly digest them, that we may embrace and ever hold fast the blessed hope of everlasting life, which you have given us in our Savior Jesus Christ; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>105:1-22</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>105:23-45</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Maccabees 4:1-25</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 21:22-22:5</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 18:1-9</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2025-11-20">Nov 20, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 28 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 105:1-22"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>105:1-22</strong></a>
+<a href="#evening" aria-label="Evening Psalms 105:23-45"><span class="single">Evening Psalms</span><strong><i>☾</i>105:23-45</strong></a>
+<a href="#first" aria-label="Old Testament 1 Maccabees 4:1-25">Old Testament<strong>1 Maccabees 4:1-25</strong></a>
+<a href="#second" aria-label="New Testament Revelation 21:22-22:5">New Testament<strong>Revelation 21:22-22:5</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 18:1-9">Gospel<strong>Matthew 18:1-9</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 28</span></h2>
+
+<div class="text prayer"><p>Blessed Lord, who caused all holy Scriptures to be written for our learning: Grant us so to hear them, read, mark, learn, and inwardly digest them, that we may embrace and ever hold fast the blessed hope of everlasting life, which you have given us in our Savior Jesus Christ; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>105:1-22</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Give thanks to the LORD! Call on his name! Make his doings known among the peoples.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>105:1-22</span><span><i>☾</i>105:23-45</span></span><span class="one">105:1-22</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 105:1-22</h3><p><b>1</b> Give thanks to the LORD! Call on his name! Make his doings known among the peoples.</p>
 <p><b>2</b> Sing to him, sing praises to him! Tell of all his marvelous works.</p>
 <p><b>3</b> Glory in his holy name. Let the heart of those who seek the LORD rejoice.</p>
 <p><b>4</b> Seek the LORD and his strength. Seek his face forever more.</p>
@@ -47,13 +57,13 @@
 <p><b>19</b> until the time that his word happened, and the LORD’s word proved him true.</p>
 <p><b>20</b> The king sent and freed him, even the ruler of peoples, and let him go free.</p>
 <p><b>21</b> He made him lord of his house, and ruler of all of his possessions,</p>
-<p><b>22</b> to discipline his princes at his pleasure, and to teach his elders wisdom.</p>
+<p><b>22</b> to discipline his princes at his pleasure, and to teach his elders wisdom.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>105:23-45</h3>
-<p class="edition">World English Bible</p><p><b>23</b> Israel also came into Egypt. Jacob lived in the land of Ham.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>105:1-22</span><span><i>☾</i>105:23-45</span></span><span class="one">105:23-45</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 105:23-45</h3><p><b>23</b> Israel also came into Egypt. Jacob lived in the land of Ham.</p>
 <p><b>24</b> He increased his people greatly, and made them stronger than their adversaries.</p>
 <p><b>25</b> He turned their heart to hate his people, to conspire against his servants.</p>
 <p><b>26</b> He sent Moses, his servant, and Aaron, whom he had chosen.</p>
@@ -75,13 +85,13 @@
 <p><b>42</b> For he remembered his holy word, and Abraham, his servant.</p>
 <p><b>43</b> He brought his people out with joy, his chosen with singing.</p>
 <p><b>44</b> He gave them the lands of the nations. They took the labor of the peoples in possession,</p>
-<p><b>45</b> that they might keep his statutes, and observe his laws. Praise the LORD!</p>
+<p><b>45</b> that they might keep his statutes, and observe his laws. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Maccabees 4:1-25</h3>
-<p class="edition">King James Version</p><p><b>1</b> Then took Gorgias five thousand footmen, and a thousand of the best horsemen, and removed out of the camp by night;</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Maccabees 4:1-25</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">1 Maccabees 4:1-25</h3><p><b>1</b> Then took Gorgias five thousand footmen, and a thousand of the best horsemen, and removed out of the camp by night;</p>
 <p><b>2</b> To the end he might rush in upon the camp of the Jews, and smite them suddenly. And the men of the fortress were his guides.</p>
 <p><b>3</b> Now when Judas heard thereof he himself removed, and the valiant men with him, that he might smite the king’s army which was at Emmaus,</p>
 <p><b>4</b> While as yet the forces were dispersed from the camp.</p>
@@ -105,13 +115,13 @@
 <p><b>22</b> They fled every one into the land of strangers.</p>
 <p><b>23</b> Then Judas returned to spoil the tents, where they got much gold, and silver, and blue silk, and purple of the sea, and great riches.</p>
 <p><b>24</b> After this they went home, and sung a song of thanksgiving, and praised the Lord in heaven: because it is good, because his mercy endureth forever.</p>
-<p><b>25</b> Thus Israel had a great deliverance that day.</p>
+<p><b>25</b> Thus Israel had a great deliverance that day.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 21:22-22:5</h3>
-<p class="edition">World English Bible</p><h3>Revelation 21</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 21:22-22:5</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 21:22-22:5</h3><h3>Revelation 21</h3>
 <p><b>22</b> I saw no temple in it, for the Lord God the Almighty and the Lamb are its temple.</p>
 <p><b>23</b> The city has no need for the sun or moon to shine, for the very glory of God illuminated it and its lamp is the Lamb.</p>
 <p><b>24</b> The nations will walk in its light. The kings of the earth bring the glory and honor of the nations into it.</p>
@@ -123,13 +133,13 @@
 <p><b>2</b> in the middle of its street. On this side of the river and on that was the tree of life, bearing twelve kinds of fruits, yielding its fruit every month. The leaves of the tree were for the healing of the nations.</p>
 <p><b>3</b> There will be no curse any more. The throne of God and of the Lamb will be in it, and his servants will serve him.</p>
 <p><b>4</b> They will see his face, and his name will be on their foreheads.</p>
-<p><b>5</b> There will be no night, and they need no lamp light or sun light; for the Lord God will illuminate them. They will reign forever and ever.</p>
+<p><b>5</b> There will be no night, and they need no lamp light or sun light; for the Lord God will illuminate them. They will reign forever and ever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 18:1-9</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In that hour the disciples came to Jesus, saying, “Who then is greatest in the Kingdom of Heaven?”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 18:1-9</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 18:1-9</h3><p><b>1</b> In that hour the disciples came to Jesus, saying, “Who then is greatest in the Kingdom of Heaven?”</p>
 <p><b>2</b> Jesus called a little child to himself, and set him in the middle of them</p>
 <p><b>3</b> and said, “Most certainly I tell you, unless you turn and become as little children, you will in no way enter into the Kingdom of Heaven.</p>
 <p><b>4</b> Whoever therefore humbles himself as this little child is the greatest in the Kingdom of Heaven.</p>
@@ -137,13 +147,49 @@
 <p><b>6</b> but whoever causes one of these little ones who believe in me to stumble, it would be better for him if a huge millstone were hung around his neck and that he were sunk in the depths of the sea.</p>
 <p><b>7</b> “Woe to the world because of occasions of stumbling! For it must be that the occasions come, but woe to that person through whom the occasion comes!</p>
 <p><b>8</b> If your hand or your foot causes you to stumble, cut it off and cast it from you. It is better for you to enter into life maimed or crippled, rather than having two hands or two feet to be cast into the eternal fire.</p>
-<p><b>9</b> If your eye causes you to stumble, pluck it out and cast it from you. It is better for you to enter into life with one eye, rather than having two eyes to be cast into the Gehenna of fire.</p>
+<p><b>9</b> If your eye causes you to stumble, pluck it out and cast it from you. It is better for you to enter into life with one eye, rather than having two eyes to be cast into the Gehenna of fire.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

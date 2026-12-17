@@ -7,26 +7,36 @@
   <title>Tuesday, July 3, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-07-03">Tuesday, July 3, 2029</time></h1>
-<p class="occasion">Week of Proper 8 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, you have built your Church upon the foundation of the apostles and prophets, Jesus Christ himself being the chief cornerstone: Grant us so to be joined together in unity of spirit by their teaching, that we may be made a holy temple acceptable to you; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>[120], 121, 122, 123</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>124, 125, 126, [127]</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Samuel 11:1-15</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 8:1-13</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 22:63-71</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2029-07-03">Jul 3, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 8 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms [120], 121, 122, 123"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>[120], 121, 122, 123</strong></a>
+<a href="#evening" aria-label="Evening Psalms 124, 125, 126, [127]"><span class="single">Evening Psalms</span><strong><i>☾</i>124, 125, 126, [127]</strong></a>
+<a href="#first" aria-label="Old Testament 1 Samuel 11:1-15">Old Testament<strong>1 Samuel 11:1-15</strong></a>
+<a href="#second" aria-label="New Testament Acts 8:1-13">New Testament<strong>Acts 8:1-13</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 22:63-71">Gospel<strong>Luke 22:63-71</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 8</span></h2>
+
+<div class="text prayer"><p>Almighty God, you have built your Church upon the foundation of the apostles and prophets, Jesus Christ himself being the chief cornerstone: Grant us so to be joined together in unity of spirit by their teaching, that we may be made a holy temple acceptable to you; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>[120], 121, 122, 123</h3>
-<p class="edition">World English Bible</p><h3>Psalm 120</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[120], 121, 122, 123</span><span><i>☾</i>124, 125, 126, [127]</span></span><span class="one">[120], 121, 122, 123</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 120</h3>
 <p><b>1</b> In my distress, I cried to the LORD. He answered me.</p>
 <p><b>2</b> Deliver my soul, LORD, from lying lips, from a deceitful tongue.</p>
 <p><b>3</b> What will be given to you, and what will be done more to you, you deceitful tongue?</p>
@@ -57,13 +67,13 @@
 <p><b>1</b> I lift up my eyes to you, you who sit in the heavens.</p>
 <p><b>2</b> Behold, as the eyes of servants look to the hand of their master, as the eyes of a maid to the hand of her mistress, so our eyes look to the LORD, our God, until he has mercy on us.</p>
 <p><b>3</b> Have mercy on us, LORD, have mercy on us, for we have endured much contempt.</p>
-<p><b>4</b> Our soul is exceedingly filled with the scoffing of those who are at ease, with the contempt of the proud.</p>
+<p><b>4</b> Our soul is exceedingly filled with the scoffing of those who are at ease, with the contempt of the proud.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>124, 125, 126, [127]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 124</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[120], 121, 122, 123</span><span><i>☾</i>124, 125, 126, [127]</span></span><span class="one">124, 125, 126, [127]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 124</h3>
 <p><b>1</b> If it had not been the LORD who was on our side, let Israel now say,</p>
 <p><b>2</b> if it had not been the LORD who was on our side, when men rose up against us,</p>
 <p><b>3</b> then they would have swallowed us up alive, when their wrath was kindled against us,</p>
@@ -90,13 +100,13 @@
 <p><b>2</b> It is vain for you to rise up early, to stay up late, eating the bread of toil, for he gives sleep to his loved ones.</p>
 <p><b>3</b> Behold, children are a heritage of the LORD. The fruit of the womb is his reward.</p>
 <p><b>4</b> As arrows in the hand of a mighty man, so are the children of youth.</p>
-<p><b>5</b> Happy is the man who has his quiver full of them. They won’t be disappointed when they speak with their enemies in the gate.</p>
+<p><b>5</b> Happy is the man who has his quiver full of them. They won’t be disappointed when they speak with their enemies in the gate.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Samuel 11:1-15</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Then Nahash the Ammonite came up and encamped against Jabesh Gilead; and all the men of Jabesh said to Nahash, “Make a covenant with us, and we will serve you.”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Samuel 11:1-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Samuel 11:1-15</h3><p><b>1</b> Then Nahash the Ammonite came up and encamped against Jabesh Gilead; and all the men of Jabesh said to Nahash, “Make a covenant with us, and we will serve you.”</p>
 <p><b>2</b> Nahash the Ammonite said to them, “On this condition I will make it with you, that all your right eyes be gouged out. I will make this dishonor all Israel.”</p>
 <p><b>3</b> The elders of Jabesh said to him, “Give us seven days, that we may send messengers to all the borders of Israel; and then, if there is no one to save us, we will come out to you.”</p>
 <p><b>4</b> Then the messengers came to Gibeah of Saul, and spoke these words in the ears of the people, then all the people lifted up their voice and wept.</p>
@@ -110,13 +120,13 @@
 <p><b>12</b> The people said to Samuel, “Who is he who said, ‘Shall Saul reign over us?’ Bring those men, that we may put them to death!”</p>
 <p><b>13</b> Saul said, “No man shall be put to death today; for today the LORD has rescued Israel.”</p>
 <p><b>14</b> Then Samuel said to the people, “Come! Let’s go to Gilgal, and renew the kingdom there.”</p>
-<p><b>15</b> All the people went to Gilgal; and there they made Saul king before the LORD in Gilgal. There they offered sacrifices of peace offerings before the LORD; and there Saul and all the men of Israel rejoiced greatly.</p>
+<p><b>15</b> All the people went to Gilgal; and there they made Saul king before the LORD in Gilgal. There they offered sacrifices of peace offerings before the LORD; and there Saul and all the men of Israel rejoiced greatly.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 8:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Saul was consenting to his death. A great persecution arose against the assembly which was in Jerusalem in that day. They were all scattered abroad throughout the regions of Judea and Samaria, except for the apostles.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 8:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 8:1-13</h3><p><b>1</b> Saul was consenting to his death. A great persecution arose against the assembly which was in Jerusalem in that day. They were all scattered abroad throughout the regions of Judea and Samaria, except for the apostles.</p>
 <p><b>2</b> Devout men buried Stephen and lamented greatly over him.</p>
 <p><b>3</b> But Saul ravaged the assembly, entering into every house and dragged both men and women off to prison.</p>
 <p><b>4</b> Therefore those who were scattered abroad went around preaching the word.</p>
@@ -128,13 +138,13 @@
 <p><b>10</b> to whom they all listened, from the least to the greatest, saying, “This man is that great power of God.”</p>
 <p><b>11</b> They listened to him because for a long time he had amazed them with his sorceries.</p>
 <p><b>12</b> But when they believed Philip preaching good news concerning God’s Kingdom and the name of Jesus Christ, they were baptized, both men and women.</p>
-<p><b>13</b> Simon himself also believed. Being baptized, he continued with Philip. Seeing signs and great miracles occurring, he was amazed.</p>
+<p><b>13</b> Simon himself also believed. Being baptized, he continued with Philip. Seeing signs and great miracles occurring, he was amazed.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 22:63-71</h3>
-<p class="edition">World English Bible</p><p><b>63</b> The men who held Jesus mocked him and beat him.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 22:63-71</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 22:63-71</h3><p><b>63</b> The men who held Jesus mocked him and beat him.</p>
 <p><b>64</b> Having blindfolded him, they struck him on the face and asked him, “Prophesy! Who is the one who struck you?”</p>
 <p><b>65</b> They spoke many other things against him, insulting him.</p>
 <p><b>66</b> As soon as it was day, the assembly of the elders of the people were gathered together, both chief priests and scribes, and they led him away into their council, saying,</p>
@@ -142,13 +152,49 @@
 <p><b>68</b> and if I ask, you will in no way answer me or let me go.</p>
 <p><b>69</b> From now on, the Son of Man will be seated at the right hand of the power of God.”</p>
 <p><b>70</b> They all said, “Are you then the Son of God?” He said to them, “You say it, because I am.”</p>
-<p><b>71</b> They said, “Why do we need any more witness? For we ourselves have heard from his own mouth!”</p>
+<p><b>71</b> They said, “Why do we need any more witness? For we ourselves have heard from his own mouth!”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

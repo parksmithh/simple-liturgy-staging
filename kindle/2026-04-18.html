@@ -7,26 +7,36 @@
   <title>Saturday, April 18, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-04-18">Saturday, April 18, 2026</time></h1>
-<p class="occasion">Week of 2 Easter · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, who in the Paschal mystery established the new covenant of reconciliation: Grant that all who have been reborn into the fellowship of Christ's Body may show forth in their lives what they profess by their faith; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>20, 21:1-7(8-13)</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>110:1-5(6-7), 116, 117</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Exodus 17:1-16</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Peter 4:7-19</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 16:16-33</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2026-04-18">Apr 18, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 2 Easter · Y2</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 20, 21:1-7(8-13)"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>20, 21:1-7(8-13)</strong></a>
+<a href="#evening" aria-label="Evening Psalms 110:1-5(6-7), 116, 117"><span class="single">Evening Psalms</span><strong><i>☾</i>110:1-5(6-7), 116, 117</strong></a>
+<a href="#first" aria-label="Old Testament Exodus 17:1-16">Old Testament<strong>Exodus 17:1-16</strong></a>
+<a href="#second" aria-label="New Testament 1 Peter 4:7-19">New Testament<strong>1 Peter 4:7-19</strong></a>
+<a href="#gospel" aria-label="Gospel John 16:16-33">Gospel<strong>John 16:16-33</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Second Sunday of Easter</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, who in the Paschal mystery established the new covenant of reconciliation: Grant that all who have been reborn into the fellowship of Christ's Body may show forth in their lives what they profess by their faith; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>20, 21:1-7(8-13)</h3>
-<p class="edition">World English Bible</p><h3>Psalm 20</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>20, 21:1-7(8-13)</span><span><i>☾</i>110:1-5(6-7), 116, 117</span></span><span class="one">20, 21:1-7(8-13)</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 20</h3>
 <p><b>1</b> May the LORD answer you in the day of trouble. May the name of the God of Jacob set you up on high,</p>
 <p><b>2</b> send you help from the sanctuary, grant you support from Zion,</p>
 <p><b>3</b> remember all your offerings, and accept your burned sacrifice. Selah.</p>
@@ -49,13 +59,13 @@
 <p><b>10</b> You will destroy their descendants from the earth, their posterity from among the children of men.</p>
 <p><b>11</b> For they intended evil against you. They plotted evil against you which cannot succeed.</p>
 <p><b>12</b> For you will make them turn their back, when you aim drawn bows at their face.</p>
-<p><b>13</b> Be exalted, LORD, in your strength, so we will sing and praise your power.</p>
+<p><b>13</b> Be exalted, LORD, in your strength, so we will sing and praise your power.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>110:1-5(6-7), 116, 117</h3>
-<p class="edition">World English Bible</p><h3>Psalm 110</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>20, 21:1-7(8-13)</span><span><i>☾</i>110:1-5(6-7), 116, 117</span></span><span class="one">110:1-5(6-7), 116, 117</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 110</h3>
 <p><b>1</b> The LORD says to my Lord, “Sit at my right hand, until I make your enemies your footstool for your feet.”</p>
 <p><b>2</b> The LORD will send out the rod of your strength out of Zion. Rule among your enemies.</p>
 <p><b>3</b> Your people offer themselves willingly in the day of your power, in holy array. Out of the womb of the morning, you have the dew of your youth.</p>
@@ -85,13 +95,13 @@
 <p><b>19</b> in the courts of the LORD’s house, in the middle of you, Jerusalem. Praise the LORD!</p>
 <h3>Psalm 117</h3>
 <p><b>1</b> Praise the LORD, all you nations! Extol him, all you peoples!</p>
-<p><b>2</b> For his loving kindness is great toward us. The LORD’s faithfulness endures forever. Praise the LORD!</p>
+<p><b>2</b> For his loving kindness is great toward us. The LORD’s faithfulness endures forever. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Exodus 17:1-16</h3>
-<p class="edition">World English Bible</p><p><b>1</b> All the congregation of the children of Israel traveled from the wilderness of Sin, starting according to the LORD’s commandment, and encamped in Rephidim; but there was no water for the people to drink.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Exodus 17:1-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Exodus 17:1-16</h3><p><b>1</b> All the congregation of the children of Israel traveled from the wilderness of Sin, starting according to the LORD’s commandment, and encamped in Rephidim; but there was no water for the people to drink.</p>
 <p><b>2</b> Therefore the people quarreled with Moses, and said, “Give us water to drink.” Moses said to them, “Why do you quarrel with me? Why do you test the LORD?”</p>
 <p><b>3</b> The people were thirsty for water there; so the people murmured against Moses, and said, “Why have you brought us up out of Egypt, to kill us, our children, and our livestock with thirst?”</p>
 <p><b>4</b> Moses cried to the LORD, saying, “What shall I do with these people? They are almost ready to stone me.”</p>
@@ -106,13 +116,13 @@
 <p><b>13</b> Joshua defeated Amalek and his people with the edge of the sword.</p>
 <p><b>14</b> The LORD said to Moses, “Write this for a memorial in a book, and rehearse it in the ears of Joshua: that I will utterly blot out the memory of Amalek from under the sky.”</p>
 <p><b>15</b> Moses built an altar, and called its name “The LORD our Banner”.</p>
-<p><b>16</b> He said, “The LORD has sworn: ‘The LORD will have war with Amalek from generation to generation.’”</p>
+<p><b>16</b> He said, “The LORD has sworn: ‘The LORD will have war with Amalek from generation to generation.’”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Peter 4:7-19</h3>
-<p class="edition">World English Bible</p><p><b>7</b> But the end of all things is near. Therefore be of sound mind, self-controlled, and sober in prayer.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Peter 4:7-19</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Peter 4:7-19</h3><p><b>7</b> But the end of all things is near. Therefore be of sound mind, self-controlled, and sober in prayer.</p>
 <p><b>8</b> And above all things be earnest in your love among yourselves, for love covers a multitude of sins.</p>
 <p><b>9</b> Be hospitable to one another without grumbling.</p>
 <p><b>10</b> As each has received a gift, employ it in serving one another, as good managers of the grace of God in its various forms.</p>
@@ -124,13 +134,13 @@
 <p><b>16</b> But if one of you suffers for being a Christian, let him not be ashamed; but let him glorify God in this matter.</p>
 <p><b>17</b> For the time has come for judgment to begin with the household of God. If it begins first with us, what will happen to those who don’t obey the Good News of God?</p>
 <p><b>18</b> “If it is hard for the righteous to be saved, what will happen to the ungodly and the sinner?”</p>
-<p><b>19</b> Therefore let them also who suffer according to the will of God in doing good entrust their souls to him, as to a faithful Creator.</p>
+<p><b>19</b> Therefore let them also who suffer according to the will of God in doing good entrust their souls to him, as to a faithful Creator.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 16:16-33</h3>
-<p class="edition">World English Bible</p><p><b>16</b> “A little while, and you will not see me. Again a little while, and you will see me.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 16:16-33</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 16:16-33</h3><p><b>16</b> “A little while, and you will not see me. Again a little while, and you will see me.”</p>
 <p><b>17</b> Some of his disciples therefore said to one another, “What is this that he says to us, ‘A little while, and you won’t see me, and again a little while, and you will see me;’ and, ‘Because I go to the Father’?”</p>
 <p><b>18</b> They said therefore, “What is this that he says, ‘A little while’? We don’t know what he is saying.”</p>
 <p><b>19</b> Therefore Jesus perceived that they wanted to ask him, and he said to them, “Do you inquire among yourselves concerning this, that I said, ‘A little while, and you won’t see me, and again a little while, and you will see me’?</p>
@@ -147,13 +157,49 @@
 <p><b>30</b> Now we know that you know all things, and don’t need for anyone to question you. By this we believe that you came from God.”</p>
 <p><b>31</b> Jesus answered them, “Do you now believe?</p>
 <p><b>32</b> Behold, the time is coming, yes, and has now come, that you will be scattered, everyone to his own place, and you will leave me alone. Yet I am not alone, because the Father is with me.</p>
-<p><b>33</b> I have told you these things, that in me you may have peace. In the world you have trouble; but cheer up! I have overcome the world.”</p>
+<p><b>33</b> I have told you these things, that in me you may have peace. In the world you have trouble; but cheer up! I have overcome the world.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

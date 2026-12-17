@@ -7,26 +7,36 @@
   <title>Friday, December 15, 2034 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2034-12-15">Friday, December 15, 2034</time></h1>
-<p class="occasion">Week of 2 Advent · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Merciful God, who sent your messengers the prophets to preach repentance and prepare the way for our salvation: Give us grace to heed their warnings and forsake our sins, that we may greet with joy the coming of Jesus Christ our Redeemer; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>31</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>35</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 7:10-25</strong></a>
-<a href="#second"><span>New Testament</span> <strong>2 Thessalonians 2:13-3:5</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 22:14-30</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2034-12-15">Dec 15, 2034</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 2 Advent · Y1</p>
+<img class="icon" src="lit-21-advent.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 31"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>31</strong></a>
+<a href="#evening" aria-label="Evening Psalms 35"><span class="single">Evening Psalms</span><strong><i>☾</i>35</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 7:10-25">Old Testament<strong>Isaiah 7:10-25</strong></a>
+<a href="#second" aria-label="New Testament 2 Thessalonians 2:13-3:5">New Testament<strong>2 Thessalonians 2:13-3:5</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 22:14-30">Gospel<strong>Luke 22:14-30</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Second Sunday of Advent</span></h2>
+
+<div class="text prayer"><p>Merciful God, who sent your messengers the prophets to preach repentance and prepare the way for our salvation: Give us grace to heed their warnings and forsake our sins, that we may greet with joy the coming of Jesus Christ our Redeemer; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>31</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In you, LORD, I take refuge. Let me never be disappointed. Deliver me in your righteousness.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>31</span><span><i>☾</i>35</span></span><span class="one">31</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 31</h3><p><b>1</b> In you, LORD, I take refuge. Let me never be disappointed. Deliver me in your righteousness.</p>
 <p><b>2</b> Bow down your ear to me. Deliver me speedily. Be to me a strong rock, a house of defense to save me.</p>
 <p><b>3</b> For you are my rock and my fortress, therefore for your name’s sake lead me and guide me.</p>
 <p><b>4</b> Pluck me out of the net that they have laid secretly for me, for you are my stronghold.</p>
@@ -49,13 +59,13 @@
 <p><b>21</b> Praise be to the LORD, for he has shown me his marvelous loving kindness in a strong city.</p>
 <p><b>22</b> As for me, I said in my haste, “I am cut off from before your eyes.” Nevertheless you heard the voice of my petitions when I cried to you.</p>
 <p><b>23</b> Oh love the LORD, all you his saints! The LORD preserves the faithful, and fully recompenses him who behaves arrogantly.</p>
-<p><b>24</b> Be strong, and let your heart take courage, all you who hope in the LORD.</p>
+<p><b>24</b> Be strong, and let your heart take courage, all you who hope in the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>35</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Contend, LORD, with those who contend with me. Fight against those who fight against me.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>31</span><span><i>☾</i>35</span></span><span class="one">35</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 35</h3><p><b>1</b> Contend, LORD, with those who contend with me. Fight against those who fight against me.</p>
 <p><b>2</b> Take hold of shield and buckler, and stand up for my help.</p>
 <p><b>3</b> Brandish the spear and block those who pursue me. Tell my soul, “I am your salvation.”</p>
 <p><b>4</b> Let those who seek after my soul be disappointed and brought to dishonor. Let those who plot my ruin be turned back and confounded.</p>
@@ -82,13 +92,13 @@
 <p><b>25</b> Don’t let them say in their heart, “Aha! That’s the way we want it!” Don’t let them say, “We have swallowed him up!”</p>
 <p><b>26</b> Let them be disappointed and confounded together who rejoice at my calamity. Let them be clothed with shame and dishonor who magnify themselves against me.</p>
 <p><b>27</b> Let those who favor my righteous cause shout for joy and be glad. Yes, let them say continually, “May the LORD be magnified, who has pleasure in the prosperity of his servant!”</p>
-<p><b>28</b> My tongue shall talk about your righteousness and about your praise all day long.</p>
+<p><b>28</b> My tongue shall talk about your righteousness and about your praise all day long.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 7:10-25</h3>
-<p class="edition">World English Bible</p><p><b>10</b> The LORD spoke again to Ahaz, saying,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 7:10-25</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 7:10-25</h3><p><b>10</b> The LORD spoke again to Ahaz, saying,</p>
 <p><b>11</b> “Ask a sign of the LORD your God; ask it either in the depth, or in the height above.”</p>
 <p><b>12</b> But Ahaz said, “I won’t ask. I won’t tempt the LORD.”</p>
 <p><b>13</b> He said, “Listen now, house of David. Is it not enough for you to try the patience of men, that you will try the patience of my God also?</p>
@@ -103,13 +113,13 @@
 <p><b>22</b> It shall happen, that because of the abundance of milk which they shall give he shall eat butter, for everyone will eat butter and honey that is left within the land.</p>
 <p><b>23</b> It will happen in that day that every place where there were a thousand vines worth a thousand silver shekels, will be for briers and thorns.</p>
 <p><b>24</b> People will go there with arrows and with bow, because all the land will be briers and thorns.</p>
-<p><b>25</b> All the hills that were cultivated with the hoe, you shall not come there for fear of briers and thorns; but it shall be for the sending out of oxen, and for sheep to tread on.”</p>
+<p><b>25</b> All the hills that were cultivated with the hoe, you shall not come there for fear of briers and thorns; but it shall be for the sending out of oxen, and for sheep to tread on.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>2 Thessalonians 2:13-3:5</h3>
-<p class="edition">World English Bible</p><h3>2 Thessalonians 2</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">2 Thessalonians 2:13-3:5</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Thessalonians 2:13-3:5</h3><h3>2 Thessalonians 2</h3>
 <p><b>13</b> But we are bound to always give thanks to God for you, brothers loved by the Lord, because God chose you from the beginning for salvation through sanctification of the Spirit and belief in the truth,</p>
 <p><b>14</b> to which he called you through our Good News, for the obtaining of the glory of our Lord Jesus Christ.</p>
 <p><b>15</b> So then, brothers, stand firm and hold the traditions which you were taught by us, whether by word or by letter.</p>
@@ -120,13 +130,13 @@
 <p><b>2</b> and that we may be delivered from unreasonable and evil men; for not all have faith.</p>
 <p><b>3</b> But the Lord is faithful, who will establish you and guard you from the evil one.</p>
 <p><b>4</b> We have confidence in the Lord concerning you, that you both do and will do the things we command.</p>
-<p><b>5</b> May the Lord direct your hearts into God’s love and into the perseverance of Christ.</p>
+<p><b>5</b> May the Lord direct your hearts into God’s love and into the perseverance of Christ.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 22:14-30</h3>
-<p class="edition">World English Bible</p><p><b>14</b> When the hour had come, he sat down with the twelve apostles.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 22:14-30</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 22:14-30</h3><p><b>14</b> When the hour had come, he sat down with the twelve apostles.</p>
 <p><b>15</b> He said to them, “I have earnestly desired to eat this Passover with you before I suffer,</p>
 <p><b>16</b> for I tell you, I will no longer by any means eat of it until it is fulfilled in God’s Kingdom.”</p>
 <p><b>17</b> He received a cup, and when he had given thanks, he said, “Take this and share it among yourselves,</p>
@@ -142,13 +152,49 @@
 <p><b>27</b> For who is greater, one who sits at the table, or one who serves? Isn’t it he who sits at the table? But I am among you as one who serves.</p>
 <p><b>28</b> “But you are those who have continued with me in my trials.</p>
 <p><b>29</b> I confer on you a kingdom, even as my Father conferred on me,</p>
-<p><b>30</b> that you may eat and drink at my table in my Kingdom. You will sit on thrones, judging the twelve tribes of Israel.”</p>
+<p><b>30</b> that you may eat and drink at my table in my Kingdom. You will sit on thrones, judging the twelve tribes of Israel.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

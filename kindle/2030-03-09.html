@@ -7,26 +7,36 @@
   <title>Saturday, March 9, 2030 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2030-03-09">Saturday, March 9, 2030</time></h1>
-<p class="occasion">Ash Wednesday and Following · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, you hate nothing you have made and forgive the sins of all who are penitent: Create and make in us new and contrite hearts, that we, worthily lamenting our sins and acknowledging our wretchedness, may obtain of you, the God of all mercy, perfect remission and forgiveness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>30, 32</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>42, 43</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ezekiel 39:21-29</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Philippians 4:10-20</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 17:20-26</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2030-03-09">Mar 9, 2030</time><span id="office"></span></a></h1>
+<p class="occasion">Ash Wednesday and Following · Y2</p>
+<img class="icon" src="lit-37-prayer.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 30, 32"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>30, 32</strong></a>
+<a href="#evening" aria-label="Evening Psalms 42, 43"><span class="single">Evening Psalms</span><strong><i>☾</i>42, 43</strong></a>
+<a href="#first" aria-label="Old Testament Ezekiel 39:21-29">Old Testament<strong>Ezekiel 39:21-29</strong></a>
+<a href="#second" aria-label="New Testament Philippians 4:10-20">New Testament<strong>Philippians 4:10-20</strong></a>
+<a href="#gospel" aria-label="Gospel John 17:20-26">Gospel<strong>John 17:20-26</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Ash Wednesday</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, you hate nothing you have made and forgive the sins of all who are penitent: Create and make in us new and contrite hearts, that we, worthily lamenting our sins and acknowledging our wretchedness, may obtain of you, the God of all mercy, perfect remission and forgiveness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>30, 32</h3>
-<p class="edition">World English Bible</p><h3>Psalm 30</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>30, 32</span><span><i>☾</i>42, 43</span></span><span class="one">30, 32</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 30</h3>
 <p><b>1</b> I will extol you, LORD, for you have raised me up, and have not made my foes to rejoice over me.</p>
 <p><b>2</b> LORD my God, I cried to you, and you have healed me.</p>
 <p><b>3</b> LORD, you have brought up my soul from Sheol. You have kept me alive, that I should not go down to the pit.</p>
@@ -50,13 +60,13 @@
 <p><b>8</b> I will instruct you and teach you in the way which you shall go. I will counsel you with my eye on you.</p>
 <p><b>9</b> Don’t be like the horse, or like the mule, which have no understanding, who are controlled by bit and bridle, or else they will not come near to you.</p>
 <p><b>10</b> Many sorrows come to the wicked, but loving kindness shall surround him who trusts in the LORD.</p>
-<p><b>11</b> Be glad in the LORD, and rejoice, you righteous! Shout for joy, all you who are upright in heart!</p>
+<p><b>11</b> Be glad in the LORD, and rejoice, you righteous! Shout for joy, all you who are upright in heart!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>42, 43</h3>
-<p class="edition">World English Bible</p><h3>Psalm 42</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>30, 32</span><span><i>☾</i>42, 43</span></span><span class="one">42, 43</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 42</h3>
 <p><b>1</b> As the deer pants for the water brooks, so my soul pants after you, God.</p>
 <p><b>2</b> My soul thirsts for God, for the living God. When shall I come and appear before God?</p>
 <p><b>3</b> My tears have been my food day and night, while they continually ask me, “Where is your God?”</p>
@@ -73,13 +83,13 @@
 <p><b>2</b> For you are the God of my strength. Why have you rejected me? Why do I go mourning because of the oppression of the enemy?</p>
 <p><b>3</b> Oh, send out your light and your truth. Let them lead me. Let them bring me to your holy hill, to your tents.</p>
 <p><b>4</b> Then I will go to the altar of God, to God, my exceeding joy. I will praise you on the harp, God, my God.</p>
-<p><b>5</b> Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him: my Savior, my helper, and my God.</p>
+<p><b>5</b> Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him: my Savior, my helper, and my God.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ezekiel 39:21-29</h3>
-<p class="edition">World English Bible</p><p><b>21</b> “I will set my glory among the nations. Then all the nations will see my judgment that I have executed, and my hand that I have laid on them.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ezekiel 39:21-29</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ezekiel 39:21-29</h3><p><b>21</b> “I will set my glory among the nations. Then all the nations will see my judgment that I have executed, and my hand that I have laid on them.</p>
 <p><b>22</b> So the house of Israel will know that I am the LORD their God, from that day and forward.</p>
 <p><b>23</b> The nations will know that the house of Israel went into captivity for their iniquity, because they trespassed against me, and I hid my face from them; so I gave them into the hand of their adversaries, and they all fell by the sword.</p>
 <p><b>24</b> I did to them according to their uncleanness and according to their transgressions. I hid my face from them.</p>
@@ -87,13 +97,13 @@
 <p><b>26</b> They will forget their shame and all their trespasses by which they have trespassed against me, when they dwell securely in their land. No one will make them afraid</p>
 <p><b>27</b> when I have brought them back from the peoples, gathered them out of their enemies’ lands, and am shown holy among them in the sight of many nations.</p>
 <p><b>28</b> They will know that I am the LORD their God, in that I caused them to go into captivity among the nations, and have gathered them to their own land. Then I will leave none of them captive any more.</p>
-<p><b>29</b> I won’t hide my face from them any more, for I have poured out my Spirit on the house of Israel,’ says the Lord GOD.”</p>
+<p><b>29</b> I won’t hide my face from them any more, for I have poured out my Spirit on the house of Israel,’ says the Lord GOD.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Philippians 4:10-20</h3>
-<p class="edition">World English Bible</p><p><b>10</b> But I rejoice in the Lord greatly that now at length you have revived your thought for me; in which you did indeed take thought, but you lacked opportunity.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Philippians 4:10-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Philippians 4:10-20</h3><p><b>10</b> But I rejoice in the Lord greatly that now at length you have revived your thought for me; in which you did indeed take thought, but you lacked opportunity.</p>
 <p><b>11</b> Not that I speak because of lack, for I have learned in whatever state I am, to be content in it.</p>
 <p><b>12</b> I know how to be humbled, and I also know how to abound. In any and all circumstances I have learned the secret both to be filled and to be hungry, both to abound and to be in need.</p>
 <p><b>13</b> I can do all things through Christ who strengthens me.</p>
@@ -103,25 +113,61 @@
 <p><b>17</b> Not that I seek for the gift, but I seek for the fruit that increases to your account.</p>
 <p><b>18</b> But I have all things and abound. I am filled, having received from Epaphroditus the things that came from you, a sweet-smelling fragrance, an acceptable and well-pleasing sacrifice to God.</p>
 <p><b>19</b> My God will supply every need of yours according to his riches in glory in Christ Jesus.</p>
-<p><b>20</b> Now to our God and Father be the glory forever and ever! Amen.</p>
+<p><b>20</b> Now to our God and Father be the glory forever and ever! Amen.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 17:20-26</h3>
-<p class="edition">World English Bible</p><p><b>20</b> “Not for these only do I pray, but for those also who will believe in me through their word,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 17:20-26</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 17:20-26</h3><p><b>20</b> “Not for these only do I pray, but for those also who will believe in me through their word,</p>
 <p><b>21</b> that they may all be one; even as you, Father, are in me, and I in you, that they also may be one in us; that the world may believe that you sent me.</p>
 <p><b>22</b> The glory which you have given me, I have given to them, that they may be one, even as we are one,</p>
 <p><b>23</b> I in them, and you in me, that they may be perfected into one, that the world may know that you sent me and loved them, even as you loved me.</p>
 <p><b>24</b> Father, I desire that they also whom you have given me be with me where I am, that they may see my glory which you have given me, for you loved me before the foundation of the world.</p>
 <p><b>25</b> Righteous Father, the world hasn’t known you, but I knew you; and these knew that you sent me.</p>
-<p><b>26</b> I made known to them your name, and will make it known; that the love with which you loved me may be in them, and I in them.”</p>
+<p><b>26</b> I made known to them your name, and will make it known; that the love with which you loved me may be in them, and I in them.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

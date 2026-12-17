@@ -7,26 +7,36 @@
   <title>Wednesday, April 28, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-04-28">Wednesday, April 28, 2027</time></h1>
-<p class="occasion">Week of 5 Easter · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, whom truly to know is everlasting life: Grant us so perfectly to know your Son Jesus Christ to be the way, the truth, and the life, that we may steadfastly follow his steps in the way that leads to eternal life; through Jesus Christ your Son our Lord, who lives and reigns with you, in the unity of the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>72</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>119:73-96</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Wisdom 13:1-9</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Romans 13:1-14</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 8:16-25</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2027-04-28">Apr 28, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 5 Easter · Y1</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 72"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>72</strong></a>
+<a href="#evening" aria-label="Evening Psalms 119:73-96"><span class="single">Evening Psalms</span><strong><i>☾</i>119:73-96</strong></a>
+<a href="#first" aria-label="Old Testament Wisdom 13:1-9">Old Testament<strong>Wisdom 13:1-9</strong></a>
+<a href="#second" aria-label="New Testament Romans 13:1-14">New Testament<strong>Romans 13:1-14</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 8:16-25">Gospel<strong>Luke 8:16-25</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fifth Sunday of Easter</span></h2>
+
+<div class="text prayer"><p>Almighty God, whom truly to know is everlasting life: Grant us so perfectly to know your Son Jesus Christ to be the way, the truth, and the life, that we may steadfastly follow his steps in the way that leads to eternal life; through Jesus Christ your Son our Lord, who lives and reigns with you, in the unity of the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>72</h3>
-<p class="edition">World English Bible</p><p><b>1</b> God, give the king your justice; your righteousness to the royal son.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>72</span><span><i>☾</i>119:73-96</span></span><span class="one">72</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 72</h3><p><b>1</b> God, give the king your justice; your righteousness to the royal son.</p>
 <p><b>2</b> He will judge your people with righteousness, and your poor with justice.</p>
 <p><b>3</b> The mountains shall bring prosperity to the people. The hills bring the fruit of righteousness.</p>
 <p><b>4</b> He will judge the poor of the people. He will save the children of the needy, and will break the oppressor in pieces.</p>
@@ -45,13 +55,13 @@
 <p><b>17</b> His name endures forever. His name continues as long as the sun. Men shall be blessed by him. All nations will call him blessed.</p>
 <p><b>18</b> Praise be to the LORD God, the God of Israel, who alone does marvelous deeds.</p>
 <p><b>19</b> Blessed be his glorious name forever! Let the whole earth be filled with his glory! Amen and amen.</p>
-<p><b>20</b> This ends the prayers by David, the son of Jesse.</p>
+<p><b>20</b> This ends the prayers by David, the son of Jesse.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>119:73-96</h3>
-<p class="edition">World English Bible</p><p><b>73</b> Your hands have made me and formed me. Give me understanding, that I may learn your commandments.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>72</span><span><i>☾</i>119:73-96</span></span><span class="one">119:73-96</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:73-96</h3><p><b>73</b> Your hands have made me and formed me. Give me understanding, that I may learn your commandments.</p>
 <p><b>74</b> Those who fear you will see me and be glad, because I have put my hope in your word.</p>
 <p><b>75</b> LORD, I know that your judgments are righteous, that in faithfulness you have afflicted me.</p>
 <p><b>76</b> Please let your loving kindness be for my comfort, according to your word to your servant.</p>
@@ -74,13 +84,13 @@
 <p><b>93</b> I will never forget your precepts, for with them, you have revived me.</p>
 <p><b>94</b> I am yours. Save me, for I have sought your precepts.</p>
 <p><b>95</b> The wicked have waited for me, to destroy me. I will consider your statutes.</p>
-<p><b>96</b> I have seen a limit to all perfection, but your commands are boundless.</p>
+<p><b>96</b> I have seen a limit to all perfection, but your commands are boundless.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Wisdom 13:1-9</h3>
-<p class="edition">King James Version</p><p><b>1</b> Surely vain are all men by nature, who are ignorant of God, and could not out of the good things that are seen know him that is: neither by considering the works did they acknowledge the workmaster;</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Wisdom 13:1-9</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">Wisdom 13:1-9</h3><p><b>1</b> Surely vain are all men by nature, who are ignorant of God, and could not out of the good things that are seen know him that is: neither by considering the works did they acknowledge the workmaster;</p>
 <p><b>2</b> But deemed either fire, or wind, or the swift air, or the circle of the stars, or the violent water, or the lights of heaven, to be the gods which govern the world.</p>
 <p><b>3</b> With whose beauty if they being delighted took them to be gods; let them know how much better the Lord of them is: for the first author of beauty hath created them.</p>
 <p><b>4</b> But if they were astonished at their power and virtue, let them understand by them, how much mightier he is that made them.</p>
@@ -88,13 +98,13 @@
 <p><b>6</b> But yet for this they are the less to be blamed: for they peradventure err, seeking God, and desirous to find him.</p>
 <p><b>7</b> For being conversant in his works they search him diligently, and believe their sight: because the things are beautiful that are seen.</p>
 <p><b>8</b> Howbeit neither are they to be pardoned.</p>
-<p><b>9</b> For if they were able to know so much, that they could aim at the world; how did they not sooner find out the Lord thereof?</p>
+<p><b>9</b> For if they were able to know so much, that they could aim at the world; how did they not sooner find out the Lord thereof?</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Romans 13:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Let every soul be in subjection to the higher authorities, for there is no authority except from God, and those who exist are ordained by God.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Romans 13:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Romans 13:1-14</h3><p><b>1</b> Let every soul be in subjection to the higher authorities, for there is no authority except from God, and those who exist are ordained by God.</p>
 <p><b>2</b> Therefore he who resists the authority withstands the ordinance of God; and those who withstand will receive to themselves judgment.</p>
 <p><b>3</b> For rulers are not a terror to the good work, but to the evil. Do you desire to have no fear of the authority? Do that which is good, and you will have praise from the authority,</p>
 <p><b>4</b> for he is a servant of God to you for good. But if you do that which is evil, be afraid, for he doesn’t bear the sword in vain; for he is a servant of God, an avenger for wrath to him who does evil.</p>
@@ -107,13 +117,13 @@
 <p><b>11</b> Do this, knowing the time, that it is already time for you to awaken out of sleep, for salvation is now nearer to us than when we first believed.</p>
 <p><b>12</b> The night is far gone, and the day is near. Let’s therefore throw off the deeds of darkness, and let’s put on the armor of light.</p>
 <p><b>13</b> Let’s walk properly, as in the day; not in reveling and drunkenness, not in sexual promiscuity and lustful acts, and not in strife and jealousy.</p>
-<p><b>14</b> But put on the Lord Jesus Christ, and make no provision for the flesh, for its lusts.</p>
+<p><b>14</b> But put on the Lord Jesus Christ, and make no provision for the flesh, for its lusts.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 8:16-25</h3>
-<p class="edition">World English Bible</p><p><b>16</b> “No one, when he has lit a lamp, covers it with a container or puts it under a bed; but puts it on a stand, that those who enter in may see the light.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 8:16-25</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 8:16-25</h3><p><b>16</b> “No one, when he has lit a lamp, covers it with a container or puts it under a bed; but puts it on a stand, that those who enter in may see the light.</p>
 <p><b>17</b> For nothing is hidden that will not be revealed, nor anything secret that will not be known and come to light.</p>
 <p><b>18</b> Be careful therefore how you hear. For whoever has, to him will be given; and whoever doesn’t have, from him will be taken away even that which he thinks he has.”</p>
 <p><b>19</b> His mother and brothers came to him, and they could not come near him for the crowd.</p>
@@ -122,13 +132,49 @@
 <p><b>22</b> Now on one of those days, he entered into a boat, himself and his disciples, and he said to them, “Let’s go over to the other side of the lake.” So they launched out.</p>
 <p><b>23</b> But as they sailed, he fell asleep. A wind storm came down on the lake, and they were taking on dangerous amounts of water.</p>
 <p><b>24</b> They came to him and awoke him, saying, “Master, Master, we are dying!” He awoke and rebuked the wind and the raging of the water; then they ceased, and it was calm.</p>
-<p><b>25</b> He said to them, “Where is your faith?” Being afraid, they marveled, saying to one another, “Who is this then, that he commands even the winds and the water, and they obey him?”</p>
+<p><b>25</b> He said to them, “Where is your faith?” Being afraid, they marveled, saying to one another, “Who is this then, that he commands even the winds and the water, and they obey him?”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Monday, June 9, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-06-09">Monday, June 9, 2036</time></h1>
-<p class="occasion">Week of Proper 5 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, from whom all good proceeds: Grant that by your inspiration we may think those things that are right, and by your merciful guiding may do them; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>56, 57, [58]</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>64, 65</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Eccles. 7:1-14</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Galatians 4:12-20</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 15:21-28</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2036-06-09">Jun 9, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 5 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 56, 57, [58]"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>56, 57, [58]</strong></a>
+<a href="#evening" aria-label="Evening Psalms 64, 65"><span class="single">Evening Psalms</span><strong><i>☾</i>64, 65</strong></a>
+<a href="#first" aria-label="Old Testament Eccles. 7:1-14">Old Testament<strong>Eccles. 7:1-14</strong></a>
+<a href="#second" aria-label="New Testament Galatians 4:12-20">New Testament<strong>Galatians 4:12-20</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 15:21-28">Gospel<strong>Matthew 15:21-28</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 5</span></h2>
+
+<div class="text prayer"><p>O God, from whom all good proceeds: Grant that by your inspiration we may think those things that are right, and by your merciful guiding may do them; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>56, 57, [58]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 56</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>56, 57, [58]</span><span><i>☾</i>64, 65</span></span><span class="one">56, 57, [58]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 56</h3>
 <p><b>1</b> Be merciful to me, God, for man wants to swallow me up. All day long, he attacks and oppresses me.</p>
 <p><b>2</b> My enemies want to swallow me up all day long, for they are many who fight proudly against me.</p>
 <p><b>3</b> When I am afraid, I will put my trust in you.</p>
@@ -63,13 +73,13 @@
 <p><b>8</b> Let them be like a snail which melts and passes away, like the stillborn child, who has not seen the sun.</p>
 <p><b>9</b> Before your pots can feel the heat of the thorns, he will sweep away the green and the burning alike.</p>
 <p><b>10</b> The righteous shall rejoice when he sees the vengeance. He shall wash his feet in the blood of the wicked,</p>
-<p><b>11</b> so that men shall say, “Most certainly there is a reward for the righteous. Most certainly there is a God who judges the earth.”</p>
+<p><b>11</b> so that men shall say, “Most certainly there is a reward for the righteous. Most certainly there is a God who judges the earth.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>64, 65</h3>
-<p class="edition">World English Bible</p><h3>Psalm 64</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>56, 57, [58]</span><span><i>☾</i>64, 65</span></span><span class="one">64, 65</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 64</h3>
 <p><b>1</b> Hear my voice, God, in my complaint. Preserve my life from fear of the enemy.</p>
 <p><b>2</b> Hide me from the conspiracy of the wicked, from the noisy crowd of the ones doing evil;</p>
 <p><b>3</b> who sharpen their tongue like a sword, and aim their arrows, deadly words,</p>
@@ -93,13 +103,13 @@
 <p><b>10</b> You drench its furrows. You level its ridges. You soften it with showers. You bless it with a crop.</p>
 <p><b>11</b> You crown the year with your bounty. Your carts overflow with abundance.</p>
 <p><b>12</b> The wilderness grasslands overflow. The hills are clothed with gladness.</p>
-<p><b>13</b> The pastures are covered with flocks. The valleys also are clothed with grain. They shout for joy! They also sing.</p>
+<p><b>13</b> The pastures are covered with flocks. The valleys also are clothed with grain. They shout for joy! They also sing.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Eccles. 7:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> A good name is better than fine perfume; and the day of death better than the day of one’s birth.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Eccles. 7:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Eccles. 7:1-14</h3><p><b>1</b> A good name is better than fine perfume; and the day of death better than the day of one’s birth.</p>
 <p><b>2</b> It is better to go to the house of mourning than to go to the house of feasting; for that is the end of all men, and the living should take this to heart.</p>
 <p><b>3</b> Sorrow is better than laughter; for by the sadness of the face the heart is made good.</p>
 <p><b>4</b> The heart of the wise is in the house of mourning; but the heart of fools is in the house of mirth.</p>
@@ -112,13 +122,13 @@
 <p><b>11</b> Wisdom is as good as an inheritance. Yes, it is more excellent for those who see the sun.</p>
 <p><b>12</b> For wisdom is a defense, even as money is a defense; but the excellency of knowledge is that wisdom preserves the life of him who has it.</p>
 <p><b>13</b> Consider the work of God, for who can make that straight which he has made crooked?</p>
-<p><b>14</b> In the day of prosperity be joyful, and in the day of adversity consider; yes, God has made the one side by side with the other, to the end that man should not find out anything after him.</p>
+<p><b>14</b> In the day of prosperity be joyful, and in the day of adversity consider; yes, God has made the one side by side with the other, to the end that man should not find out anything after him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Galatians 4:12-20</h3>
-<p class="edition">World English Bible</p><p><b>12</b> I beg you, brothers, become as I am, for I also have become as you are. You did me no wrong,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Galatians 4:12-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Galatians 4:12-20</h3><p><b>12</b> I beg you, brothers, become as I am, for I also have become as you are. You did me no wrong,</p>
 <p><b>13</b> but you know that because of weakness in the flesh I preached the Good News to you the first time.</p>
 <p><b>14</b> That which was a temptation to you in my flesh, you didn’t despise nor reject; but you received me as an angel of God, even as Christ Jesus.</p>
 <p><b>15</b> What was the blessing you enjoyed? For I testify to you that, if possible, you would have plucked out your eyes and given them to me.</p>
@@ -126,26 +136,62 @@
 <p><b>17</b> They zealously seek you in no good way. No, they desire to alienate you, that you may seek them.</p>
 <p><b>18</b> But it is always good to be zealous in a good cause, and not only when I am present with you.</p>
 <p><b>19</b> My little children, of whom I am again in travail until Christ is formed in you—</p>
-<p><b>20</b> but I could wish to be present with you now, and to change my tone, for I am perplexed about you.</p>
+<p><b>20</b> but I could wish to be present with you now, and to change my tone, for I am perplexed about you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 15:21-28</h3>
-<p class="edition">World English Bible</p><p><b>21</b> Jesus went out from there and withdrew into the region of Tyre and Sidon.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 15:21-28</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 15:21-28</h3><p><b>21</b> Jesus went out from there and withdrew into the region of Tyre and Sidon.</p>
 <p><b>22</b> Behold, a Canaanite woman came out from those borders and cried, saying, “Have mercy on me, Lord, you son of David! My daughter is severely possessed by a demon!”</p>
 <p><b>23</b> But he answered her not a word. His disciples came and begged him, saying, “Send her away; for she cries after us.”</p>
 <p><b>24</b> But he answered, “I wasn’t sent to anyone but the lost sheep of the house of Israel.”</p>
 <p><b>25</b> But she came and worshiped him, saying, “Lord, help me.”</p>
 <p><b>26</b> But he answered, “It is not appropriate to take the children’s bread and throw it to the dogs.”</p>
 <p><b>27</b> But she said, “Yes, Lord, but even the dogs eat the crumbs which fall from their masters’ table.”</p>
-<p><b>28</b> Then Jesus answered her, “Woman, great is your faith! Be it done to you even as you desire.” And her daughter was healed from that hour.</p>
+<p><b>28</b> Then Jesus answered her, “Woman, great is your faith! Be it done to you even as you desire.” And her daughter was healed from that hour.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

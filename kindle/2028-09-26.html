@@ -7,26 +7,36 @@
   <title>Tuesday, September 26, 2028 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2028-09-26">Tuesday, September 26, 2028</time></h1>
-<p class="occasion">Week of Proper 20 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Grant us, Lord, not to be anxious about earthly things, but to love things heavenly; and even now, while we are placed among things that are passing away, to hold fast to those that shall endure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>78:1-39</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>78:40-72</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Esther 5:1-14*</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 18:12-28</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 3:15-22</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2028-09-26">Sep 26, 2028</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 20 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 78:1-39"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>78:1-39</strong></a>
+<a href="#evening" aria-label="Evening Psalms 78:40-72"><span class="single">Evening Psalms</span><strong><i>☾</i>78:40-72</strong></a>
+<a href="#first" aria-label="Old Testament Esther 5:1-14*">Old Testament<strong>Esther 5:1-14*</strong></a>
+<a href="#second" aria-label="New Testament Acts 18:12-28">New Testament<strong>Acts 18:12-28</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 3:15-22">Gospel<strong>Luke 3:15-22</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 20</span></h2>
+
+<div class="text prayer"><p>Grant us, Lord, not to be anxious about earthly things, but to love things heavenly; and even now, while we are placed among things that are passing away, to hold fast to those that shall endure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>78:1-39</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Hear my teaching, my people. Turn your ears to the words of my mouth.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>78:1-39</span><span><i>☾</i>78:40-72</span></span><span class="one">78:1-39</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 78:1-39</h3><p><b>1</b> Hear my teaching, my people. Turn your ears to the words of my mouth.</p>
 <p><b>2</b> I will open my mouth in a parable. I will utter dark sayings of old,</p>
 <p><b>3</b> which we have heard and known, and our fathers have told us.</p>
 <p><b>4</b> We will not hide them from their children, telling to the generation to come the praises of the LORD, his strength, and his wondrous deeds that he has done.</p>
@@ -64,13 +74,13 @@
 <p><b>36</b> But they flattered him with their mouth, and lied to him with their tongue.</p>
 <p><b>37</b> For their heart was not right with him, neither were they faithful in his covenant.</p>
 <p><b>38</b> But he, being merciful, forgave iniquity, and didn’t destroy them. Yes, many times he turned his anger away, and didn’t stir up all his wrath.</p>
-<p><b>39</b> He remembered that they were but flesh, a wind that passes away, and doesn’t come again.</p>
+<p><b>39</b> He remembered that they were but flesh, a wind that passes away, and doesn’t come again.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>78:40-72</h3>
-<p class="edition">World English Bible</p><p><b>40</b> How often they rebelled against him in the wilderness, and grieved him in the desert!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>78:1-39</span><span><i>☾</i>78:40-72</span></span><span class="one">78:40-72</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 78:40-72</h3><p><b>40</b> How often they rebelled against him in the wilderness, and grieved him in the desert!</p>
 <p><b>41</b> They turned again and tempted God, and provoked the Holy One of Israel.</p>
 <p><b>42</b> They didn’t remember his hand, nor the day when he redeemed them from the adversary;</p>
 <p><b>43</b> how he set his signs in Egypt, his wonders in the field of Zoan,</p>
@@ -102,13 +112,13 @@
 <p><b>69</b> He built his sanctuary like the heights, like the earth which he has established forever.</p>
 <p><b>70</b> He also chose David his servant, and took him from the sheepfolds;</p>
 <p><b>71</b> from following the ewes that have their young, he brought him to be the shepherd of Jacob, his people, and Israel, his inheritance.</p>
-<p><b>72</b> So he was their shepherd according to the integrity of his heart, and guided them by the skillfulness of his hands.</p>
+<p><b>72</b> So he was their shepherd according to the integrity of his heart, and guided them by the skillfulness of his hands.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Esther 5:1-14*</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now on the third day, Esther put on her royal clothing and stood in the inner court of the king’s house, next to the king’s house. The king sat on his royal throne in the royal house, next to the entrance of the house.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Esther 5:1-14*</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Esther 5:1-14*</h3><p><b>1</b> Now on the third day, Esther put on her royal clothing and stood in the inner court of the king’s house, next to the king’s house. The king sat on his royal throne in the royal house, next to the entrance of the house.</p>
 <p><b>2</b> When the king saw Esther the queen standing in the court, she obtained favor in his sight; and the king held out to Esther the golden scepter that was in his hand. So Esther came near and touched the top of the scepter.</p>
 <p><b>3</b> Then the king asked her, “What would you like, queen Esther? What is your request? It shall be given you even to the half of the kingdom.”</p>
 <p><b>4</b> Esther said, “If it seems good to the king, let the king and Haman come today to the banquet that I have prepared for him.”</p>
@@ -121,13 +131,13 @@
 <p><b>11</b> Haman recounted to them the glory of his riches, the multitude of his children, all the things in which the king had promoted him, and how he had advanced him above the princes and servants of the king.</p>
 <p><b>12</b> Haman also said, “Yes, Esther the queen let no man come in with the king to the banquet that she had prepared but myself; and tomorrow I am also invited by her together with the king.</p>
 <p><b>13</b> Yet all this avails me nothing, so long as I see Mordecai the Jew sitting at the king’s gate.”</p>
-<p><b>14</b> Then Zeresh his wife and all his friends said to him, “Let a gallows be made fifty cubits high, and in the morning speak to the king about hanging Mordecai on it. Then go in merrily with the king to the banquet.” This pleased Haman, so he had the gallows made.</p>
+<p><b>14</b> Then Zeresh his wife and all his friends said to him, “Let a gallows be made fifty cubits high, and in the morning speak to the king about hanging Mordecai on it. Then go in merrily with the king to the banquet.” This pleased Haman, so he had the gallows made.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 18:12-28</h3>
-<p class="edition">World English Bible</p><p><b>12</b> But when Gallio was proconsul of Achaia, the Jews with one accord rose up against Paul and brought him before the judgment seat,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 18:12-28</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 18:12-28</h3><p><b>12</b> But when Gallio was proconsul of Achaia, the Jews with one accord rose up against Paul and brought him before the judgment seat,</p>
 <p><b>13</b> saying, “This man persuades men to worship God contrary to the law.”</p>
 <p><b>14</b> But when Paul was about to open his mouth, Gallio said to the Jews, “If indeed it were a matter of wrong or of wicked crime, you Jews, it would be reasonable that I should bear with you;</p>
 <p><b>15</b> but if they are questions about words and names and your own law, look to it yourselves. For I don’t want to be a judge of these matters.”</p>
@@ -143,26 +153,62 @@
 <p><b>25</b> This man had been instructed in the way of the Lord; and being fervent in spirit, he spoke and taught accurately the things concerning Jesus, although he knew only the baptism of John.</p>
 <p><b>26</b> He began to speak boldly in the synagogue. But when Priscilla and Aquila heard him, they took him aside, and explained to him the way of God more accurately.</p>
 <p><b>27</b> When he had determined to pass over into Achaia, the brothers encouraged him; and wrote to the disciples to receive him. When he had come, he greatly helped those who had believed through grace;</p>
-<p><b>28</b> for he powerfully refuted the Jews, publicly showing by the Scriptures that Jesus was the Christ.</p>
+<p><b>28</b> for he powerfully refuted the Jews, publicly showing by the Scriptures that Jesus was the Christ.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 3:15-22</h3>
-<p class="edition">World English Bible</p><p><b>15</b> As the people were in expectation, and all men reasoned in their hearts concerning John, whether perhaps he was the Christ,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 3:15-22</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 3:15-22</h3><p><b>15</b> As the people were in expectation, and all men reasoned in their hearts concerning John, whether perhaps he was the Christ,</p>
 <p><b>16</b> John answered them all, “I indeed baptize you with water, but he comes who is mightier than I, the strap of whose sandals I am not worthy to loosen. He will baptize you in the Holy Spirit and fire.</p>
 <p><b>17</b> His winnowing fan is in his hand, and he will thoroughly cleanse his threshing floor, and will gather the wheat into his barn; but he will burn up the chaff with unquenchable fire.”</p>
 <p><b>18</b> Then with many other exhortations he preached good news to the people,</p>
 <p><b>19</b> but Herod the tetrarch, being reproved by him for Herodias, his brother’s wife, and for all the evil things which Herod had done,</p>
 <p><b>20</b> added this also to them all, that he shut up John in prison.</p>
 <p><b>21</b> Now when all the people were baptized, Jesus also had been baptized and was praying. The sky was opened,</p>
-<p><b>22</b> and the Holy Spirit descended in a bodily form like a dove on him; and a voice came out of the sky, saying “You are my beloved Son. In you I am well pleased.”</p>
+<p><b>22</b> and the Holy Spirit descended in a bodily form like a dove on him; and a voice came out of the sky, saying “You are my beloved Son. In you I am well pleased.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

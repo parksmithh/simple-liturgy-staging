@@ -7,26 +7,36 @@
   <title>Thursday, July 27, 2028 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2028-07-27">Thursday, July 27, 2028</time></h1>
-<p class="occasion">Week of Proper 11 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, the fountain of all wisdom, you know our necessities before we ask and our ignorance in asking: Have compassion on our weakness, and mercifully give us those things which for our unworthiness we dare not, and for our blindness we cannot ask; through the worthiness of your Son Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>50</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>[59, 60] or 66, 67</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Joshua 9:3-21</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Romans 15:1-13</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 26:69-75</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2028-07-27">Jul 27, 2028</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 11 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 50"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>50</strong></a>
+<a href="#evening" aria-label="Evening Psalms [59, 60] or 66, 67"><span class="single">Evening Psalms</span><strong><i>☾</i>[59, 60] or 66, 67</strong></a>
+<a href="#first" aria-label="Old Testament Joshua 9:3-21">Old Testament<strong>Joshua 9:3-21</strong></a>
+<a href="#second" aria-label="New Testament Romans 15:1-13">New Testament<strong>Romans 15:1-13</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 26:69-75">Gospel<strong>Matthew 26:69-75</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 11</span></h2>
+
+<div class="text prayer"><p>Almighty God, the fountain of all wisdom, you know our necessities before we ask and our ignorance in asking: Have compassion on our weakness, and mercifully give us those things which for our unworthiness we dare not, and for our blindness we cannot ask; through the worthiness of your Son Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>50</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The Mighty One, God, the LORD, speaks, and calls the earth from sunrise to sunset.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>50</span><span><i>☾</i>[59, 60] or 66, 67</span></span><span class="one">50</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 50</h3><p><b>1</b> The Mighty One, God, the LORD, speaks, and calls the earth from sunrise to sunset.</p>
 <p><b>2</b> Out of Zion, the perfection of beauty, God shines out.</p>
 <p><b>3</b> Our God comes, and does not keep silent. A fire devours before him. It is very stormy around him.</p>
 <p><b>4</b> He calls to the heavens above, to the earth, that he may judge his people:</p>
@@ -48,13 +58,13 @@
 <p><b>20</b> You sit and speak against your brother. You slander your own mother’s son.</p>
 <p><b>21</b> You have done these things, and I kept silent. You thought that I was just like you. I will rebuke you, and accuse you in front of your eyes.</p>
 <p><b>22</b> “Now consider this, you who forget God, lest I tear you into pieces, and there be no one to deliver.</p>
-<p><b>23</b> Whoever offers the sacrifice of thanksgiving glorifies me, and prepares his way so that I will show God’s salvation to him.”</p>
+<p><b>23</b> Whoever offers the sacrifice of thanksgiving glorifies me, and prepares his way so that I will show God’s salvation to him.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>[59, 60] or 66, 67</h3>
-<p class="edition">World English Bible</p><h3>Psalm 59</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>50</span><span><i>☾</i>[59, 60] or 66, 67</span></span><span class="one">[59, 60] or 66, 67</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 59</h3>
 <p><b>1</b> Deliver me from my enemies, my God. Set me on high from those who rise up against me.</p>
 <p><b>2</b> Deliver me from the workers of iniquity. Save me from the bloodthirsty men.</p>
 <p><b>3</b> For, behold, they lie in wait for my soul. The mighty gather themselves together against me, not for my disobedience, nor for my sin, LORD.</p>
@@ -92,13 +102,13 @@
 <p><b>4</b> Oh let the nations be glad and sing for joy, for you will judge the peoples with equity, and govern the nations on earth. Selah.</p>
 <p><b>5</b> Let the peoples praise you, God. Let all the peoples praise you.</p>
 <p><b>6</b> The earth has yielded its increase. God, even our own God, will bless us.</p>
-<p><b>7</b> God will bless us. All the ends of the earth shall fear him.</p>
+<p><b>7</b> God will bless us. All the ends of the earth shall fear him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Joshua 9:3-21</h3>
-<p class="edition">World English Bible</p><p><b>3</b> But when the inhabitants of Gibeon heard what Joshua had done to Jericho and to Ai,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Joshua 9:3-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Joshua 9:3-21</h3><p><b>3</b> But when the inhabitants of Gibeon heard what Joshua had done to Jericho and to Ai,</p>
 <p><b>4</b> they also resorted to a ruse, and went and made as if they had been ambassadors, and took old sacks on their donkeys, and old, torn-up and bound up wineskins,</p>
 <p><b>5</b> and old and patched sandals on their feet, and wore old garments. All the bread of their food supply was dry and moldy.</p>
 <p><b>6</b> They went to Joshua at the camp at Gilgal, and said to him and to the men of Israel, “We have come from a far country. Now therefore make a covenant with us.”</p>
@@ -116,13 +126,13 @@
 <p><b>18</b> The children of Israel didn’t strike them, because the princes of the congregation had sworn to them by the LORD, the God of Israel. All the congregation murmured against the princes.</p>
 <p><b>19</b> But all the princes said to all the congregation, “We have sworn to them by the LORD, the God of Israel. Now therefore we may not touch them.</p>
 <p><b>20</b> We will do this to them, and let them live; lest wrath be on us, because of the oath which we swore to them.”</p>
-<p><b>21</b> The princes said to them, “Let them live.” So they became wood cutters and drawers of water for all the congregation, as the princes had spoken to them.</p>
+<p><b>21</b> The princes said to them, “Let them live.” So they became wood cutters and drawers of water for all the congregation, as the princes had spoken to them.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Romans 15:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now we who are strong ought to bear the weaknesses of the weak, and not to please ourselves.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Romans 15:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Romans 15:1-13</h3><p><b>1</b> Now we who are strong ought to bear the weaknesses of the weak, and not to please ourselves.</p>
 <p><b>2</b> Let each one of us please his neighbor for that which is good, to be building him up.</p>
 <p><b>3</b> For even Christ didn’t please himself. But, as it is written, “The reproaches of those who reproached you fell on me.”</p>
 <p><b>4</b> For whatever things were written before were written for our learning, that through perseverance and through encouragement of the Scriptures we might have hope.</p>
@@ -134,25 +144,61 @@
 <p><b>10</b> Again he says, “Rejoice, you Gentiles, with his people.”</p>
 <p><b>11</b> Again, “Praise the Lord, all you Gentiles! Let all the peoples praise him.”</p>
 <p><b>12</b> Again, Isaiah says, “There will be the root of Jesse, he who arises to rule over the Gentiles; in him the Gentiles will hope.”</p>
-<p><b>13</b> Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope in the power of the Holy Spirit.</p>
+<p><b>13</b> Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope in the power of the Holy Spirit.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 26:69-75</h3>
-<p class="edition">World English Bible</p><p><b>69</b> Now Peter was sitting outside in the court, and a maid came to him, saying, “You were also with Jesus, the Galilean!”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 26:69-75</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 26:69-75</h3><p><b>69</b> Now Peter was sitting outside in the court, and a maid came to him, saying, “You were also with Jesus, the Galilean!”</p>
 <p><b>70</b> But he denied it before them all, saying, “I don’t know what you are talking about.”</p>
 <p><b>71</b> When he had gone out onto the porch, someone else saw him and said to those who were there, “This man also was with Jesus of Nazareth.”</p>
 <p><b>72</b> Again he denied it with an oath, “I don’t know the man.”</p>
 <p><b>73</b> After a little while those who stood by came and said to Peter, “Surely you are also one of them, for your speech makes you known.”</p>
 <p><b>74</b> Then he began to curse and to swear, “I don’t know the man!” Immediately the rooster crowed.</p>
-<p><b>75</b> Peter remembered the word which Jesus had said to him, “Before the rooster crows, you will deny me three times.” Then he went out and wept bitterly.</p>
+<p><b>75</b> Peter remembered the word which Jesus had said to him, “Before the rooster crows, you will deny me three times.” Then he went out and wept bitterly.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

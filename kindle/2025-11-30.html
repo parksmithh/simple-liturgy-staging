@@ -7,26 +7,36 @@
   <title>Sunday, November 30, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-11-30">Sunday, November 30, 2025</time></h1>
-<p class="occasion">Week of 1 Advent · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, give us grace to cast away the works of darkness, and put on the armor of light, now in the time of this mortal life in which your Son Jesus Christ came to visit us in great humility; that in the last day, when he shall come again in his glorious majesty to judge both the living and the dead, we may rise to the life immortal; through him who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>146, 147</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>111, 112, 113</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Amos 1:1-5, 13-2:8</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Thessalonians 5:1-11</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 21:5-19</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2025-11-30">Nov 30, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 1 Advent · Y2</p>
+<img class="icon" src="lit-21-advent.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 146, 147"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>146, 147</strong></a>
+<a href="#evening" aria-label="Evening Psalms 111, 112, 113"><span class="single">Evening Psalms</span><strong><i>☾</i>111, 112, 113</strong></a>
+<a href="#first" aria-label="Old Testament Amos 1:1-5, 13-2:8">Old Testament<strong>Amos 1:1-5, 13-2:8</strong></a>
+<a href="#second" aria-label="New Testament 1 Thessalonians 5:1-11">New Testament<strong>1 Thessalonians 5:1-11</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 21:5-19">Gospel<strong>Luke 21:5-19</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for First Sunday of Advent</span></h2>
+
+<div class="text prayer"><p>Almighty God, give us grace to cast away the works of darkness, and put on the armor of light, now in the time of this mortal life in which your Son Jesus Christ came to visit us in great humility; that in the last day, when he shall come again in his glorious majesty to judge both the living and the dead, we may rise to the life immortal; through him who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>146, 147</h3>
-<p class="edition">World English Bible</p><h3>Psalm 146</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>146, 147</span><span><i>☾</i>111, 112, 113</span></span><span class="one">146, 147</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 146</h3>
 <p><b>1</b> Praise the LORD! Praise the LORD, my soul.</p>
 <p><b>2</b> While I live, I will praise the LORD. I will sing praises to my God as long as I exist.</p>
 <p><b>3</b> Don’t put your trust in princes, in a son of man in whom there is no help.</p>
@@ -57,13 +67,13 @@
 <p><b>17</b> He hurls down his hail like pebbles. Who can stand before his cold?</p>
 <p><b>18</b> He sends out his word, and melts them. He causes his wind to blow, and the waters flow.</p>
 <p><b>19</b> He shows his word to Jacob, his statutes and his ordinances to Israel.</p>
-<p><b>20</b> He has not done this for just any nation. They don’t know his ordinances. Praise the LORD!</p>
+<p><b>20</b> He has not done this for just any nation. They don’t know his ordinances. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>111, 112, 113</h3>
-<p class="edition">World English Bible</p><h3>Psalm 111</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>146, 147</span><span><i>☾</i>111, 112, 113</span></span><span class="one">111, 112, 113</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 111</h3>
 <p><b>1</b> Praise the LORD! I will give thanks to the LORD with my whole heart, in the council of the upright, and in the congregation.</p>
 <p><b>2</b> The LORD’s works are great, pondered by all those who delight in them.</p>
 <p><b>3</b> His work is honor and majesty. His righteousness endures forever.</p>
@@ -94,23 +104,23 @@
 <p><b>6</b> who stoops down to see in heaven and on the earth?</p>
 <p><b>7</b> He raises up the poor out of the dust, and lifts up the needy from the ash heap,</p>
 <p><b>8</b> that he may set him with princes, even with the princes of his people.</p>
-<p><b>9</b> He settles the barren woman in her home as a joyful mother of children. Praise the LORD!</p>
+<p><b>9</b> He settles the barren woman in her home as a joyful mother of children. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Amos 1:1-5, 13-2:8</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The words of Amos, who was among the herdsmen of Tekoa, which he saw concerning Israel in the days of Uzziah king of Judah and in the days of Jeroboam the son of Joash, king of Israel, two years before the earthquake.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Amos 1:1-5, 13-2:8</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Amos 1:1-5, 13-2:8</h3><p><b>1</b> The words of Amos, who was among the herdsmen of Tekoa, which he saw concerning Israel in the days of Uzziah king of Judah and in the days of Jeroboam the son of Joash, king of Israel, two years before the earthquake.</p>
 <p><b>2</b> He said: “The LORD will roar from Zion, and utter his voice from Jerusalem; and the pastures of the shepherds will mourn, and the top of Carmel will wither.”</p>
 <p><b>3</b> The LORD says: “For three transgressions of Damascus, yes, for four, I will not turn away its punishment, because they have threshed Gilead with threshing instruments of iron;</p>
 <p><b>4</b> but I will send a fire into the house of Hazael, and it will devour the palaces of Ben Hadad.</p>
-<p><b>5</b> I will break the bar of Damascus, and cut off the inhabitant from the valley of Aven, and him who holds the scepter from the house of Eden; and the people of Syria shall go into captivity to Kir,” says the LORD.</p>
+<p><b>5</b> I will break the bar of Damascus, and cut off the inhabitant from the valley of Aven, and him who holds the scepter from the house of Eden; and the people of Syria shall go into captivity to Kir,” says the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Thessalonians 5:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> But concerning the times and the seasons, brothers, you have no need that anything be written to you.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Thessalonians 5:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Thessalonians 5:1-11</h3><p><b>1</b> But concerning the times and the seasons, brothers, you have no need that anything be written to you.</p>
 <p><b>2</b> For you yourselves know well that the day of the Lord comes like a thief in the night.</p>
 <p><b>3</b> For when they are saying, “Peace and safety,” then sudden destruction will come on them, like birth pains on a pregnant woman. Then they will in no way escape.</p>
 <p><b>4</b> But you, brothers, aren’t in darkness, that the day should overtake you like a thief.</p>
@@ -120,13 +130,13 @@
 <p><b>8</b> But since we belong to the day, let’s be sober, putting on the breastplate of faith and love, and for a helmet, the hope of salvation.</p>
 <p><b>9</b> For God didn’t appoint us to wrath, but to the obtaining of salvation through our Lord Jesus Christ,</p>
 <p><b>10</b> who died for us, that, whether we wake or sleep, we should live together with him.</p>
-<p><b>11</b> Therefore exhort one another, and build each other up, even as you also do.</p>
+<p><b>11</b> Therefore exhort one another, and build each other up, even as you also do.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 21:5-19</h3>
-<p class="edition">World English Bible</p><p><b>5</b> As some were talking about the temple and how it was decorated with beautiful stones and gifts, he said,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 21:5-19</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 21:5-19</h3><p><b>5</b> As some were talking about the temple and how it was decorated with beautiful stones and gifts, he said,</p>
 <p><b>6</b> “As for these things which you see, the days will come in which there will not be left here one stone on another that will not be thrown down.”</p>
 <p><b>7</b> They asked him, “Teacher, so when will these things be? What is the sign that these things are about to happen?”</p>
 <p><b>8</b> He said, “Watch out that you don’t get led astray, for many will come in my name, saying, ‘I am he,’ and, ‘The time is at hand.’ Therefore don’t follow them.</p>
@@ -140,13 +150,49 @@
 <p><b>16</b> You will be handed over even by parents, brothers, relatives, and friends. They will cause some of you to be put to death.</p>
 <p><b>17</b> You will be hated by all men for my name’s sake.</p>
 <p><b>18</b> And not a hair of your head will perish.</p>
-<p><b>19</b> “By your endurance you will win your lives.</p>
+<p><b>19</b> “By your endurance you will win your lives.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

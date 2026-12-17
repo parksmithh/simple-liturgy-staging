@@ -7,26 +7,36 @@
   <title>Monday, February 9, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-02-09">Monday, February 9, 2032</time></h1>
-<p class="occasion">Week of Last Epiphany · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, who before the passion of your only-begotten Son revealed his glory upon the holy mountain: Grant to us that we, beholding by faith the light of his countenance, may be strengthened to bear our cross, and be changed into his likeness from glory to glory; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>25</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>9, 15</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Proverbs 27:1-6, 10-12</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Philippians 2:1-13</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 18:15-18, 25-27</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2032-02-09">Feb 9, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Last Epiphany · Y2</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 25"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>25</strong></a>
+<a href="#evening" aria-label="Evening Psalms 9, 15"><span class="single">Evening Psalms</span><strong><i>☾</i>9, 15</strong></a>
+<a href="#first" aria-label="Old Testament Proverbs 27:1-6, 10-12">Old Testament<strong>Proverbs 27:1-6, 10-12</strong></a>
+<a href="#second" aria-label="New Testament Philippians 2:1-13">New Testament<strong>Philippians 2:1-13</strong></a>
+<a href="#gospel" aria-label="Gospel John 18:15-18, 25-27">Gospel<strong>John 18:15-18, 25-27</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Last Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>O God, who before the passion of your only-begotten Son revealed his glory upon the holy mountain: Grant to us that we, beholding by faith the light of his countenance, may be strengthened to bear our cross, and be changed into his likeness from glory to glory; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>25</h3>
-<p class="edition">World English Bible</p><p><b>1</b> To you, LORD, I lift up my soul.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>25</span><span><i>☾</i>9, 15</span></span><span class="one">25</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 25</h3><p><b>1</b> To you, LORD, I lift up my soul.</p>
 <p><b>2</b> My God, I have trusted in you. Don’t let me be shamed. Don’t let my enemies triumph over me.</p>
 <p><b>3</b> Yes, no one who waits for you will be shamed. They will be shamed who deal treacherously without cause.</p>
 <p><b>4</b> Show me your ways, LORD. Teach me your paths.</p>
@@ -47,13 +57,13 @@
 <p><b>19</b> Consider my enemies, for they are many. They hate me with cruel hatred.</p>
 <p><b>20</b> Oh keep my soul, and deliver me. Let me not be disappointed, for I take refuge in you.</p>
 <p><b>21</b> Let integrity and uprightness preserve me, for I wait for you.</p>
-<p><b>22</b> God, redeem Israel out of all his troubles.</p>
+<p><b>22</b> God, redeem Israel out of all his troubles.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>9, 15</h3>
-<p class="edition">World English Bible</p><h3>Psalm 9</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>25</span><span><i>☾</i>9, 15</span></span><span class="one">9, 15</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 9</h3>
 <p><b>1</b> I will give thanks to the LORD with my whole heart. I will tell of all your marvelous works.</p>
 <p><b>2</b> I will be glad and rejoice in you. I will sing praise to your name, O Most High.</p>
 <p><b>3</b> When my enemies turn back, they stumble and perish in your presence.</p>
@@ -79,13 +89,13 @@
 <p><b>2</b> He who walks blamelessly and does what is right, and speaks truth in his heart;</p>
 <p><b>3</b> he who doesn’t slander with his tongue, nor does evil to his friend, nor casts slurs against his fellow man;</p>
 <p><b>4</b> in whose eyes a vile man is despised, but who honors those who fear the LORD; he who keeps an oath even when it hurts, and doesn’t change;</p>
-<p><b>5</b> he who doesn’t lend out his money for usury, nor take a bribe against the innocent. He who does these things shall never be shaken.</p>
+<p><b>5</b> he who doesn’t lend out his money for usury, nor take a bribe against the innocent. He who does these things shall never be shaken.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Proverbs 27:1-6, 10-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Don’t boast about tomorrow; for you don’t know what a day may bring.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Proverbs 27:1-6, 10-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Proverbs 27:1-6, 10-12</h3><p><b>1</b> Don’t boast about tomorrow; for you don’t know what a day may bring.</p>
 <p><b>2</b> Let another man praise you, and not your own mouth; a stranger, and not your own lips.</p>
 <p><b>3</b> A stone is heavy, and sand is a burden; but a fool’s provocation is heavier than both.</p>
 <p><b>4</b> Wrath is cruel, and anger is overwhelming; but who is able to stand before jealousy?</p>
@@ -93,13 +103,13 @@
 <p><b>6</b> The wounds of a friend are faithful, although the kisses of an enemy are profuse.</p>
 <p><b>10</b> Don’t forsake your friend and your father’s friend. Don’t go to your brother’s house in the day of your disaster. A neighbor who is near is better than a distant brother.</p>
 <p><b>11</b> Be wise, my son, and bring joy to my heart, then I can answer my tormentor.</p>
-<p><b>12</b> A prudent man sees danger and takes refuge; but the simple pass on, and suffer for it.</p>
+<p><b>12</b> A prudent man sees danger and takes refuge; but the simple pass on, and suffer for it.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Philippians 2:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> If therefore there is any exhortation in Christ, if any consolation of love, if any fellowship of the Spirit, if any tender mercies and compassion,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Philippians 2:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Philippians 2:1-13</h3><p><b>1</b> If therefore there is any exhortation in Christ, if any consolation of love, if any fellowship of the Spirit, if any tender mercies and compassion,</p>
 <p><b>2</b> make my joy full by being like-minded, having the same love, being of one accord, of one mind;</p>
 <p><b>3</b> doing nothing through rivalry or through conceit, but in humility, each counting others better than himself;</p>
 <p><b>4</b> each of you not just looking to his own things, but each of you also to the things of others.</p>
@@ -111,25 +121,61 @@
 <p><b>10</b> that at the name of Jesus every knee should bow, of those in heaven, those on earth, and those under the earth,</p>
 <p><b>11</b> and that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father.</p>
 <p><b>12</b> So then, my beloved, even as you have always obeyed, not only in my presence, but now much more in my absence, work out your own salvation with fear and trembling.</p>
-<p><b>13</b> For it is God who works in you both to will and to work for his good pleasure.</p>
+<p><b>13</b> For it is God who works in you both to will and to work for his good pleasure.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 18:15-18, 25-27</h3>
-<p class="edition">World English Bible</p><p><b>15</b> Simon Peter followed Jesus, as did another disciple. Now that disciple was known to the high priest, and entered in with Jesus into the court of the high priest;</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 18:15-18, 25-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 18:15-18, 25-27</h3><p><b>15</b> Simon Peter followed Jesus, as did another disciple. Now that disciple was known to the high priest, and entered in with Jesus into the court of the high priest;</p>
 <p><b>16</b> but Peter was standing at the door outside. So the other disciple, who was known to the high priest, went out and spoke to her who kept the door, and brought in Peter.</p>
 <p><b>17</b> Then the maid who kept the door said to Peter, “Are you also one of this man’s disciples?” He said, “I am not.”</p>
 <p><b>18</b> Now the servants and the officers were standing there, having made a fire of coals, for it was cold. They were warming themselves. Peter was with them, standing and warming himself.</p>
 <p><b>25</b> Now Simon Peter was standing and warming himself. They said therefore to him, “You aren’t also one of his disciples, are you?” He denied it and said, “I am not.”</p>
 <p><b>26</b> One of the servants of the high priest, being a relative of him whose ear Peter had cut off, said, “Didn’t I see you in the garden with him?”</p>
-<p><b>27</b> Peter therefore denied it again, and immediately the rooster crowed.</p>
+<p><b>27</b> Peter therefore denied it again, and immediately the rooster crowed.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

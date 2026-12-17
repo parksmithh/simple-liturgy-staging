@@ -7,26 +7,36 @@
   <title>Friday, August 3, 2035 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2035-08-03">Friday, August 3, 2035</time></h1>
-<p class="occasion">Week of Proper 12 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, the protector of all who trust in you, without whom nothing is strong, nothing is holy: Increase and multiply upon us your mercy; that, with you as our ruler and guide, we may so pass through things temporal, that we lose not the things eternal; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>69:1-23(24-30)31-38</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>73</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>2 Samuel 5:1-12</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 17:1-15</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 7:24-37</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2035-08-03">Aug 3, 2035</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 12 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 69:1-23(24-30)31-38"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>69:1-23(24-30)31-38</strong></a>
+<a href="#evening" aria-label="Evening Psalms 73"><span class="single">Evening Psalms</span><strong><i>☾</i>73</strong></a>
+<a href="#first" aria-label="Old Testament 2 Samuel 5:1-12">Old Testament<strong>2 Samuel 5:1-12</strong></a>
+<a href="#second" aria-label="New Testament Acts 17:1-15">New Testament<strong>Acts 17:1-15</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 7:24-37">Gospel<strong>Mark 7:24-37</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 12</span></h2>
+
+<div class="text prayer"><p>O God, the protector of all who trust in you, without whom nothing is strong, nothing is holy: Increase and multiply upon us your mercy; that, with you as our ruler and guide, we may so pass through things temporal, that we lose not the things eternal; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>69:1-23(24-30)31-38</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Save me, God, for the waters have come up to my neck!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>69:1-23(24-30)31-38</span><span><i>☾</i>73</span></span><span class="one">69:1-23(24-30)31-38</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 69:1-23(24-30)31-38</h3><p><b>1</b> Save me, God, for the waters have come up to my neck!</p>
 <p><b>2</b> I sink in deep mire, where there is no foothold. I have come into deep waters, where the floods overflow me.</p>
 <p><b>3</b> I am weary with my crying. My throat is dry. My eyes fail looking for my God.</p>
 <p><b>4</b> Those who hate me without a cause are more than the hairs of my head. Those who want to cut me off, being my enemies wrongfully, are mighty. I have to restore what I didn’t take away.</p>
@@ -61,13 +71,13 @@
 <p><b>33</b> For the LORD hears the needy, and doesn’t despise his captive people.</p>
 <p><b>34</b> Let heaven and earth praise him; the seas, and everything that moves therein!</p>
 <p><b>35</b> For God will save Zion, and build the cities of Judah. They shall settle there, and own it.</p>
-<p><b>36</b> The children also of his servants shall inherit it. Those who love his name shall dwell therein.</p>
+<p><b>36</b> The children also of his servants shall inherit it. Those who love his name shall dwell therein.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>73</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Surely God is good to Israel, to those who are pure in heart.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>69:1-23(24-30)31-38</span><span><i>☾</i>73</span></span><span class="one">73</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 73</h3><p><b>1</b> Surely God is good to Israel, to those who are pure in heart.</p>
 <p><b>2</b> But as for me, my feet were almost gone. My steps had nearly slipped.</p>
 <p><b>3</b> For I was envious of the arrogant, when I saw the prosperity of the wicked.</p>
 <p><b>4</b> For there are no struggles in their death, but their strength is firm.</p>
@@ -94,13 +104,13 @@
 <p><b>25</b> Whom do I have in heaven? There is no one on earth whom I desire besides you.</p>
 <p><b>26</b> My flesh and my heart fails, but God is the strength of my heart and my portion forever.</p>
 <p><b>27</b> For, behold, those who are far from you shall perish. You have destroyed all those who are unfaithful to you.</p>
-<p><b>28</b> But it is good for me to come close to God. I have made the Lord GOD my refuge, that I may tell of all your works.</p>
+<p><b>28</b> But it is good for me to come close to God. I have made the Lord GOD my refuge, that I may tell of all your works.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>2 Samuel 5:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Then all the tribes of Israel came to David at Hebron and spoke, saying, “Behold, we are your bone and your flesh.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">2 Samuel 5:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Samuel 5:1-12</h3><p><b>1</b> Then all the tribes of Israel came to David at Hebron and spoke, saying, “Behold, we are your bone and your flesh.</p>
 <p><b>2</b> In times past, when Saul was king over us, it was you who led Israel out and in. The LORD said to you, ‘You will be shepherd of my people Israel, and you will be prince over Israel.’”</p>
 <p><b>3</b> So all the elders of Israel came to the king to Hebron, and King David made a covenant with them in Hebron before the LORD; and they anointed David king over Israel.</p>
 <p><b>4</b> David was thirty years old when he began to reign, and he reigned forty years.</p>
@@ -111,13 +121,13 @@
 <p><b>9</b> David lived in the stronghold, and called it David’s city. David built around from Millo and inward.</p>
 <p><b>10</b> David grew greater and greater, for the LORD, the God of Armies, was with him.</p>
 <p><b>11</b> Hiram king of Tyre sent messengers to David, with cedar trees, carpenters, and masons; and they built David a house.</p>
-<p><b>12</b> David perceived that the LORD had established him king over Israel, and that he had exalted his kingdom for his people Israel’s sake.</p>
+<p><b>12</b> David perceived that the LORD had established him king over Israel, and that he had exalted his kingdom for his people Israel’s sake.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 17:1-15</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now when they had passed through Amphipolis and Apollonia, they came to Thessalonica, where there was a Jewish synagogue.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 17:1-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 17:1-15</h3><p><b>1</b> Now when they had passed through Amphipolis and Apollonia, they came to Thessalonica, where there was a Jewish synagogue.</p>
 <p><b>2</b> Paul, as was his custom, went in to them; and for three Sabbath days reasoned with them from the Scriptures,</p>
 <p><b>3</b> explaining and demonstrating that the Christ had to suffer and rise again from the dead, and saying, “This Jesus, whom I proclaim to you, is the Christ.”</p>
 <p><b>4</b> Some of them were persuaded and joined Paul and Silas: of the devout Greeks a great multitude, and not a few of the chief women.</p>
@@ -131,13 +141,13 @@
 <p><b>12</b> Many of them therefore believed; also of the prominent Greek women, and not a few men.</p>
 <p><b>13</b> But when the Jews of Thessalonica had knowledge that the word of God was proclaimed by Paul at Beroea also, they came there likewise, agitating the multitudes.</p>
 <p><b>14</b> Then the brothers immediately sent out Paul to go as far as to the sea, and Silas and Timothy still stayed there.</p>
-<p><b>15</b> But those who escorted Paul brought him as far as Athens. Receiving a commandment to Silas and Timothy that they should come to him very quickly, they departed.</p>
+<p><b>15</b> But those who escorted Paul brought him as far as Athens. Receiving a commandment to Silas and Timothy that they should come to him very quickly, they departed.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 7:24-37</h3>
-<p class="edition">World English Bible</p><p><b>24</b> From there he arose and went away into the borders of Tyre and Sidon. He entered into a house and didn’t want anyone to know it, but he couldn’t escape notice.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 7:24-37</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 7:24-37</h3><p><b>24</b> From there he arose and went away into the borders of Tyre and Sidon. He entered into a house and didn’t want anyone to know it, but he couldn’t escape notice.</p>
 <p><b>25</b> For a woman whose little daughter had an unclean spirit, having heard of him, came and fell down at his feet.</p>
 <p><b>26</b> Now the woman was a Greek, a Syrophoenician by race. She begged him that he would cast the demon out of her daughter.</p>
 <p><b>27</b> But Jesus said to her, “Let the children be filled first, for it is not appropriate to take the children’s bread and throw it to the dogs.”</p>
@@ -150,13 +160,49 @@
 <p><b>34</b> Looking up to heaven, he sighed, and said to him, “Ephphatha!” that is, “Be opened!”</p>
 <p><b>35</b> Immediately his ears were opened, and the impediment of his tongue was released, and he spoke clearly.</p>
 <p><b>36</b> He commanded them that they should tell no one, but the more he commanded them, so much the more widely they proclaimed it.</p>
-<p><b>37</b> They were astonished beyond measure, saying, “He has done all things well. He makes even the deaf hear and the mute speak!”</p>
+<p><b>37</b> They were astonished beyond measure, saying, “He has done all things well. He makes even the deaf hear and the mute speak!”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

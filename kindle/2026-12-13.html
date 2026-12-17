@@ -7,26 +7,36 @@
   <title>Sunday, December 13, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-12-13">Sunday, December 13, 2026</time></h1>
-<p class="occasion">Week of 3 Advent · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Stir up your power, O Lord, and with great might come among us; and, because we are sorely hindered by our sins, let your bountiful grace and mercy speedily help and deliver us; through Jesus Christ our Lord, to whom, with you and the Holy Spirit, be honor and glory, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>63:1-8(9-11), 98</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>103</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 13:6-13</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 12:18-29</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 3:22-30</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2026-12-13">Dec 13, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 3 Advent · Y1</p>
+<img class="icon" src="lit-21-advent.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 63:1-8(9-11), 98"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>63:1-8(9-11), 98</strong></a>
+<a href="#evening" aria-label="Evening Psalms 103"><span class="single">Evening Psalms</span><strong><i>☾</i>103</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 13:6-13">Old Testament<strong>Isaiah 13:6-13</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 12:18-29">New Testament<strong>Hebrews 12:18-29</strong></a>
+<a href="#gospel" aria-label="Gospel John 3:22-30">Gospel<strong>John 3:22-30</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Third Sunday of Advent</span></h2>
+
+<div class="text prayer"><p>Stir up your power, O Lord, and with great might come among us; and, because we are sorely hindered by our sins, let your bountiful grace and mercy speedily help and deliver us; through Jesus Christ our Lord, to whom, with you and the Holy Spirit, be honor and glory, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>63:1-8(9-11), 98</h3>
-<p class="edition">World English Bible</p><h3>Psalm 63</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>63:1-8(9-11), 98</span><span><i>☾</i>103</span></span><span class="one">63:1-8(9-11), 98</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 63</h3>
 <p><b>1</b> God, you are my God. I will earnestly seek you. My soul thirsts for you. My flesh longs for you, in a dry and weary land, where there is no water.</p>
 <p><b>2</b> So I have seen you in the sanctuary, watching your power and your glory.</p>
 <p><b>3</b> Because your loving kindness is better than life, my lips shall praise you.</p>
@@ -47,13 +57,13 @@
 <p><b>6</b> With trumpets and sound of the ram’s horn, make a joyful noise before the King, the LORD.</p>
 <p><b>7</b> Let the sea roar with its fullness; the world, and those who dwell therein.</p>
 <p><b>8</b> Let the rivers clap their hands. Let the mountains sing for joy together.</p>
-<p><b>9</b> Let them sing before the LORD, for he comes to judge the earth. He will judge the world with righteousness, and the peoples with equity.</p>
+<p><b>9</b> Let them sing before the LORD, for he comes to judge the earth. He will judge the world with righteousness, and the peoples with equity.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>103</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Praise the LORD, my soul! All that is within me, praise his holy name!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>63:1-8(9-11), 98</span><span><i>☾</i>103</span></span><span class="one">103</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 103</h3><p><b>1</b> Praise the LORD, my soul! All that is within me, praise his holy name!</p>
 <p><b>2</b> Praise the LORD, my soul, and don’t forget all his benefits,</p>
 <p><b>3</b> who forgives all your sins, who heals all your diseases,</p>
 <p><b>4</b> who redeems your life from destruction, who crowns you with loving kindness and tender mercies,</p>
@@ -74,26 +84,26 @@
 <p><b>19</b> The LORD has established his throne in the heavens. His kingdom rules over all.</p>
 <p><b>20</b> Praise the LORD, you angels of his, who are mighty in strength, who fulfill his word, obeying the voice of his word.</p>
 <p><b>21</b> Praise the LORD, all you armies of his, you servants of his, who do his pleasure.</p>
-<p><b>22</b> Praise the LORD, all you works of his, in all places of his dominion. Praise the LORD, my soul!</p>
+<p><b>22</b> Praise the LORD, all you works of his, in all places of his dominion. Praise the LORD, my soul!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 13:6-13</h3>
-<p class="edition">World English Bible</p><p><b>6</b> Wail, for the LORD’s day is at hand! It will come as destruction from the Almighty.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 13:6-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 13:6-13</h3><p><b>6</b> Wail, for the LORD’s day is at hand! It will come as destruction from the Almighty.</p>
 <p><b>7</b> Therefore all hands will be feeble, and everyone’s heart will melt.</p>
 <p><b>8</b> They will be dismayed. Pangs and sorrows will seize them. They will be in pain like a woman in labor. They will look in amazement one at another. Their faces will be faces of flame.</p>
 <p><b>9</b> Behold, the day of the LORD comes, cruel, with wrath and fierce anger; to make the land a desolation, and to destroy its sinners out of it.</p>
 <p><b>10</b> For the stars of the sky and its constellations will not give their light. The sun will be darkened in its going out, and the moon will not cause its light to shine.</p>
 <p><b>11</b> I will punish the world for their evil, and the wicked for their iniquity. I will cause the arrogance of the proud to cease, and will humble the arrogance of the terrible.</p>
 <p><b>12</b> I will make people more rare than fine gold, even a person than the pure gold of Ophir.</p>
-<p><b>13</b> Therefore I will make the heavens tremble, and the earth will be shaken out of its place in the LORD of Armies’ wrath, and in the day of his fierce anger.</p>
+<p><b>13</b> Therefore I will make the heavens tremble, and the earth will be shaken out of its place in the LORD of Armies’ wrath, and in the day of his fierce anger.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 12:18-29</h3>
-<p class="edition">World English Bible</p><p><b>18</b> For you have not come to a mountain that might be touched and that burned with fire, and to blackness, darkness, storm,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 12:18-29</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 12:18-29</h3><p><b>18</b> For you have not come to a mountain that might be touched and that burned with fire, and to blackness, darkness, storm,</p>
 <p><b>19</b> the sound of a trumpet, and the voice of words; which those who heard it begged that not one more word should be spoken to them,</p>
 <p><b>20</b> for they could not stand that which was commanded, “If even an animal touches the mountain, it shall be stoned”.</p>
 <p><b>21</b> So fearful was the appearance that Moses said, “I am terrified and trembling.”</p>
@@ -104,13 +114,13 @@
 <p><b>26</b> whose voice shook the earth then, but now he has promised, saying, “Yet once more I will shake not only the earth, but also the heavens.”</p>
 <p><b>27</b> This phrase, “Yet once more” signifies the removing of those things that are shaken, as of things that have been made, that those things which are not shaken may remain.</p>
 <p><b>28</b> Therefore, receiving a Kingdom that can’t be shaken, let’s have grace, through which we serve God acceptably, with reverence and awe,</p>
-<p><b>29</b> for our God is a consuming fire.</p>
+<p><b>29</b> for our God is a consuming fire.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 3:22-30</h3>
-<p class="edition">World English Bible</p><p><b>22</b> After these things, Jesus came with his disciples into the land of Judea. He stayed there with them and baptized.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 3:22-30</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 3:22-30</h3><p><b>22</b> After these things, Jesus came with his disciples into the land of Judea. He stayed there with them and baptized.</p>
 <p><b>23</b> John also was baptizing in Enon near Salim, because there was much water there. They came and were baptized;</p>
 <p><b>24</b> for John was not yet thrown into prison.</p>
 <p><b>25</b> Therefore a dispute arose on the part of John’s disciples with some Jews about purification.</p>
@@ -118,13 +128,49 @@
 <p><b>27</b> John answered, “A man can receive nothing unless it has been given him from heaven.</p>
 <p><b>28</b> You yourselves testify that I said, ‘I am not the Christ,’ but, ‘I have been sent before him.’</p>
 <p><b>29</b> He who has the bride is the bridegroom; but the friend of the bridegroom, who stands and hears him, rejoices greatly because of the bridegroom’s voice. Therefore my joy is made full.</p>
-<p><b>30</b> He must increase, but I must decrease.</p>
+<p><b>30</b> He must increase, but I must decrease.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

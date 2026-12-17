@@ -7,26 +7,36 @@
   <title>Sunday, August 17, 2031 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2031-08-17">Sunday, August 17, 2031</time></h1>
-<p class="occasion">Week of Proper 15 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, you have given your only Son to be for us a sacrifice for sin, and also an example of godly life: Give us grace to receive thankfully the fruits of his redeeming work, and to follow daily in the blessed steps of his most holy life; through Jesus Christ your Son our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>118</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>145</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>2 Samuel 17:1-23</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Galatians 3:6-14</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 5:30-47</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2031-08-17">Aug 17, 2031</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 15 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 118"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>118</strong></a>
+<a href="#evening" aria-label="Evening Psalms 145"><span class="single">Evening Psalms</span><strong><i>☾</i>145</strong></a>
+<a href="#first" aria-label="Old Testament 2 Samuel 17:1-23">Old Testament<strong>2 Samuel 17:1-23</strong></a>
+<a href="#second" aria-label="New Testament Galatians 3:6-14">New Testament<strong>Galatians 3:6-14</strong></a>
+<a href="#gospel" aria-label="Gospel John 5:30-47">Gospel<strong>John 5:30-47</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 15</span></h2>
+
+<div class="text prayer"><p>Almighty God, you have given your only Son to be for us a sacrifice for sin, and also an example of godly life: Give us grace to receive thankfully the fruits of his redeeming work, and to follow daily in the blessed steps of his most holy life; through Jesus Christ your Son our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>118</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>118</span><span><i>☾</i>145</span></span><span class="one">118</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 118</h3><p><b>1</b> Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
 <p><b>2</b> Let Israel now say that his loving kindness endures forever.</p>
 <p><b>3</b> Let the house of Aaron now say that his loving kindness endures forever.</p>
 <p><b>4</b> Now let those who fear the LORD say that his loving kindness endures forever.</p>
@@ -54,13 +64,13 @@
 <p><b>26</b> Blessed is he who comes in the LORD’s name! We have blessed you out of the LORD’s house.</p>
 <p><b>27</b> The LORD is God, and he has given us light. Bind the sacrifice with cords, even to the horns of the altar.</p>
 <p><b>28</b> You are my God, and I will give thanks to you. You are my God, I will exalt you.</p>
-<p><b>29</b> Oh give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
+<p><b>29</b> Oh give thanks to the LORD, for he is good, for his loving kindness endures forever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>145</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I will exalt you, my God, the King. I will praise your name forever and ever.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>118</span><span><i>☾</i>145</span></span><span class="one">145</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 145</h3><p><b>1</b> I will exalt you, my God, the King. I will praise your name forever and ever.</p>
 <p><b>2</b> Every day I will praise you. I will extol your name forever and ever.</p>
 <p><b>3</b> Great is the LORD, and greatly to be praised! His greatness is unsearchable.</p>
 <p><b>4</b> One generation will commend your works to another, and will declare your mighty acts.</p>
@@ -80,13 +90,13 @@
 <p><b>18</b> The LORD is near to all those who call on him, to all who call on him in truth.</p>
 <p><b>19</b> He will fulfill the desire of those who fear him. He also will hear their cry, and will save them.</p>
 <p><b>20</b> The LORD preserves all those who love him, but he will destroy all the wicked.</p>
-<p><b>21</b> My mouth will speak the praise of the LORD. Let all flesh bless his holy name forever and ever.</p>
+<p><b>21</b> My mouth will speak the praise of the LORD. Let all flesh bless his holy name forever and ever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>2 Samuel 17:1-23</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Moreover Ahithophel said to Absalom, “Let me now choose twelve thousand men, and I will arise and pursue after David tonight.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">2 Samuel 17:1-23</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Samuel 17:1-23</h3><p><b>1</b> Moreover Ahithophel said to Absalom, “Let me now choose twelve thousand men, and I will arise and pursue after David tonight.</p>
 <p><b>2</b> I will come on him while he is weary and exhausted, and will make him afraid. All the people who are with him will flee. I will strike the king only,</p>
 <p><b>3</b> and I will bring back all the people to you. The man whom you seek is as if all returned. All the people shall be in peace.”</p>
 <p><b>4</b> The saying pleased Absalom well, and all the elders of Israel.</p>
@@ -108,13 +118,13 @@
 <p><b>20</b> Absalom’s servants came to the woman to the house; and they said, “Where are Ahimaaz and Jonathan?” The woman said to them, “They have gone over the brook of water.” When they had sought and could not find them, they returned to Jerusalem.</p>
 <p><b>21</b> After they had departed, they came up out of the well and went and told King David; and they said to David, “Arise and pass quickly over the water; for thus has Ahithophel counseled against you.”</p>
 <p><b>22</b> Then David arose, and all the people who were with him, and they passed over the Jordan. By the morning light there lacked not one of them who had not gone over the Jordan.</p>
-<p><b>23</b> When Ahithophel saw that his counsel was not followed, he saddled his donkey, arose, and went home to his city, set his house in order, and hanged himself; and he died, and was buried in the tomb of his father.</p>
+<p><b>23</b> When Ahithophel saw that his counsel was not followed, he saddled his donkey, arose, and went home to his city, set his house in order, and hanged himself; and he died, and was buried in the tomb of his father.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Galatians 3:6-14</h3>
-<p class="edition">World English Bible</p><p><b>6</b> Even so, Abraham “believed God, and it was counted to him for righteousness.”</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Galatians 3:6-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Galatians 3:6-14</h3><p><b>6</b> Even so, Abraham “believed God, and it was counted to him for righteousness.”</p>
 <p><b>7</b> Know therefore that those who are of faith are children of Abraham.</p>
 <p><b>8</b> The Scripture, foreseeing that God would justify the Gentiles by faith, preached the Good News beforehand to Abraham, saying, “In you all the nations will be blessed.”</p>
 <p><b>9</b> So then, those who are of faith are blessed with the faithful Abraham.</p>
@@ -122,13 +132,13 @@
 <p><b>11</b> Now that no man is justified by the law before God is evident, for, “The righteous will live by faith.”</p>
 <p><b>12</b> The law is not of faith, but, “The man who does them will live by them.”</p>
 <p><b>13</b> Christ redeemed us from the curse of the law, having become a curse for us. For it is written, “Cursed is everyone who hangs on a tree,”</p>
-<p><b>14</b> that the blessing of Abraham might come on the Gentiles through Christ Jesus, that we might receive the promise of the Spirit through faith.</p>
+<p><b>14</b> that the blessing of Abraham might come on the Gentiles through Christ Jesus, that we might receive the promise of the Spirit through faith.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 5:30-47</h3>
-<p class="edition">World English Bible</p><p><b>30</b> I can of myself do nothing. As I hear, I judge; and my judgment is righteous, because I don’t seek my own will, but the will of my Father who sent me.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 5:30-47</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 5:30-47</h3><p><b>30</b> I can of myself do nothing. As I hear, I judge; and my judgment is righteous, because I don’t seek my own will, but the will of my Father who sent me.</p>
 <p><b>31</b> “If I testify about myself, my witness is not valid.</p>
 <p><b>32</b> It is another who testifies about me. I know that the testimony which he testifies about me is true.</p>
 <p><b>33</b> You have sent to John, and he has testified to the truth.</p>
@@ -145,13 +155,49 @@
 <p><b>44</b> How can you believe, who receive glory from one another, and you don’t seek the glory that comes from the only God?</p>
 <p><b>45</b> “Don’t think that I will accuse you to the Father. There is one who accuses you, even Moses, on whom you have set your hope.</p>
 <p><b>46</b> For if you believed Moses, you would believe me; for he wrote about me.</p>
-<p><b>47</b> But if you don’t believe his writings, how will you believe my words?”</p>
+<p><b>47</b> But if you don’t believe his writings, how will you believe my words?”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Saturday, December 2, 2028 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2028-12-02">Saturday, December 2, 2028</time></h1>
-<p class="occasion">Week of Proper 29 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, whose will it is to restore all things in your well-beloved Son, the King of kings and Lord of lords: Mercifully grant that the peoples of the earth, divided and enslaved by sin, may be freed and brought together under his most gracious rule; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>137:1-6(7-9), 144</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>104</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Zechariah 14:12-21</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Philippians 2:1-11</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 19:41-48</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2028-12-02">Dec 2, 2028</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 29 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 137:1-6(7-9), 144"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>137:1-6(7-9), 144</strong></a>
+<a href="#evening" aria-label="Evening Psalms 104"><span class="single">Evening Psalms</span><strong><i>☾</i>104</strong></a>
+<a href="#first" aria-label="Old Testament Zechariah 14:12-21">Old Testament<strong>Zechariah 14:12-21</strong></a>
+<a href="#second" aria-label="New Testament Philippians 2:1-11">New Testament<strong>Philippians 2:1-11</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 19:41-48">Gospel<strong>Luke 19:41-48</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 29</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, whose will it is to restore all things in your well-beloved Son, the King of kings and Lord of lords: Mercifully grant that the peoples of the earth, divided and enslaved by sin, may be freed and brought together under his most gracious rule; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>137:1-6(7-9), 144</h3>
-<p class="edition">World English Bible</p><h3>Psalm 137</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>137:1-6(7-9), 144</span><span><i>☾</i>104</span></span><span class="one">137:1-6(7-9), 144</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 137</h3>
 <p><b>1</b> By the rivers of Babylon, there we sat down. Yes, we wept, when we remembered Zion.</p>
 <p><b>2</b> On the willows in that land, we hung up our harps.</p>
 <p><b>3</b> For there, those who led us captive asked us for songs. Those who tormented us demanded songs of joy: “Sing us one of the songs of Zion!”</p>
@@ -51,13 +61,13 @@
 <p><b>12</b> Then our sons will be like well-nurtured plants, our daughters like pillars carved to adorn a palace.</p>
 <p><b>13</b> Our barns are full, filled with all kinds of provision. Our sheep produce thousands and ten thousands in our fields.</p>
 <p><b>14</b> Our oxen will pull heavy loads. There is no breaking in, and no going away, and no outcry in our streets.</p>
-<p><b>15</b> Happy are the people who are in such a situation. Happy are the people whose God is the LORD.</p>
+<p><b>15</b> Happy are the people who are in such a situation. Happy are the people whose God is the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>104</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Bless the LORD, my soul. The LORD, my God, you are very great. You are clothed with honor and majesty.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>137:1-6(7-9), 144</span><span><i>☾</i>104</span></span><span class="one">104</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 104</h3><p><b>1</b> Bless the LORD, my soul. The LORD, my God, you are very great. You are clothed with honor and majesty.</p>
 <p><b>2</b> He covers himself with light as with a garment. He stretches out the heavens like a curtain.</p>
 <p><b>3</b> He lays the beams of his rooms in the waters. He makes the clouds his chariot. He walks on the wings of the wind.</p>
 <p><b>4</b> He makes his messengers winds, and his servants flames of fire.</p>
@@ -91,13 +101,13 @@
 <p><b>32</b> He looks at the earth, and it trembles. He touches the mountains, and they smoke.</p>
 <p><b>33</b> I will sing to the LORD as long as I live. I will sing praise to my God while I have any being.</p>
 <p><b>34</b> Let my meditation be sweet to him. I will rejoice in the LORD.</p>
-<p><b>35</b> Let sinners be consumed out of the earth. Let the wicked be no more. Bless the LORD, my soul. Praise the LORD!</p>
+<p><b>35</b> Let sinners be consumed out of the earth. Let the wicked be no more. Bless the LORD, my soul. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Zechariah 14:12-21</h3>
-<p class="edition">World English Bible</p><p><b>12</b> This will be the plague with which the LORD will strike all the peoples who have fought against Jerusalem: their flesh will consume away while they stand on their feet, and their eyes will consume away in their sockets, and their tongue will consume away in their mouth.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Zechariah 14:12-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Zechariah 14:12-21</h3><p><b>12</b> This will be the plague with which the LORD will strike all the peoples who have fought against Jerusalem: their flesh will consume away while they stand on their feet, and their eyes will consume away in their sockets, and their tongue will consume away in their mouth.</p>
 <p><b>13</b> It will happen in that day that a great panic from the LORD will be among them; and they will each seize the hand of his neighbor, and his hand will rise up against the hand of his neighbor.</p>
 <p><b>14</b> Judah also will fight at Jerusalem; and the wealth of all the surrounding nations will be gathered together: gold, silver, and clothing, in great abundance.</p>
 <p><b>15</b> A plague like this will fall on the horse, on the mule, on the camel, on the donkey, and on all the animals that will be in those camps.</p>
@@ -106,13 +116,13 @@
 <p><b>18</b> If the family of Egypt doesn’t go up and doesn’t come, neither will it rain on them. This will be the plague with which the LORD will strike the nations that don’t go up to keep the feast of booths.</p>
 <p><b>19</b> This will be the punishment of Egypt and the punishment of all the nations that don’t go up to keep the feast of booths.</p>
 <p><b>20</b> In that day there will be inscribed on the bells of the horses, “HOLY TO THE LORD”; and the pots in the LORD’s house will be like the bowls before the altar.</p>
-<p><b>21</b> Yes, every pot in Jerusalem and in Judah will be holy to the LORD of Armies; and all those who sacrifice will come and take of them, and cook in them. In that day there will no longer be a Canaanite in the house of the LORD of Armies.</p>
+<p><b>21</b> Yes, every pot in Jerusalem and in Judah will be holy to the LORD of Armies; and all those who sacrifice will come and take of them, and cook in them. In that day there will no longer be a Canaanite in the house of the LORD of Armies.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Philippians 2:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> If therefore there is any exhortation in Christ, if any consolation of love, if any fellowship of the Spirit, if any tender mercies and compassion,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Philippians 2:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Philippians 2:1-11</h3><p><b>1</b> If therefore there is any exhortation in Christ, if any consolation of love, if any fellowship of the Spirit, if any tender mercies and compassion,</p>
 <p><b>2</b> make my joy full by being like-minded, having the same love, being of one accord, of one mind;</p>
 <p><b>3</b> doing nothing through rivalry or through conceit, but in humility, each counting others better than himself;</p>
 <p><b>4</b> each of you not just looking to his own things, but each of you also to the things of others.</p>
@@ -122,26 +132,62 @@
 <p><b>8</b> And being found in human form, he humbled himself, becoming obedient to the point of death, yes, the death of the cross.</p>
 <p><b>9</b> Therefore God also highly exalted him, and gave to him the name which is above every name,</p>
 <p><b>10</b> that at the name of Jesus every knee should bow, of those in heaven, those on earth, and those under the earth,</p>
-<p><b>11</b> and that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father.</p>
+<p><b>11</b> and that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 19:41-48</h3>
-<p class="edition">World English Bible</p><p><b>41</b> When he came near, he saw the city and wept over it,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 19:41-48</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 19:41-48</h3><p><b>41</b> When he came near, he saw the city and wept over it,</p>
 <p><b>42</b> saying, “If you, even you, had known today the things which belong to your peace! But now, they are hidden from your eyes.</p>
 <p><b>43</b> For the days will come on you when your enemies will throw up a barricade against you, surround you, hem you in on every side,</p>
 <p><b>44</b> and will dash you and your children within you to the ground. They will not leave in you one stone on another, because you didn’t know the time of your visitation.”</p>
 <p><b>45</b> He entered into the temple and began to drive out those who bought and sold in it,</p>
 <p><b>46</b> saying to them, “It is written, ‘My house is a house of prayer,’ but you have made it a ‘den of robbers’!”</p>
 <p><b>47</b> He was teaching daily in the temple, but the chief priests, the scribes, and the leading men among the people sought to destroy him.</p>
-<p><b>48</b> They couldn’t find what they might do, for all the people hung on to every word that he said.</p>
+<p><b>48</b> They couldn’t find what they might do, for all the people hung on to every word that he said.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

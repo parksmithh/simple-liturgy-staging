@@ -7,26 +7,36 @@
   <title>Thursday, October 25, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-10-25">Thursday, October 25, 2029</time></h1>
-<p class="occasion">Week of Proper 24 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, in Christ you have revealed your glory among the nations: Preserve the works of your mercy, that your Church throughout the world may persevere with steadfast faith in the confession of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>37:1-18</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>37:19-42</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ezra 1:1-11</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 16:1-9</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 12:15-21</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2029-10-25">Oct 25, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 24 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 37:1-18"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>37:1-18</strong></a>
+<a href="#evening" aria-label="Evening Psalms 37:19-42"><span class="single">Evening Psalms</span><strong><i>☾</i>37:19-42</strong></a>
+<a href="#first" aria-label="Old Testament Ezra 1:1-11">Old Testament<strong>Ezra 1:1-11</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 16:1-9">New Testament<strong>1 Corinthians 16:1-9</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 12:15-21">Gospel<strong>Matthew 12:15-21</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 24</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, in Christ you have revealed your glory among the nations: Preserve the works of your mercy, that your Church throughout the world may persevere with steadfast faith in the confession of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>37:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Don’t fret because of evildoers, neither be envious against those who work unrighteousness.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>37:1-18</span><span><i>☾</i>37:19-42</span></span><span class="one">37:1-18</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 37:1-18</h3><p><b>1</b> Don’t fret because of evildoers, neither be envious against those who work unrighteousness.</p>
 <p><b>2</b> For they shall soon be cut down like the grass, and wither like the green herb.</p>
 <p><b>3</b> Trust in the LORD, and do good. Dwell in the land, and enjoy safe pasture.</p>
 <p><b>4</b> Also delight yourself in the LORD, and he will give you the desires of your heart.</p>
@@ -43,13 +53,13 @@
 <p><b>15</b> Their sword shall enter into their own heart. Their bows shall be broken.</p>
 <p><b>16</b> Better is a little that the righteous has, than the abundance of many wicked.</p>
 <p><b>17</b> For the arms of the wicked shall be broken, but the LORD upholds the righteous.</p>
-<p><b>18</b> The LORD knows the days of the perfect. Their inheritance shall be forever.</p>
+<p><b>18</b> The LORD knows the days of the perfect. Their inheritance shall be forever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>37:19-42</h3>
-<p class="edition">World English Bible</p><p><b>19</b> They shall not be disappointed in the time of evil. In the days of famine they shall be satisfied.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>37:1-18</span><span><i>☾</i>37:19-42</span></span><span class="one">37:19-42</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 37:19-42</h3><p><b>19</b> They shall not be disappointed in the time of evil. In the days of famine they shall be satisfied.</p>
 <p><b>20</b> But the wicked shall perish. The enemies of the LORD shall be like the beauty of the fields. They will vanish— vanish like smoke.</p>
 <p><b>21</b> The wicked borrow, and don’t pay back, but the righteous give generously.</p>
 <p><b>22</b> For such as are blessed by him shall inherit the land. Those who are cursed by him shall be cut off.</p>
@@ -70,13 +80,13 @@
 <p><b>37</b> Mark the perfect man, and see the upright, for there is a future for the man of peace.</p>
 <p><b>38</b> As for transgressors, they shall be destroyed together. The future of the wicked shall be cut off.</p>
 <p><b>39</b> But the salvation of the righteous is from the LORD. He is their stronghold in the time of trouble.</p>
-<p><b>40</b> The LORD helps them and rescues them. He rescues them from the wicked and saves them, because they have taken refuge in him.</p>
+<p><b>40</b> The LORD helps them and rescues them. He rescues them from the wicked and saves them, because they have taken refuge in him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ezra 1:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now in the first year of Cyrus king of Persia, that the LORD’s word by Jeremiah’s mouth might be accomplished, the LORD stirred up the spirit of Cyrus king of Persia, so that he made a proclamation throughout all his kingdom, and put it also in writing, saying,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ezra 1:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ezra 1:1-11</h3><p><b>1</b> Now in the first year of Cyrus king of Persia, that the LORD’s word by Jeremiah’s mouth might be accomplished, the LORD stirred up the spirit of Cyrus king of Persia, so that he made a proclamation throughout all his kingdom, and put it also in writing, saying,</p>
 <p><b>2</b> “Cyrus king of Persia says, ‘The LORD, the God of heaven, has given me all the kingdoms of the earth; and he has commanded me to build him a house in Jerusalem, which is in Judah.</p>
 <p><b>3</b> Whoever there is among you of all his people, may his God be with him, and let him go up to Jerusalem, which is in Judah, and build the house of the LORD, the God of Israel (he is God), which is in Jerusalem.</p>
 <p><b>4</b> Whoever is left, in any place where he lives, let the men of his place help him with silver, with gold, with goods, and with animals, in addition to the free will offering for God’s house which is in Jerusalem.’”</p>
@@ -86,13 +96,13 @@
 <p><b>8</b> even those, Cyrus king of Persia brought out by the hand of Mithredath the treasurer, and counted them out to Sheshbazzar the prince of Judah.</p>
 <p><b>9</b> This is the number of them: thirty platters of gold, one thousand platters of silver, twenty-nine knives,</p>
 <p><b>10</b> thirty bowls of gold, four hundred ten silver bowls of a second kind, and one thousand other vessels.</p>
-<p><b>11</b> All the vessels of gold and of silver were five thousand four hundred. Sheshbazzar brought all these up when the captives were brought up from Babylon to Jerusalem.</p>
+<p><b>11</b> All the vessels of gold and of silver were five thousand four hundred. Sheshbazzar brought all these up when the captives were brought up from Babylon to Jerusalem.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 16:1-9</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now concerning the collection for the saints: as I commanded the assemblies of Galatia, you do likewise.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 16:1-9</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 16:1-9</h3><p><b>1</b> Now concerning the collection for the saints: as I commanded the assemblies of Galatia, you do likewise.</p>
 <p><b>2</b> On the first day of every week, let each one of you save as he may prosper, that no collections are made when I come.</p>
 <p><b>3</b> When I arrive, I will send whoever you approve with letters to carry your gracious gift to Jerusalem.</p>
 <p><b>4</b> If it is appropriate for me to go also, they will go with me.</p>
@@ -100,25 +110,61 @@
 <p><b>6</b> But with you it may be that I will stay with you, or even winter with you, that you may send me on my journey wherever I go.</p>
 <p><b>7</b> For I do not wish to see you now in passing, but I hope to stay a while with you, if the Lord permits.</p>
 <p><b>8</b> But I will stay at Ephesus until Pentecost,</p>
-<p><b>9</b> for a great and effective door has opened to me, and there are many adversaries.</p>
+<p><b>9</b> for a great and effective door has opened to me, and there are many adversaries.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 12:15-21</h3>
-<p class="edition">World English Bible</p><p><b>15</b> Jesus, perceiving that, withdrew from there. Great multitudes followed him; and he healed them all,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 12:15-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 12:15-21</h3><p><b>15</b> Jesus, perceiving that, withdrew from there. Great multitudes followed him; and he healed them all,</p>
 <p><b>16</b> and commanded them that they should not make him known,</p>
 <p><b>17</b> that it might be fulfilled which was spoken through Isaiah the prophet, saying,</p>
 <p><b>18</b> “Behold, my servant whom I have chosen, my beloved in whom my soul is well pleased. I will put my Spirit on him. He will proclaim justice to the nations.</p>
 <p><b>19</b> He will not strive, nor shout, neither will anyone hear his voice in the streets.</p>
 <p><b>20</b> He won’t break a bruised reed. He won’t quench a smoking flax, until he leads justice to victory.</p>
-<p><b>21</b> In his name, the nations will hope.”</p>
+<p><b>21</b> In his name, the nations will hope.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

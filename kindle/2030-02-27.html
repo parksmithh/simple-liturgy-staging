@@ -7,26 +7,36 @@
   <title>Wednesday, February 27, 2030 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2030-02-27">Wednesday, February 27, 2030</time></h1>
-<p class="occasion">Week of 7 Epiphany · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O Lord, you have taught us that without love whatever we do is worth nothing; Send your Holy Spirit and pour into our hearts your greatest gift, which is love, the true bond of peace and of all virtue, without which whoever lives is accounted dead before you. Grant this for the sake of your only Son Jesus Christ, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:145-176</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>128, 129, 130</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Proverbs 6:1-19</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 John 5:1-12</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 11:45-54</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2030-02-27">Feb 27, 2030</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 7 Epiphany · Y2</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:145-176"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:145-176</strong></a>
+<a href="#evening" aria-label="Evening Psalms 128, 129, 130"><span class="single">Evening Psalms</span><strong><i>☾</i>128, 129, 130</strong></a>
+<a href="#first" aria-label="Old Testament Proverbs 6:1-19">Old Testament<strong>Proverbs 6:1-19</strong></a>
+<a href="#second" aria-label="New Testament 1 John 5:1-12">New Testament<strong>1 John 5:1-12</strong></a>
+<a href="#gospel" aria-label="Gospel John 11:45-54">Gospel<strong>John 11:45-54</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Seventh Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>O Lord, you have taught us that without love whatever we do is worth nothing; Send your Holy Spirit and pour into our hearts your greatest gift, which is love, the true bond of peace and of all virtue, without which whoever lives is accounted dead before you. Grant this for the sake of your only Son Jesus Christ, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:145-176</h3>
-<p class="edition">World English Bible</p><p><b>145</b> I have called with my whole heart. Answer me, LORD! I will keep your statutes.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:145-176</span><span><i>☾</i>128, 129, 130</span></span><span class="one">119:145-176</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:145-176</h3><p><b>145</b> I have called with my whole heart. Answer me, LORD! I will keep your statutes.</p>
 <p><b>146</b> I have called to you. Save me! I will obey your statutes.</p>
 <p><b>147</b> I rise before dawn and cry for help. I put my hope in your words.</p>
 <p><b>148</b> My eyes stay open through the night watches, that I might meditate on your word.</p>
@@ -57,13 +67,13 @@
 <p><b>173</b> Let your hand be ready to help me, for I have chosen your precepts.</p>
 <p><b>174</b> I have longed for your salvation, LORD. Your law is my delight.</p>
 <p><b>175</b> Let my soul live, that I may praise you. Let your ordinances help me.</p>
-<p><b>176</b> I have gone astray like a lost sheep. Seek your servant, for I don’t forget your commandments.</p>
+<p><b>176</b> I have gone astray like a lost sheep. Seek your servant, for I don’t forget your commandments.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>128, 129, 130</h3>
-<p class="edition">World English Bible</p><h3>Psalm 128</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:145-176</span><span><i>☾</i>128, 129, 130</span></span><span class="one">128, 129, 130</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 128</h3>
 <p><b>1</b> Blessed is everyone who fears the LORD, who walks in his ways.</p>
 <p><b>2</b> For you will eat the labor of your hands. You will be happy, and it will be well with you.</p>
 <p><b>3</b> Your wife will be as a fruitful vine in the innermost parts of your house, your children like olive shoots around your table.</p>
@@ -87,13 +97,13 @@
 <p><b>5</b> I wait for the LORD. My soul waits. I hope in his word.</p>
 <p><b>6</b> My soul longs for the Lord more than watchmen long for the morning, more than watchmen for the morning.</p>
 <p><b>7</b> Israel, hope in the LORD, for there is loving kindness with the LORD. Abundant redemption is with him.</p>
-<p><b>8</b> He will redeem Israel from all their sins.</p>
+<p><b>8</b> He will redeem Israel from all their sins.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Proverbs 6:1-19</h3>
-<p class="edition">World English Bible</p><p><b>1</b> My son, if you have become collateral for your neighbor, if you have struck your hands in pledge for a stranger,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Proverbs 6:1-19</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Proverbs 6:1-19</h3><p><b>1</b> My son, if you have become collateral for your neighbor, if you have struck your hands in pledge for a stranger,</p>
 <p><b>2</b> you are trapped by the words of your mouth; you are ensnared with the words of your mouth.</p>
 <p><b>3</b> Do this now, my son, and deliver yourself, since you have come into the hand of your neighbor. Go, humble yourself. Press your plea with your neighbor.</p>
 <p><b>4</b> Give no sleep to your eyes, nor slumber to your eyelids.</p>
@@ -111,13 +121,13 @@
 <p><b>16</b> There are six things which the LORD hates; yes, seven which are an abomination to him:</p>
 <p><b>17</b> arrogant eyes, a lying tongue, hands that shed innocent blood,</p>
 <p><b>18</b> a heart that devises wicked schemes, feet that are swift in running to mischief,</p>
-<p><b>19</b> a false witness who utters lies, and he who sows discord among brothers.</p>
+<p><b>19</b> a false witness who utters lies, and he who sows discord among brothers.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 John 5:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Whoever believes that Jesus is the Christ has been born of God. Whoever loves the Father also loves the child who is born of him.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 John 5:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 John 5:1-12</h3><p><b>1</b> Whoever believes that Jesus is the Christ has been born of God. Whoever loves the Father also loves the child who is born of him.</p>
 <p><b>2</b> By this we know that we love the children of God, when we love God and keep his commandments.</p>
 <p><b>3</b> For this is loving God, that we keep his commandments. His commandments are not grievous.</p>
 <p><b>4</b> For whatever is born of God overcomes the world. This is the victory that has overcome the world: your faith.</p>
@@ -128,13 +138,13 @@
 <p><b>9</b> If we receive the witness of men, the witness of God is greater; for this is God’s testimony which he has testified concerning his Son.</p>
 <p><b>10</b> He who believes in the Son of God has the testimony in himself. He who doesn’t believe God has made him a liar, because he has not believed in the testimony that God has given concerning his Son.</p>
 <p><b>11</b> The testimony is this: that God gave to us eternal life, and this life is in his Son.</p>
-<p><b>12</b> He who has the Son has the life. He who doesn’t have God’s Son doesn’t have the life.</p>
+<p><b>12</b> He who has the Son has the life. He who doesn’t have God’s Son doesn’t have the life.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 11:45-54</h3>
-<p class="edition">World English Bible</p><p><b>45</b> Therefore many of the Jews who came to Mary and saw what Jesus did believed in him.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 11:45-54</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 11:45-54</h3><p><b>45</b> Therefore many of the Jews who came to Mary and saw what Jesus did believed in him.</p>
 <p><b>46</b> But some of them went away to the Pharisees and told them the things which Jesus had done.</p>
 <p><b>47</b> The chief priests therefore and the Pharisees gathered a council, and said, “What are we doing? For this man does many signs.</p>
 <p><b>48</b> If we leave him alone like this, everyone will believe in him, and the Romans will come and take away both our place and our nation.”</p>
@@ -143,13 +153,49 @@
 <p><b>51</b> Now he didn’t say this of himself, but being high priest that year, he prophesied that Jesus would die for the nation,</p>
 <p><b>52</b> and not for the nation only, but that he might also gather together into one the children of God who are scattered abroad.</p>
 <p><b>53</b> So from that day forward they took counsel that they might put him to death.</p>
-<p><b>54</b> Jesus therefore walked no more openly among the Jews, but departed from there into the country near the wilderness, to a city called Ephraim. He stayed there with his disciples.</p>
+<p><b>54</b> Jesus therefore walked no more openly among the Jews, but departed from there into the country near the wilderness, to a city called Ephraim. He stayed there with his disciples.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

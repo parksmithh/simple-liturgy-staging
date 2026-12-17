@@ -7,26 +7,36 @@
   <title>Friday, February 1, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-02-01">Friday, February 1, 2036</time></h1>
-<p class="occasion">Week of 3 Epiphany · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Give us grace, O Lord, to answer readily the call of our Savior Jesus Christ and proclaim to all people the Good News of his salvation, that we and the whole world may perceive the glory of his marvelous works; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>40, 54</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>51</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 17:15-27</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 10:11-25</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 6:1-15</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2036-02-01">Feb 1, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 3 Epiphany · Y2</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 40, 54"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>40, 54</strong></a>
+<a href="#evening" aria-label="Evening Psalms 51"><span class="single">Evening Psalms</span><strong><i>☾</i>51</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 17:15-27">Old Testament<strong>Genesis 17:15-27</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 10:11-25">New Testament<strong>Hebrews 10:11-25</strong></a>
+<a href="#gospel" aria-label="Gospel John 6:1-15">Gospel<strong>John 6:1-15</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Third Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>Give us grace, O Lord, to answer readily the call of our Savior Jesus Christ and proclaim to all people the Good News of his salvation, that we and the whole world may perceive the glory of his marvelous works; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>40, 54</h3>
-<p class="edition">World English Bible</p><h3>Psalm 40</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>40, 54</span><span><i>☾</i>51</span></span><span class="one">40, 54</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 40</h3>
 <p><b>1</b> I waited patiently for the LORD. He turned to me, and heard my cry.</p>
 <p><b>2</b> He brought me up also out of a horrible pit, out of the miry clay. He set my feet on a rock, and gave me a firm place to stand.</p>
 <p><b>3</b> He has put a new song in my mouth, even praise to our God. Many shall see it, and fear, and shall trust in the LORD.</p>
@@ -51,13 +61,13 @@
 <p><b>4</b> Behold, God is my helper. The Lord is the one who sustains my soul.</p>
 <p><b>5</b> He will repay the evil to my enemies. Destroy them in your truth.</p>
 <p><b>6</b> With a free will offering, I will sacrifice to you. I will give thanks to your name, LORD, for it is good.</p>
-<p><b>7</b> For he has delivered me out of all trouble. My eye has seen triumph over my enemies.</p>
+<p><b>7</b> For he has delivered me out of all trouble. My eye has seen triumph over my enemies.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>51</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>40, 54</span><span><i>☾</i>51</span></span><span class="one">51</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 51</h3><p><b>1</b> Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions.</p>
 <p><b>2</b> Wash me thoroughly from my iniquity. Cleanse me from my sin.</p>
 <p><b>3</b> For I know my transgressions. My sin is constantly before me.</p>
 <p><b>4</b> Against you, and you only, I have sinned, and done that which is evil in your sight, so you may be proved right when you speak, and justified when you judge.</p>
@@ -75,13 +85,13 @@
 <p><b>16</b> For you don’t delight in sacrifice, or else I would give it. You have no pleasure in burnt offering.</p>
 <p><b>17</b> The sacrifices of God are a broken spirit. O God, you will not despise a broken and contrite heart.</p>
 <p><b>18</b> Do well in your good pleasure to Zion. Build the walls of Jerusalem.</p>
-<p><b>19</b> Then you will delight in the sacrifices of righteousness, in burnt offerings and in whole burnt offerings. Then they will offer bulls on your altar.</p>
+<p><b>19</b> Then you will delight in the sacrifices of righteousness, in burnt offerings and in whole burnt offerings. Then they will offer bulls on your altar.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 17:15-27</h3>
-<p class="edition">World English Bible</p><p><b>15</b> God said to Abraham, “As for Sarai your wife, you shall not call her name Sarai, but her name shall be Sarah.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 17:15-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 17:15-27</h3><p><b>15</b> God said to Abraham, “As for Sarai your wife, you shall not call her name Sarai, but her name shall be Sarah.</p>
 <p><b>16</b> I will bless her, and moreover I will give you a son by her. Yes, I will bless her, and she will be a mother of nations. Kings of peoples will come from her.”</p>
 <p><b>17</b> Then Abraham fell on his face, and laughed, and said in his heart, “Will a child be born to him who is one hundred years old? Will Sarah, who is ninety years old, give birth?”</p>
 <p><b>18</b> Abraham said to God, “Oh that Ishmael might live before you!”</p>
@@ -93,13 +103,13 @@
 <p><b>24</b> Abraham was ninety-nine years old when he was circumcised in the flesh of his foreskin.</p>
 <p><b>25</b> Ishmael, his son, was thirteen years old when he was circumcised in the flesh of his foreskin.</p>
 <p><b>26</b> In the same day both Abraham and Ishmael, his son, were circumcised.</p>
-<p><b>27</b> All the men of his house, those born in the house, and those bought with money from a foreigner, were circumcised with him.</p>
+<p><b>27</b> All the men of his house, those born in the house, and those bought with money from a foreigner, were circumcised with him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 10:11-25</h3>
-<p class="edition">World English Bible</p><p><b>11</b> Every priest indeed stands day by day serving and offering often the same sacrifices, which can never take away sins,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 10:11-25</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 10:11-25</h3><p><b>11</b> Every priest indeed stands day by day serving and offering often the same sacrifices, which can never take away sins,</p>
 <p><b>12</b> but he, when he had offered one sacrifice for sins forever, sat down on the right hand of God,</p>
 <p><b>13</b> from that time waiting until his enemies are made the footstool of his feet.</p>
 <p><b>14</b> For by one offering he has perfected forever those who are being sanctified.</p>
@@ -113,13 +123,13 @@
 <p><b>22</b> let’s draw near with a true heart in fullness of faith, having our hearts sprinkled from an evil conscience and having our body washed with pure water,</p>
 <p><b>23</b> let’s hold fast the confession of our hope without wavering; for he who promised is faithful.</p>
 <p><b>24</b> Let’s consider how to provoke one another to love and good works,</p>
-<p><b>25</b> not forsaking our own assembling together, as the custom of some is, but exhorting one another, and so much the more as you see the Day approaching.</p>
+<p><b>25</b> not forsaking our own assembling together, as the custom of some is, but exhorting one another, and so much the more as you see the Day approaching.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 6:1-15</h3>
-<p class="edition">World English Bible</p><p><b>1</b> After these things, Jesus went away to the other side of the sea of Galilee, which is also called the Sea of Tiberias.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 6:1-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 6:1-15</h3><p><b>1</b> After these things, Jesus went away to the other side of the sea of Galilee, which is also called the Sea of Tiberias.</p>
 <p><b>2</b> A great multitude followed him, because they saw his signs which he did on those who were sick.</p>
 <p><b>3</b> Jesus went up into the mountain, and he sat there with his disciples.</p>
 <p><b>4</b> Now the Passover, the feast of the Jews, was at hand.</p>
@@ -133,13 +143,49 @@
 <p><b>12</b> When they were filled, he said to his disciples, “Gather up the broken pieces which are left over, that nothing be lost.”</p>
 <p><b>13</b> So they gathered them up, and filled twelve baskets with broken pieces from the five barley loaves, which were left over by those who had eaten.</p>
 <p><b>14</b> When therefore the people saw the sign which Jesus did, they said, “This is truly the prophet who comes into the world.”</p>
-<p><b>15</b> Jesus therefore, perceiving that they were about to come and take him by force to make him king, withdrew again to the mountain by himself.</p>
+<p><b>15</b> Jesus therefore, perceiving that they were about to come and take him by force to make him king, withdrew again to the mountain by himself.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

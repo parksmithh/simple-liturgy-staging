@@ -7,26 +7,36 @@
   <title>Tuesday, September 28, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-09-28">Tuesday, September 28, 2027</time></h1>
-<p class="occasion">Week of Proper 21 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, you declare your almighty power chiefly in showing mercy and pity: Grant us the fullness of your grace, that we, running to obtain your promises, may become partakers of your heavenly treasure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>97, 99, [100]</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>94, [95]</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>2 Chronicles 29:1-3; 30:1(2-9) 10-27</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 7:32-40</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 7:1-12</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2027-09-28">Sep 28, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 21 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 97, 99, [100]"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>97, 99, [100]</strong></a>
+<a href="#evening" aria-label="Evening Psalms 94, [95]"><span class="single">Evening Psalms</span><strong><i>☾</i>94, [95]</strong></a>
+<a href="#first" aria-label="Old Testament 2 Chronicles 29:1-3; 30:1(2-9) 10-27">Old Testament<strong>2 Chronicles 29:1-3; 30:1(2-9) 10-27</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 7:32-40">New Testament<strong>1 Corinthians 7:32-40</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 7:1-12">Gospel<strong>Matthew 7:1-12</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 21</span></h2>
+
+<div class="text prayer"><p>O God, you declare your almighty power chiefly in showing mercy and pity: Grant us the fullness of your grace, that we, running to obtain your promises, may become partakers of your heavenly treasure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>97, 99, [100]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 97</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>97, 99, [100]</span><span><i>☾</i>94, [95]</span></span><span class="one">97, 99, [100]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 97</h3>
 <p><b>1</b> The LORD reigns! Let the earth rejoice! Let the multitude of islands be glad!</p>
 <p><b>2</b> Clouds and darkness are around him. Righteousness and justice are the foundation of his throne.</p>
 <p><b>3</b> A fire goes before him, and burns up his adversaries on every side.</p>
@@ -54,13 +64,13 @@
 <p><b>2</b> Serve the LORD with gladness. Come before his presence with singing.</p>
 <p><b>3</b> Know that the LORD, he is God. It is he who has made us, and we are his. We are his people, and the sheep of his pasture.</p>
 <p><b>4</b> Enter into his gates with thanksgiving, and into his courts with praise. Give thanks to him, and bless his name.</p>
-<p><b>5</b> For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.</p>
+<p><b>5</b> For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>94, [95]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 94</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>97, 99, [100]</span><span><i>☾</i>94, [95]</span></span><span class="one">94, [95]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 94</h3>
 <p><b>1</b> LORD, you God to whom vengeance belongs, you God to whom vengeance belongs, shine out.</p>
 <p><b>2</b> Rise up, you judge of the earth. Pay back the proud what they deserve.</p>
 <p><b>3</b> LORD, how long will the wicked, how long will the wicked triumph?</p>
@@ -95,21 +105,21 @@
 <p><b>8</b> Don’t harden your heart, as at Meribah, as in the day of Massah in the wilderness,</p>
 <p><b>9</b> when your fathers tempted me, tested me, and saw my work.</p>
 <p><b>10</b> Forty long years I was grieved with that generation, and said, “They are a people who err in their heart. They have not known my ways.”</p>
-<p><b>11</b> Therefore I swore in my wrath, “They won’t enter into my rest.”</p>
+<p><b>11</b> Therefore I swore in my wrath, “They won’t enter into my rest.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>2 Chronicles 29:1-3; 30:1(2-9) 10-27</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Hezekiah began to reign when he was twenty-five years old, and he reigned twenty-nine years in Jerusalem. His mother’s name was Abijah, the daughter of Zechariah.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">2 Chronicles 29:1-3; 30:1(2-9) 10-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Chronicles 29:1-3; 30:1(2-9) 10-27</h3><p><b>1</b> Hezekiah began to reign when he was twenty-five years old, and he reigned twenty-nine years in Jerusalem. His mother’s name was Abijah, the daughter of Zechariah.</p>
 <p><b>2</b> He did that which was right in the LORD’s eyes, according to all that David his father had done.</p>
-<p><b>3</b> In the first year of his reign, in the first month, he opened the doors of the LORD’s house and repaired them.</p>
+<p><b>3</b> In the first year of his reign, in the first month, he opened the doors of the LORD’s house and repaired them.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 7:32-40</h3>
-<p class="edition">World English Bible</p><p><b>32</b> But I desire to have you to be free from cares. He who is unmarried is concerned for the things of the Lord, how he may please the Lord;</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 7:32-40</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 7:32-40</h3><p><b>32</b> But I desire to have you to be free from cares. He who is unmarried is concerned for the things of the Lord, how he may please the Lord;</p>
 <p><b>33</b> but he who is married is concerned about the things of the world, how he may please his wife.</p>
 <p><b>34</b> There is also a difference between a wife and a virgin. The unmarried woman cares about the things of the Lord, that she may be holy both in body and in spirit. But she who is married cares about the things of the world—how she may please her husband.</p>
 <p><b>35</b> This I say for your own benefit, not that I may ensnare you, but for that which is appropriate, and that you may attend to the Lord without distraction.</p>
@@ -117,13 +127,13 @@
 <p><b>37</b> But he who stands steadfast in his heart, having no urgency, but has power over his own will, and has determined in his own heart to keep his own virgin, does well.</p>
 <p><b>38</b> So then both he who gives his own virgin in marriage does well, and he who doesn’t give her in marriage does better.</p>
 <p><b>39</b> A wife is bound by law for as long as her husband lives; but if the husband is dead, she is free to be married to whomever she desires, only in the Lord.</p>
-<p><b>40</b> But she is happier if she stays as she is, in my judgment, and I think that I also have God’s Spirit.</p>
+<p><b>40</b> But she is happier if she stays as she is, in my judgment, and I think that I also have God’s Spirit.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 7:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> “Don’t judge, so that you won’t be judged.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 7:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 7:1-12</h3><p><b>1</b> “Don’t judge, so that you won’t be judged.</p>
 <p><b>2</b> For with whatever judgment you judge, you will be judged; and with whatever measure you measure, it will be measured to you.</p>
 <p><b>3</b> Why do you see the speck that is in your brother’s eye, but don’t consider the beam that is in your own eye?</p>
 <p><b>4</b> Or how will you tell your brother, ‘Let me remove the speck from your eye,’ and behold, the beam is in your own eye?</p>
@@ -134,13 +144,49 @@
 <p><b>9</b> Or who is there among you who, if his son asks him for bread, will give him a stone?</p>
 <p><b>10</b> Or if he asks for a fish, who will give him a serpent?</p>
 <p><b>11</b> If you then, being evil, know how to give good gifts to your children, how much more will your Father who is in heaven give good things to those who ask him!</p>
-<p><b>12</b> Therefore, whatever you desire for men to do to you, you shall also do to them; for this is the law and the prophets.</p>
+<p><b>12</b> Therefore, whatever you desire for men to do to you, you shall also do to them; for this is the law and the prophets.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,25 +7,35 @@
   <title>Wednesday, January 5, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-01-05">Wednesday, January 5, 2033</time></h1>
-<p class="occasion">Christmas and Following · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, you make us glad by the yearly festival of the birth of your only Son Jesus Christ: Grant that we, who joyfully receive him as our Redeemer, may with sure confidence behold him when he comes to be our Judge; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>2, 110:1-5(6-7)</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Joshua 1:1-9</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 11:32-12:2</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 15:1-16</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2033-01-05">Jan 5, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">Christmas and Following · Y1</p>
+<img class="icon" src="lit-23-christmas-day.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 2, 110:1-5(6-7)"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>2, 110:1-5(6-7)</strong></a>
+<a href="#first" aria-label="Old Testament Joshua 1:1-9">Old Testament<strong>Joshua 1:1-9</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 11:32-12:2">New Testament<strong>Hebrews 11:32-12:2</strong></a>
+<a href="#gospel" aria-label="Gospel John 15:1-16">Gospel<strong>John 15:1-16</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for The Nativity of Our Lord: Christmas Day</span></h2>
+
+<div class="text prayer"><p>O God, you make us glad by the yearly festival of the birth of your only Son Jesus Christ: Grant that we, who joyfully receive him as our Redeemer, may with sure confidence behold him when he comes to be our Judge; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>2, 110:1-5(6-7)</h3>
-<p class="edition">World English Bible</p><h3>Psalm 2</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>2, 110:1-5(6-7)</span></span><span class="one">2, 110:1-5(6-7)</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 2</h3>
 <p><b>1</b> Why do the nations rage, and the peoples plot a vain thing?</p>
 <p><b>2</b> The kings of the earth take a stand, and the rulers take counsel together, against the LORD, and against his Anointed, saying,</p>
 <p><b>3</b> “Let’s break their bonds apart, and cast their cords from us.”</p>
@@ -45,13 +55,13 @@
 <p><b>4</b> The LORD has sworn, and will not change his mind: “You are a priest forever in the order of Melchizedek.”</p>
 <p><b>5</b> The Lord is at your right hand. He will crush kings in the day of his wrath.</p>
 <p><b>6</b> He will judge among the nations. He will heap up dead bodies. He will crush the ruler of the whole earth.</p>
-<p><b>7</b> He will drink of the brook on the way; therefore he will lift up his head.</p>
+<p><b>7</b> He will drink of the brook on the way; therefore he will lift up his head.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Joshua 1:1-9</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now after the death of Moses the servant of the LORD, the LORD spoke to Joshua the son of Nun, Moses’ servant, saying,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Joshua 1:1-9</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Joshua 1:1-9</h3><p><b>1</b> Now after the death of Moses the servant of the LORD, the LORD spoke to Joshua the son of Nun, Moses’ servant, saying,</p>
 <p><b>2</b> “Moses my servant is dead. Now therefore arise, go across this Jordan, you and all these people, to the land which I am giving to them, even to the children of Israel.</p>
 <p><b>3</b> I have given you every place that the sole of your foot will tread on, as I told Moses.</p>
 <p><b>4</b> From the wilderness and this Lebanon even to the great river, the river Euphrates, all the land of the Hittites, and to the great sea toward the going down of the sun, shall be your border.</p>
@@ -59,13 +69,13 @@
 <p><b>6</b> “Be strong and courageous; for you shall cause this people to inherit the land which I swore to their fathers to give them.</p>
 <p><b>7</b> Only be strong and very courageous. Be careful to observe to do according to all the law which Moses my servant commanded you. Don’t turn from it to the right hand or to the left, that you may have good success wherever you go.</p>
 <p><b>8</b> This book of the law shall not depart from your mouth, but you shall meditate on it day and night, that you may observe to do according to all that is written in it; for then you shall make your way prosperous, and then you shall have good success.</p>
-<p><b>9</b> Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.”</p>
+<p><b>9</b> Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 11:32-12:2</h3>
-<p class="edition">World English Bible</p><h3>Hebrews 11</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 11:32-12:2</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 11:32-12:2</h3><h3>Hebrews 11</h3>
 <p><b>32</b> What more shall I say? For the time would fail me if I told of Gideon, Barak, Samson, Jephthah, David, Samuel, and the prophets—</p>
 <p><b>33</b> who through faith subdued kingdoms, worked out righteousness, obtained promises, stopped the mouths of lions,</p>
 <p><b>34</b> quenched the power of fire, escaped the edge of the sword, from weakness were made strong, grew mighty in war, and caused foreign armies to flee.</p>
@@ -77,13 +87,13 @@
 <p><b>40</b> God having provided some better thing concerning us, so that apart from us they should not be made perfect.</p>
 <h3>Hebrews 12</h3>
 <p><b>1</b> Therefore let’s also, seeing we are surrounded by so great a cloud of witnesses, lay aside every weight and the sin which so easily entangles us, and let’s run with perseverance the race that is set before us,</p>
-<p><b>2</b> looking to Jesus, the author and perfecter of faith, who for the joy that was set before him endured the cross, despising its shame, and has sat down at the right hand of the throne of God.</p>
+<p><b>2</b> looking to Jesus, the author and perfecter of faith, who for the joy that was set before him endured the cross, despising its shame, and has sat down at the right hand of the throne of God.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 15:1-16</h3>
-<p class="edition">World English Bible</p><p><b>1</b> “I am the true vine, and my Father is the farmer.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 15:1-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 15:1-16</h3><p><b>1</b> “I am the true vine, and my Father is the farmer.</p>
 <p><b>2</b> Every branch in me that doesn’t bear fruit, he takes away. Every branch that bears fruit, he prunes, that it may bear more fruit.</p>
 <p><b>3</b> You are already pruned clean because of the word which I have spoken to you.</p>
 <p><b>4</b> Remain in me, and I in you. As the branch can’t bear fruit by itself unless it remains in the vine, so neither can you, unless you remain in me.</p>
@@ -98,13 +108,49 @@
 <p><b>13</b> Greater love has no one than this, that someone lay down his life for his friends.</p>
 <p><b>14</b> You are my friends if you do whatever I command you.</p>
 <p><b>15</b> No longer do I call you servants, for the servant doesn’t know what his lord does. But I have called you friends, for everything that I heard from my Father, I have made known to you.</p>
-<p><b>16</b> You didn’t choose me, but I chose you and appointed you, that you should go and bear fruit, and that your fruit should remain; that whatever you will ask of the Father in my name, he may give it to you.</p>
+<p><b>16</b> You didn’t choose me, but I chose you and appointed you, that you should go and bear fruit, and that your fruit should remain; that whatever you will ask of the Father in my name, he may give it to you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

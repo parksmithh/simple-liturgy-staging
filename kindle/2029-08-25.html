@@ -7,26 +7,36 @@
   <title>Saturday, August 25, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-08-25">Saturday, August 25, 2029</time></h1>
-<p class="occasion">Week of Proper 15 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, you have given your only Son to be for us a sacrifice for sin, and also an example of godly life: Give us grace to receive thankfully the fruits of his redeeming work, and to follow daily in the blessed steps of his most holy life; through Jesus Christ your Son our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>137:1-6(7-9), 144</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>104</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>2 Samuel 23:1-7, 13-17</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 25:13-27</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 13:1-13</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2029-08-25">Aug 25, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 15 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 137:1-6(7-9), 144"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>137:1-6(7-9), 144</strong></a>
+<a href="#evening" aria-label="Evening Psalms 104"><span class="single">Evening Psalms</span><strong><i>☾</i>104</strong></a>
+<a href="#first" aria-label="Old Testament 2 Samuel 23:1-7, 13-17">Old Testament<strong>2 Samuel 23:1-7, 13-17</strong></a>
+<a href="#second" aria-label="New Testament Acts 25:13-27">New Testament<strong>Acts 25:13-27</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 13:1-13">Gospel<strong>Mark 13:1-13</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 15</span></h2>
+
+<div class="text prayer"><p>Almighty God, you have given your only Son to be for us a sacrifice for sin, and also an example of godly life: Give us grace to receive thankfully the fruits of his redeeming work, and to follow daily in the blessed steps of his most holy life; through Jesus Christ your Son our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>137:1-6(7-9), 144</h3>
-<p class="edition">World English Bible</p><h3>Psalm 137</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>137:1-6(7-9), 144</span><span><i>☾</i>104</span></span><span class="one">137:1-6(7-9), 144</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 137</h3>
 <p><b>1</b> By the rivers of Babylon, there we sat down. Yes, we wept, when we remembered Zion.</p>
 <p><b>2</b> On the willows in that land, we hung up our harps.</p>
 <p><b>3</b> For there, those who led us captive asked us for songs. Those who tormented us demanded songs of joy: “Sing us one of the songs of Zion!”</p>
@@ -51,13 +61,13 @@
 <p><b>12</b> Then our sons will be like well-nurtured plants, our daughters like pillars carved to adorn a palace.</p>
 <p><b>13</b> Our barns are full, filled with all kinds of provision. Our sheep produce thousands and ten thousands in our fields.</p>
 <p><b>14</b> Our oxen will pull heavy loads. There is no breaking in, and no going away, and no outcry in our streets.</p>
-<p><b>15</b> Happy are the people who are in such a situation. Happy are the people whose God is the LORD.</p>
+<p><b>15</b> Happy are the people who are in such a situation. Happy are the people whose God is the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>104</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Bless the LORD, my soul. The LORD, my God, you are very great. You are clothed with honor and majesty.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>137:1-6(7-9), 144</span><span><i>☾</i>104</span></span><span class="one">104</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 104</h3><p><b>1</b> Bless the LORD, my soul. The LORD, my God, you are very great. You are clothed with honor and majesty.</p>
 <p><b>2</b> He covers himself with light as with a garment. He stretches out the heavens like a curtain.</p>
 <p><b>3</b> He lays the beams of his rooms in the waters. He makes the clouds his chariot. He walks on the wings of the wind.</p>
 <p><b>4</b> He makes his messengers winds, and his servants flames of fire.</p>
@@ -91,13 +101,13 @@
 <p><b>32</b> He looks at the earth, and it trembles. He touches the mountains, and they smoke.</p>
 <p><b>33</b> I will sing to the LORD as long as I live. I will sing praise to my God while I have any being.</p>
 <p><b>34</b> Let my meditation be sweet to him. I will rejoice in the LORD.</p>
-<p><b>35</b> Let sinners be consumed out of the earth. Let the wicked be no more. Bless the LORD, my soul. Praise the LORD!</p>
+<p><b>35</b> Let sinners be consumed out of the earth. Let the wicked be no more. Bless the LORD, my soul. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>2 Samuel 23:1-7, 13-17</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now these are the last words of David. David the son of Jesse says, the man who was raised on high says, the anointed of the God of Jacob, the sweet psalmist of Israel:</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">2 Samuel 23:1-7, 13-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Samuel 23:1-7, 13-17</h3><p><b>1</b> Now these are the last words of David. David the son of Jesse says, the man who was raised on high says, the anointed of the God of Jacob, the sweet psalmist of Israel:</p>
 <p><b>2</b> “The LORD’s Spirit spoke by me. His word was on my tongue.</p>
 <p><b>3</b> The God of Israel said, the Rock of Israel spoke to me, ‘One who rules over men righteously, who rules in the fear of God,</p>
 <p><b>4</b> shall be as the light of the morning when the sun rises, a morning without clouds, when the tender grass springs out of the earth, through clear shining after rain.’</p>
@@ -108,13 +118,13 @@
 <p><b>14</b> David was then in the stronghold; and the garrison of the Philistines was then in Bethlehem.</p>
 <p><b>15</b> David said longingly, “Oh that someone would give me water to drink from the well of Bethlehem, which is by the gate!”</p>
 <p><b>16</b> The three mighty men broke through the army of the Philistines, and drew water out of the well of Bethlehem that was by the gate and took it and brought it to David; but he would not drink of it, but poured it out to the LORD.</p>
-<p><b>17</b> He said, “Be it far from me, LORD, that I should do this! Isn’t this the blood of the men who risked their lives to go?” Therefore he would not drink it. The three mighty men did these things.</p>
+<p><b>17</b> He said, “Be it far from me, LORD, that I should do this! Isn’t this the blood of the men who risked their lives to go?” Therefore he would not drink it. The three mighty men did these things.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 25:13-27</h3>
-<p class="edition">World English Bible</p><p><b>13</b> Now when some days had passed, King Agrippa and Bernice arrived at Caesarea and greeted Festus.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 25:13-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 25:13-27</h3><p><b>13</b> Now when some days had passed, King Agrippa and Bernice arrived at Caesarea and greeted Festus.</p>
 <p><b>14</b> As he stayed there many days, Festus laid Paul’s case before the king, saying, “There is a certain man left a prisoner by Felix;</p>
 <p><b>15</b> about whom, when I was at Jerusalem, the chief priests and the elders of the Jews informed me, asking for a sentence against him.</p>
 <p><b>16</b> I answered them that it is not the custom of the Romans to give up any man to destruction before the accused has met the accusers face to face and has had opportunity to make his defense concerning the matter laid against him.</p>
@@ -128,13 +138,13 @@
 <p><b>24</b> Festus said, “King Agrippa, and all men who are here present with us, you see this man about whom all the multitude of the Jews petitioned me, both at Jerusalem and here, crying that he ought not to live any longer.</p>
 <p><b>25</b> But when I found that he had committed nothing worthy of death, and as he himself appealed to the emperor, I determined to send him,</p>
 <p><b>26</b> of whom I have no certain thing to write to my lord. Therefore I have brought him out before you, and especially before you, King Agrippa, that, after examination I may have something to write.</p>
-<p><b>27</b> For it seems to me unreasonable, in sending a prisoner, not to also specify the charges against him.”</p>
+<p><b>27</b> For it seems to me unreasonable, in sending a prisoner, not to also specify the charges against him.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 13:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> As he went out of the temple, one of his disciples said to him, “Teacher, see what kind of stones and what kind of buildings!”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 13:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 13:1-13</h3><p><b>1</b> As he went out of the temple, one of his disciples said to him, “Teacher, see what kind of stones and what kind of buildings!”</p>
 <p><b>2</b> Jesus said to him, “Do you see these great buildings? There will not be left here one stone on another, which will not be thrown down.”</p>
 <p><b>3</b> As he sat on the Mount of Olives opposite the temple, Peter, James, John, and Andrew asked him privately,</p>
 <p><b>4</b> “Tell us, when will these things be? What is the sign that these things are all about to be fulfilled?”</p>
@@ -146,13 +156,49 @@
 <p><b>10</b> The Good News must first be preached to all the nations.</p>
 <p><b>11</b> When they lead you away and deliver you up, don’t be anxious beforehand or premeditate what you will say, but say whatever will be given you in that hour. For it is not you who speak, but the Holy Spirit.</p>
 <p><b>12</b> “Brother will deliver up brother to death, and the father his child. Children will rise up against parents and cause them to be put to death.</p>
-<p><b>13</b> You will be hated by all men for my name’s sake, but he who endures to the end will be saved.</p>
+<p><b>13</b> You will be hated by all men for my name’s sake, but he who endures to the end will be saved.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

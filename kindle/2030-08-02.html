@@ -7,26 +7,36 @@
   <title>Friday, August 2, 2030 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2030-08-02">Friday, August 2, 2030</time></h1>
-<p class="occasion">Week of Proper 12 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, the protector of all who trust in you, without whom nothing is strong, nothing is holy: Increase and multiply upon us your mercy; that, with you as our ruler and guide, we may so pass through things temporal, that we lose not the things eternal; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>69:1-23(24-30)31-38</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>73</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Judges 5:1-18</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 2:1-21</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 28:1-10</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2030-08-02">Aug 2, 2030</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 12 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 69:1-23(24-30)31-38"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>69:1-23(24-30)31-38</strong></a>
+<a href="#evening" aria-label="Evening Psalms 73"><span class="single">Evening Psalms</span><strong><i>☾</i>73</strong></a>
+<a href="#first" aria-label="Old Testament Judges 5:1-18">Old Testament<strong>Judges 5:1-18</strong></a>
+<a href="#second" aria-label="New Testament Acts 2:1-21">New Testament<strong>Acts 2:1-21</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 28:1-10">Gospel<strong>Matthew 28:1-10</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 12</span></h2>
+
+<div class="text prayer"><p>O God, the protector of all who trust in you, without whom nothing is strong, nothing is holy: Increase and multiply upon us your mercy; that, with you as our ruler and guide, we may so pass through things temporal, that we lose not the things eternal; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>69:1-23(24-30)31-38</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Save me, God, for the waters have come up to my neck!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>69:1-23(24-30)31-38</span><span><i>☾</i>73</span></span><span class="one">69:1-23(24-30)31-38</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 69:1-23(24-30)31-38</h3><p><b>1</b> Save me, God, for the waters have come up to my neck!</p>
 <p><b>2</b> I sink in deep mire, where there is no foothold. I have come into deep waters, where the floods overflow me.</p>
 <p><b>3</b> I am weary with my crying. My throat is dry. My eyes fail looking for my God.</p>
 <p><b>4</b> Those who hate me without a cause are more than the hairs of my head. Those who want to cut me off, being my enemies wrongfully, are mighty. I have to restore what I didn’t take away.</p>
@@ -61,13 +71,13 @@
 <p><b>33</b> For the LORD hears the needy, and doesn’t despise his captive people.</p>
 <p><b>34</b> Let heaven and earth praise him; the seas, and everything that moves therein!</p>
 <p><b>35</b> For God will save Zion, and build the cities of Judah. They shall settle there, and own it.</p>
-<p><b>36</b> The children also of his servants shall inherit it. Those who love his name shall dwell therein.</p>
+<p><b>36</b> The children also of his servants shall inherit it. Those who love his name shall dwell therein.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>73</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Surely God is good to Israel, to those who are pure in heart.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>69:1-23(24-30)31-38</span><span><i>☾</i>73</span></span><span class="one">73</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 73</h3><p><b>1</b> Surely God is good to Israel, to those who are pure in heart.</p>
 <p><b>2</b> But as for me, my feet were almost gone. My steps had nearly slipped.</p>
 <p><b>3</b> For I was envious of the arrogant, when I saw the prosperity of the wicked.</p>
 <p><b>4</b> For there are no struggles in their death, but their strength is firm.</p>
@@ -94,13 +104,13 @@
 <p><b>25</b> Whom do I have in heaven? There is no one on earth whom I desire besides you.</p>
 <p><b>26</b> My flesh and my heart fails, but God is the strength of my heart and my portion forever.</p>
 <p><b>27</b> For, behold, those who are far from you shall perish. You have destroyed all those who are unfaithful to you.</p>
-<p><b>28</b> But it is good for me to come close to God. I have made the Lord GOD my refuge, that I may tell of all your works.</p>
+<p><b>28</b> But it is good for me to come close to God. I have made the Lord GOD my refuge, that I may tell of all your works.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Judges 5:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Then Deborah and Barak the son of Abinoam sang on that day, saying,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Judges 5:1-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Judges 5:1-18</h3><p><b>1</b> Then Deborah and Barak the son of Abinoam sang on that day, saying,</p>
 <p><b>2</b> “Because the leaders took the lead in Israel, because the people offered themselves willingly, be blessed, LORD!</p>
 <p><b>3</b> “Hear, you kings! Give ear, you princes! I, even I, will sing to the LORD. I will sing praise to the LORD, the God of Israel.</p>
 <p><b>4</b> “LORD, when you went out of Seir, when you marched out of the field of Edom, the earth trembled, the sky also dropped. Yes, the clouds dropped water.</p>
@@ -117,13 +127,13 @@
 <p><b>15</b> The princes of Issachar were with Deborah. As was Issachar, so was Barak. They rushed into the valley at his feet. By the watercourses of Reuben, there were great resolves of heart.</p>
 <p><b>16</b> Why did you sit among the sheepfolds? To hear the whistling for the flocks? At the watercourses of Reuben, there were great searchings of heart.</p>
 <p><b>17</b> Gilead lived beyond the Jordan. Why did Dan remain in ships? Asher sat still at the haven of the sea, and lived by his creeks.</p>
-<p><b>18</b> Zebulun was a people that jeopardized their lives to the death; Naphtali also, on the high places of the field.</p>
+<p><b>18</b> Zebulun was a people that jeopardized their lives to the death; Naphtali also, on the high places of the field.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 2:1-21</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now when the day of Pentecost had come, they were all with one accord in one place.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 2:1-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 2:1-21</h3><p><b>1</b> Now when the day of Pentecost had come, they were all with one accord in one place.</p>
 <p><b>2</b> Suddenly there came from the sky a sound like the rushing of a mighty wind, and it filled all the house where they were sitting.</p>
 <p><b>3</b> Tongues like fire appeared and were distributed to them, and one sat on each of them.</p>
 <p><b>4</b> They were all filled with the Holy Spirit and began to speak with other languages, as the Spirit gave them the ability to speak.</p>
@@ -143,13 +153,13 @@
 <p><b>18</b> Yes, and on my servants and on my handmaidens in those days, I will pour out my Spirit, and they will prophesy.</p>
 <p><b>19</b> I will show wonders in the sky above, and signs on the earth beneath: blood, and fire, and billows of smoke.</p>
 <p><b>20</b> The sun will be turned into darkness, and the moon into blood, before the great and glorious day of the Lord comes.</p>
-<p><b>21</b> It will be that whoever will call on the name of the Lord will be saved.’</p>
+<p><b>21</b> It will be that whoever will call on the name of the Lord will be saved.’</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 28:1-10</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now after the Sabbath, as it began to dawn on the first day of the week, Mary Magdalene and the other Mary came to see the tomb.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 28:1-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 28:1-10</h3><p><b>1</b> Now after the Sabbath, as it began to dawn on the first day of the week, Mary Magdalene and the other Mary came to see the tomb.</p>
 <p><b>2</b> Behold, there was a great earthquake, for an angel of the Lord descended from the sky and came and rolled away the stone from the door and sat on it.</p>
 <p><b>3</b> His appearance was like lightning, and his clothing white as snow.</p>
 <p><b>4</b> For fear of him, the guards shook, and became like dead men.</p>
@@ -158,13 +168,49 @@
 <p><b>7</b> Go quickly and tell his disciples, ‘He has risen from the dead, and behold, he goes before you into Galilee; there you will see him.’ Behold, I have told you.”</p>
 <p><b>8</b> They departed quickly from the tomb with fear and great joy, and ran to bring his disciples word.</p>
 <p><b>9</b> As they went to tell his disciples, behold, Jesus met them, saying, “Rejoice!” They came and took hold of his feet, and worshiped him.</p>
-<p><b>10</b> Then Jesus said to them, “Don’t be afraid. Go tell my brothers that they should go into Galilee, and there they will see me.”</p>
+<p><b>10</b> Then Jesus said to them, “Don’t be afraid. Go tell my brothers that they should go into Galilee, and there they will see me.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

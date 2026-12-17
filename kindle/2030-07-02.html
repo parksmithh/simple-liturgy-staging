@@ -7,26 +7,36 @@
   <title>Tuesday, July 2, 2030 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2030-07-02">Tuesday, July 2, 2030</time></h1>
-<p class="occasion">Week of Proper 8 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, you have built your Church upon the foundation of the apostles and prophets, Jesus Christ himself being the chief cornerstone: Grant us so to be joined together in unity of spirit by their teaching, that we may be made a holy temple acceptable to you; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>[120], 121, 122, 123</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>124, 125, 126, [127]</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Numbers 22:21-38</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Romans 7:1-12</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 21:23-32</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2030-07-02">Jul 2, 2030</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 8 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms [120], 121, 122, 123"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>[120], 121, 122, 123</strong></a>
+<a href="#evening" aria-label="Evening Psalms 124, 125, 126, [127]"><span class="single">Evening Psalms</span><strong><i>☾</i>124, 125, 126, [127]</strong></a>
+<a href="#first" aria-label="Old Testament Numbers 22:21-38">Old Testament<strong>Numbers 22:21-38</strong></a>
+<a href="#second" aria-label="New Testament Romans 7:1-12">New Testament<strong>Romans 7:1-12</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 21:23-32">Gospel<strong>Matthew 21:23-32</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 8</span></h2>
+
+<div class="text prayer"><p>Almighty God, you have built your Church upon the foundation of the apostles and prophets, Jesus Christ himself being the chief cornerstone: Grant us so to be joined together in unity of spirit by their teaching, that we may be made a holy temple acceptable to you; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>[120], 121, 122, 123</h3>
-<p class="edition">World English Bible</p><h3>Psalm 120</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[120], 121, 122, 123</span><span><i>☾</i>124, 125, 126, [127]</span></span><span class="one">[120], 121, 122, 123</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 120</h3>
 <p><b>1</b> In my distress, I cried to the LORD. He answered me.</p>
 <p><b>2</b> Deliver my soul, LORD, from lying lips, from a deceitful tongue.</p>
 <p><b>3</b> What will be given to you, and what will be done more to you, you deceitful tongue?</p>
@@ -57,13 +67,13 @@
 <p><b>1</b> I lift up my eyes to you, you who sit in the heavens.</p>
 <p><b>2</b> Behold, as the eyes of servants look to the hand of their master, as the eyes of a maid to the hand of her mistress, so our eyes look to the LORD, our God, until he has mercy on us.</p>
 <p><b>3</b> Have mercy on us, LORD, have mercy on us, for we have endured much contempt.</p>
-<p><b>4</b> Our soul is exceedingly filled with the scoffing of those who are at ease, with the contempt of the proud.</p>
+<p><b>4</b> Our soul is exceedingly filled with the scoffing of those who are at ease, with the contempt of the proud.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>124, 125, 126, [127]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 124</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[120], 121, 122, 123</span><span><i>☾</i>124, 125, 126, [127]</span></span><span class="one">124, 125, 126, [127]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 124</h3>
 <p><b>1</b> If it had not been the LORD who was on our side, let Israel now say,</p>
 <p><b>2</b> if it had not been the LORD who was on our side, when men rose up against us,</p>
 <p><b>3</b> then they would have swallowed us up alive, when their wrath was kindled against us,</p>
@@ -90,13 +100,13 @@
 <p><b>2</b> It is vain for you to rise up early, to stay up late, eating the bread of toil, for he gives sleep to his loved ones.</p>
 <p><b>3</b> Behold, children are a heritage of the LORD. The fruit of the womb is his reward.</p>
 <p><b>4</b> As arrows in the hand of a mighty man, so are the children of youth.</p>
-<p><b>5</b> Happy is the man who has his quiver full of them. They won’t be disappointed when they speak with their enemies in the gate.</p>
+<p><b>5</b> Happy is the man who has his quiver full of them. They won’t be disappointed when they speak with their enemies in the gate.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Numbers 22:21-38</h3>
-<p class="edition">World English Bible</p><p><b>21</b> Balaam rose up in the morning, and saddled his donkey, and went with the princes of Moab.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Numbers 22:21-38</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Numbers 22:21-38</h3><p><b>21</b> Balaam rose up in the morning, and saddled his donkey, and went with the princes of Moab.</p>
 <p><b>22</b> God’s anger burned because he went; and the LORD’s angel placed himself in the way as an adversary against him. Now he was riding on his donkey, and his two servants were with him.</p>
 <p><b>23</b> The donkey saw the LORD’s angel standing in the way, with his sword drawn in his hand; and the donkey turned out of the path, and went into the field. Balaam struck the donkey, to turn her into the path.</p>
 <p><b>24</b> Then the LORD’s angel stood in a narrow path between the vineyards, a wall being on this side, and a wall on that side.</p>
@@ -113,13 +123,13 @@
 <p><b>35</b> The LORD’s angel said to Balaam, “Go with the men; but you shall only speak the word that I shall speak to you.” So Balaam went with the princes of Balak.</p>
 <p><b>36</b> When Balak heard that Balaam had come, he went out to meet him to the City of Moab, which is on the border of the Arnon, which is in the utmost part of the border.</p>
 <p><b>37</b> Balak said to Balaam, “Didn’t I earnestly send for you to summon you? Why didn’t you come to me? Am I not able indeed to promote you to honor?”</p>
-<p><b>38</b> Balaam said to Balak, “Behold, I have come to you. Have I now any power at all to speak anything? I will speak the word that God puts in my mouth.”</p>
+<p><b>38</b> Balaam said to Balak, “Behold, I have come to you. Have I now any power at all to speak anything? I will speak the word that God puts in my mouth.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Romans 7:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Or don’t you know, brothers (for I speak to men who know the law), that the law has dominion over a man for as long as he lives?</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Romans 7:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Romans 7:1-12</h3><p><b>1</b> Or don’t you know, brothers (for I speak to men who know the law), that the law has dominion over a man for as long as he lives?</p>
 <p><b>2</b> For the woman that has a husband is bound by law to the husband while he lives, but if the husband dies, she is discharged from the law of the husband.</p>
 <p><b>3</b> So then if, while the husband lives, she is joined to another man, she would be called an adulteress. But if the husband dies, she is free from the law, so that she is no adulteress, though she is joined to another man.</p>
 <p><b>4</b> Therefore, my brothers, you also were made dead to the law through the body of Christ, that you would be joined to another, to him who was raised from the dead, that we might produce fruit to God.</p>
@@ -130,13 +140,13 @@
 <p><b>9</b> I was alive apart from the law once, but when the commandment came, sin revived and I died.</p>
 <p><b>10</b> The commandment which was for life, this I found to be for death;</p>
 <p><b>11</b> for sin, finding occasion through the commandment, deceived me, and through it killed me.</p>
-<p><b>12</b> Therefore the law indeed is holy, and the commandment holy, righteous, and good.</p>
+<p><b>12</b> Therefore the law indeed is holy, and the commandment holy, righteous, and good.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 21:23-32</h3>
-<p class="edition">World English Bible</p><p><b>23</b> When he had come into the temple, the chief priests and the elders of the people came to him as he was teaching, and said, “By what authority do you do these things? Who gave you this authority?”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 21:23-32</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 21:23-32</h3><p><b>23</b> When he had come into the temple, the chief priests and the elders of the people came to him as he was teaching, and said, “By what authority do you do these things? Who gave you this authority?”</p>
 <p><b>24</b> Jesus answered them, “I also will ask you one question, which if you tell me, I likewise will tell you by what authority I do these things.</p>
 <p><b>25</b> The baptism of John, where was it from? From heaven or from men?” They reasoned with themselves, saying, “If we say, ‘From heaven,’ he will ask us, ‘Why then did you not believe him?’</p>
 <p><b>26</b> But if we say, ‘From men,’ we fear the multitude, for all hold John as a prophet.”</p>
@@ -145,13 +155,49 @@
 <p><b>29</b> He answered, ‘I will not,’ but afterward he changed his mind, and went.</p>
 <p><b>30</b> He came to the second, and said the same thing. He answered, ‘I’m going, sir,’ but he didn’t go.</p>
 <p><b>31</b> Which of the two did the will of his father?” They said to him, “The first.” Jesus said to them, “Most certainly I tell you that the tax collectors and the prostitutes are entering into God’s Kingdom before you.</p>
-<p><b>32</b> For John came to you in the way of righteousness, and you didn’t believe him; but the tax collectors and the prostitutes believed him. When you saw it, you didn’t even repent afterward, that you might believe him.</p>
+<p><b>32</b> For John came to you in the way of righteousness, and you didn’t believe him; but the tax collectors and the prostitutes believed him. When you saw it, you didn’t even repent afterward, that you might believe him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

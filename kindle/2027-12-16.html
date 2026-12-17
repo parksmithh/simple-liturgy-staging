@@ -7,26 +7,36 @@
   <title>Thursday, December 16, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-12-16">Thursday, December 16, 2027</time></h1>
-<p class="occasion">Week of 3 Advent · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Stir up your power, O Lord, and with great might come among us; and, because we are sorely hindered by our sins, let your bountiful grace and mercy speedily help and deliver us; through Jesus Christ our Lord, to whom, with you and the Holy Spirit, be honor and glory, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>50</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>[59, 60] or 33</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Zechariah 4:1-14</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 4:9-5:5</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 25:1-13</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2027-12-16">Dec 16, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 3 Advent · Y2</p>
+<img class="icon" src="lit-21-advent.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 50"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>50</strong></a>
+<a href="#evening" aria-label="Evening Psalms [59, 60] or 33"><span class="single">Evening Psalms</span><strong><i>☾</i>[59, 60] or 33</strong></a>
+<a href="#first" aria-label="Old Testament Zechariah 4:1-14">Old Testament<strong>Zechariah 4:1-14</strong></a>
+<a href="#second" aria-label="New Testament Revelation 4:9-5:5">New Testament<strong>Revelation 4:9-5:5</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 25:1-13">Gospel<strong>Matthew 25:1-13</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Third Sunday of Advent</span></h2>
+
+<div class="text prayer"><p>Stir up your power, O Lord, and with great might come among us; and, because we are sorely hindered by our sins, let your bountiful grace and mercy speedily help and deliver us; through Jesus Christ our Lord, to whom, with you and the Holy Spirit, be honor and glory, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>50</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The Mighty One, God, the LORD, speaks, and calls the earth from sunrise to sunset.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>50</span><span><i>☾</i>[59, 60] or 33</span></span><span class="one">50</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 50</h3><p><b>1</b> The Mighty One, God, the LORD, speaks, and calls the earth from sunrise to sunset.</p>
 <p><b>2</b> Out of Zion, the perfection of beauty, God shines out.</p>
 <p><b>3</b> Our God comes, and does not keep silent. A fire devours before him. It is very stormy around him.</p>
 <p><b>4</b> He calls to the heavens above, to the earth, that he may judge his people:</p>
@@ -48,13 +58,13 @@
 <p><b>20</b> You sit and speak against your brother. You slander your own mother’s son.</p>
 <p><b>21</b> You have done these things, and I kept silent. You thought that I was just like you. I will rebuke you, and accuse you in front of your eyes.</p>
 <p><b>22</b> “Now consider this, you who forget God, lest I tear you into pieces, and there be no one to deliver.</p>
-<p><b>23</b> Whoever offers the sacrifice of thanksgiving glorifies me, and prepares his way so that I will show God’s salvation to him.”</p>
+<p><b>23</b> Whoever offers the sacrifice of thanksgiving glorifies me, and prepares his way so that I will show God’s salvation to him.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>[59, 60] or 33</h3>
-<p class="edition">World English Bible</p><h3>Psalm 59</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>50</span><span><i>☾</i>[59, 60] or 33</span></span><span class="one">[59, 60] or 33</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 59</h3>
 <p><b>1</b> Deliver me from my enemies, my God. Set me on high from those who rise up against me.</p>
 <p><b>2</b> Deliver me from the workers of iniquity. Save me from the bloodthirsty men.</p>
 <p><b>3</b> For, behold, they lie in wait for my soul. The mighty gather themselves together against me, not for my disobedience, nor for my sin, LORD.</p>
@@ -84,13 +94,13 @@
 <p><b>9</b> Who will bring me into the strong city? Who has led me to Edom?</p>
 <p><b>10</b> Haven’t you, God, rejected us? You don’t go out with our armies, God.</p>
 <p><b>11</b> Give us help against the adversary, for the help of man is vain.</p>
-<p><b>12</b> Through God we will do valiantly, for it is he who will tread down our adversaries.</p>
+<p><b>12</b> Through God we will do valiantly, for it is he who will tread down our adversaries.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Zechariah 4:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The angel who talked with me came again and wakened me, as a man who is wakened out of his sleep.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Zechariah 4:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Zechariah 4:1-14</h3><p><b>1</b> The angel who talked with me came again and wakened me, as a man who is wakened out of his sleep.</p>
 <p><b>2</b> He said to me, “What do you see?” I said, “I have seen, and behold, a lamp stand all of gold, with its bowl on the top of it, and its seven lamps on it; there are seven pipes to each of the lamps which are on the top of it;</p>
 <p><b>3</b> and two olive trees by it, one on the right side of the bowl, and the other on the left side of it.”</p>
 <p><b>4</b> I answered and spoke to the angel who talked with me, saying, “What are these, my lord?”</p>
@@ -103,13 +113,13 @@
 <p><b>11</b> Then I asked him, “What are these two olive trees on the right side of the lamp stand and on the left side of it?”</p>
 <p><b>12</b> I asked him the second time, “What are these two olive branches, which are beside the two golden spouts that pour the golden oil out of themselves?”</p>
 <p><b>13</b> He answered me, “Don’t you know what these are?” I said, “No, my lord.”</p>
-<p><b>14</b> Then he said, “These are the two anointed ones who stand by the Lord of the whole earth.”</p>
+<p><b>14</b> Then he said, “These are the two anointed ones who stand by the Lord of the whole earth.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 4:9-5:5</h3>
-<p class="edition">World English Bible</p><h3>Revelation 4</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 4:9-5:5</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 4:9-5:5</h3><h3>Revelation 4</h3>
 <p><b>9</b> When the living creatures give glory, honor, and thanks to him who sits on the throne, to him who lives forever and ever,</p>
 <p><b>10</b> the twenty-four elders fall down before him who sits on the throne and worship him who lives forever and ever, and throw their crowns before the throne, saying,</p>
 <p><b>11</b> “Worthy are you, our Lord and God, the Holy One, to receive the glory, the honor, and the power, for you created all things, and because of your desire they existed and were created!”</p>
@@ -118,13 +128,13 @@
 <p><b>2</b> I saw a mighty angel proclaiming with a loud voice, “Who is worthy to open the book, and to break its seals?”</p>
 <p><b>3</b> No one in heaven above, or on the earth, or under the earth, was able to open the book or to look in it.</p>
 <p><b>4</b> Then I wept much, because no one was found worthy to open the book or to look in it.</p>
-<p><b>5</b> One of the elders said to me, “Don’t weep. Behold, the Lion who is of the tribe of Judah, the Root of David, has overcome: he who opens the book and its seven seals.”</p>
+<p><b>5</b> One of the elders said to me, “Don’t weep. Behold, the Lion who is of the tribe of Judah, the Root of David, has overcome: he who opens the book and its seven seals.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 25:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> “Then the Kingdom of Heaven will be like ten virgins who took their lamps and went out to meet the bridegroom.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 25:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 25:1-13</h3><p><b>1</b> “Then the Kingdom of Heaven will be like ten virgins who took their lamps and went out to meet the bridegroom.</p>
 <p><b>2</b> Five of them were foolish, and five were wise.</p>
 <p><b>3</b> Those who were foolish, when they took their lamps, took no oil with them,</p>
 <p><b>4</b> but the wise took oil in their vessels with their lamps.</p>
@@ -136,13 +146,49 @@
 <p><b>10</b> While they went away to buy, the bridegroom came, and those who were ready went in with him to the wedding feast, and the door was shut.</p>
 <p><b>11</b> Afterward the other virgins also came, saying, ‘Lord, Lord, open to us.’</p>
 <p><b>12</b> But he answered, ‘Most certainly I tell you, I don’t know you.’</p>
-<p><b>13</b> Watch therefore, for you don’t know the day nor the hour in which the Son of Man is coming.</p>
+<p><b>13</b> Watch therefore, for you don’t know the day nor the hour in which the Son of Man is coming.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

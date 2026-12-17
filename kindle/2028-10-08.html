@@ -7,26 +7,36 @@
   <title>Sunday, October 8, 2028 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2028-10-08">Sunday, October 8, 2028</time></h1>
-<p class="occasion">Week of Proper 22 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, you are always more ready to hear than we to pray, and to give more than we either desire or deserve: Pour upon us the abundance of your mercy, forgiving us those things of which our conscience is afraid, and giving us those good things for which we are not worthy to ask, except through the merits and mediation of Jesus Christ our Savior; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>118</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>145</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Hosea 13:4-14</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 2:6-16</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 14:1-12</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2028-10-08">Oct 8, 2028</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 22 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 118"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>118</strong></a>
+<a href="#evening" aria-label="Evening Psalms 145"><span class="single">Evening Psalms</span><strong><i>☾</i>145</strong></a>
+<a href="#first" aria-label="Old Testament Hosea 13:4-14">Old Testament<strong>Hosea 13:4-14</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 2:6-16">New Testament<strong>1 Corinthians 2:6-16</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 14:1-12">Gospel<strong>Matthew 14:1-12</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 22</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, you are always more ready to hear than we to pray, and to give more than we either desire or deserve: Pour upon us the abundance of your mercy, forgiving us those things of which our conscience is afraid, and giving us those good things for which we are not worthy to ask, except through the merits and mediation of Jesus Christ our Savior; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>118</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>118</span><span><i>☾</i>145</span></span><span class="one">118</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 118</h3><p><b>1</b> Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
 <p><b>2</b> Let Israel now say that his loving kindness endures forever.</p>
 <p><b>3</b> Let the house of Aaron now say that his loving kindness endures forever.</p>
 <p><b>4</b> Now let those who fear the LORD say that his loving kindness endures forever.</p>
@@ -54,13 +64,13 @@
 <p><b>26</b> Blessed is he who comes in the LORD’s name! We have blessed you out of the LORD’s house.</p>
 <p><b>27</b> The LORD is God, and he has given us light. Bind the sacrifice with cords, even to the horns of the altar.</p>
 <p><b>28</b> You are my God, and I will give thanks to you. You are my God, I will exalt you.</p>
-<p><b>29</b> Oh give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
+<p><b>29</b> Oh give thanks to the LORD, for he is good, for his loving kindness endures forever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>145</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I will exalt you, my God, the King. I will praise your name forever and ever.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>118</span><span><i>☾</i>145</span></span><span class="one">145</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 145</h3><p><b>1</b> I will exalt you, my God, the King. I will praise your name forever and ever.</p>
 <p><b>2</b> Every day I will praise you. I will extol your name forever and ever.</p>
 <p><b>3</b> Great is the LORD, and greatly to be praised! His greatness is unsearchable.</p>
 <p><b>4</b> One generation will commend your works to another, and will declare your mighty acts.</p>
@@ -80,13 +90,13 @@
 <p><b>18</b> The LORD is near to all those who call on him, to all who call on him in truth.</p>
 <p><b>19</b> He will fulfill the desire of those who fear him. He also will hear their cry, and will save them.</p>
 <p><b>20</b> The LORD preserves all those who love him, but he will destroy all the wicked.</p>
-<p><b>21</b> My mouth will speak the praise of the LORD. Let all flesh bless his holy name forever and ever.</p>
+<p><b>21</b> My mouth will speak the praise of the LORD. Let all flesh bless his holy name forever and ever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Hosea 13:4-14</h3>
-<p class="edition">World English Bible</p><p><b>4</b> “Yet I am the LORD your God from the land of Egypt; and you shall acknowledge no god but me, and besides me there is no savior.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Hosea 13:4-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hosea 13:4-14</h3><p><b>4</b> “Yet I am the LORD your God from the land of Egypt; and you shall acknowledge no god but me, and besides me there is no savior.</p>
 <p><b>5</b> I knew you in the wilderness, in the land of great drought.</p>
 <p><b>6</b> According to their pasture, so were they filled; they were filled, and their heart was exalted. Therefore they have forgotten me.</p>
 <p><b>7</b> Therefore I am like a lion to them. Like a leopard, I will lurk by the path.</p>
@@ -96,13 +106,13 @@
 <p><b>11</b> I have given you a king in my anger, and have taken him away in my wrath.</p>
 <p><b>12</b> The guilt of Ephraim is stored up. His sin is stored up.</p>
 <p><b>13</b> The sorrows of a travailing woman will come on him. He is an unwise son, for when it is time, he doesn’t come to the opening of the womb.</p>
-<p><b>14</b> I will ransom them from the power of Sheol. I will redeem them from death! Death, where are your plagues? Sheol, where is your destruction? “Compassion will be hidden from my eyes.</p>
+<p><b>14</b> I will ransom them from the power of Sheol. I will redeem them from death! Death, where are your plagues? Sheol, where is your destruction? “Compassion will be hidden from my eyes.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 2:6-16</h3>
-<p class="edition">World English Bible</p><p><b>6</b> We speak wisdom, however, among those who are full grown, yet a wisdom not of this world nor of the rulers of this world who are coming to nothing.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 2:6-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 2:6-16</h3><p><b>6</b> We speak wisdom, however, among those who are full grown, yet a wisdom not of this world nor of the rulers of this world who are coming to nothing.</p>
 <p><b>7</b> But we speak God’s wisdom in a mystery, the wisdom that has been hidden, which God foreordained before the worlds for our glory,</p>
 <p><b>8</b> which none of the rulers of this world has known. For had they known it, they wouldn’t have crucified the Lord of glory.</p>
 <p><b>9</b> But as it is written, “Things which an eye didn’t see, and an ear didn’t hear, which didn’t enter into the heart of man, these God has prepared for those who love him.”</p>
@@ -112,13 +122,13 @@
 <p><b>13</b> We also speak these things, not in words which man’s wisdom teaches but which the Holy Spirit teaches, comparing spiritual things with spiritual things.</p>
 <p><b>14</b> Now the natural man doesn’t receive the things of God’s Spirit, for they are foolishness to him; and he can’t know them, because they are spiritually discerned.</p>
 <p><b>15</b> But he who is spiritual discerns all things, and he himself is to be judged by no one.</p>
-<p><b>16</b> “For who has known the mind of the Lord that he should instruct him?” But we have Christ’s mind.</p>
+<p><b>16</b> “For who has known the mind of the Lord that he should instruct him?” But we have Christ’s mind.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 14:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> At that time, Herod the tetrarch heard the report concerning Jesus,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 14:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 14:1-12</h3><p><b>1</b> At that time, Herod the tetrarch heard the report concerning Jesus,</p>
 <p><b>2</b> and said to his servants, “This is John the Baptizer. He is risen from the dead. That is why these powers work in him.”</p>
 <p><b>3</b> For Herod had arrested John, bound him, and put him in prison for the sake of Herodias, his brother Philip’s wife.</p>
 <p><b>4</b> For John said to him, “It is not lawful for you to have her.”</p>
@@ -129,13 +139,49 @@
 <p><b>9</b> The king was grieved, but for the sake of his oaths and of those who sat at the table with him, he commanded it to be given,</p>
 <p><b>10</b> and he sent and beheaded John in the prison.</p>
 <p><b>11</b> His head was brought on a platter and given to the young lady; and she brought it to her mother.</p>
-<p><b>12</b> His disciples came, took the body, and buried it. Then they went and told Jesus.</p>
+<p><b>12</b> His disciples came, took the body, and buried it. Then they went and told Jesus.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Tuesday, June 20, 2034 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2034-06-20">Tuesday, June 20, 2034</time></h1>
-<p class="occasion">Week of Proper 6 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Keep, O Lord, your household the Church in your steadfast faith and love, that through your grace we may proclaim your truth with boldness, and minister your justice with compassion; for the sake of our Savior Jesus Christ, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>78:1-39</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>78:40-72</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Numbers 11:1-23</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Romans 1:16-25</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 17:22-27</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2034-06-20">Jun 20, 2034</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 6 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 78:1-39"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>78:1-39</strong></a>
+<a href="#evening" aria-label="Evening Psalms 78:40-72"><span class="single">Evening Psalms</span><strong><i>☾</i>78:40-72</strong></a>
+<a href="#first" aria-label="Old Testament Numbers 11:1-23">Old Testament<strong>Numbers 11:1-23</strong></a>
+<a href="#second" aria-label="New Testament Romans 1:16-25">New Testament<strong>Romans 1:16-25</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 17:22-27">Gospel<strong>Matthew 17:22-27</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 6</span></h2>
+
+<div class="text prayer"><p>Keep, O Lord, your household the Church in your steadfast faith and love, that through your grace we may proclaim your truth with boldness, and minister your justice with compassion; for the sake of our Savior Jesus Christ, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>78:1-39</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Hear my teaching, my people. Turn your ears to the words of my mouth.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>78:1-39</span><span><i>☾</i>78:40-72</span></span><span class="one">78:1-39</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 78:1-39</h3><p><b>1</b> Hear my teaching, my people. Turn your ears to the words of my mouth.</p>
 <p><b>2</b> I will open my mouth in a parable. I will utter dark sayings of old,</p>
 <p><b>3</b> which we have heard and known, and our fathers have told us.</p>
 <p><b>4</b> We will not hide them from their children, telling to the generation to come the praises of the LORD, his strength, and his wondrous deeds that he has done.</p>
@@ -64,13 +74,13 @@
 <p><b>36</b> But they flattered him with their mouth, and lied to him with their tongue.</p>
 <p><b>37</b> For their heart was not right with him, neither were they faithful in his covenant.</p>
 <p><b>38</b> But he, being merciful, forgave iniquity, and didn’t destroy them. Yes, many times he turned his anger away, and didn’t stir up all his wrath.</p>
-<p><b>39</b> He remembered that they were but flesh, a wind that passes away, and doesn’t come again.</p>
+<p><b>39</b> He remembered that they were but flesh, a wind that passes away, and doesn’t come again.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>78:40-72</h3>
-<p class="edition">World English Bible</p><p><b>40</b> How often they rebelled against him in the wilderness, and grieved him in the desert!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>78:1-39</span><span><i>☾</i>78:40-72</span></span><span class="one">78:40-72</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 78:40-72</h3><p><b>40</b> How often they rebelled against him in the wilderness, and grieved him in the desert!</p>
 <p><b>41</b> They turned again and tempted God, and provoked the Holy One of Israel.</p>
 <p><b>42</b> They didn’t remember his hand, nor the day when he redeemed them from the adversary;</p>
 <p><b>43</b> how he set his signs in Egypt, his wonders in the field of Zoan,</p>
@@ -102,13 +112,13 @@
 <p><b>69</b> He built his sanctuary like the heights, like the earth which he has established forever.</p>
 <p><b>70</b> He also chose David his servant, and took him from the sheepfolds;</p>
 <p><b>71</b> from following the ewes that have their young, he brought him to be the shepherd of Jacob, his people, and Israel, his inheritance.</p>
-<p><b>72</b> So he was their shepherd according to the integrity of his heart, and guided them by the skillfulness of his hands.</p>
+<p><b>72</b> So he was their shepherd according to the integrity of his heart, and guided them by the skillfulness of his hands.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Numbers 11:1-23</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The people were complaining in the ears of the LORD. When the LORD heard it, his anger burned; and the LORD’s fire burned among them, and consumed some of the outskirts of the camp.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Numbers 11:1-23</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Numbers 11:1-23</h3><p><b>1</b> The people were complaining in the ears of the LORD. When the LORD heard it, his anger burned; and the LORD’s fire burned among them, and consumed some of the outskirts of the camp.</p>
 <p><b>2</b> The people cried to Moses; and Moses prayed to the LORD, and the fire abated.</p>
 <p><b>3</b> The name of that place was called Taberah, because the LORD’s fire burned among them.</p>
 <p><b>4</b> The mixed multitude that was among them lusted exceedingly; and the children of Israel also wept again, and said, “Who will give us meat to eat?</p>
@@ -130,13 +140,13 @@
 <p><b>20</b> but a whole month, until it comes out at your nostrils, and it is loathsome to you; because you have rejected the LORD who is among you, and have wept before him, saying, “Why did we come out of Egypt?”’”</p>
 <p><b>21</b> Moses said, “The people, among whom I am, are six hundred thousand men on foot; and you have said, ‘I will give them meat, that they may eat a whole month.’</p>
 <p><b>22</b> Shall flocks and herds be slaughtered for them, to be sufficient for them? Shall all the fish of the sea be gathered together for them, to be sufficient for them?”</p>
-<p><b>23</b> The LORD said to Moses, “Has the LORD’s hand grown short? Now you will see whether my word will happen to you or not.”</p>
+<p><b>23</b> The LORD said to Moses, “Has the LORD’s hand grown short? Now you will see whether my word will happen to you or not.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Romans 1:16-25</h3>
-<p class="edition">World English Bible</p><p><b>16</b> For I am not ashamed of the Good News of Christ, because it is the power of God for salvation for everyone who believes, for the Jew first, and also for the Greek.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Romans 1:16-25</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Romans 1:16-25</h3><p><b>16</b> For I am not ashamed of the Good News of Christ, because it is the power of God for salvation for everyone who believes, for the Jew first, and also for the Greek.</p>
 <p><b>17</b> For in it is revealed God’s righteousness from faith to faith. As it is written, “But the righteous shall live by faith.”</p>
 <p><b>18</b> For the wrath of God is revealed from heaven against all ungodliness and unrighteousness of men who suppress the truth in unrighteousness,</p>
 <p><b>19</b> because that which is known of God is revealed in them, for God revealed it to them.</p>
@@ -145,24 +155,60 @@
 <p><b>22</b> Professing themselves to be wise, they became fools,</p>
 <p><b>23</b> and traded the glory of the incorruptible God for the likeness of an image of corruptible man, and of birds, four-footed animals, and creeping things.</p>
 <p><b>24</b> Therefore God also gave them up in the lusts of their hearts to uncleanness, that their bodies should be dishonored among themselves;</p>
-<p><b>25</b> who exchanged the truth of God for a lie, and worshiped and served the creature rather than the Creator, who is blessed forever. Amen.</p>
+<p><b>25</b> who exchanged the truth of God for a lie, and worshiped and served the creature rather than the Creator, who is blessed forever. Amen.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 17:22-27</h3>
-<p class="edition">World English Bible</p><p><b>22</b> While they were staying in Galilee, Jesus said to them, “The Son of Man is about to be delivered up into the hands of men,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 17:22-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 17:22-27</h3><p><b>22</b> While they were staying in Galilee, Jesus said to them, “The Son of Man is about to be delivered up into the hands of men,</p>
 <p><b>23</b> and they will kill him, and the third day he will be raised up.” They were exceedingly sorry.</p>
 <p><b>24</b> When they had come to Capernaum, those who collected the didrachma coins came to Peter, and said, “Doesn’t your teacher pay the didrachma?”</p>
 <p><b>25</b> He said, “Yes.” When he came into the house, Jesus anticipated him, saying, “What do you think, Simon? From whom do the kings of the earth receive toll or tribute? From their children, or from strangers?”</p>
 <p><b>26</b> Peter said to him, “From strangers.” Jesus said to him, “Therefore the children are exempt.</p>
-<p><b>27</b> But, lest we cause them to stumble, go to the sea, cast a hook, and take up the first fish that comes up. When you have opened its mouth, you will find a stater coin. Take that, and give it to them for me and you.”</p>
+<p><b>27</b> But, lest we cause them to stumble, go to the sea, cast a hook, and take up the first fish that comes up. When you have opened its mouth, you will find a stater coin. Take that, and give it to them for me and you.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

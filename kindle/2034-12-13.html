@@ -7,26 +7,36 @@
   <title>Wednesday, December 13, 2034 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2034-12-13">Wednesday, December 13, 2034</time></h1>
-<p class="occasion">Week of 2 Advent · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Merciful God, who sent your messengers the prophets to preach repentance and prepare the way for our salvation: Give us grace to heed their warnings and forsake our sins, that we may greet with joy the coming of Jesus Christ our Redeemer; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>38</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>119:25-48</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 6:1-13</strong></a>
-<a href="#second"><span>New Testament</span> <strong>2 Thessalonians 1:1-12</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 7:53-8:11</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2034-12-13">Dec 13, 2034</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 2 Advent · Y1</p>
+<img class="icon" src="lit-21-advent.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 38"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>38</strong></a>
+<a href="#evening" aria-label="Evening Psalms 119:25-48"><span class="single">Evening Psalms</span><strong><i>☾</i>119:25-48</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 6:1-13">Old Testament<strong>Isaiah 6:1-13</strong></a>
+<a href="#second" aria-label="New Testament 2 Thessalonians 1:1-12">New Testament<strong>2 Thessalonians 1:1-12</strong></a>
+<a href="#gospel" aria-label="Gospel John 7:53-8:11">Gospel<strong>John 7:53-8:11</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Second Sunday of Advent</span></h2>
+
+<div class="text prayer"><p>Merciful God, who sent your messengers the prophets to preach repentance and prepare the way for our salvation: Give us grace to heed their warnings and forsake our sins, that we may greet with joy the coming of Jesus Christ our Redeemer; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>38</h3>
-<p class="edition">World English Bible</p><p><b>1</b> LORD, don’t rebuke me in your wrath, neither chasten me in your hot displeasure.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>38</span><span><i>☾</i>119:25-48</span></span><span class="one">38</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 38</h3><p><b>1</b> LORD, don’t rebuke me in your wrath, neither chasten me in your hot displeasure.</p>
 <p><b>2</b> For your arrows have pierced me, your hand presses hard on me.</p>
 <p><b>3</b> There is no soundness in my flesh because of your indignation, neither is there any health in my bones because of my sin.</p>
 <p><b>4</b> For my iniquities have gone over my head. As a heavy burden, they are too heavy for me.</p>
@@ -47,13 +57,13 @@
 <p><b>19</b> But my enemies are vigorous and many. Those who hate me without reason are numerous.</p>
 <p><b>20</b> They who give evil for good are also adversaries to me, because I follow what is good.</p>
 <p><b>21</b> Don’t forsake me, LORD. My God, don’t be far from me.</p>
-<p><b>22</b> Hurry to help me, Lord, my salvation.</p>
+<p><b>22</b> Hurry to help me, Lord, my salvation.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>119:25-48</h3>
-<p class="edition">World English Bible</p><p><b>25</b> My soul is laid low in the dust. Revive me according to your word!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>38</span><span><i>☾</i>119:25-48</span></span><span class="one">119:25-48</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:25-48</h3><p><b>25</b> My soul is laid low in the dust. Revive me according to your word!</p>
 <p><b>26</b> I declared my ways, and you answered me. Teach me your statutes.</p>
 <p><b>27</b> Let me understand the teaching of your precepts! Then I will meditate on your wondrous works.</p>
 <p><b>28</b> My soul is weary with sorrow; strengthen me according to your word.</p>
@@ -76,13 +86,13 @@
 <p><b>45</b> I will walk in liberty, for I have sought your precepts.</p>
 <p><b>46</b> I will also speak of your statutes before kings, and will not be disappointed.</p>
 <p><b>47</b> I will delight myself in your commandments, because I love them.</p>
-<p><b>48</b> I reach out my hands for your commandments, which I love. I will meditate on your statutes.</p>
+<p><b>48</b> I reach out my hands for your commandments, which I love. I will meditate on your statutes.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 6:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In the year that King Uzziah died, I saw the Lord sitting on a throne, high and lifted up; and his train filled the temple.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 6:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 6:1-13</h3><p><b>1</b> In the year that King Uzziah died, I saw the Lord sitting on a throne, high and lifted up; and his train filled the temple.</p>
 <p><b>2</b> Above him stood the seraphim. Each one had six wings. With two he covered his face. With two he covered his feet. With two he flew.</p>
 <p><b>3</b> One called to another, and said, “Holy, holy, holy, is the LORD of Armies! The whole earth is full of his glory!”</p>
 <p><b>4</b> The foundations of the thresholds shook at the voice of him who called, and the house was filled with smoke.</p>
@@ -94,13 +104,13 @@
 <p><b>10</b> Make the heart of this people fat. Make their ears heavy, and shut their eyes; lest they see with their eyes, hear with their ears, understand with their heart, and turn again, and be healed.”</p>
 <p><b>11</b> Then I said, “Lord, how long?” He answered, “Until cities are waste without inhabitant, houses without man, the land becomes utterly waste,</p>
 <p><b>12</b> and the LORD has removed men far away, and the forsaken places are many within the land.</p>
-<p><b>13</b> If there is a tenth left in it, that also will in turn be consumed, as a terebinth, and as an oak whose stump remains when they are cut down, so the holy seed is its stump.”</p>
+<p><b>13</b> If there is a tenth left in it, that also will in turn be consumed, as a terebinth, and as an oak whose stump remains when they are cut down, so the holy seed is its stump.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>2 Thessalonians 1:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Paul, Silvanus, and Timothy, to the assembly of the Thessalonians in God our Father and the Lord Jesus Christ:</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">2 Thessalonians 1:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Thessalonians 1:1-12</h3><p><b>1</b> Paul, Silvanus, and Timothy, to the assembly of the Thessalonians in God our Father and the Lord Jesus Christ:</p>
 <p><b>2</b> Grace to you and peace from God our Father and the Lord Jesus Christ.</p>
 <p><b>3</b> We are bound to always give thanks to God for you, brothers, even as it is appropriate, because your faith grows exceedingly, and the love of each and every one of you toward one another abounds,</p>
 <p><b>4</b> so that we ourselves boast about you in the assemblies of God for your perseverance and faith in all your persecutions and in the afflictions which you endure.</p>
@@ -111,13 +121,13 @@
 <p><b>9</b> who will pay the penalty: eternal destruction from the face of the Lord and from the glory of his might,</p>
 <p><b>10</b> when he comes in that day to be glorified in his saints and to be admired among all those who have believed, because our testimony to you was believed.</p>
 <p><b>11</b> To this end we also pray always for you that our God may count you worthy of your calling, and fulfill every desire of goodness and work of faith with power,</p>
-<p><b>12</b> that the name of our Lord Jesus may be glorified in you, and you in him, according to the grace of our God and the Lord Jesus Christ.</p>
+<p><b>12</b> that the name of our Lord Jesus may be glorified in you, and you in him, according to the grace of our God and the Lord Jesus Christ.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 7:53-8:11</h3>
-<p class="edition">World English Bible</p><h3>John 7</h3>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 7:53-8:11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 7:53-8:11</h3><h3>John 7</h3>
 <p><b>53</b> Everyone went to his own house,</p>
 <h3>John 8</h3>
 <p><b>1</b> but Jesus went to the Mount of Olives.</p>
@@ -130,13 +140,49 @@
 <p><b>8</b> Again he stooped down and wrote on the ground with his finger.</p>
 <p><b>9</b> They, when they heard it, being convicted by their conscience, went out one by one, beginning from the oldest, even to the last. Jesus was left alone with the woman where she was, in the middle.</p>
 <p><b>10</b> Jesus, standing up, saw her and said, “Woman, where are your accusers? Did no one condemn you?”</p>
-<p><b>11</b> She said, “No one, Lord.” Jesus said, “Neither do I condemn you. Go your way. From now on, sin no more.”</p>
+<p><b>11</b> She said, “No one, Lord.” Jesus said, “Neither do I condemn you. Go your way. From now on, sin no more.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Friday, June 5, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-06-05">Friday, June 5, 2026</time></h1>
-<p class="occasion">Week of Proper 4 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, your never-failing providence sets in order all things both in heaven and earth: Put away from us, we entreat you, all hurtful things, and give us those things which are profitable for us; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>40, 54</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>51</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Eccles. 5:1-7</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Galatians 3:15-22</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 14:22-36</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2026-06-05">Jun 5, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 4 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 40, 54"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>40, 54</strong></a>
+<a href="#evening" aria-label="Evening Psalms 51"><span class="single">Evening Psalms</span><strong><i>☾</i>51</strong></a>
+<a href="#first" aria-label="Old Testament Eccles. 5:1-7">Old Testament<strong>Eccles. 5:1-7</strong></a>
+<a href="#second" aria-label="New Testament Galatians 3:15-22">New Testament<strong>Galatians 3:15-22</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 14:22-36">Gospel<strong>Matthew 14:22-36</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 4</span></h2>
+
+<div class="text prayer"><p>O God, your never-failing providence sets in order all things both in heaven and earth: Put away from us, we entreat you, all hurtful things, and give us those things which are profitable for us; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>40, 54</h3>
-<p class="edition">World English Bible</p><h3>Psalm 40</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>40, 54</span><span><i>☾</i>51</span></span><span class="one">40, 54</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 40</h3>
 <p><b>1</b> I waited patiently for the LORD. He turned to me, and heard my cry.</p>
 <p><b>2</b> He brought me up also out of a horrible pit, out of the miry clay. He set my feet on a rock, and gave me a firm place to stand.</p>
 <p><b>3</b> He has put a new song in my mouth, even praise to our God. Many shall see it, and fear, and shall trust in the LORD.</p>
@@ -51,13 +61,13 @@
 <p><b>4</b> Behold, God is my helper. The Lord is the one who sustains my soul.</p>
 <p><b>5</b> He will repay the evil to my enemies. Destroy them in your truth.</p>
 <p><b>6</b> With a free will offering, I will sacrifice to you. I will give thanks to your name, LORD, for it is good.</p>
-<p><b>7</b> For he has delivered me out of all trouble. My eye has seen triumph over my enemies.</p>
+<p><b>7</b> For he has delivered me out of all trouble. My eye has seen triumph over my enemies.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>51</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>40, 54</span><span><i>☾</i>51</span></span><span class="one">51</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 51</h3><p><b>1</b> Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions.</p>
 <p><b>2</b> Wash me thoroughly from my iniquity. Cleanse me from my sin.</p>
 <p><b>3</b> For I know my transgressions. My sin is constantly before me.</p>
 <p><b>4</b> Against you, and you only, I have sinned, and done that which is evil in your sight, so you may be proved right when you speak, and justified when you judge.</p>
@@ -75,38 +85,38 @@
 <p><b>16</b> For you don’t delight in sacrifice, or else I would give it. You have no pleasure in burnt offering.</p>
 <p><b>17</b> The sacrifices of God are a broken spirit. O God, you will not despise a broken and contrite heart.</p>
 <p><b>18</b> Do well in your good pleasure to Zion. Build the walls of Jerusalem.</p>
-<p><b>19</b> Then you will delight in the sacrifices of righteousness, in burnt offerings and in whole burnt offerings. Then they will offer bulls on your altar.</p>
+<p><b>19</b> Then you will delight in the sacrifices of righteousness, in burnt offerings and in whole burnt offerings. Then they will offer bulls on your altar.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Eccles. 5:1-7</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Guard your steps when you go to God’s house; for to draw near to listen is better than to give the sacrifice of fools, for they don’t know that they do evil.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Eccles. 5:1-7</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Eccles. 5:1-7</h3><p><b>1</b> Guard your steps when you go to God’s house; for to draw near to listen is better than to give the sacrifice of fools, for they don’t know that they do evil.</p>
 <p><b>2</b> Don’t be rash with your mouth, and don’t let your heart be hasty to utter anything before God; for God is in heaven, and you on earth. Therefore let your words be few.</p>
 <p><b>3</b> For as a dream comes with a multitude of cares, so a fool’s speech with a multitude of words.</p>
 <p><b>4</b> When you vow a vow to God, don’t defer to pay it; for he has no pleasure in fools. Pay that which you vow.</p>
 <p><b>5</b> It is better that you should not vow, than that you should vow and not pay.</p>
 <p><b>6</b> Don’t allow your mouth to lead you into sin. Don’t protest before the messenger that this was a mistake. Why should God be angry at your voice, and destroy the work of your hands?</p>
-<p><b>7</b> For in the multitude of dreams there are vanities, as well as in many words; but you must fear God.</p>
+<p><b>7</b> For in the multitude of dreams there are vanities, as well as in many words; but you must fear God.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Galatians 3:15-22</h3>
-<p class="edition">World English Bible</p><p><b>15</b> Brothers, speaking of human terms, though it is only a man’s covenant, yet when it has been confirmed, no one makes it void or adds to it.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Galatians 3:15-22</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Galatians 3:15-22</h3><p><b>15</b> Brothers, speaking of human terms, though it is only a man’s covenant, yet when it has been confirmed, no one makes it void or adds to it.</p>
 <p><b>16</b> Now the promises were spoken to Abraham and to his offspring. He doesn’t say, “To descendants”, as of many, but as of one, “To your offspring”, which is Christ.</p>
 <p><b>17</b> Now I say this: A covenant confirmed beforehand by God in Christ, the law, which came four hundred thirty years after, does not annul, so as to make the promise of no effect.</p>
 <p><b>18</b> For if the inheritance is of the law, it is no more of promise; but God has granted it to Abraham by promise.</p>
 <p><b>19</b> Then why is there the law? It was added because of transgressions, until the offspring should come to whom the promise has been made. It was ordained through angels by the hand of a mediator.</p>
 <p><b>20</b> Now a mediator is not between one, but God is one.</p>
 <p><b>21</b> Is the law then against the promises of God? Certainly not! For if there had been a law given which could make alive, most certainly righteousness would have been of the law.</p>
-<p><b>22</b> But the Scripture imprisoned all things under sin, that the promise by faith in Jesus Christ might be given to those who believe.</p>
+<p><b>22</b> But the Scripture imprisoned all things under sin, that the promise by faith in Jesus Christ might be given to those who believe.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 14:22-36</h3>
-<p class="edition">World English Bible</p><p><b>22</b> Immediately Jesus made the disciples get into the boat and go ahead of him to the other side, while he sent the multitudes away.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 14:22-36</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 14:22-36</h3><p><b>22</b> Immediately Jesus made the disciples get into the boat and go ahead of him to the other side, while he sent the multitudes away.</p>
 <p><b>23</b> After he had sent the multitudes away, he went up into the mountain by himself to pray. When evening had come, he was there alone.</p>
 <p><b>24</b> But the boat was now in the middle of the sea, distressed by the waves, for the wind was contrary.</p>
 <p><b>25</b> In the fourth watch of the night, Jesus came to them, walking on the sea.</p>
@@ -120,13 +130,49 @@
 <p><b>33</b> Those who were in the boat came and worshiped him, saying, “You are truly the Son of God!”</p>
 <p><b>34</b> When they had crossed over, they came to the land of Gennesaret.</p>
 <p><b>35</b> When the people of that place recognized him, they sent into all that surrounding region and brought to him all who were sick;</p>
-<p><b>36</b> and they begged him that they might just touch the fringe of his garment. As many as touched it were made whole.</p>
+<p><b>36</b> and they begged him that they might just touch the fringe of his garment. As many as touched it were made whole.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

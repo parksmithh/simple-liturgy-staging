@@ -7,26 +7,36 @@
   <title>Sunday, March 15, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-03-15">Sunday, March 15, 2026</time></h1>
-<p class="occasion">Week of 4 Lent · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Gracious Father, whose blessed Son Jesus Christ came down from heaven to be the true bread which gives life to the world: Evermore give us this bread, that he may live in us, and we in him; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>66, 67</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>19, 46</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 48:8-22</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Romans 8:11-25</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 6:27-40</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2026-03-15">Mar 15, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 4 Lent · Y2</p>
+<img class="icon" src="lit-37-prayer.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 66, 67"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>66, 67</strong></a>
+<a href="#evening" aria-label="Evening Psalms 19, 46"><span class="single">Evening Psalms</span><strong><i>☾</i>19, 46</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 48:8-22">Old Testament<strong>Genesis 48:8-22</strong></a>
+<a href="#second" aria-label="New Testament Romans 8:11-25">New Testament<strong>Romans 8:11-25</strong></a>
+<a href="#gospel" aria-label="Gospel John 6:27-40">Gospel<strong>John 6:27-40</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fourth Sunday in Lent</span></h2>
+
+<div class="text prayer"><p>Gracious Father, whose blessed Son Jesus Christ came down from heaven to be the true bread which gives life to the world: Evermore give us this bread, that he may live in us, and we in him; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>66, 67</h3>
-<p class="edition">World English Bible</p><h3>Psalm 66</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>66, 67</span><span><i>☾</i>19, 46</span></span><span class="one">66, 67</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 66</h3>
 <p><b>1</b> Make a joyful shout to God, all the earth!</p>
 <p><b>2</b> Sing to the glory of his name! Offer glory and praise!</p>
 <p><b>3</b> Tell God, “How awesome are your deeds! Through the greatness of your power, your enemies submit themselves to you.</p>
@@ -54,13 +64,13 @@
 <p><b>4</b> Oh let the nations be glad and sing for joy, for you will judge the peoples with equity, and govern the nations on earth. Selah.</p>
 <p><b>5</b> Let the peoples praise you, God. Let all the peoples praise you.</p>
 <p><b>6</b> The earth has yielded its increase. God, even our own God, will bless us.</p>
-<p><b>7</b> God will bless us. All the ends of the earth shall fear him.</p>
+<p><b>7</b> God will bless us. All the ends of the earth shall fear him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>19, 46</h3>
-<p class="edition">World English Bible</p><h3>Psalm 19</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>66, 67</span><span><i>☾</i>19, 46</span></span><span class="one">19, 46</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 19</h3>
 <p><b>1</b> The heavens declare the glory of God. The expanse shows his handiwork.</p>
 <p><b>2</b> Day after day they pour out speech, and night after night they display knowledge.</p>
 <p><b>3</b> There is no speech nor language where their voice is not heard.</p>
@@ -86,13 +96,13 @@
 <p><b>8</b> Come, see the LORD’s works, what desolations he has made on the earth.</p>
 <p><b>9</b> He makes wars cease to the end of the earth. He breaks the bow, and shatters the spear. He burns the chariots in the fire.</p>
 <p><b>10</b> “Be still, and know that I am God. I will be exalted among the nations. I will be exalted on the earth.”</p>
-<p><b>11</b> The LORD of Armies is with us. The God of Jacob is our refuge. Selah.</p>
+<p><b>11</b> The LORD of Armies is with us. The God of Jacob is our refuge. Selah.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 48:8-22</h3>
-<p class="edition">World English Bible</p><p><b>8</b> Israel saw Joseph’s sons, and said, “Who are these?”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 48:8-22</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 48:8-22</h3><p><b>8</b> Israel saw Joseph’s sons, and said, “Who are these?”</p>
 <p><b>9</b> Joseph said to his father, “They are my sons, whom God has given me here.” He said, “Please bring them to me, and I will bless them.”</p>
 <p><b>10</b> Now the eyes of Israel were dim for age, so that he couldn’t see well. Joseph brought them near to him; and he kissed them, and embraced them.</p>
 <p><b>11</b> Israel said to Joseph, “I didn’t think I would see your face, and behold, God has let me see your offspring also.”</p>
@@ -106,13 +116,13 @@
 <p><b>19</b> His father refused, and said, “I know, my son, I know. He also will become a people, and he also will be great. However, his younger brother will be greater than he, and his offspring will become a multitude of nations.”</p>
 <p><b>20</b> He blessed them that day, saying, “Israel will bless in your name, saying, ‘God make you as Ephraim and as Manasseh’” He set Ephraim before Manasseh.</p>
 <p><b>21</b> Israel said to Joseph, “Behold, I am dying, but God will be with you, and bring you again to the land of your fathers.</p>
-<p><b>22</b> Moreover I have given to you one portion above your brothers, which I took out of the hand of the Amorite with my sword and with my bow.”</p>
+<p><b>22</b> Moreover I have given to you one portion above your brothers, which I took out of the hand of the Amorite with my sword and with my bow.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Romans 8:11-25</h3>
-<p class="edition">World English Bible</p><p><b>11</b> But if the Spirit of him who raised up Jesus from the dead dwells in you, he who raised up Christ Jesus from the dead will also give life to your mortal bodies through his Spirit who dwells in you.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Romans 8:11-25</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Romans 8:11-25</h3><p><b>11</b> But if the Spirit of him who raised up Jesus from the dead dwells in you, he who raised up Christ Jesus from the dead will also give life to your mortal bodies through his Spirit who dwells in you.</p>
 <p><b>12</b> So then, brothers, we are debtors, not to the flesh, to live after the flesh.</p>
 <p><b>13</b> For if you live after the flesh, you must die; but if by the Spirit you put to death the deeds of the body, you will live.</p>
 <p><b>14</b> For as many as are led by the Spirit of God, these are children of God.</p>
@@ -126,13 +136,13 @@
 <p><b>22</b> For we know that the whole creation groans and travails in pain together until now.</p>
 <p><b>23</b> Not only so, but ourselves also, who have the first fruits of the Spirit, even we ourselves groan within ourselves, waiting for adoption, the redemption of our body.</p>
 <p><b>24</b> For we were saved in hope, but hope that is seen is not hope. For who hopes for that which he sees?</p>
-<p><b>25</b> But if we hope for that which we don’t see, we wait for it with patience.</p>
+<p><b>25</b> But if we hope for that which we don’t see, we wait for it with patience.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 6:27-40</h3>
-<p class="edition">World English Bible</p><p><b>27</b> Don’t work for the food which perishes, but for the food which remains to eternal life, which the Son of Man will give to you. For God the Father has sealed him.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 6:27-40</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 6:27-40</h3><p><b>27</b> Don’t work for the food which perishes, but for the food which remains to eternal life, which the Son of Man will give to you. For God the Father has sealed him.”</p>
 <p><b>28</b> They said therefore to him, “What must we do, that we may work the works of God?”</p>
 <p><b>29</b> Jesus answered them, “This is the work of God, that you believe in him whom he has sent.”</p>
 <p><b>30</b> They said therefore to him, “What then do you do for a sign, that we may see and believe you? What work do you do?</p>
@@ -145,13 +155,49 @@
 <p><b>37</b> All those whom the Father gives me will come to me. He who comes to me I will in no way throw out.</p>
 <p><b>38</b> For I have come down from heaven, not to do my own will, but the will of him who sent me.</p>
 <p><b>39</b> This is the will of my Father who sent me, that of all he has given to me I should lose nothing, but should raise him up at the last day.</p>
-<p><b>40</b> This is the will of the one who sent me, that everyone who sees the Son and believes in him should have eternal life; and I will raise him up at the last day.”</p>
+<p><b>40</b> This is the will of the one who sent me, that everyone who sees the Son and believes in him should have eternal life; and I will raise him up at the last day.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

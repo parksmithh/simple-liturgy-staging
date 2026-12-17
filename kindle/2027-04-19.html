@@ -7,26 +7,36 @@
   <title>Monday, April 19, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-04-19">Monday, April 19, 2027</time></h1>
-<p class="occasion">Week of 4 Easter · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, whose Son Jesus is the good shepherd of your people; Grant that when we hear his voice we may know him who calls us each by name, and follow where he leads; who, with you and the Holy Spirit, lives and reigns, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>41, 52</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>44</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Wisdom 1:16-2:11, 21-24</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Colossians 1:1-14</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 6:1-11</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2027-04-19">Apr 19, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 4 Easter · Y1</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 41, 52"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>41, 52</strong></a>
+<a href="#evening" aria-label="Evening Psalms 44"><span class="single">Evening Psalms</span><strong><i>☾</i>44</strong></a>
+<a href="#first" aria-label="Old Testament Wisdom 1:16-2:11, 21-24">Old Testament<strong>Wisdom 1:16-2:11, 21-24</strong></a>
+<a href="#second" aria-label="New Testament Colossians 1:1-14">New Testament<strong>Colossians 1:1-14</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 6:1-11">Gospel<strong>Luke 6:1-11</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fourth Sunday of Easter</span></h2>
+
+<div class="text prayer"><p>O God, whose Son Jesus is the good shepherd of your people; Grant that when we hear his voice we may know him who calls us each by name, and follow where he leads; who, with you and the Holy Spirit, lives and reigns, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>41, 52</h3>
-<p class="edition">World English Bible</p><h3>Psalm 41</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>41, 52</span><span><i>☾</i>44</span></span><span class="one">41, 52</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 41</h3>
 <p><b>1</b> Blessed is he who considers the poor. The LORD will deliver him in the day of evil.</p>
 <p><b>2</b> The LORD will preserve him, and keep him alive. He shall be blessed on the earth, and he will not surrender him to the will of his enemies.</p>
 <p><b>3</b> The LORD will sustain him on his sickbed, and restore him from his bed of illness.</p>
@@ -49,13 +59,13 @@
 <p><b>6</b> The righteous also will see it, and fear, and laugh at him, saying,</p>
 <p><b>7</b> “Behold, this is the man who didn’t make God his strength, but trusted in the abundance of his riches, and strengthened himself in his wickedness.”</p>
 <p><b>8</b> But as for me, I am like a green olive tree in God’s house. I trust in God’s loving kindness forever and ever.</p>
-<p><b>9</b> I will give you thanks forever, because you have done it. I will hope in your name, for it is good, in the presence of your saints.</p>
+<p><b>9</b> I will give you thanks forever, because you have done it. I will hope in your name, for it is good, in the presence of your saints.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>44</h3>
-<p class="edition">World English Bible</p><p><b>1</b> We have heard with our ears, God; our fathers have told us what work you did in their days, in the days of old.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>41, 52</span><span><i>☾</i>44</span></span><span class="one">44</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 44</h3><p><b>1</b> We have heard with our ears, God; our fathers have told us what work you did in their days, in the days of old.</p>
 <p><b>2</b> You drove out the nations with your hand, but you planted them. You afflicted the peoples, but you spread them abroad.</p>
 <p><b>3</b> For they didn’t get the land in possession by their own sword, neither did their own arm save them; but your right hand, your arm, and the light of your face, because you were favorable to them.</p>
 <p><b>4</b> God, you are my King. Command victories for Jacob!</p>
@@ -80,13 +90,13 @@
 <p><b>23</b> Wake up! Why do you sleep, Lord? Arise! Don’t reject us forever.</p>
 <p><b>24</b> Why do you hide your face, and forget our affliction and our oppression?</p>
 <p><b>25</b> For our soul is bowed down to the dust. Our body clings to the earth.</p>
-<p><b>26</b> Rise up to help us. Redeem us for your loving kindness’ sake.</p>
+<p><b>26</b> Rise up to help us. Redeem us for your loving kindness’ sake.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Wisdom 1:16-2:11, 21-24</h3>
-<p class="edition">King James Version</p><h3>Wisdom 1</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Wisdom 1:16-2:11, 21-24</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">Wisdom 1:16-2:11, 21-24</h3><h3>Wisdom 1</h3>
 <p><b>16</b> But ungodly men with their works and words called it to them: for when they thought to have it their friend, they consumed to nought, and made a covenant with it, because they are worthy to take part with it.</p>
 <h3>Wisdom 2</h3>
 <p><b>1</b> For the ungodly said, reasoning with themselves, but not aright, Our life is short and tedious, and in the death of a man there is no remedy: neither was there any man known to have returned from the grave.</p>
@@ -103,13 +113,13 @@
 <p><b>21</b> Such things they did imagine, and were deceived: for their own wickedness hath blinded them.</p>
 <p><b>22</b> As for the mysteries of God, they knew them not: neither hoped they for the wages of righteousness, nor discerned a reward for blameless souls.</p>
 <p><b>23</b> For God created man to be immortal, and made him to be an image of his own eternity.</p>
-<p><b>24</b> Nevertheless through envy of the devil came death into the world: and they that do hold of his side do find it.</p>
+<p><b>24</b> Nevertheless through envy of the devil came death into the world: and they that do hold of his side do find it.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Colossians 1:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Paul, an apostle of Christ Jesus through the will of God, and Timothy our brother,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Colossians 1:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Colossians 1:1-14</h3><p><b>1</b> Paul, an apostle of Christ Jesus through the will of God, and Timothy our brother,</p>
 <p><b>2</b> to the saints and faithful brothers in Christ at Colossae: Grace to you and peace from God our Father and the Lord Jesus Christ.</p>
 <p><b>3</b> We give thanks to God the Father of our Lord Jesus Christ, praying always for you,</p>
 <p><b>4</b> having heard of your faith in Christ Jesus and of the love which you have toward all the saints,</p>
@@ -122,13 +132,13 @@
 <p><b>11</b> strengthened with all power, according to the might of his glory, for all endurance and perseverance with joy,</p>
 <p><b>12</b> giving thanks to the Father, who made us fit to be partakers of the inheritance of the saints in light,</p>
 <p><b>13</b> who delivered us out of the power of darkness, and translated us into the Kingdom of the Son of his love,</p>
-<p><b>14</b> in whom we have our redemption, the forgiveness of our sins.</p>
+<p><b>14</b> in whom we have our redemption, the forgiveness of our sins.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 6:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now on the second Sabbath after the first, he was going through the grain fields. His disciples plucked the heads of grain and ate, rubbing them in their hands.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 6:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 6:1-11</h3><p><b>1</b> Now on the second Sabbath after the first, he was going through the grain fields. His disciples plucked the heads of grain and ate, rubbing them in their hands.</p>
 <p><b>2</b> But some of the Pharisees said to them, “Why do you do that which is not lawful to do on the Sabbath day?”</p>
 <p><b>3</b> Jesus, answering them, said, “Haven’t you read what David did when he was hungry, he and those who were with him,</p>
 <p><b>4</b> how he entered into God’s house, and took and ate the show bread, and gave also to those who were with him, which is not lawful to eat except for the priests alone?”</p>
@@ -138,13 +148,49 @@
 <p><b>8</b> But he knew their thoughts; and he said to the man who had the withered hand, “Rise up and stand in the middle.” He arose and stood.</p>
 <p><b>9</b> Then Jesus said to them, “I will ask you something: Is it lawful on the Sabbath to do good, or to do harm? To save a life, or to kill?”</p>
 <p><b>10</b> He looked around at them all, and said to the man, “Stretch out your hand.” He did, and his hand was restored as sound as the other.</p>
-<p><b>11</b> But they were filled with rage, and talked with one another about what they might do to Jesus.</p>
+<p><b>11</b> But they were filled with rage, and talked with one another about what they might do to Jesus.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

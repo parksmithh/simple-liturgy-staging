@@ -7,26 +7,36 @@
   <title>Friday, July 15, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-07-15">Friday, July 15, 2033</time></h1>
-<p class="occasion">Week of Proper 10 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O Lord, mercifully receive the prayers of your people who call upon you, and grant that they may know and understand what things they ought to do, and also may have grace and power faithfully to accomplish them; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>31</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>35</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Samuel 21:1-15</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 13:13-25</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 3:7-19a</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2033-07-15">Jul 15, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 10 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 31"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>31</strong></a>
+<a href="#evening" aria-label="Evening Psalms 35"><span class="single">Evening Psalms</span><strong><i>☾</i>35</strong></a>
+<a href="#first" aria-label="Old Testament 1 Samuel 21:1-15">Old Testament<strong>1 Samuel 21:1-15</strong></a>
+<a href="#second" aria-label="New Testament Acts 13:13-25">New Testament<strong>Acts 13:13-25</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 3:7-19a">Gospel<strong>Mark 3:7-19a</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 10</span></h2>
+
+<div class="text prayer"><p>O Lord, mercifully receive the prayers of your people who call upon you, and grant that they may know and understand what things they ought to do, and also may have grace and power faithfully to accomplish them; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>31</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In you, LORD, I take refuge. Let me never be disappointed. Deliver me in your righteousness.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>31</span><span><i>☾</i>35</span></span><span class="one">31</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 31</h3><p><b>1</b> In you, LORD, I take refuge. Let me never be disappointed. Deliver me in your righteousness.</p>
 <p><b>2</b> Bow down your ear to me. Deliver me speedily. Be to me a strong rock, a house of defense to save me.</p>
 <p><b>3</b> For you are my rock and my fortress, therefore for your name’s sake lead me and guide me.</p>
 <p><b>4</b> Pluck me out of the net that they have laid secretly for me, for you are my stronghold.</p>
@@ -49,13 +59,13 @@
 <p><b>21</b> Praise be to the LORD, for he has shown me his marvelous loving kindness in a strong city.</p>
 <p><b>22</b> As for me, I said in my haste, “I am cut off from before your eyes.” Nevertheless you heard the voice of my petitions when I cried to you.</p>
 <p><b>23</b> Oh love the LORD, all you his saints! The LORD preserves the faithful, and fully recompenses him who behaves arrogantly.</p>
-<p><b>24</b> Be strong, and let your heart take courage, all you who hope in the LORD.</p>
+<p><b>24</b> Be strong, and let your heart take courage, all you who hope in the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>35</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Contend, LORD, with those who contend with me. Fight against those who fight against me.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>31</span><span><i>☾</i>35</span></span><span class="one">35</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 35</h3><p><b>1</b> Contend, LORD, with those who contend with me. Fight against those who fight against me.</p>
 <p><b>2</b> Take hold of shield and buckler, and stand up for my help.</p>
 <p><b>3</b> Brandish the spear and block those who pursue me. Tell my soul, “I am your salvation.”</p>
 <p><b>4</b> Let those who seek after my soul be disappointed and brought to dishonor. Let those who plot my ruin be turned back and confounded.</p>
@@ -82,13 +92,13 @@
 <p><b>25</b> Don’t let them say in their heart, “Aha! That’s the way we want it!” Don’t let them say, “We have swallowed him up!”</p>
 <p><b>26</b> Let them be disappointed and confounded together who rejoice at my calamity. Let them be clothed with shame and dishonor who magnify themselves against me.</p>
 <p><b>27</b> Let those who favor my righteous cause shout for joy and be glad. Yes, let them say continually, “May the LORD be magnified, who has pleasure in the prosperity of his servant!”</p>
-<p><b>28</b> My tongue shall talk about your righteousness and about your praise all day long.</p>
+<p><b>28</b> My tongue shall talk about your righteousness and about your praise all day long.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Samuel 21:1-15</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Then David came to Nob to Ahimelech the priest. Ahimelech came to meet David trembling, and said to him, “Why are you alone, and no man with you?”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Samuel 21:1-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Samuel 21:1-15</h3><p><b>1</b> Then David came to Nob to Ahimelech the priest. Ahimelech came to meet David trembling, and said to him, “Why are you alone, and no man with you?”</p>
 <p><b>2</b> David said to Ahimelech the priest, “The king has commanded me to do something, and has said to me, ‘Let no one know anything about the business about which I send you, and what I have commanded you. I have sent the young men to a certain place.’</p>
 <p><b>3</b> Now therefore what is under your hand? Please give me five loaves of bread in my hand, or whatever is available.”</p>
 <p><b>4</b> The priest answered David, and said, “I have no common bread, but there is holy bread; if only the young men have kept themselves from women.”</p>
@@ -102,13 +112,13 @@
 <p><b>12</b> David laid up these words in his heart, and was very afraid of Achish the king of Gath.</p>
 <p><b>13</b> He changed his behavior before them and pretended to be insane in their hands, and scribbled on the doors of the gate, and let his spittle fall down on his beard.</p>
 <p><b>14</b> Then Achish said to his servants, “Look, you see the man is insane. Why then have you brought him to me?</p>
-<p><b>15</b> Do I lack madmen, that you have brought this fellow to play the madman in my presence? Should this fellow come into my house?”</p>
+<p><b>15</b> Do I lack madmen, that you have brought this fellow to play the madman in my presence? Should this fellow come into my house?”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 13:13-25</h3>
-<p class="edition">World English Bible</p><p><b>13</b> Now Paul and his company set sail from Paphos and came to Perga in Pamphylia. John departed from them and returned to Jerusalem.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 13:13-25</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 13:13-25</h3><p><b>13</b> Now Paul and his company set sail from Paphos and came to Perga in Pamphylia. John departed from them and returned to Jerusalem.</p>
 <p><b>14</b> But they, passing on from Perga, came to Antioch of Pisidia. They went into the synagogue on the Sabbath day and sat down.</p>
 <p><b>15</b> After the reading of the law and the prophets, the rulers of the synagogue sent to them, saying, “Brothers, if you have any word of exhortation for the people, speak.”</p>
 <p><b>16</b> Paul stood up, and gesturing with his hand said, “Men of Israel, and you who fear God, listen.</p>
@@ -120,13 +130,13 @@
 <p><b>22</b> When he had removed him, he raised up David to be their king, to whom he also testified, ‘I have found David the son of Jesse, a man after my heart, who will do all my will.’</p>
 <p><b>23</b> From this man’s offspring, God has brought salvation to Israel according to his promise,</p>
 <p><b>24</b> before his coming, when John had first preached the baptism of repentance to Israel.</p>
-<p><b>25</b> As John was fulfilling his course, he said, ‘What do you suppose that I am? I am not he. But behold, one comes after me, the sandals of whose feet I am not worthy to untie.’</p>
+<p><b>25</b> As John was fulfilling his course, he said, ‘What do you suppose that I am? I am not he. But behold, one comes after me, the sandals of whose feet I am not worthy to untie.’</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 3:7-19a</h3>
-<p class="edition">World English Bible</p><p><b>7</b> Jesus withdrew to the sea with his disciples; and a great multitude followed him from Galilee, from Judea,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 3:7-19a</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 3:7-19a</h3><p><b>7</b> Jesus withdrew to the sea with his disciples; and a great multitude followed him from Galilee, from Judea,</p>
 <p><b>8</b> from Jerusalem, from Idumaea, beyond the Jordan, and those from around Tyre and Sidon. A great multitude, hearing what great things he did, came to him.</p>
 <p><b>9</b> He spoke to his disciples that a little boat should stay near him because of the crowd, so that they wouldn’t press on him.</p>
 <p><b>10</b> For he had healed many, so that as many as had diseases pressed on him that they might touch him.</p>
@@ -138,13 +148,49 @@
 <p><b>16</b> Simon (to whom he gave the name Peter);</p>
 <p><b>17</b> James the son of Zebedee; and John, the brother of James, (whom he called Boanerges, which means, Sons of Thunder);</p>
 <p><b>18</b> Andrew; Philip; Bartholomew; Matthew; Thomas; James, the son of Alphaeus; Thaddaeus; Simon the Zealot;</p>
-<p><b>19</b> and Judas Iscariot, who also betrayed him. Then he came into a house.</p>
+<p><b>19</b> and Judas Iscariot, who also betrayed him. Then he came into a house.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

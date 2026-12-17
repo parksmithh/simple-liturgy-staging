@@ -7,26 +7,36 @@
   <title>Saturday, August 2, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-08-02">Saturday, August 2, 2025</time></h1>
-<p class="occasion">Week of Proper 12 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, the protector of all who trust in you, without whom nothing is strong, nothing is holy: Increase and multiply upon us your mercy; that, with you as our ruler and guide, we may so pass through things temporal, that we lose not the things eternal; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>75, 76</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>23, 27</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>2 Samuel 5:22-6:11</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 17:16-34</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 8:1-10</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2025-08-02">Aug 2, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 12 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 75, 76"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>75, 76</strong></a>
+<a href="#evening" aria-label="Evening Psalms 23, 27"><span class="single">Evening Psalms</span><strong><i>☾</i>23, 27</strong></a>
+<a href="#first" aria-label="Old Testament 2 Samuel 5:22-6:11">Old Testament<strong>2 Samuel 5:22-6:11</strong></a>
+<a href="#second" aria-label="New Testament Acts 17:16-34">New Testament<strong>Acts 17:16-34</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 8:1-10">Gospel<strong>Mark 8:1-10</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 12</span></h2>
+
+<div class="text prayer"><p>O God, the protector of all who trust in you, without whom nothing is strong, nothing is holy: Increase and multiply upon us your mercy; that, with you as our ruler and guide, we may so pass through things temporal, that we lose not the things eternal; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>75, 76</h3>
-<p class="edition">World English Bible</p><h3>Psalm 75</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>75, 76</span><span><i>☾</i>23, 27</span></span><span class="one">75, 76</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 75</h3>
 <p><b>1</b> We give thanks to you, God. We give thanks, for your Name is near. Men tell about your wondrous works.</p>
 <p><b>2</b> When I choose the appointed time, I will judge blamelessly.</p>
 <p><b>3</b> The earth and all its inhabitants quake. I firmly hold its pillars. Selah.</p>
@@ -49,13 +59,13 @@
 <p><b>9</b> when God arose to judgment, to save all the afflicted ones of the earth. Selah.</p>
 <p><b>10</b> Surely the wrath of man praises you. The survivors of your wrath are restrained.</p>
 <p><b>11</b> Make vows to the LORD your God, and fulfill them! Let all of his neighbors bring presents to him who is to be feared.</p>
-<p><b>12</b> He will cut off the spirit of princes. He is feared by the kings of the earth.</p>
+<p><b>12</b> He will cut off the spirit of princes. He is feared by the kings of the earth.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>23, 27</h3>
-<p class="edition">World English Bible</p><h3>Psalm 23</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>75, 76</span><span><i>☾</i>23, 27</span></span><span class="one">23, 27</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 23</h3>
 <p><b>1</b> The LORD is my shepherd; I shall lack nothing.</p>
 <p><b>2</b> He makes me lie down in green pastures. He leads me beside still waters.</p>
 <p><b>3</b> He restores my soul. He guides me in the paths of righteousness for his name’s sake.</p>
@@ -76,13 +86,13 @@
 <p><b>11</b> Teach me your way, LORD. Lead me in a straight path, because of my enemies.</p>
 <p><b>12</b> Don’t deliver me over to the desire of my adversaries, for false witnesses have risen up against me, such as breathe out cruelty.</p>
 <p><b>13</b> I am still confident of this: I will see the goodness of the LORD in the land of the living.</p>
-<p><b>14</b> Wait for the LORD. Be strong, and let your heart take courage. Yes, wait for the LORD.</p>
+<p><b>14</b> Wait for the LORD. Be strong, and let your heart take courage. Yes, wait for the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>2 Samuel 5:22-6:11</h3>
-<p class="edition">World English Bible</p><h3>2 Samuel 5</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">2 Samuel 5:22-6:11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Samuel 5:22-6:11</h3><h3>2 Samuel 5</h3>
 <p><b>22</b> The Philistines came up yet again and spread themselves in the valley of Rephaim.</p>
 <p><b>23</b> When David inquired of the LORD, he said, “You shall not go up. Circle around behind them, and attack them in front of the mulberry trees.</p>
 <p><b>24</b> When you hear the sound of marching in the tops of the mulberry trees, then stir yourself up; for then the LORD has gone out before you to strike the army of the Philistines.”</p>
@@ -98,13 +108,13 @@
 <p><b>8</b> David was displeased because the LORD had broken out against Uzzah; and he called that place Perez Uzzah to this day.</p>
 <p><b>9</b> David was afraid of the LORD that day; and he said, “How could the LORD’s ark come to me?”</p>
 <p><b>10</b> So David would not move the LORD’s ark to be with him in David’s city; but David carried it aside into Obed-Edom the Gittite’s house.</p>
-<p><b>11</b> The LORD’s ark remained in Obed-Edom the Gittite’s house three months; and the LORD blessed Obed-Edom and all his house.</p>
+<p><b>11</b> The LORD’s ark remained in Obed-Edom the Gittite’s house three months; and the LORD blessed Obed-Edom and all his house.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 17:16-34</h3>
-<p class="edition">World English Bible</p><p><b>16</b> Now while Paul waited for them at Athens, his spirit was provoked within him as he saw the city full of idols.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 17:16-34</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 17:16-34</h3><p><b>16</b> Now while Paul waited for them at Athens, his spirit was provoked within him as he saw the city full of idols.</p>
 <p><b>17</b> So he reasoned in the synagogue with the Jews and the devout persons, and in the marketplace every day with those who met him.</p>
 <p><b>18</b> Some of the Epicurean and Stoic philosophers also were conversing with him. Some said, “What does this babbler want to say?” Others said, “He seems to be advocating foreign deities,” because he preached Jesus and the resurrection.</p>
 <p><b>19</b> They took hold of him and brought him to the Areopagus, saying, “May we know what this new teaching is, which you are speaking about?</p>
@@ -122,13 +132,13 @@
 <p><b>31</b> because he has appointed a day in which he will judge the world in righteousness by the man whom he has ordained; of which he has given assurance to all men, in that he has raised him from the dead.”</p>
 <p><b>32</b> Now when they heard of the resurrection of the dead, some mocked; but others said, “We want to hear you again concerning this.”</p>
 <p><b>33</b> Thus Paul went out from among them.</p>
-<p><b>34</b> But certain men joined with him and believed, including Dionysius the Areopagite, and a woman named Damaris, and others with them.</p>
+<p><b>34</b> But certain men joined with him and believed, including Dionysius the Areopagite, and a woman named Damaris, and others with them.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 8:1-10</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In those days, when there was a very great multitude, and they had nothing to eat, Jesus called his disciples to himself and said to them,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 8:1-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 8:1-10</h3><p><b>1</b> In those days, when there was a very great multitude, and they had nothing to eat, Jesus called his disciples to himself and said to them,</p>
 <p><b>2</b> “I have compassion on the multitude, because they have stayed with me now three days and have nothing to eat.</p>
 <p><b>3</b> If I send them away fasting to their home, they will faint on the way, for some of them have come a long way.”</p>
 <p><b>4</b> His disciples answered him, “From where could one satisfy these people with bread here in a deserted place?”</p>
@@ -137,13 +147,49 @@
 <p><b>7</b> They also had a few small fish. Having blessed them, he said to serve these also.</p>
 <p><b>8</b> They ate and were filled. They took up seven baskets of broken pieces that were left over.</p>
 <p><b>9</b> Those who had eaten were about four thousand. Then he sent them away.</p>
-<p><b>10</b> Immediately he entered into the boat with his disciples and came into the region of Dalmanutha.</p>
+<p><b>10</b> Immediately he entered into the boat with his disciples and came into the region of Dalmanutha.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

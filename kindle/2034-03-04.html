@@ -7,26 +7,36 @@
   <title>Saturday, March 4, 2034 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2034-03-04">Saturday, March 4, 2034</time></h1>
-<p class="occasion">Week of 1 Lent · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, whose blessed Son was led by the Spirit to be tempted by Satan: Come quickly to help us who are assaulted by many temptations; and, as you know the weaknesses of each of us, let each one find you mighty to save; through Jesus Christ your Son our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>55</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>138, 139:1-17(18-23)</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 41:1-13</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 4:1-7</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 2:23-3:6</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2034-03-04">Mar 4, 2034</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 1 Lent · Y2</p>
+<img class="icon" src="lit-37-prayer.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 55"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>55</strong></a>
+<a href="#evening" aria-label="Evening Psalms 138, 139:1-17(18-23)"><span class="single">Evening Psalms</span><strong><i>☾</i>138, 139:1-17(18-23)</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 41:1-13">Old Testament<strong>Genesis 41:1-13</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 4:1-7">New Testament<strong>1 Corinthians 4:1-7</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 2:23-3:6">Gospel<strong>Mark 2:23-3:6</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for First Sunday in Lent</span></h2>
+
+<div class="text prayer"><p>Almighty God, whose blessed Son was led by the Spirit to be tempted by Satan: Come quickly to help us who are assaulted by many temptations; and, as you know the weaknesses of each of us, let each one find you mighty to save; through Jesus Christ your Son our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>55</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Listen to my prayer, God. Don’t hide yourself from my supplication.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>55</span><span><i>☾</i>138, 139:1-17(18-23)</span></span><span class="one">55</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 55</h3><p><b>1</b> Listen to my prayer, God. Don’t hide yourself from my supplication.</p>
 <p><b>2</b> Attend to me, and answer me. I am restless in my complaint, and moan</p>
 <p><b>3</b> because of the voice of the enemy, because of the oppression of the wicked. For they bring suffering on me. In anger they hold a grudge against me.</p>
 <p><b>4</b> My heart is severely pained within me. The terrors of death have fallen on me.</p>
@@ -48,13 +58,13 @@
 <p><b>20</b> He raises his hands against his friends. He has violated his covenant.</p>
 <p><b>21</b> His mouth was smooth as butter, but his heart was war. His words were softer than oil, yet they were drawn swords.</p>
 <p><b>22</b> Cast your burden on the LORD and he will sustain you. He will never allow the righteous to be moved.</p>
-<p><b>23</b> But you, God, will bring them down into the pit of destruction. Bloodthirsty and deceitful men shall not live out half their days, but I will trust in you.</p>
+<p><b>23</b> But you, God, will bring them down into the pit of destruction. Bloodthirsty and deceitful men shall not live out half their days, but I will trust in you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>138, 139:1-17(18-23)</h3>
-<p class="edition">World English Bible</p><h3>Psalm 138</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>55</span><span><i>☾</i>138, 139:1-17(18-23)</span></span><span class="one">138, 139:1-17(18-23)</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 138</h3>
 <p><b>1</b> I will give you thanks with my whole heart. Before the gods, I will sing praises to you.</p>
 <p><b>2</b> I will bow down toward your holy temple, and give thanks to your Name for your loving kindness and for your truth; for you have exalted your Name and your Word above all.</p>
 <p><b>3</b> In the day that I called, you answered me. You encouraged me with strength in my soul.</p>
@@ -86,13 +96,13 @@
 <p><b>20</b> For they speak against you wickedly. Your enemies take your name in vain.</p>
 <p><b>21</b> LORD, don’t I hate those who hate you? Am I not grieved with those who rise up against you?</p>
 <p><b>22</b> I hate them with perfect hatred. They have become my enemies.</p>
-<p><b>23</b> Search me, God, and know my heart. Try me, and know my thoughts.</p>
+<p><b>23</b> Search me, God, and know my heart. Try me, and know my thoughts.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 41:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> At the end of two full years, Pharaoh dreamed, and behold, he stood by the river.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 41:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 41:1-13</h3><p><b>1</b> At the end of two full years, Pharaoh dreamed, and behold, he stood by the river.</p>
 <p><b>2</b> Behold, seven cattle came up out of the river. They were sleek and fat, and they fed in the marsh grass.</p>
 <p><b>3</b> Behold, seven other cattle came up after them out of the river, ugly and thin, and stood by the other cattle on the brink of the river.</p>
 <p><b>4</b> The ugly and thin cattle ate up the seven sleek and fat cattle. So Pharaoh awoke.</p>
@@ -104,25 +114,25 @@
 <p><b>10</b> Pharaoh was angry with his servants, and put me in custody in the house of the captain of the guard, with the chief baker.</p>
 <p><b>11</b> We dreamed a dream in one night, he and I. Each man dreamed according to the interpretation of his dream.</p>
 <p><b>12</b> There was with us there a young man, a Hebrew, servant to the captain of the guard, and we told him, and he interpreted to us our dreams. He interpreted to each man according to his dream.</p>
-<p><b>13</b> As he interpreted to us, so it was. He restored me to my office, and he hanged him.”</p>
+<p><b>13</b> As he interpreted to us, so it was. He restored me to my office, and he hanged him.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 4:1-7</h3>
-<p class="edition">World English Bible</p><p><b>1</b> So let a man think of us as Christ’s servants and stewards of God’s mysteries.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 4:1-7</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 4:1-7</h3><p><b>1</b> So let a man think of us as Christ’s servants and stewards of God’s mysteries.</p>
 <p><b>2</b> Here, moreover, it is required of stewards that they be found faithful.</p>
 <p><b>3</b> But with me it is a very small thing that I should be judged by you, or by a human court. Yes, I don’t even judge my own self.</p>
 <p><b>4</b> For I know nothing against myself. Yet I am not justified by this, but he who judges me is the Lord.</p>
 <p><b>5</b> Therefore judge nothing before the time, until the Lord comes, who will both bring to light the hidden things of darkness and reveal the counsels of the hearts. Then each man will get his praise from God.</p>
 <p><b>6</b> Now these things, brothers, I have in a figure transferred to myself and Apollos for your sakes, that in us you might learn not to think beyond the things which are written, that none of you be puffed up against one another.</p>
-<p><b>7</b> For who makes you different? And what do you have that you didn’t receive? But if you did receive it, why do you boast as if you had not received it?</p>
+<p><b>7</b> For who makes you different? And what do you have that you didn’t receive? But if you did receive it, why do you boast as if you had not received it?</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 2:23-3:6</h3>
-<p class="edition">World English Bible</p><h3>Mark 2</h3>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 2:23-3:6</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 2:23-3:6</h3><h3>Mark 2</h3>
 <p><b>23</b> He was going on the Sabbath day through the grain fields; and his disciples began, as they went, to pluck the ears of grain.</p>
 <p><b>24</b> The Pharisees said to him, “Behold, why do they do that which is not lawful on the Sabbath day?”</p>
 <p><b>25</b> He said to them, “Did you never read what David did when he had need and was hungry—he, and those who were with him?</p>
@@ -135,13 +145,49 @@
 <p><b>3</b> He said to the man whose hand was withered, “Stand up.”</p>
 <p><b>4</b> He said to them, “Is it lawful on the Sabbath day to do good or to do harm? To save a life or to kill?” But they were silent.</p>
 <p><b>5</b> When he had looked around at them with anger, being grieved at the hardening of their hearts, he said to the man, “Stretch out your hand.” He stretched it out, and his hand was restored as healthy as the other.</p>
-<p><b>6</b> The Pharisees went out, and immediately conspired with the Herodians against him, how they might destroy him.</p>
+<p><b>6</b> The Pharisees went out, and immediately conspired with the Herodians against him, how they might destroy him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

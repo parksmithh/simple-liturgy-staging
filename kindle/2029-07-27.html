@@ -7,26 +7,36 @@
   <title>Friday, July 27, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-07-27">Friday, July 27, 2029</time></h1>
-<p class="occasion">Week of Proper 11 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, the fountain of all wisdom, you know our necessities before we ask and our ignorance in asking: Have compassion on our weakness, and mercifully give us those things which for our unworthiness we dare not, and for our blindness we cannot ask; through the worthiness of your Son Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>40, 54</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>51</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Samuel 31:1-13</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 15:12-21</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 5:21-43</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2029-07-27">Jul 27, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 11 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 40, 54"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>40, 54</strong></a>
+<a href="#evening" aria-label="Evening Psalms 51"><span class="single">Evening Psalms</span><strong><i>☾</i>51</strong></a>
+<a href="#first" aria-label="Old Testament 1 Samuel 31:1-13">Old Testament<strong>1 Samuel 31:1-13</strong></a>
+<a href="#second" aria-label="New Testament Acts 15:12-21">New Testament<strong>Acts 15:12-21</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 5:21-43">Gospel<strong>Mark 5:21-43</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 11</span></h2>
+
+<div class="text prayer"><p>Almighty God, the fountain of all wisdom, you know our necessities before we ask and our ignorance in asking: Have compassion on our weakness, and mercifully give us those things which for our unworthiness we dare not, and for our blindness we cannot ask; through the worthiness of your Son Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>40, 54</h3>
-<p class="edition">World English Bible</p><h3>Psalm 40</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>40, 54</span><span><i>☾</i>51</span></span><span class="one">40, 54</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 40</h3>
 <p><b>1</b> I waited patiently for the LORD. He turned to me, and heard my cry.</p>
 <p><b>2</b> He brought me up also out of a horrible pit, out of the miry clay. He set my feet on a rock, and gave me a firm place to stand.</p>
 <p><b>3</b> He has put a new song in my mouth, even praise to our God. Many shall see it, and fear, and shall trust in the LORD.</p>
@@ -51,13 +61,13 @@
 <p><b>4</b> Behold, God is my helper. The Lord is the one who sustains my soul.</p>
 <p><b>5</b> He will repay the evil to my enemies. Destroy them in your truth.</p>
 <p><b>6</b> With a free will offering, I will sacrifice to you. I will give thanks to your name, LORD, for it is good.</p>
-<p><b>7</b> For he has delivered me out of all trouble. My eye has seen triumph over my enemies.</p>
+<p><b>7</b> For he has delivered me out of all trouble. My eye has seen triumph over my enemies.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>51</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>40, 54</span><span><i>☾</i>51</span></span><span class="one">51</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 51</h3><p><b>1</b> Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions.</p>
 <p><b>2</b> Wash me thoroughly from my iniquity. Cleanse me from my sin.</p>
 <p><b>3</b> For I know my transgressions. My sin is constantly before me.</p>
 <p><b>4</b> Against you, and you only, I have sinned, and done that which is evil in your sight, so you may be proved right when you speak, and justified when you judge.</p>
@@ -75,13 +85,13 @@
 <p><b>16</b> For you don’t delight in sacrifice, or else I would give it. You have no pleasure in burnt offering.</p>
 <p><b>17</b> The sacrifices of God are a broken spirit. O God, you will not despise a broken and contrite heart.</p>
 <p><b>18</b> Do well in your good pleasure to Zion. Build the walls of Jerusalem.</p>
-<p><b>19</b> Then you will delight in the sacrifices of righteousness, in burnt offerings and in whole burnt offerings. Then they will offer bulls on your altar.</p>
+<p><b>19</b> Then you will delight in the sacrifices of righteousness, in burnt offerings and in whole burnt offerings. Then they will offer bulls on your altar.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Samuel 31:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now the Philistines fought against Israel; and the men of Israel fled from before the Philistines, and fell down slain on Mount Gilboa.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Samuel 31:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Samuel 31:1-13</h3><p><b>1</b> Now the Philistines fought against Israel; and the men of Israel fled from before the Philistines, and fell down slain on Mount Gilboa.</p>
 <p><b>2</b> The Philistines overtook Saul and his sons; and the Philistines killed Jonathan, Abinadab, and Malchishua, the sons of Saul.</p>
 <p><b>3</b> The battle went hard against Saul, and the archers overtook him; and he was greatly distressed by reason of the archers.</p>
 <p><b>4</b> Then Saul said to his armor bearer, “Draw your sword, and thrust me through with it, lest these uncircumcised come and thrust me through and abuse me!” But his armor bearer would not, for he was terrified. Therefore Saul took his sword and fell on it.</p>
@@ -93,13 +103,13 @@
 <p><b>10</b> They put his armor in the house of the Ashtaroth, and they fastened his body to the wall of Beth Shan.</p>
 <p><b>11</b> When the inhabitants of Jabesh Gilead heard what the Philistines had done to Saul,</p>
 <p><b>12</b> all the valiant men arose, went all night, and took the body of Saul and the bodies of his sons from the wall of Beth Shan; and they came to Jabesh and burned them there.</p>
-<p><b>13</b> They took their bones and buried them under the tamarisk tree in Jabesh, and fasted seven days.</p>
+<p><b>13</b> They took their bones and buried them under the tamarisk tree in Jabesh, and fasted seven days.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 15:12-21</h3>
-<p class="edition">World English Bible</p><p><b>12</b> All the multitude kept silence, and they listened to Barnabas and Paul reporting what signs and wonders God had done among the nations through them.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 15:12-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 15:12-21</h3><p><b>12</b> All the multitude kept silence, and they listened to Barnabas and Paul reporting what signs and wonders God had done among the nations through them.</p>
 <p><b>13</b> After they were silent, James answered, “Brothers, listen to me.</p>
 <p><b>14</b> Simeon has reported how God first visited the nations to take out of them a people for his name.</p>
 <p><b>15</b> This agrees with the words of the prophets. As it is written,</p>
@@ -108,13 +118,13 @@
 <p><b>18</b> “All of God’s works are known to him from eternity.</p>
 <p><b>19</b> Therefore my judgment is that we don’t trouble those from among the Gentiles who turn to God,</p>
 <p><b>20</b> but that we write to them that they abstain from the pollution of idols, from sexual immorality, from what is strangled, and from blood.</p>
-<p><b>21</b> For Moses from generations of old has in every city those who preach him, being read in the synagogues every Sabbath.”</p>
+<p><b>21</b> For Moses from generations of old has in every city those who preach him, being read in the synagogues every Sabbath.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 5:21-43</h3>
-<p class="edition">World English Bible</p><p><b>21</b> When Jesus had crossed back over in the boat to the other side, a great multitude was gathered to him; and he was by the sea.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 5:21-43</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 5:21-43</h3><p><b>21</b> When Jesus had crossed back over in the boat to the other side, a great multitude was gathered to him; and he was by the sea.</p>
 <p><b>22</b> Behold, one of the rulers of the synagogue, Jairus by name, came; and seeing him, he fell at his feet</p>
 <p><b>23</b> and begged him much, saying, “My little daughter is at the point of death. Please come and lay your hands on her, that she may be made healthy, and live.”</p>
 <p><b>24</b> He went with him, and a great multitude followed him, and they pressed upon him on all sides.</p>
@@ -136,13 +146,49 @@
 <p><b>40</b> They ridiculed him. But he, having put them all out, took the father of the child, her mother, and those who were with him, and went in where the child was lying.</p>
 <p><b>41</b> Taking the child by the hand, he said to her, “Talitha cumi!” which means, being interpreted, “Girl, I tell you, get up!”</p>
 <p><b>42</b> Immediately the girl rose up and walked, for she was twelve years old. They were amazed with great amazement.</p>
-<p><b>43</b> He strictly ordered them that no one should know this, and commanded that something should be given to her to eat.</p>
+<p><b>43</b> He strictly ordered them that no one should know this, and commanded that something should be given to her to eat.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

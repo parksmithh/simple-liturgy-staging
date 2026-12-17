@@ -7,26 +7,36 @@
   <title>Sunday, July 12, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-07-12">Sunday, July 12, 2026</time></h1>
-<p class="occasion">Week of Proper 10 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O Lord, mercifully receive the prayers of your people who call upon you, and grant that they may know and understand what things they ought to do, and also may have grace and power faithfully to accomplish them; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>148, 149, 150</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>114, 115</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Joshua 1:1-18</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 21:3-15</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 1:21-27</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2026-07-12">Jul 12, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 10 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 148, 149, 150"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>148, 149, 150</strong></a>
+<a href="#evening" aria-label="Evening Psalms 114, 115"><span class="single">Evening Psalms</span><strong><i>☾</i>114, 115</strong></a>
+<a href="#first" aria-label="Old Testament Joshua 1:1-18">Old Testament<strong>Joshua 1:1-18</strong></a>
+<a href="#second" aria-label="New Testament Acts 21:3-15">New Testament<strong>Acts 21:3-15</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 1:21-27">Gospel<strong>Mark 1:21-27</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 10</span></h2>
+
+<div class="text prayer"><p>O Lord, mercifully receive the prayers of your people who call upon you, and grant that they may know and understand what things they ought to do, and also may have grace and power faithfully to accomplish them; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>148, 149, 150</h3>
-<p class="edition">World English Bible</p><h3>Psalm 148</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>148, 149, 150</span><span><i>☾</i>114, 115</span></span><span class="one">148, 149, 150</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 148</h3>
 <p><b>1</b> Praise the LORD! Praise the LORD from the heavens! Praise him in the heights!</p>
 <p><b>2</b> Praise him, all his angels! Praise him, all his army!</p>
 <p><b>3</b> Praise him, sun and moon! Praise him, all you shining stars!</p>
@@ -57,13 +67,13 @@
 <p><b>3</b> Praise him with the sounding of the trumpet! Praise him with harp and lyre!</p>
 <p><b>4</b> Praise him with tambourine and dancing! Praise him with stringed instruments and flute!</p>
 <p><b>5</b> Praise him with loud cymbals! Praise him with resounding cymbals!</p>
-<p><b>6</b> Let everything that has breath praise the LORD! Praise the LORD!</p>
+<p><b>6</b> Let everything that has breath praise the LORD! Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>114, 115</h3>
-<p class="edition">World English Bible</p><h3>Psalm 114</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>148, 149, 150</span><span><i>☾</i>114, 115</span></span><span class="one">114, 115</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 114</h3>
 <p><b>1</b> When Israel went out of Egypt, the house of Jacob from a people of foreign language,</p>
 <p><b>2</b> Judah became his sanctuary, Israel his dominion.</p>
 <p><b>3</b> The sea saw it, and fled. The Jordan was driven back.</p>
@@ -90,13 +100,13 @@
 <p><b>15</b> Blessed are you by the LORD, who made heaven and earth.</p>
 <p><b>16</b> The heavens are the LORD’s heavens, but he has given the earth to the children of men.</p>
 <p><b>17</b> The dead don’t praise the LORD, nor any who go down into silence,</p>
-<p><b>18</b> but we will bless the LORD, from this time forward and forever more. Praise the LORD!</p>
+<p><b>18</b> but we will bless the LORD, from this time forward and forever more. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Joshua 1:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now after the death of Moses the servant of the LORD, the LORD spoke to Joshua the son of Nun, Moses’ servant, saying,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Joshua 1:1-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Joshua 1:1-18</h3><p><b>1</b> Now after the death of Moses the servant of the LORD, the LORD spoke to Joshua the son of Nun, Moses’ servant, saying,</p>
 <p><b>2</b> “Moses my servant is dead. Now therefore arise, go across this Jordan, you and all these people, to the land which I am giving to them, even to the children of Israel.</p>
 <p><b>3</b> I have given you every place that the sole of your foot will tread on, as I told Moses.</p>
 <p><b>4</b> From the wilderness and this Lebanon even to the great river, the river Euphrates, all the land of the Hittites, and to the great sea toward the going down of the sun, shall be your border.</p>
@@ -113,13 +123,13 @@
 <p><b>15</b> until the LORD has given your brothers rest, as he has given you, and they have also possessed the land which the LORD your God gives them. Then you shall return to the land of your possession and possess it, which Moses the servant of the LORD gave you beyond the Jordan toward the sunrise.’”</p>
 <p><b>16</b> They answered Joshua, saying, “All that you have commanded us we will do, and wherever you send us we will go.</p>
 <p><b>17</b> Just as we listened to Moses in all things, so will we listen to you. Only may the LORD your God be with you, as he was with Moses.</p>
-<p><b>18</b> Whoever rebels against your commandment, and doesn’t listen to your words in all that you command him shall himself be put to death. Only be strong and courageous.”</p>
+<p><b>18</b> Whoever rebels against your commandment, and doesn’t listen to your words in all that you command him shall himself be put to death. Only be strong and courageous.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 21:3-15</h3>
-<p class="edition">World English Bible</p><p><b>3</b> When we had come in sight of Cyprus, leaving it on the left hand, we sailed to Syria and landed at Tyre, for the ship was there to unload her cargo.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 21:3-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 21:3-15</h3><p><b>3</b> When we had come in sight of Cyprus, leaving it on the left hand, we sailed to Syria and landed at Tyre, for the ship was there to unload her cargo.</p>
 <p><b>4</b> Having found disciples, we stayed there seven days. These said to Paul through the Spirit that he should not go up to Jerusalem.</p>
 <p><b>5</b> When those days were over, we departed and went on our journey. They all, with wives and children, brought us on our way until we were out of the city. Kneeling down on the beach, we prayed.</p>
 <p><b>6</b> After saying goodbye to each other, we went on board the ship, and they returned home again.</p>
@@ -131,25 +141,61 @@
 <p><b>12</b> When we heard these things, both we and the people of that place begged him not to go up to Jerusalem.</p>
 <p><b>13</b> Then Paul answered, “What are you doing, weeping and breaking my heart? For I am ready not only to be bound, but also to die at Jerusalem for the name of the Lord Jesus.”</p>
 <p><b>14</b> When he would not be persuaded, we ceased, saying, “The Lord’s will be done.”</p>
-<p><b>15</b> After these days we took up our baggage and went up to Jerusalem.</p>
+<p><b>15</b> After these days we took up our baggage and went up to Jerusalem.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 1:21-27</h3>
-<p class="edition">World English Bible</p><p><b>21</b> They went into Capernaum, and immediately on the Sabbath day he entered into the synagogue and taught.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 1:21-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 1:21-27</h3><p><b>21</b> They went into Capernaum, and immediately on the Sabbath day he entered into the synagogue and taught.</p>
 <p><b>22</b> They were astonished at his teaching, for he taught them as having authority, and not as the scribes.</p>
 <p><b>23</b> Immediately there was in their synagogue a man with an unclean spirit, and he cried out,</p>
 <p><b>24</b> saying, “Ha! What do we have to do with you, Jesus, you Nazarene? Have you come to destroy us? I know who you are: the Holy One of God!”</p>
 <p><b>25</b> Jesus rebuked him, saying, “Be quiet, and come out of him!”</p>
 <p><b>26</b> The unclean spirit, convulsing him and crying with a loud voice, came out of him.</p>
-<p><b>27</b> They were all amazed, so that they questioned among themselves, saying, “What is this? What can this new doctrine be? For with authority he commands even the unclean spirits, and they obey him!”</p>
+<p><b>27</b> They were all amazed, so that they questioned among themselves, saying, “What is this? What can this new doctrine be? For with authority he commands even the unclean spirits, and they obey him!”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

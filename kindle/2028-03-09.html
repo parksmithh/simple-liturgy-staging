@@ -7,26 +7,36 @@
   <title>Thursday, March 9, 2028 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2028-03-09">Thursday, March 9, 2028</time></h1>
-<p class="occasion">Week of 1 Lent · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, whose blessed Son was led by the Spirit to be tempted by Satan: Come quickly to help us who are assaulted by many temptations; and, as you know the weaknesses of each of us, let each one find you mighty to save; through Jesus Christ your Son our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>50</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>[59, 60] or 19, 46</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 39:1-23</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 2:14-3:15</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 2:1-12</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2028-03-09">Mar 9, 2028</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 1 Lent · Y2</p>
+<img class="icon" src="lit-37-prayer.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 50"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>50</strong></a>
+<a href="#evening" aria-label="Evening Psalms [59, 60] or 19, 46"><span class="single">Evening Psalms</span><strong><i>☾</i>[59, 60] or 19, 46</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 39:1-23">Old Testament<strong>Genesis 39:1-23</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 2:14-3:15">New Testament<strong>1 Corinthians 2:14-3:15</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 2:1-12">Gospel<strong>Mark 2:1-12</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for First Sunday in Lent</span></h2>
+
+<div class="text prayer"><p>Almighty God, whose blessed Son was led by the Spirit to be tempted by Satan: Come quickly to help us who are assaulted by many temptations; and, as you know the weaknesses of each of us, let each one find you mighty to save; through Jesus Christ your Son our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>50</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The Mighty One, God, the LORD, speaks, and calls the earth from sunrise to sunset.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>50</span><span><i>☾</i>[59, 60] or 19, 46</span></span><span class="one">50</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 50</h3><p><b>1</b> The Mighty One, God, the LORD, speaks, and calls the earth from sunrise to sunset.</p>
 <p><b>2</b> Out of Zion, the perfection of beauty, God shines out.</p>
 <p><b>3</b> Our God comes, and does not keep silent. A fire devours before him. It is very stormy around him.</p>
 <p><b>4</b> He calls to the heavens above, to the earth, that he may judge his people:</p>
@@ -48,13 +58,13 @@
 <p><b>20</b> You sit and speak against your brother. You slander your own mother’s son.</p>
 <p><b>21</b> You have done these things, and I kept silent. You thought that I was just like you. I will rebuke you, and accuse you in front of your eyes.</p>
 <p><b>22</b> “Now consider this, you who forget God, lest I tear you into pieces, and there be no one to deliver.</p>
-<p><b>23</b> Whoever offers the sacrifice of thanksgiving glorifies me, and prepares his way so that I will show God’s salvation to him.”</p>
+<p><b>23</b> Whoever offers the sacrifice of thanksgiving glorifies me, and prepares his way so that I will show God’s salvation to him.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>[59, 60] or 19, 46</h3>
-<p class="edition">World English Bible</p><h3>Psalm 59</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>50</span><span><i>☾</i>[59, 60] or 19, 46</span></span><span class="one">[59, 60] or 19, 46</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 59</h3>
 <p><b>1</b> Deliver me from my enemies, my God. Set me on high from those who rise up against me.</p>
 <p><b>2</b> Deliver me from the workers of iniquity. Save me from the bloodthirsty men.</p>
 <p><b>3</b> For, behold, they lie in wait for my soul. The mighty gather themselves together against me, not for my disobedience, nor for my sin, LORD.</p>
@@ -96,13 +106,13 @@
 <p><b>8</b> Come, see the LORD’s works, what desolations he has made on the earth.</p>
 <p><b>9</b> He makes wars cease to the end of the earth. He breaks the bow, and shatters the spear. He burns the chariots in the fire.</p>
 <p><b>10</b> “Be still, and know that I am God. I will be exalted among the nations. I will be exalted on the earth.”</p>
-<p><b>11</b> The LORD of Armies is with us. The God of Jacob is our refuge. Selah.</p>
+<p><b>11</b> The LORD of Armies is with us. The God of Jacob is our refuge. Selah.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 39:1-23</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Joseph was brought down to Egypt. Potiphar, an officer of Pharaoh’s, the captain of the guard, an Egyptian, bought him from the hand of the Ishmaelites that had brought him down there.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 39:1-23</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 39:1-23</h3><p><b>1</b> Joseph was brought down to Egypt. Potiphar, an officer of Pharaoh’s, the captain of the guard, an Egyptian, bought him from the hand of the Ishmaelites that had brought him down there.</p>
 <p><b>2</b> The LORD was with Joseph, and he was a prosperous man. He was in the house of his master the Egyptian.</p>
 <p><b>3</b> His master saw that the LORD was with him, and that the LORD made all that he did prosper in his hand.</p>
 <p><b>4</b> Joseph found favor in his sight. He ministered to him, and Potiphar made him overseer over his house, and all that he had he put into his hand.</p>
@@ -124,13 +134,13 @@
 <p><b>20</b> Joseph’s master took him, and put him into the prison, the place where the king’s prisoners were bound, and he was there in custody.</p>
 <p><b>21</b> But the LORD was with Joseph, and showed kindness to him, and gave him favor in the sight of the keeper of the prison.</p>
 <p><b>22</b> The keeper of the prison committed to Joseph’s hand all the prisoners who were in the prison. Whatever they did there, he was responsible for it.</p>
-<p><b>23</b> The keeper of the prison didn’t look after anything that was under his hand, because the LORD was with him; and that which he did, the LORD made it prosper.</p>
+<p><b>23</b> The keeper of the prison didn’t look after anything that was under his hand, because the LORD was with him; and that which he did, the LORD made it prosper.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 2:14-3:15</h3>
-<p class="edition">World English Bible</p><h3>1 Corinthians 2</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 2:14-3:15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 2:14-3:15</h3><h3>1 Corinthians 2</h3>
 <p><b>14</b> Now the natural man doesn’t receive the things of God’s Spirit, for they are foolishness to him; and he can’t know them, because they are spiritually discerned.</p>
 <p><b>15</b> But he who is spiritual discerns all things, and he himself is to be judged by no one.</p>
 <p><b>16</b> “For who has known the mind of the Lord that he should instruct him?” But we have Christ’s mind.</p>
@@ -149,13 +159,13 @@
 <p><b>12</b> But if anyone builds on the foundation with gold, silver, costly stones, wood, hay, or straw,</p>
 <p><b>13</b> each man’s work will be revealed. For the Day will declare it, because it is revealed in fire; and the fire itself will test what sort of work each man’s work is.</p>
 <p><b>14</b> If any man’s work remains which he built on it, he will receive a reward.</p>
-<p><b>15</b> If any man’s work is burned, he will suffer loss, but he himself will be saved, but as through fire.</p>
+<p><b>15</b> If any man’s work is burned, he will suffer loss, but he himself will be saved, but as through fire.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 2:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When he entered again into Capernaum after some days, it was heard that he was at home.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 2:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 2:1-12</h3><p><b>1</b> When he entered again into Capernaum after some days, it was heard that he was at home.</p>
 <p><b>2</b> Immediately many were gathered together, so that there was no more room, not even around the door; and he spoke the word to them.</p>
 <p><b>3</b> Four people came, carrying a paralytic to him.</p>
 <p><b>4</b> When they could not come near to him for the crowd, they removed the roof where he was. When they had broken it up, they let down the mat that the paralytic was lying on.</p>
@@ -166,13 +176,49 @@
 <p><b>9</b> Which is easier, to tell the paralytic, ‘Your sins are forgiven;’ or to say, ‘Arise, and take up your bed, and walk’?</p>
 <p><b>10</b> But that you may know that the Son of Man has authority on earth to forgive sins”—he said to the paralytic—</p>
 <p><b>11</b> “I tell you, arise, take up your mat, and go to your house.”</p>
-<p><b>12</b> He arose, and immediately took up the mat and went out in front of them all, so that they were all amazed and glorified God, saying, “We never saw anything like this!”</p>
+<p><b>12</b> He arose, and immediately took up the mat and went out in front of them all, so that they were all amazed and glorified God, saying, “We never saw anything like this!”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

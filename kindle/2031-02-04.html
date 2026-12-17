@@ -7,26 +7,36 @@
   <title>Tuesday, February 4, 2031 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2031-02-04">Tuesday, February 4, 2031</time></h1>
-<p class="occasion">Week of 4 Epiphany · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, you govern all things both in heaven and on earth: Mercifully hear the supplications of your people, and in our time grant us your peace; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>61, 62</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>68:1-20(21-23)24-36</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 52:1-12</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Galatians 4:12-20</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 8:1-10</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2031-02-04">Feb 4, 2031</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 4 Epiphany · Y1</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 61, 62"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>61, 62</strong></a>
+<a href="#evening" aria-label="Evening Psalms 68:1-20(21-23)24-36"><span class="single">Evening Psalms</span><strong><i>☾</i>68:1-20(21-23)24-36</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 52:1-12">Old Testament<strong>Isaiah 52:1-12</strong></a>
+<a href="#second" aria-label="New Testament Galatians 4:12-20">New Testament<strong>Galatians 4:12-20</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 8:1-10">Gospel<strong>Mark 8:1-10</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fourth Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, you govern all things both in heaven and on earth: Mercifully hear the supplications of your people, and in our time grant us your peace; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>61, 62</h3>
-<p class="edition">World English Bible</p><h3>Psalm 61</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>61, 62</span><span><i>☾</i>68:1-20(21-23)24-36</span></span><span class="one">61, 62</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 61</h3>
 <p><b>1</b> Hear my cry, God. Listen to my prayer.</p>
 <p><b>2</b> From the end of the earth, I will call to you when my heart is overwhelmed. Lead me to the rock that is higher than I.</p>
 <p><b>3</b> For you have been a refuge for me, a strong tower from the enemy.</p>
@@ -47,13 +57,13 @@
 <p><b>9</b> Surely men of low degree are just a breath, and men of high degree are a lie. In the balances they will go up. They are together lighter than a breath.</p>
 <p><b>10</b> Don’t trust in oppression. Don’t become vain in robbery. If riches increase, don’t set your heart on them.</p>
 <p><b>11</b> God has spoken once; twice I have heard this, that power belongs to God.</p>
-<p><b>12</b> Also to you, Lord, belongs loving kindness, for you reward every man according to his work.</p>
+<p><b>12</b> Also to you, Lord, belongs loving kindness, for you reward every man according to his work.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>68:1-20(21-23)24-36</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Let God arise! Let his enemies be scattered! Let them who hate him also flee before him.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>61, 62</span><span><i>☾</i>68:1-20(21-23)24-36</span></span><span class="one">68:1-20(21-23)24-36</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 68:1-20(21-23)24-36</h3><p><b>1</b> Let God arise! Let his enemies be scattered! Let them who hate him also flee before him.</p>
 <p><b>2</b> As smoke is driven away, so drive them away. As wax melts before the fire, so let the wicked perish at the presence of God.</p>
 <p><b>3</b> But let the righteous be glad. Let them rejoice before God. Yes, let them rejoice with gladness.</p>
 <p><b>4</b> Sing to God! Sing praises to his name! Extol him who rides on the clouds: to the LORD, his name! Rejoice before him!</p>
@@ -87,13 +97,13 @@
 <p><b>32</b> Sing to God, you kingdoms of the earth! Sing praises to the Lord—Selah—</p>
 <p><b>33</b> to him who rides on the heaven of heavens, which are of old; behold, he utters his voice, a mighty voice.</p>
 <p><b>34</b> Ascribe strength to God! His excellency is over Israel, his strength is in the skies.</p>
-<p><b>35</b> You are awesome, God, in your sanctuaries. The God of Israel gives strength and power to his people. Praise be to God!</p>
+<p><b>35</b> You are awesome, God, in your sanctuaries. The God of Israel gives strength and power to his people. Praise be to God!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 52:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Awake, awake! Put on your strength, Zion. Put on your beautiful garments, Jerusalem, the holy city, for from now on the uncircumcised and the unclean will no more come into you.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 52:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 52:1-12</h3><p><b>1</b> Awake, awake! Put on your strength, Zion. Put on your beautiful garments, Jerusalem, the holy city, for from now on the uncircumcised and the unclean will no more come into you.</p>
 <p><b>2</b> Shake yourself from the dust! Arise, sit up, Jerusalem! Release yourself from the bonds of your neck, captive daughter of Zion!</p>
 <p><b>3</b> For the LORD says, “You were sold for nothing; and you will be redeemed without money.”</p>
 <p><b>4</b> For the Lord GOD says: “My people went down at the first into Egypt to live there; and the Assyrian has oppressed them without cause.</p>
@@ -104,13 +114,13 @@
 <p><b>9</b> Break out into joy! Sing together, you waste places of Jerusalem; for the LORD has comforted his people. He has redeemed Jerusalem.</p>
 <p><b>10</b> The LORD has made his holy arm bare in the eyes of all the nations. All the ends of the earth have seen the salvation of our God.</p>
 <p><b>11</b> Depart! Depart! Go out from there! Touch no unclean thing! Go out from among her! Cleanse yourselves, you who carry the LORD’s vessels.</p>
-<p><b>12</b> For you shall not go out in haste, neither shall you go by flight; for the LORD will go before you, and the God of Israel will be your rear guard.</p>
+<p><b>12</b> For you shall not go out in haste, neither shall you go by flight; for the LORD will go before you, and the God of Israel will be your rear guard.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Galatians 4:12-20</h3>
-<p class="edition">World English Bible</p><p><b>12</b> I beg you, brothers, become as I am, for I also have become as you are. You did me no wrong,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Galatians 4:12-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Galatians 4:12-20</h3><p><b>12</b> I beg you, brothers, become as I am, for I also have become as you are. You did me no wrong,</p>
 <p><b>13</b> but you know that because of weakness in the flesh I preached the Good News to you the first time.</p>
 <p><b>14</b> That which was a temptation to you in my flesh, you didn’t despise nor reject; but you received me as an angel of God, even as Christ Jesus.</p>
 <p><b>15</b> What was the blessing you enjoyed? For I testify to you that, if possible, you would have plucked out your eyes and given them to me.</p>
@@ -118,13 +128,13 @@
 <p><b>17</b> They zealously seek you in no good way. No, they desire to alienate you, that you may seek them.</p>
 <p><b>18</b> But it is always good to be zealous in a good cause, and not only when I am present with you.</p>
 <p><b>19</b> My little children, of whom I am again in travail until Christ is formed in you—</p>
-<p><b>20</b> but I could wish to be present with you now, and to change my tone, for I am perplexed about you.</p>
+<p><b>20</b> but I could wish to be present with you now, and to change my tone, for I am perplexed about you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 8:1-10</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In those days, when there was a very great multitude, and they had nothing to eat, Jesus called his disciples to himself and said to them,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 8:1-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 8:1-10</h3><p><b>1</b> In those days, when there was a very great multitude, and they had nothing to eat, Jesus called his disciples to himself and said to them,</p>
 <p><b>2</b> “I have compassion on the multitude, because they have stayed with me now three days and have nothing to eat.</p>
 <p><b>3</b> If I send them away fasting to their home, they will faint on the way, for some of them have come a long way.”</p>
 <p><b>4</b> His disciples answered him, “From where could one satisfy these people with bread here in a deserted place?”</p>
@@ -133,13 +143,49 @@
 <p><b>7</b> They also had a few small fish. Having blessed them, he said to serve these also.</p>
 <p><b>8</b> They ate and were filled. They took up seven baskets of broken pieces that were left over.</p>
 <p><b>9</b> Those who had eaten were about four thousand. Then he sent them away.</p>
-<p><b>10</b> Immediately he entered into the boat with his disciples and came into the region of Dalmanutha.</p>
+<p><b>10</b> Immediately he entered into the boat with his disciples and came into the region of Dalmanutha.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

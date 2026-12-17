@@ -7,26 +7,36 @@
   <title>Sunday, January 4, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-01-04">Sunday, January 4, 2026</time></h1>
-<p class="occasion">Second Sunday after Christmas · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, who wonderfully created, and yet more wonderfully restored, the dignity of human nature: Grant that we may share the divine life of him who humbled himself to share our humanity, your Son Jesus Christ; who lives and reigns with you, in the unity of the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>66, 67</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>145</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Wisdom 7:3-14</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Colossians 3:12-17</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 6:41-47</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2026-01-04">Jan 4, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Second Sunday after Christmas · Y2</p>
+<img class="icon" src="lit-23-christmas-day.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 66, 67"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>66, 67</strong></a>
+<a href="#evening" aria-label="Evening Psalms 145"><span class="single">Evening Psalms</span><strong><i>☾</i>145</strong></a>
+<a href="#first" aria-label="Old Testament Wisdom 7:3-14">Old Testament<strong>Wisdom 7:3-14</strong></a>
+<a href="#second" aria-label="New Testament Colossians 3:12-17">New Testament<strong>Colossians 3:12-17</strong></a>
+<a href="#gospel" aria-label="Gospel John 6:41-47">Gospel<strong>John 6:41-47</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Second Sunday after Christmas Day</span></h2>
+
+<div class="text prayer"><p>O God, who wonderfully created, and yet more wonderfully restored, the dignity of human nature: Grant that we may share the divine life of him who humbled himself to share our humanity, your Son Jesus Christ; who lives and reigns with you, in the unity of the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>66, 67</h3>
-<p class="edition">World English Bible</p><h3>Psalm 66</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>66, 67</span><span><i>☾</i>145</span></span><span class="one">66, 67</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 66</h3>
 <p><b>1</b> Make a joyful shout to God, all the earth!</p>
 <p><b>2</b> Sing to the glory of his name! Offer glory and praise!</p>
 <p><b>3</b> Tell God, “How awesome are your deeds! Through the greatness of your power, your enemies submit themselves to you.</p>
@@ -54,13 +64,13 @@
 <p><b>4</b> Oh let the nations be glad and sing for joy, for you will judge the peoples with equity, and govern the nations on earth. Selah.</p>
 <p><b>5</b> Let the peoples praise you, God. Let all the peoples praise you.</p>
 <p><b>6</b> The earth has yielded its increase. God, even our own God, will bless us.</p>
-<p><b>7</b> God will bless us. All the ends of the earth shall fear him.</p>
+<p><b>7</b> God will bless us. All the ends of the earth shall fear him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>145</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I will exalt you, my God, the King. I will praise your name forever and ever.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>66, 67</span><span><i>☾</i>145</span></span><span class="one">145</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 145</h3><p><b>1</b> I will exalt you, my God, the King. I will praise your name forever and ever.</p>
 <p><b>2</b> Every day I will praise you. I will extol your name forever and ever.</p>
 <p><b>3</b> Great is the LORD, and greatly to be praised! His greatness is unsearchable.</p>
 <p><b>4</b> One generation will commend your works to another, and will declare your mighty acts.</p>
@@ -80,13 +90,13 @@
 <p><b>18</b> The LORD is near to all those who call on him, to all who call on him in truth.</p>
 <p><b>19</b> He will fulfill the desire of those who fear him. He also will hear their cry, and will save them.</p>
 <p><b>20</b> The LORD preserves all those who love him, but he will destroy all the wicked.</p>
-<p><b>21</b> My mouth will speak the praise of the LORD. Let all flesh bless his holy name forever and ever.</p>
+<p><b>21</b> My mouth will speak the praise of the LORD. Let all flesh bless his holy name forever and ever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Wisdom 7:3-14</h3>
-<p class="edition">King James Version</p><p><b>3</b> And when I was born, I drew in the common air, and fell upon the earth, which is of like nature, and the first voice which I uttered was crying, as all others do.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Wisdom 7:3-14</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">Wisdom 7:3-14</h3><p><b>3</b> And when I was born, I drew in the common air, and fell upon the earth, which is of like nature, and the first voice which I uttered was crying, as all others do.</p>
 <p><b>4</b> I was nursed in swaddling clothes, and that with cares.</p>
 <p><b>5</b> For there is no king that had any other beginning of birth.</p>
 <p><b>6</b> For all men have one entrance into life, and the like going out.</p>
@@ -97,36 +107,72 @@
 <p><b>11</b> All good things together came to me with her, and innumerable riches in her hands.</p>
 <p><b>12</b> And I rejoiced in them all, because wisdom goeth before them: and I knew not that she was the mother of them.</p>
 <p><b>13</b> I learned diligently, and do communicate her liberally: I do not hide her riches.</p>
-<p><b>14</b> For she is a treasure unto men that never faileth: which they that use become the friends of God, being commended for the gifts that come from learning.</p>
+<p><b>14</b> For she is a treasure unto men that never faileth: which they that use become the friends of God, being commended for the gifts that come from learning.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Colossians 3:12-17</h3>
-<p class="edition">World English Bible</p><p><b>12</b> Put on therefore, as God’s chosen ones, holy and beloved, a heart of compassion, kindness, lowliness, humility, and perseverance;</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Colossians 3:12-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Colossians 3:12-17</h3><p><b>12</b> Put on therefore, as God’s chosen ones, holy and beloved, a heart of compassion, kindness, lowliness, humility, and perseverance;</p>
 <p><b>13</b> bearing with one another, and forgiving each other, if any man has a complaint against any; even as Christ forgave you, so you also do.</p>
 <p><b>14</b> Above all these things, walk in love, which is the bond of perfection.</p>
 <p><b>15</b> And let the peace of God rule in your hearts, to which also you were called in one body, and be thankful.</p>
 <p><b>16</b> Let the word of Christ dwell in you richly; in all wisdom teaching and admonishing one another with psalms, hymns, and spiritual songs, singing with grace in your heart to the Lord.</p>
-<p><b>17</b> Whatever you do, in word or in deed, do all in the name of the Lord Jesus, giving thanks to God the Father through him.</p>
+<p><b>17</b> Whatever you do, in word or in deed, do all in the name of the Lord Jesus, giving thanks to God the Father through him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 6:41-47</h3>
-<p class="edition">World English Bible</p><p><b>41</b> The Jews therefore murmured concerning him, because he said, “I am the bread which came down out of heaven.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 6:41-47</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 6:41-47</h3><p><b>41</b> The Jews therefore murmured concerning him, because he said, “I am the bread which came down out of heaven.”</p>
 <p><b>42</b> They said, “Isn’t this Jesus, the son of Joseph, whose father and mother we know? How then does he say, ‘I have come down out of heaven’?”</p>
 <p><b>43</b> Therefore Jesus answered them, “Don’t murmur among yourselves.</p>
 <p><b>44</b> No one can come to me unless the Father who sent me draws him; and I will raise him up in the last day.</p>
 <p><b>45</b> It is written in the prophets, ‘They will all be taught by God.’ Therefore everyone who hears from the Father and has learned, comes to me.</p>
 <p><b>46</b> Not that anyone has seen the Father, except he who is from God. He has seen the Father.</p>
-<p><b>47</b> Most certainly, I tell you, he who believes in me has eternal life.</p>
+<p><b>47</b> Most certainly, I tell you, he who believes in me has eternal life.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

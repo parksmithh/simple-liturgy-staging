@@ -7,26 +7,36 @@
   <title>Monday, September 27, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-09-27">Monday, September 27, 2032</time></h1>
-<p class="occasion">Week of Proper 21 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, you declare your almighty power chiefly in showing mercy and pity: Grant us the fullness of your grace, that we, running to obtain your promises, may become partakers of your heavenly treasure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>89:1-18</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>89:19-52</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Hosea 2:14-23</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 20:17-38</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 5:1-11</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2032-09-27">Sep 27, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 21 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 89:1-18"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>89:1-18</strong></a>
+<a href="#evening" aria-label="Evening Psalms 89:19-52"><span class="single">Evening Psalms</span><strong><i>☾</i>89:19-52</strong></a>
+<a href="#first" aria-label="Old Testament Hosea 2:14-23">Old Testament<strong>Hosea 2:14-23</strong></a>
+<a href="#second" aria-label="New Testament Acts 20:17-38">New Testament<strong>Acts 20:17-38</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 5:1-11">Gospel<strong>Luke 5:1-11</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 21</span></h2>
+
+<div class="text prayer"><p>O God, you declare your almighty power chiefly in showing mercy and pity: Grant us the fullness of your grace, that we, running to obtain your promises, may become partakers of your heavenly treasure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>89:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I will sing of the loving kindness of the LORD forever. With my mouth, I will make known your faithfulness to all generations.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>89:1-18</span><span><i>☾</i>89:19-52</span></span><span class="one">89:1-18</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 89:1-18</h3><p><b>1</b> I will sing of the loving kindness of the LORD forever. With my mouth, I will make known your faithfulness to all generations.</p>
 <p><b>2</b> I indeed declare, “Love stands firm forever. You established the heavens. Your faithfulness is in them.”</p>
 <p><b>3</b> “I have made a covenant with my chosen one, I have sworn to David, my servant,</p>
 <p><b>4</b> ‘I will establish your offspring forever, and build up your throne to all generations.’” Selah.</p>
@@ -43,13 +53,13 @@
 <p><b>15</b> Blessed are the people who learn to acclaim you. They walk in the light of your presence, LORD.</p>
 <p><b>16</b> In your name they rejoice all day. In your righteousness, they are exalted.</p>
 <p><b>17</b> For you are the glory of their strength. In your favor, our horn will be exalted.</p>
-<p><b>18</b> For our shield belongs to the LORD, our king to the Holy One of Israel.</p>
+<p><b>18</b> For our shield belongs to the LORD, our king to the Holy One of Israel.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>89:19-52</h3>
-<p class="edition">World English Bible</p><p><b>19</b> Then you spoke in vision to your saints, and said, “I have given strength to the warrior. I have exalted a young man from the people.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>89:1-18</span><span><i>☾</i>89:19-52</span></span><span class="one">89:19-52</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 89:19-52</h3><p><b>19</b> Then you spoke in vision to your saints, and said, “I have given strength to the warrior. I have exalted a young man from the people.</p>
 <p><b>20</b> I have found David, my servant. I have anointed him with my holy oil,</p>
 <p><b>21</b> with whom my hand shall be established. My arm will also strengthen him.</p>
 <p><b>22</b> No enemy will tax him. No wicked man will oppress him.</p>
@@ -82,13 +92,13 @@
 <p><b>49</b> Lord, where are your former loving kindnesses, which you swore to David in your faithfulness?</p>
 <p><b>50</b> Remember, Lord, the reproach of your servants, how I bear in my heart the taunts of all the mighty peoples,</p>
 <p><b>51</b> With which your enemies have mocked, LORD, with which they have mocked the footsteps of your anointed one.</p>
-<p><b>52</b> Blessed be the LORD forever more. Amen, and Amen.</p>
+<p><b>52</b> Blessed be the LORD forever more. Amen, and Amen.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Hosea 2:14-23</h3>
-<p class="edition">World English Bible</p><p><b>14</b> “Therefore behold, I will allure her, and bring her into the wilderness, and speak tenderly to her.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Hosea 2:14-23</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hosea 2:14-23</h3><p><b>14</b> “Therefore behold, I will allure her, and bring her into the wilderness, and speak tenderly to her.</p>
 <p><b>15</b> I will give her vineyards from there, and the valley of Achor for a door of hope; and she will respond there as in the days of her youth, and as in the day when she came up out of the land of Egypt.</p>
 <p><b>16</b> It will be in that day,” says the LORD, “that you will call me ‘my husband,’ and no longer call me ‘my master.’</p>
 <p><b>17</b> For I will take away the names of the Baals out of her mouth, and they will no longer be mentioned by name.</p>
@@ -97,13 +107,13 @@
 <p><b>20</b> I will even betroth you to me in faithfulness; and you shall know the LORD.</p>
 <p><b>21</b> It will happen in that day, that I will respond,” says the LORD. “I will respond to the heavens, and they will respond to the earth;</p>
 <p><b>22</b> and the earth will respond to the grain, and the new wine, and the oil; and they will respond to Jezreel.</p>
-<p><b>23</b> I will sow her to me in the earth; and I will have mercy on her who had not obtained mercy; and I will tell those who were not my people, ‘You are my people;’ and they will say, ‘You are My God!’”</p>
+<p><b>23</b> I will sow her to me in the earth; and I will have mercy on her who had not obtained mercy; and I will tell those who were not my people, ‘You are my people;’ and they will say, ‘You are My God!’”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 20:17-38</h3>
-<p class="edition">World English Bible</p><p><b>17</b> From Miletus he sent to Ephesus and called to himself the elders of the assembly.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 20:17-38</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 20:17-38</h3><p><b>17</b> From Miletus he sent to Ephesus and called to himself the elders of the assembly.</p>
 <p><b>18</b> When they had come to him, he said to them, “You yourselves know, from the first day that I set foot in Asia, how I was with you all the time,</p>
 <p><b>19</b> serving the Lord with all humility, with many tears, and with trials which happened to me by the plots of the Jews;</p>
 <p><b>20</b> how I didn’t shrink from declaring to you anything that was profitable, teaching you publicly and from house to house,</p>
@@ -124,13 +134,13 @@
 <p><b>35</b> In all things I gave you an example, that so laboring you ought to help the weak, and to remember the words of the Lord Jesus, that he himself said, ‘It is more blessed to give than to receive.’ ”</p>
 <p><b>36</b> When he had spoken these things, he knelt down and prayed with them all.</p>
 <p><b>37</b> They all wept freely, and fell on Paul’s neck and kissed him,</p>
-<p><b>38</b> sorrowing most of all because of the word which he had spoken, that they should see his face no more. Then they accompanied him to the ship.</p>
+<p><b>38</b> sorrowing most of all because of the word which he had spoken, that they should see his face no more. Then they accompanied him to the ship.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 5:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now while the multitude pressed on him and heard the word of God, he was standing by the lake of Gennesaret.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 5:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 5:1-11</h3><p><b>1</b> Now while the multitude pressed on him and heard the word of God, he was standing by the lake of Gennesaret.</p>
 <p><b>2</b> He saw two boats standing by the lake, but the fishermen had gone out of them and were washing their nets.</p>
 <p><b>3</b> He entered into one of the boats, which was Simon’s, and asked him to put out a little from the land. He sat down and taught the multitudes from the boat.</p>
 <p><b>4</b> When he had finished speaking, he said to Simon, “Put out into the deep and let down your nets for a catch.”</p>
@@ -140,13 +150,49 @@
 <p><b>8</b> But Simon Peter, when he saw it, fell down at Jesus’ knees, saying, “Depart from me, for I am a sinful man, Lord.”</p>
 <p><b>9</b> For he was amazed, and all who were with him, at the catch of fish which they had caught;</p>
 <p><b>10</b> and so also were James and John, sons of Zebedee, who were partners with Simon. Jesus said to Simon, “Don’t be afraid. From now on you will be catching people alive.”</p>
-<p><b>11</b> When they had brought their boats to land, they left everything, and followed him.</p>
+<p><b>11</b> When they had brought their boats to land, they left everything, and followed him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

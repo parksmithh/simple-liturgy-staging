@@ -7,26 +7,36 @@
   <title>Thursday, April 17, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-04-17">Thursday, April 17, 2025</time></h1>
-<p class="occasion">Holy Week · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty Father, whose dear Son, on the night before he suffered, instituted the Sacrament of his Body and Blood: Mercifully grant that we may receive it thankfully in remembrance of Jesus Christ our Lord, who in these holy mysteries gives us a pledge of eternal life; and who now lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>102</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>142, 143</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Jeremiah 20:7-11</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 10:14-17; 11:27-32</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 17:1-11(12-26)</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2025-04-17">Apr 17, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Holy Week · Y1</p>
+<img class="icon" src="lit-05-maundy-thursday.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 102"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>102</strong></a>
+<a href="#evening" aria-label="Evening Psalms 142, 143"><span class="single">Evening Psalms</span><strong><i>☾</i>142, 143</strong></a>
+<a href="#first" aria-label="Old Testament Jeremiah 20:7-11">Old Testament<strong>Jeremiah 20:7-11</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 10:14-17; 11:27-32">New Testament<strong>1 Corinthians 10:14-17; 11:27-32</strong></a>
+<a href="#gospel" aria-label="Gospel John 17:1-11(12-26)">Gospel<strong>John 17:1-11(12-26)</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Maundy Thursday</span></h2>
+
+<div class="text prayer"><p>Almighty Father, whose dear Son, on the night before he suffered, instituted the Sacrament of his Body and Blood: Mercifully grant that we may receive it thankfully in remembrance of Jesus Christ our Lord, who in these holy mysteries gives us a pledge of eternal life; and who now lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>102</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Hear my prayer, LORD! Let my cry come to you.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>102</span><span><i>☾</i>142, 143</span></span><span class="one">102</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 102</h3><p><b>1</b> Hear my prayer, LORD! Let my cry come to you.</p>
 <p><b>2</b> Don’t hide your face from me in the day of my distress. Turn your ear to me. Answer me quickly in the day when I call.</p>
 <p><b>3</b> For my days consume away like smoke. My bones are burned as a torch.</p>
 <p><b>4</b> My heart is blighted like grass, and withered, for I forget to eat my bread.</p>
@@ -53,13 +63,13 @@
 <p><b>25</b> Of old, you laid the foundation of the earth. The heavens are the work of your hands.</p>
 <p><b>26</b> They will perish, but you will endure. Yes, all of them will wear out like a garment. You will change them like a cloak, and they will be changed.</p>
 <p><b>27</b> But you are the same. Your years will have no end.</p>
-<p><b>28</b> The children of your servants will continue. Their offspring will be established before you.”</p>
+<p><b>28</b> The children of your servants will continue. Their offspring will be established before you.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>142, 143</h3>
-<p class="edition">World English Bible</p><h3>Psalm 142</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>102</span><span><i>☾</i>142, 143</span></span><span class="one">142, 143</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 142</h3>
 <p><b>1</b> I cry with my voice to the LORD. With my voice, I ask the LORD for mercy.</p>
 <p><b>2</b> I pour out my complaint before him. I tell him my troubles.</p>
 <p><b>3</b> When my spirit was overwhelmed within me, you knew my route. On the path in which I walk, they have hidden a snare for me.</p>
@@ -79,23 +89,23 @@
 <p><b>9</b> Deliver me, LORD, from my enemies. I flee to you to hide me.</p>
 <p><b>10</b> Teach me to do your will, for you are my God. Your Spirit is good. Lead me in the land of uprightness.</p>
 <p><b>11</b> Revive me, LORD, for your name’s sake. In your righteousness, bring my soul out of trouble.</p>
-<p><b>12</b> In your loving kindness, cut off my enemies, and destroy all those who afflict my soul, for I am your servant.</p>
+<p><b>12</b> In your loving kindness, cut off my enemies, and destroy all those who afflict my soul, for I am your servant.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Jeremiah 20:7-11</h3>
-<p class="edition">World English Bible</p><p><b>7</b> LORD, you have persuaded me, and I was persuaded. You are stronger than I, and have prevailed. I have become a laughingstock all day. Everyone mocks me.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Jeremiah 20:7-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Jeremiah 20:7-11</h3><p><b>7</b> LORD, you have persuaded me, and I was persuaded. You are stronger than I, and have prevailed. I have become a laughingstock all day. Everyone mocks me.</p>
 <p><b>8</b> For as often as I speak, I cry out; I cry, “Violence and destruction!” because the LORD’s word has been made a reproach to me, and a derision, all day.</p>
 <p><b>9</b> If I say that I will not make mention of him, or speak any more in his name, then there is in my heart as it were a burning fire shut up in my bones. I am weary with holding it in. I can’t.</p>
 <p><b>10</b> For I have heard the defaming of many: “Terror on every side! Denounce, and we will denounce him!” say all my familiar friends, those who watch for my fall. “Perhaps he will be persuaded, and we will prevail against him, and we will take our revenge on him.”</p>
-<p><b>11</b> But the LORD is with me as an awesome mighty one. Therefore my persecutors will stumble, and they won’t prevail. They will be utterly disappointed because they have not dealt wisely, even with an everlasting dishonor which will never be forgotten.</p>
+<p><b>11</b> But the LORD is with me as an awesome mighty one. Therefore my persecutors will stumble, and they won’t prevail. They will be utterly disappointed because they have not dealt wisely, even with an everlasting dishonor which will never be forgotten.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 10:14-17; 11:27-32</h3>
-<p class="edition">World English Bible</p><h3>1 Corinthians 10</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 10:14-17; 11:27-32</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 10:14-17; 11:27-32</h3><h3>1 Corinthians 10</h3>
 <p><b>14</b> Therefore, my beloved, flee from idolatry.</p>
 <p><b>15</b> I speak as to wise men. Judge what I say.</p>
 <p><b>16</b> The cup of blessing which we bless, isn’t it a sharing of the blood of Christ? The bread which we break, isn’t it a sharing of the body of Christ?</p>
@@ -106,13 +116,13 @@
 <p><b>29</b> For he who eats and drinks in an unworthy way eats and drinks judgment to himself if he doesn’t discern the Lord’s body.</p>
 <p><b>30</b> For this cause many among you are weak and sickly, and not a few sleep.</p>
 <p><b>31</b> For if we discerned ourselves, we wouldn’t be judged.</p>
-<p><b>32</b> But when we are judged, we are disciplined by the Lord, that we may not be condemned with the world.</p>
+<p><b>32</b> But when we are judged, we are disciplined by the Lord, that we may not be condemned with the world.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 17:1-11(12-26)</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Jesus said these things, then lifting up his eyes to heaven, he said, “Father, the time has come. Glorify your Son, that your Son may also glorify you;</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 17:1-11(12-26)</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 17:1-11(12-26)</h3><p><b>1</b> Jesus said these things, then lifting up his eyes to heaven, he said, “Father, the time has come. Glorify your Son, that your Son may also glorify you;</p>
 <p><b>2</b> even as you gave him authority over all flesh, so he will give eternal life to all whom you have given him.</p>
 <p><b>3</b> This is eternal life, that they should know you, the only true God, and him whom you sent, Jesus Christ.</p>
 <p><b>4</b> I glorified you on the earth. I have accomplished the work which you have given me to do.</p>
@@ -137,13 +147,49 @@
 <p><b>23</b> I in them, and you in me, that they may be perfected into one, that the world may know that you sent me and loved them, even as you loved me.</p>
 <p><b>24</b> Father, I desire that they also whom you have given me be with me where I am, that they may see my glory which you have given me, for you loved me before the foundation of the world.</p>
 <p><b>25</b> Righteous Father, the world hasn’t known you, but I knew you; and these knew that you sent me.</p>
-<p><b>26</b> I made known to them your name, and will make it known; that the love with which you loved me may be in them, and I in them.”</p>
+<p><b>26</b> I made known to them your name, and will make it known; that the love with which you loved me may be in them, and I in them.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

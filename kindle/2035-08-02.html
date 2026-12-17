@@ -7,26 +7,36 @@
   <title>Thursday, August 2, 2035 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2035-08-02">Thursday, August 2, 2035</time></h1>
-<p class="occasion">Week of Proper 12 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, the protector of all who trust in you, without whom nothing is strong, nothing is holy: Increase and multiply upon us your mercy; that, with you as our ruler and guide, we may so pass through things temporal, that we lose not the things eternal; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>[70], 71</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>74</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>2 Samuel 4:1-12</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 16:25-40</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 7:1-23</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2035-08-02">Aug 2, 2035</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 12 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms [70], 71"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>[70], 71</strong></a>
+<a href="#evening" aria-label="Evening Psalms 74"><span class="single">Evening Psalms</span><strong><i>☾</i>74</strong></a>
+<a href="#first" aria-label="Old Testament 2 Samuel 4:1-12">Old Testament<strong>2 Samuel 4:1-12</strong></a>
+<a href="#second" aria-label="New Testament Acts 16:25-40">New Testament<strong>Acts 16:25-40</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 7:1-23">Gospel<strong>Mark 7:1-23</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 12</span></h2>
+
+<div class="text prayer"><p>O God, the protector of all who trust in you, without whom nothing is strong, nothing is holy: Increase and multiply upon us your mercy; that, with you as our ruler and guide, we may so pass through things temporal, that we lose not the things eternal; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>[70], 71</h3>
-<p class="edition">World English Bible</p><h3>Psalm 70</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[70], 71</span><span><i>☾</i>74</span></span><span class="one">[70], 71</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 70</h3>
 <p><b>1</b> Hurry, God, to deliver me. Come quickly to help me, LORD.</p>
 <p><b>2</b> Let them be disappointed and confounded who seek my soul. Let those who desire my ruin be turned back in disgrace.</p>
 <p><b>3</b> Let them be turned because of their shame who say, “Aha! Aha!”</p>
@@ -56,13 +66,13 @@
 <p><b>21</b> Increase my honor and comfort me again.</p>
 <p><b>22</b> I will also praise you with the harp for your faithfulness, my God. I sing praises to you with the lyre, Holy One of Israel.</p>
 <p><b>23</b> My lips shall shout for joy! My soul, which you have redeemed, sings praises to you!</p>
-<p><b>24</b> My tongue will also talk about your righteousness all day long, for they are disappointed, and they are confounded, who want to harm me.</p>
+<p><b>24</b> My tongue will also talk about your righteousness all day long, for they are disappointed, and they are confounded, who want to harm me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>74</h3>
-<p class="edition">World English Bible</p><p><b>1</b> God, why have you rejected us forever? Why does your anger smolder against the sheep of your pasture?</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[70], 71</span><span><i>☾</i>74</span></span><span class="one">74</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 74</h3><p><b>1</b> God, why have you rejected us forever? Why does your anger smolder against the sheep of your pasture?</p>
 <p><b>2</b> Remember your congregation, which you purchased of old, which you have redeemed to be the tribe of your inheritance: Mount Zion, in which you have lived.</p>
 <p><b>3</b> Lift up your feet to the perpetual ruins, all the evil that the enemy has done in the sanctuary.</p>
 <p><b>4</b> Your adversaries have roared in the middle of your assembly. They have set up their standards as signs.</p>
@@ -84,13 +94,13 @@
 <p><b>20</b> Honor your covenant, for haunts of violence fill the dark places of the earth.</p>
 <p><b>21</b> Don’t let the oppressed return ashamed. Let the poor and needy praise your name.</p>
 <p><b>22</b> Arise, God! Plead your own cause. Remember how the foolish man mocks you all day.</p>
-<p><b>23</b> Don’t forget the voice of your adversaries. The tumult of those who rise up against you ascends continually.</p>
+<p><b>23</b> Don’t forget the voice of your adversaries. The tumult of those who rise up against you ascends continually.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>2 Samuel 4:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When Saul’s son heard that Abner was dead in Hebron, his hands became feeble, and all the Israelites were troubled.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">2 Samuel 4:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Samuel 4:1-12</h3><p><b>1</b> When Saul’s son heard that Abner was dead in Hebron, his hands became feeble, and all the Israelites were troubled.</p>
 <p><b>2</b> Saul’s son had two men who were captains of raiding bands. The name of one was Baanah and the name of the other Rechab, the sons of Rimmon the Beerothite, of the children of Benjamin (for Beeroth also is considered a part of Benjamin;</p>
 <p><b>3</b> and the Beerothites fled to Gittaim, and have lived as foreigners there until today).</p>
 <p><b>4</b> Now Jonathan, Saul’s son, had a son who was lame in his feet. He was five years old when the news came about Saul and Jonathan out of Jezreel; and his nurse picked him up and fled. As she hurried to flee, he fell and became lame. His name was Mephibosheth.</p>
@@ -101,13 +111,13 @@
 <p><b>9</b> David answered Rechab and Baanah his brother, the sons of Rimmon the Beerothite, and said to them, “As the LORD lives, who has redeemed my soul out of all adversity,</p>
 <p><b>10</b> when someone told me, ‘Behold, Saul is dead,’ thinking that he brought good news, I seized him and killed him in Ziklag, which was the reward I gave him for his news.</p>
 <p><b>11</b> How much more, when wicked men have slain a righteous person in his own house on his bed, should I not now require his blood from your hand, and rid the earth of you?”</p>
-<p><b>12</b> David commanded his young men, and they killed them, cut off their hands and their feet, and hanged them up beside the pool in Hebron. But they took the head of Ishbosheth and buried it in Abner’s grave in Hebron.</p>
+<p><b>12</b> David commanded his young men, and they killed them, cut off their hands and their feet, and hanged them up beside the pool in Hebron. But they took the head of Ishbosheth and buried it in Abner’s grave in Hebron.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 16:25-40</h3>
-<p class="edition">World English Bible</p><p><b>25</b> But about midnight Paul and Silas were praying and singing hymns to God, and the prisoners were listening to them.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 16:25-40</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 16:25-40</h3><p><b>25</b> But about midnight Paul and Silas were praying and singing hymns to God, and the prisoners were listening to them.</p>
 <p><b>26</b> Suddenly there was a great earthquake, so that the foundations of the prison were shaken; and immediately all the doors were opened, and everyone’s bonds were loosened.</p>
 <p><b>27</b> The jailer, being roused out of sleep and seeing the prison doors open, drew his sword and was about to kill himself, supposing that the prisoners had escaped.</p>
 <p><b>28</b> But Paul cried with a loud voice, saying, “Don’t harm yourself, for we are all here!”</p>
@@ -122,13 +132,13 @@
 <p><b>37</b> But Paul said to them, “They have beaten us publicly without a trial, men who are Romans, and have cast us into prison! Do they now release us secretly? No, most certainly, but let them come themselves and bring us out!”</p>
 <p><b>38</b> The sergeants reported these words to the magistrates, and they were afraid when they heard that they were Romans,</p>
 <p><b>39</b> and they came and begged them. When they had brought them out, they asked them to depart from the city.</p>
-<p><b>40</b> They went out of the prison and entered into Lydia’s house. When they had seen the brothers, they encouraged them, then departed.</p>
+<p><b>40</b> They went out of the prison and entered into Lydia’s house. When they had seen the brothers, they encouraged them, then departed.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 7:1-23</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Then the Pharisees and some of the scribes gathered together to him, having come from Jerusalem.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 7:1-23</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 7:1-23</h3><p><b>1</b> Then the Pharisees and some of the scribes gathered together to him, having come from Jerusalem.</p>
 <p><b>2</b> Now when they saw some of his disciples eating bread with defiled, that is unwashed, hands, they found fault.</p>
 <p><b>3</b> (For the Pharisees and all the Jews don’t eat unless they wash their hands and forearms, holding to the tradition of the elders.</p>
 <p><b>4</b> They don’t eat when they come from the marketplace unless they bathe themselves, and there are many other things which they have received to hold to: washings of cups, pitchers, bronze vessels, and couches.)</p>
@@ -150,13 +160,49 @@
 <p><b>20</b> He said, “That which proceeds out of the man, that defiles the man.</p>
 <p><b>21</b> For from within, out of the hearts of men, proceed evil thoughts, adulteries, sexual sins, murders, thefts,</p>
 <p><b>22</b> covetings, wickedness, deceit, lustful desires, an evil eye, blasphemy, pride, and foolishness.</p>
-<p><b>23</b> All these evil things come from within and defile the man.”</p>
+<p><b>23</b> All these evil things come from within and defile the man.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

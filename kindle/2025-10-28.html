@@ -7,26 +7,36 @@
   <title>Tuesday, October 28, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-10-28">Tuesday, October 28, 2025</time></h1>
-<p class="occasion">St. Simon and St. Jude · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, we thank you for the glorious company of the apostles, and especially on this day for Simon and Jude; and we pray that, as they were faithful and zealous in their mission, so we may with ardent devotion make known the love and mercy of our Lord and Savior Jesus Christ; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>66</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>116, 117</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 28:9-16</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Ephesians 4:1-16</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 14:15-31</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span><span class="feast">St. Simon and St. Jude</span>
+<br><time datetime="2025-10-28">Oct 28, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 25 · Y1</p>
+<img class="icon" src="lit-16-st-peter-st-paul.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 66"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>66</strong></a>
+<a href="#evening" aria-label="Evening Psalms 116, 117"><span class="single">Evening Psalms</span><strong><i>☾</i>116, 117</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 28:9-16">Old Testament<strong>Isaiah 28:9-16</strong></a>
+<a href="#second" aria-label="New Testament Ephesians 4:1-16">New Testament<strong>Ephesians 4:1-16</strong></a>
+<a href="#gospel" aria-label="Gospel John 14:15-31">Gospel<strong>John 14:15-31</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer of St. Simon and St. Jude</span></h2>
+
+<div class="text prayer"><p>O God, we thank you for the glorious company of the apostles, and especially on this day for Simon and Jude; and we pray that, as they were faithful and zealous in their mission, so we may with ardent devotion make known the love and mercy of our Lord and Savior Jesus Christ; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>66</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Make a joyful shout to God, all the earth!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>66</span><span><i>☾</i>116, 117</span></span><span class="one">66</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 66</h3><p><b>1</b> Make a joyful shout to God, all the earth!</p>
 <p><b>2</b> Sing to the glory of his name! Offer glory and praise!</p>
 <p><b>3</b> Tell God, “How awesome are your deeds! Through the greatness of your power, your enemies submit themselves to you.</p>
 <p><b>4</b> All the earth will worship you, and will sing to you; they will sing to your name.” Selah.</p>
@@ -45,13 +55,13 @@
 <p><b>17</b> I cried to him with my mouth. He was extolled with my tongue.</p>
 <p><b>18</b> If I cherished sin in my heart, the Lord wouldn’t have listened.</p>
 <p><b>19</b> But most certainly, God has listened. He has heard the voice of my prayer.</p>
-<p><b>20</b> Blessed be God, who has not turned away my prayer, nor his loving kindness from me.</p>
+<p><b>20</b> Blessed be God, who has not turned away my prayer, nor his loving kindness from me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>116, 117</h3>
-<p class="edition">World English Bible</p><h3>Psalm 116</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>66</span><span><i>☾</i>116, 117</span></span><span class="one">116, 117</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 116</h3>
 <p><b>1</b> I love the LORD, because he listens to my voice, and my cries for mercy.</p>
 <p><b>2</b> Because he has turned his ear to me, therefore I will call on him as long as I live.</p>
 <p><b>3</b> The cords of death surrounded me, the pains of Sheol got a hold of me. I found trouble and sorrow.</p>
@@ -73,26 +83,26 @@
 <p><b>19</b> in the courts of the LORD’s house, in the middle of you, Jerusalem. Praise the LORD!</p>
 <h3>Psalm 117</h3>
 <p><b>1</b> Praise the LORD, all you nations! Extol him, all you peoples!</p>
-<p><b>2</b> For his loving kindness is great toward us. The LORD’s faithfulness endures forever. Praise the LORD!</p>
+<p><b>2</b> For his loving kindness is great toward us. The LORD’s faithfulness endures forever. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 28:9-16</h3>
-<p class="edition">World English Bible</p><p><b>9</b> Whom will he teach knowledge? To whom will he explain the message? Those who are weaned from the milk, and drawn from the breasts?</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 28:9-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 28:9-16</h3><p><b>9</b> Whom will he teach knowledge? To whom will he explain the message? Those who are weaned from the milk, and drawn from the breasts?</p>
 <p><b>10</b> For it is precept on precept, precept on precept; line on line, line on line; here a little, there a little.</p>
 <p><b>11</b> But he will speak to this nation with stammering lips and in another language,</p>
 <p><b>12</b> to whom he said, “This is the resting place. Give rest to the weary,” and “This is the refreshing;” yet they would not hear.</p>
 <p><b>13</b> Therefore the LORD’s word will be to them precept on precept, precept on precept; line on line, line on line; here a little, there a little; that they may go, fall backward, be broken, be snared, and be taken.</p>
 <p><b>14</b> Therefore hear the LORD’s word, you scoffers, that rule this people in Jerusalem:</p>
 <p><b>15</b> “Because you have said, ‘We have made a covenant with death, and we are in agreement with Sheol. When the overflowing scourge passes through, it won’t come to us; for we have made lies our refuge, and we have hidden ourselves under falsehood.’”</p>
-<p><b>16</b> Therefore the Lord GOD says, “Behold, I lay in Zion for a foundation a stone, a tried stone, a precious cornerstone of a sure foundation. He who believes shall not act hastily.</p>
+<p><b>16</b> Therefore the Lord GOD says, “Behold, I lay in Zion for a foundation a stone, a tried stone, a precious cornerstone of a sure foundation. He who believes shall not act hastily.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Ephesians 4:1-16</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I therefore, the prisoner in the Lord, beg you to walk worthily of the calling with which you were called,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Ephesians 4:1-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ephesians 4:1-16</h3><p><b>1</b> I therefore, the prisoner in the Lord, beg you to walk worthily of the calling with which you were called,</p>
 <p><b>2</b> with all lowliness and humility, with patience, bearing with one another in love,</p>
 <p><b>3</b> being eager to keep the unity of the Spirit in the bond of peace.</p>
 <p><b>4</b> There is one body and one Spirit, even as you also were called in one hope of your calling,</p>
@@ -107,13 +117,13 @@
 <p><b>13</b> until we all attain to the unity of the faith and of the knowledge of the Son of God, to a full grown man, to the measure of the stature of the fullness of Christ,</p>
 <p><b>14</b> that we may no longer be children, tossed back and forth and carried about with every wind of doctrine, by the trickery of men, in craftiness, after the wiles of error;</p>
 <p><b>15</b> but speaking truth in love, we may grow up in all things into him who is the head, Christ,</p>
-<p><b>16</b> from whom all the body, being fitted and knit together through that which every joint supplies, according to the working in measure of each individual part, makes the body increase to the building up of itself in love.</p>
+<p><b>16</b> from whom all the body, being fitted and knit together through that which every joint supplies, according to the working in measure of each individual part, makes the body increase to the building up of itself in love.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 14:15-31</h3>
-<p class="edition">World English Bible</p><p><b>15</b> If you love me, keep my commandments.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 14:15-31</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 14:15-31</h3><p><b>15</b> If you love me, keep my commandments.</p>
 <p><b>16</b> I will pray to the Father, and he will give you another Counselor, that he may be with you forever:</p>
 <p><b>17</b> the Spirit of truth, whom the world can’t receive, for it doesn’t see him and doesn’t know him. You know him, for he lives with you and will be in you.</p>
 <p><b>18</b> I will not leave you orphans. I will come to you.</p>
@@ -129,13 +139,49 @@
 <p><b>28</b> You heard how I told you, ‘I am going away, and I will come back to you.’ If you loved me, you would have rejoiced because I said ‘I am going to my Father;’ for the Father is greater than I.</p>
 <p><b>29</b> Now I have told you before it happens so that when it happens, you may believe.</p>
 <p><b>30</b> I will no more speak much with you, for the prince of the world comes, and he has nothing in me.</p>
-<p><b>31</b> But that the world may know that I love the Father, and as the Father commanded me, even so I do. Arise, let’s go from here.</p>
+<p><b>31</b> But that the world may know that I love the Father, and as the Father commanded me, even so I do. Arise, let’s go from here.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

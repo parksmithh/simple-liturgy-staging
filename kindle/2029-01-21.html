@@ -7,26 +7,36 @@
   <title>Sunday, January 21, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-01-21">Sunday, January 21, 2029</time></h1>
-<p class="occasion">Week of 3 Epiphany · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Give us grace, O Lord, to answer readily the call of our Savior Jesus Christ and proclaim to all people the Good News of his salvation, that we and the whole world may perceive the glory of his marvelous works; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>63:1-8(9-11), 98</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>103</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 47:1-15</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 10:19-31</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 5:2-18</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2029-01-21">Jan 21, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 3 Epiphany · Y1</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 63:1-8(9-11), 98"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>63:1-8(9-11), 98</strong></a>
+<a href="#evening" aria-label="Evening Psalms 103"><span class="single">Evening Psalms</span><strong><i>☾</i>103</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 47:1-15">Old Testament<strong>Isaiah 47:1-15</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 10:19-31">New Testament<strong>Hebrews 10:19-31</strong></a>
+<a href="#gospel" aria-label="Gospel John 5:2-18">Gospel<strong>John 5:2-18</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Third Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>Give us grace, O Lord, to answer readily the call of our Savior Jesus Christ and proclaim to all people the Good News of his salvation, that we and the whole world may perceive the glory of his marvelous works; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>63:1-8(9-11), 98</h3>
-<p class="edition">World English Bible</p><h3>Psalm 63</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>63:1-8(9-11), 98</span><span><i>☾</i>103</span></span><span class="one">63:1-8(9-11), 98</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 63</h3>
 <p><b>1</b> God, you are my God. I will earnestly seek you. My soul thirsts for you. My flesh longs for you, in a dry and weary land, where there is no water.</p>
 <p><b>2</b> So I have seen you in the sanctuary, watching your power and your glory.</p>
 <p><b>3</b> Because your loving kindness is better than life, my lips shall praise you.</p>
@@ -47,13 +57,13 @@
 <p><b>6</b> With trumpets and sound of the ram’s horn, make a joyful noise before the King, the LORD.</p>
 <p><b>7</b> Let the sea roar with its fullness; the world, and those who dwell therein.</p>
 <p><b>8</b> Let the rivers clap their hands. Let the mountains sing for joy together.</p>
-<p><b>9</b> Let them sing before the LORD, for he comes to judge the earth. He will judge the world with righteousness, and the peoples with equity.</p>
+<p><b>9</b> Let them sing before the LORD, for he comes to judge the earth. He will judge the world with righteousness, and the peoples with equity.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>103</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Praise the LORD, my soul! All that is within me, praise his holy name!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>63:1-8(9-11), 98</span><span><i>☾</i>103</span></span><span class="one">103</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 103</h3><p><b>1</b> Praise the LORD, my soul! All that is within me, praise his holy name!</p>
 <p><b>2</b> Praise the LORD, my soul, and don’t forget all his benefits,</p>
 <p><b>3</b> who forgives all your sins, who heals all your diseases,</p>
 <p><b>4</b> who redeems your life from destruction, who crowns you with loving kindness and tender mercies,</p>
@@ -74,13 +84,13 @@
 <p><b>19</b> The LORD has established his throne in the heavens. His kingdom rules over all.</p>
 <p><b>20</b> Praise the LORD, you angels of his, who are mighty in strength, who fulfill his word, obeying the voice of his word.</p>
 <p><b>21</b> Praise the LORD, all you armies of his, you servants of his, who do his pleasure.</p>
-<p><b>22</b> Praise the LORD, all you works of his, in all places of his dominion. Praise the LORD, my soul!</p>
+<p><b>22</b> Praise the LORD, all you works of his, in all places of his dominion. Praise the LORD, my soul!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 47:1-15</h3>
-<p class="edition">World English Bible</p><p><b>1</b> “Come down and sit in the dust, virgin daughter of Babylon. Sit on the ground without a throne, daughter of the Chaldeans. For you will no longer be called tender and delicate.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 47:1-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 47:1-15</h3><p><b>1</b> “Come down and sit in the dust, virgin daughter of Babylon. Sit on the ground without a throne, daughter of the Chaldeans. For you will no longer be called tender and delicate.</p>
 <p><b>2</b> Take the millstones and grind flour. Remove your veil, lift up your skirt, uncover your legs, and wade through the rivers.</p>
 <p><b>3</b> Your nakedness will be uncovered. Yes, your shame will be seen. I will take vengeance, and will spare no one.”</p>
 <p><b>4</b> Our Redeemer, the LORD of Armies is his name, is the Holy One of Israel.</p>
@@ -94,13 +104,13 @@
 <p><b>12</b> “Stand now with your enchantments and with the multitude of your sorceries, in which you have labored from your youth, as if you might profit, as if you might prevail.</p>
 <p><b>13</b> You are wearied in the multitude of your counsels. Now let the astrologers, the stargazers, and the monthly prognosticators stand up and save you from the things that will happen to you.</p>
 <p><b>14</b> Behold, they are like stubble. The fire will burn them. They won’t deliver themselves from the power of the flame. It won’t be a coal to warm at or a fire to sit by.</p>
-<p><b>15</b> The things that you labored in will be like this: those who have trafficked with you from your youth will each wander in his own way. There will be no one to save you.</p>
+<p><b>15</b> The things that you labored in will be like this: those who have trafficked with you from your youth will each wander in his own way. There will be no one to save you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 10:19-31</h3>
-<p class="edition">World English Bible</p><p><b>19</b> Having therefore, brothers, boldness to enter into the holy place by the blood of Jesus,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 10:19-31</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 10:19-31</h3><p><b>19</b> Having therefore, brothers, boldness to enter into the holy place by the blood of Jesus,</p>
 <p><b>20</b> by the way which he dedicated for us, a new and living way, through the veil, that is to say, his flesh,</p>
 <p><b>21</b> and having a great priest over God’s house,</p>
 <p><b>22</b> let’s draw near with a true heart in fullness of faith, having our hearts sprinkled from an evil conscience and having our body washed with pure water,</p>
@@ -112,13 +122,13 @@
 <p><b>28</b> A man who disregards Moses’ law dies without compassion on the word of two or three witnesses.</p>
 <p><b>29</b> How much worse punishment do you think he will be judged worthy of who has trodden under foot the Son of God, and has counted the blood of the covenant with which he was sanctified an unholy thing, and has insulted the Spirit of grace?</p>
 <p><b>30</b> For we know him who said, “Vengeance belongs to me. I will repay,” says the Lord. Again, “The Lord will judge his people.”</p>
-<p><b>31</b> It is a fearful thing to fall into the hands of the living God.</p>
+<p><b>31</b> It is a fearful thing to fall into the hands of the living God.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 5:2-18</h3>
-<p class="edition">World English Bible</p><p><b>2</b> Now in Jerusalem by the sheep gate, there is a pool, which is called in Hebrew, “Bethesda”, having five porches.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 5:2-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 5:2-18</h3><p><b>2</b> Now in Jerusalem by the sheep gate, there is a pool, which is called in Hebrew, “Bethesda”, having five porches.</p>
 <p><b>3</b> In these lay a great multitude of those who were sick, blind, lame, or paralyzed, waiting for the moving of the water;</p>
 <p><b>4</b> for an angel went down at certain times into the pool and stirred up the water. Whoever stepped in first after the stirring of the water was healed of whatever disease he had.</p>
 <p><b>5</b> A certain man was there who had been sick for thirty-eight years.</p>
@@ -134,13 +144,49 @@
 <p><b>15</b> The man went away, and told the Jews that it was Jesus who had made him well.</p>
 <p><b>16</b> For this cause the Jews persecuted Jesus and sought to kill him, because he did these things on the Sabbath.</p>
 <p><b>17</b> But Jesus answered them, “My Father is still working, so I am working, too.”</p>
-<p><b>18</b> For this cause therefore the Jews sought all the more to kill him, because he not only broke the Sabbath, but also called God his own Father, making himself equal with God.</p>
+<p><b>18</b> For this cause therefore the Jews sought all the more to kill him, because he not only broke the Sabbath, but also called God his own Father, making himself equal with God.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Tuesday, July 20, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-07-20">Tuesday, July 20, 2032</time></h1>
-<p class="occasion">Week of Proper 11 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, the fountain of all wisdom, you know our necessities before we ask and our ignorance in asking: Have compassion on our weakness, and mercifully give us those things which for our unworthiness we dare not, and for our blindness we cannot ask; through the worthiness of your Son Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>45</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>47, 48</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Joshua 8:1-22</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Romans 14:1-12</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 26:47-56</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2032-07-20">Jul 20, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 11 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 45"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>45</strong></a>
+<a href="#evening" aria-label="Evening Psalms 47, 48"><span class="single">Evening Psalms</span><strong><i>☾</i>47, 48</strong></a>
+<a href="#first" aria-label="Old Testament Joshua 8:1-22">Old Testament<strong>Joshua 8:1-22</strong></a>
+<a href="#second" aria-label="New Testament Romans 14:1-12">New Testament<strong>Romans 14:1-12</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 26:47-56">Gospel<strong>Matthew 26:47-56</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 11</span></h2>
+
+<div class="text prayer"><p>Almighty God, the fountain of all wisdom, you know our necessities before we ask and our ignorance in asking: Have compassion on our weakness, and mercifully give us those things which for our unworthiness we dare not, and for our blindness we cannot ask; through the worthiness of your Son Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>45</h3>
-<p class="edition">World English Bible</p><p><b>1</b> My heart overflows with a noble theme. I recite my verses for the king. My tongue is like the pen of a skillful writer.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>45</span><span><i>☾</i>47, 48</span></span><span class="one">45</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 45</h3><p><b>1</b> My heart overflows with a noble theme. I recite my verses for the king. My tongue is like the pen of a skillful writer.</p>
 <p><b>2</b> You are the most excellent of the sons of men. Grace has anointed your lips, therefore God has blessed you forever.</p>
 <p><b>3</b> Strap your sword on your thigh, O mighty one, in your splendor and your majesty.</p>
 <p><b>4</b> In your majesty ride on victoriously on behalf of truth, humility, and righteousness. Let your right hand display awesome deeds.</p>
@@ -42,13 +52,13 @@
 <p><b>14</b> She shall be led to the king in embroidered work. The virgins, her companions who follow her, shall be brought to you.</p>
 <p><b>15</b> With gladness and rejoicing they shall be led. They shall enter into the king’s palace.</p>
 <p><b>16</b> Your sons will take the place of your fathers. You shall make them princes in all the earth.</p>
-<p><b>17</b> I will make your name to be remembered in all generations. Therefore the peoples shall give you thanks forever and ever.</p>
+<p><b>17</b> I will make your name to be remembered in all generations. Therefore the peoples shall give you thanks forever and ever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>47, 48</h3>
-<p class="edition">World English Bible</p><h3>Psalm 47</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>45</span><span><i>☾</i>47, 48</span></span><span class="one">47, 48</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 47</h3>
 <p><b>1</b> Oh clap your hands, all you nations. Shout to God with the voice of triumph!</p>
 <p><b>2</b> For the LORD Most High is awesome. He is a great King over all the earth.</p>
 <p><b>3</b> He subdues nations under us, and peoples under our feet.</p>
@@ -72,13 +82,13 @@
 <p><b>11</b> Let Mount Zion be glad! Let the daughters of Judah rejoice because of your judgments.</p>
 <p><b>12</b> Walk about Zion, and go around her. Number its towers.</p>
 <p><b>13</b> Notice her bulwarks. Consider her palaces, that you may tell it to the next generation.</p>
-<p><b>14</b> For this God is our God forever and ever. He will be our guide even to death.</p>
+<p><b>14</b> For this God is our God forever and ever. He will be our guide even to death.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Joshua 8:1-22</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The LORD said to Joshua, “Don’t be afraid, and don’t be dismayed. Take all the warriors with you, and arise, go up to Ai. Behold, I have given into your hand the king of Ai, with his people, his city, and his land.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Joshua 8:1-22</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Joshua 8:1-22</h3><p><b>1</b> The LORD said to Joshua, “Don’t be afraid, and don’t be dismayed. Take all the warriors with you, and arise, go up to Ai. Behold, I have given into your hand the king of Ai, with his people, his city, and his land.</p>
 <p><b>2</b> You shall do to Ai and her king as you did to Jericho and her king, except you shall take its goods and its livestock for yourselves. Set an ambush for the city behind it.”</p>
 <p><b>3</b> So Joshua arose, with all the warriors, to go up to Ai. Joshua chose thirty thousand men, the mighty men of valor, and sent them out by night.</p>
 <p><b>4</b> He commanded them, saying, “Behold, you shall lie in ambush against the city, behind the city. Don’t go very far from the city, but all of you be ready.</p>
@@ -99,13 +109,13 @@
 <p><b>19</b> The ambush arose quickly out of their place, and they ran as soon as he had stretched out his hand and entered into the city and took it. They hurried and set the city on fire.</p>
 <p><b>20</b> When the men of Ai looked behind them, they saw, and behold, the smoke of the city ascended up to heaven, and they had no power to flee this way or that way. The people who fled to the wilderness turned back on the pursuers.</p>
 <p><b>21</b> When Joshua and all Israel saw that the ambush had taken the city, and that the smoke of the city ascended, then they turned back and killed the men of Ai.</p>
-<p><b>22</b> The others came out of the city against them, so they were in the middle of Israel, some on this side, and some on that side. They struck them, so that they let none of them remain or escape.</p>
+<p><b>22</b> The others came out of the city against them, so they were in the middle of Israel, some on this side, and some on that side. They struck them, so that they let none of them remain or escape.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Romans 14:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now accept one who is weak in faith, but not for disputes over opinions.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Romans 14:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Romans 14:1-12</h3><p><b>1</b> Now accept one who is weak in faith, but not for disputes over opinions.</p>
 <p><b>2</b> One man has faith to eat all things, but he who is weak eats only vegetables.</p>
 <p><b>3</b> Don’t let him who eats despise him who doesn’t eat. Don’t let him who doesn’t eat judge him who eats, for God has accepted him.</p>
 <p><b>4</b> Who are you who judge another’s servant? To his own lord he stands or falls. Yes, he will be made to stand, for God has power to make him stand.</p>
@@ -116,13 +126,13 @@
 <p><b>9</b> For to this end Christ died, rose, and lived again, that he might be Lord of both the dead and the living.</p>
 <p><b>10</b> But you, why do you judge your brother? Or you again, why do you despise your brother? For we will all stand before the judgment seat of Christ.</p>
 <p><b>11</b> For it is written, “‘As I live,’ says the Lord, ‘to me every knee will bow. Every tongue will confess to God.’”</p>
-<p><b>12</b> So then each one of us will give account of himself to God.</p>
+<p><b>12</b> So then each one of us will give account of himself to God.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 26:47-56</h3>
-<p class="edition">World English Bible</p><p><b>47</b> While he was still speaking, behold, Judas, one of the twelve, came, and with him a great multitude with swords and clubs, from the chief priests and elders of the people.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 26:47-56</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 26:47-56</h3><p><b>47</b> While he was still speaking, behold, Judas, one of the twelve, came, and with him a great multitude with swords and clubs, from the chief priests and elders of the people.</p>
 <p><b>48</b> Now he who betrayed him had given them a sign, saying, “Whoever I kiss, he is the one. Seize him.”</p>
 <p><b>49</b> Immediately he came to Jesus, and said, “Greetings, Rabbi!” and kissed him.</p>
 <p><b>50</b> Jesus said to him, “Friend, why are you here?” Then they came and laid hands on Jesus, and took him.</p>
@@ -131,13 +141,49 @@
 <p><b>53</b> Or do you think that I couldn’t ask my Father, and he would even now send me more than twelve legions of angels?</p>
 <p><b>54</b> How then would the Scriptures be fulfilled that it must be so?”</p>
 <p><b>55</b> In that hour Jesus said to the multitudes, “Have you come out as against a robber with swords and clubs to seize me? I sat daily in the temple teaching, and you didn’t arrest me.</p>
-<p><b>56</b> But all this has happened that the Scriptures of the prophets might be fulfilled.” Then all the disciples left him and fled.</p>
+<p><b>56</b> But all this has happened that the Scriptures of the prophets might be fulfilled.” Then all the disciples left him and fled.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Sunday, December 21, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-12-21">Sunday, December 21, 2036</time></h1>
-<p class="occasion">Week of 4 Advent · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Purify our conscience, Almighty God, by your daily visitation, that your Son Jesus Christ, at his coming, may find in us a mansion prepared for himself; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>24, 29</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>8, 84</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 42:1-12</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Ephesians 6:10-20</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 3:16-21</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2036-12-21">Dec 21, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 4 Advent · Y1</p>
+<img class="icon" src="lit-21-advent.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 24, 29"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>24, 29</strong></a>
+<a href="#evening" aria-label="Evening Psalms 8, 84"><span class="single">Evening Psalms</span><strong><i>☾</i>8, 84</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 42:1-12">Old Testament<strong>Isaiah 42:1-12</strong></a>
+<a href="#second" aria-label="New Testament Ephesians 6:10-20">New Testament<strong>Ephesians 6:10-20</strong></a>
+<a href="#gospel" aria-label="Gospel John 3:16-21">Gospel<strong>John 3:16-21</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fourth Sunday of Advent</span></h2>
+
+<div class="text prayer"><p>Purify our conscience, Almighty God, by your daily visitation, that your Son Jesus Christ, at his coming, may find in us a mansion prepared for himself; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>24, 29</h3>
-<p class="edition">World English Bible</p><h3>Psalm 24</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>24, 29</span><span><i>☾</i>8, 84</span></span><span class="one">24, 29</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 24</h3>
 <p><b>1</b> The earth is the LORD’s, with its fullness; the world, and those who dwell in it.</p>
 <p><b>2</b> For he has founded it on the seas, and established it on the floods.</p>
 <p><b>3</b> Who may ascend to the LORD’s hill? Who may stand in his holy place?</p>
@@ -48,13 +58,13 @@
 <p><b>8</b> The LORD’s voice shakes the wilderness. The LORD shakes the wilderness of Kadesh.</p>
 <p><b>9</b> The LORD’s voice makes the deer calve, and strips the forests bare. In his temple everything says, “Glory!”</p>
 <p><b>10</b> The LORD sat enthroned at the Flood. Yes, the LORD sits as King forever.</p>
-<p><b>11</b> The LORD will give strength to his people. The LORD will bless his people with peace.</p>
+<p><b>11</b> The LORD will give strength to his people. The LORD will bless his people with peace.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>8, 84</h3>
-<p class="edition">World English Bible</p><h3>Psalm 8</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>24, 29</span><span><i>☾</i>8, 84</span></span><span class="one">8, 84</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 8</h3>
 <p><b>1</b> LORD, our Lord, how majestic is your name in all the earth! You have set your glory above the heavens!</p>
 <p><b>2</b> From the lips of babes and infants you have established strength, because of your adversaries, that you might silence the enemy and the avenger.</p>
 <p><b>3</b> When I consider your heavens, the work of your fingers, the moon and the stars, which you have ordained,</p>
@@ -76,13 +86,13 @@
 <p><b>9</b> Behold, God our shield, look at the face of your anointed.</p>
 <p><b>10</b> For a day in your courts is better than a thousand. I would rather be a doorkeeper in the house of my God, than to dwell in the tents of wickedness.</p>
 <p><b>11</b> For the LORD God is a sun and a shield. The LORD will give grace and glory. He withholds no good thing from those who walk blamelessly.</p>
-<p><b>12</b> LORD of Armies, blessed is the man who trusts in you.</p>
+<p><b>12</b> LORD of Armies, blessed is the man who trusts in you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 42:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> “Behold, my servant, whom I uphold, my chosen, in whom my soul delights: I have put my Spirit on him. He will bring justice to the nations.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 42:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 42:1-12</h3><p><b>1</b> “Behold, my servant, whom I uphold, my chosen, in whom my soul delights: I have put my Spirit on him. He will bring justice to the nations.</p>
 <p><b>2</b> He will not shout, nor raise his voice, nor cause it to be heard in the street.</p>
 <p><b>3</b> He won’t break a bruised reed. He won’t quench a dimly burning wick. He will faithfully bring justice.</p>
 <p><b>4</b> He will not fail nor be discouraged, until he has set justice on the earth, and the islands wait for his law.”</p>
@@ -93,13 +103,13 @@
 <p><b>9</b> Behold, the former things have happened and I declare new things. I tell you about them before they come up.”</p>
 <p><b>10</b> Sing to the LORD a new song, and his praise from the end of the earth, you who go down to the sea, and all that is therein, the islands and their inhabitants.</p>
 <p><b>11</b> Let the wilderness and its cities raise their voices, with the villages that Kedar inhabits. Let the inhabitants of Sela sing. Let them shout from the top of the mountains!</p>
-<p><b>12</b> Let them give glory to the LORD, and declare his praise in the islands.</p>
+<p><b>12</b> Let them give glory to the LORD, and declare his praise in the islands.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Ephesians 6:10-20</h3>
-<p class="edition">World English Bible</p><p><b>10</b> Finally, be strong in the Lord and in the strength of his might.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Ephesians 6:10-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ephesians 6:10-20</h3><p><b>10</b> Finally, be strong in the Lord and in the strength of his might.</p>
 <p><b>11</b> Put on the whole armor of God, that you may be able to stand against the wiles of the devil.</p>
 <p><b>12</b> For our wrestling is not against flesh and blood, but against the principalities, against the powers, against the world’s rulers of the darkness of this age, and against the spiritual forces of wickedness in the heavenly places.</p>
 <p><b>13</b> Therefore put on the whole armor of God, that you may be able to withstand in the evil day, and having done all, to stand.</p>
@@ -109,24 +119,60 @@
 <p><b>17</b> And take the helmet of salvation, and the sword of the Spirit, which is the word of God;</p>
 <p><b>18</b> with all prayer and requests, praying at all times in the Spirit, and being watchful to this end in all perseverance and requests for all the saints.</p>
 <p><b>19</b> Pray for me, that utterance may be given to me in opening my mouth, to make known with boldness the mystery of the Good News,</p>
-<p><b>20</b> for which I am an ambassador in chains; that in it I may speak boldly, as I ought to speak.</p>
+<p><b>20</b> for which I am an ambassador in chains; that in it I may speak boldly, as I ought to speak.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 3:16-21</h3>
-<p class="edition">World English Bible</p><p><b>16</b> For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 3:16-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 3:16-21</h3><p><b>16</b> For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.</p>
 <p><b>17</b> For God didn’t send his Son into the world to judge the world, but that the world should be saved through him.</p>
 <p><b>18</b> He who believes in him is not judged. He who doesn’t believe has been judged already, because he has not believed in the name of the only born Son of God.</p>
 <p><b>19</b> This is the judgment, that the light has come into the world, and men loved the darkness rather than the light, for their works were evil.</p>
 <p><b>20</b> For everyone who does evil hates the light and doesn’t come to the light, lest his works would be exposed.</p>
-<p><b>21</b> But he who does the truth comes to the light, that his works may be revealed, that they have been done in God.”</p>
+<p><b>21</b> But he who does the truth comes to the light, that his works may be revealed, that they have been done in God.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

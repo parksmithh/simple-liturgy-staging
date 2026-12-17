@@ -7,26 +7,36 @@
   <title>Monday, April 14, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-04-14">Monday, April 14, 2025</time></h1>
-<p class="occasion">Holy Week · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, whose dear Son went not up to joy but first he suffered pain, and entered not into glory before he was crucified: Mercifully grant that we, walking in the way of the cross, may find it none other that the way of life and peace; through Jesus Christ your Son our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>51:1-18(19-20)</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>69:1-23</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Jeremiah 12:1-16</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Philippians 3:1-14</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 12:9-19</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2025-04-14">Apr 14, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Holy Week · Y1</p>
+<img class="icon" src="lit-30-crown-of-thorns.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 51:1-18(19-20)"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>51:1-18(19-20)</strong></a>
+<a href="#evening" aria-label="Evening Psalms 69:1-23"><span class="single">Evening Psalms</span><strong><i>☾</i>69:1-23</strong></a>
+<a href="#first" aria-label="Old Testament Jeremiah 12:1-16">Old Testament<strong>Jeremiah 12:1-16</strong></a>
+<a href="#second" aria-label="New Testament Philippians 3:1-14">New Testament<strong>Philippians 3:1-14</strong></a>
+<a href="#gospel" aria-label="Gospel John 12:9-19">Gospel<strong>John 12:9-19</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Monday in Holy Week</span></h2>
+
+<div class="text prayer"><p>Almighty God, whose dear Son went not up to joy but first he suffered pain, and entered not into glory before he was crucified: Mercifully grant that we, walking in the way of the cross, may find it none other that the way of life and peace; through Jesus Christ your Son our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>51:1-18(19-20)</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>51:1-18(19-20)</span><span><i>☾</i>69:1-23</span></span><span class="one">51:1-18(19-20)</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 51:1-18(19-20)</h3><p><b>1</b> Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions.</p>
 <p><b>2</b> Wash me thoroughly from my iniquity. Cleanse me from my sin.</p>
 <p><b>3</b> For I know my transgressions. My sin is constantly before me.</p>
 <p><b>4</b> Against you, and you only, I have sinned, and done that which is evil in your sight, so you may be proved right when you speak, and justified when you judge.</p>
@@ -44,13 +54,13 @@
 <p><b>16</b> For you don’t delight in sacrifice, or else I would give it. You have no pleasure in burnt offering.</p>
 <p><b>17</b> The sacrifices of God are a broken spirit. O God, you will not despise a broken and contrite heart.</p>
 <p><b>18</b> Do well in your good pleasure to Zion. Build the walls of Jerusalem.</p>
-<p><b>19</b> Then you will delight in the sacrifices of righteousness, in burnt offerings and in whole burnt offerings. Then they will offer bulls on your altar.</p>
+<p><b>19</b> Then you will delight in the sacrifices of righteousness, in burnt offerings and in whole burnt offerings. Then they will offer bulls on your altar.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>69:1-23</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Save me, God, for the waters have come up to my neck!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>51:1-18(19-20)</span><span><i>☾</i>69:1-23</span></span><span class="one">69:1-23</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 69:1-23</h3><p><b>1</b> Save me, God, for the waters have come up to my neck!</p>
 <p><b>2</b> I sink in deep mire, where there is no foothold. I have come into deep waters, where the floods overflow me.</p>
 <p><b>3</b> I am weary with my crying. My throat is dry. My eyes fail looking for my God.</p>
 <p><b>4</b> Those who hate me without a cause are more than the hairs of my head. Those who want to cut me off, being my enemies wrongfully, are mighty. I have to restore what I didn’t take away.</p>
@@ -72,13 +82,13 @@
 <p><b>20</b> Reproach has broken my heart, and I am full of heaviness. I looked for some to take pity, but there was none; for comforters, but I found none.</p>
 <p><b>21</b> They also gave me poison for my food. In my thirst, they gave me vinegar to drink.</p>
 <p><b>22</b> Let their table before them become a snare. May it become a retribution and a trap.</p>
-<p><b>23</b> Let their eyes be darkened, so that they can’t see. Let their backs be continually bent.</p>
+<p><b>23</b> Let their eyes be darkened, so that they can’t see. Let their backs be continually bent.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Jeremiah 12:1-16</h3>
-<p class="edition">World English Bible</p><p><b>1</b> You are righteous, LORD, when I contend with you; yet I would like to plead a case with you. Why does the way of the wicked prosper? Why are they all at ease who deal very treacherously?</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Jeremiah 12:1-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Jeremiah 12:1-16</h3><p><b>1</b> You are righteous, LORD, when I contend with you; yet I would like to plead a case with you. Why does the way of the wicked prosper? Why are they all at ease who deal very treacherously?</p>
 <p><b>2</b> You have planted them. Yes, they have taken root. They grow. Yes, they produce fruit. You are near in their mouth, and far from their heart.</p>
 <p><b>3</b> But you, LORD, know me. You see me, and test my heart toward you. Pull them out like sheep for the slaughter, and prepare them for the day of slaughter.</p>
 <p><b>4</b> How long will the land mourn, and the herbs of the whole country wither? Because of the wickedness of those who dwell therein, the animals and birds are consumed; because they said, “He won’t see our latter end.”</p>
@@ -93,13 +103,13 @@
 <p><b>13</b> They have sown wheat, and have reaped thorns. They have exhausted themselves, and profit nothing. You will be ashamed of your fruits, because of the LORD’s fierce anger.”</p>
 <p><b>14</b> The LORD says, “Concerning all my evil neighbors, who touch the inheritance which I have caused my people Israel to inherit: Behold, I will pluck them up from off their land, and will pluck up the house of Judah from among them.</p>
 <p><b>15</b> It will happen that after I have plucked them up, I will return and have compassion on them. I will bring them again, every man to his heritage, and every man to his land.</p>
-<p><b>16</b> It will happen, if they will diligently learn the ways of my people, to swear by my name, ‘As the LORD lives;’ even as they taught my people to swear by Baal, then they will be built up in the middle of my people.</p>
+<p><b>16</b> It will happen, if they will diligently learn the ways of my people, to swear by my name, ‘As the LORD lives;’ even as they taught my people to swear by Baal, then they will be built up in the middle of my people.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Philippians 3:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Finally, my brothers, rejoice in the Lord! To write the same things to you, to me indeed is not tiresome, but for you it is safe.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Philippians 3:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Philippians 3:1-14</h3><p><b>1</b> Finally, my brothers, rejoice in the Lord! To write the same things to you, to me indeed is not tiresome, but for you it is safe.</p>
 <p><b>2</b> Beware of the dogs; beware of the evil workers; beware of the false circumcision.</p>
 <p><b>3</b> For we are the circumcision, who worship God in the Spirit, and rejoice in Christ Jesus, and have no confidence in the flesh;</p>
 <p><b>4</b> though I myself might have confidence even in the flesh. If any other man thinks that he has confidence in the flesh, I yet more:</p>
@@ -112,13 +122,13 @@
 <p><b>11</b> if by any means I may attain to the resurrection from the dead.</p>
 <p><b>12</b> Not that I have already obtained, or am already made perfect; but I press on, that I may take hold of that for which also I was taken hold of by Christ Jesus.</p>
 <p><b>13</b> Brothers, I don’t regard myself as yet having taken hold, but one thing I do: forgetting the things which are behind and stretching forward to the things which are before,</p>
-<p><b>14</b> I press on toward the goal for the prize of the high calling of God in Christ Jesus.</p>
+<p><b>14</b> I press on toward the goal for the prize of the high calling of God in Christ Jesus.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 12:9-19</h3>
-<p class="edition">World English Bible</p><p><b>9</b> A large crowd therefore of the Jews learned that he was there; and they came, not for Jesus’ sake only, but that they might see Lazarus also, whom he had raised from the dead.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 12:9-19</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 12:9-19</h3><p><b>9</b> A large crowd therefore of the Jews learned that he was there; and they came, not for Jesus’ sake only, but that they might see Lazarus also, whom he had raised from the dead.</p>
 <p><b>10</b> But the chief priests conspired to put Lazarus to death also,</p>
 <p><b>11</b> because on account of him many of the Jews went away and believed in Jesus.</p>
 <p><b>12</b> On the next day a great multitude had come to the feast. When they heard that Jesus was coming to Jerusalem,</p>
@@ -128,13 +138,49 @@
 <p><b>16</b> His disciples didn’t understand these things at first, but when Jesus was glorified, then they remembered that these things were written about him, and that they had done these things to him.</p>
 <p><b>17</b> The multitude therefore that was with him when he called Lazarus out of the tomb and raised him from the dead was testifying about it.</p>
 <p><b>18</b> For this cause also the multitude went and met him, because they heard that he had done this sign.</p>
-<p><b>19</b> The Pharisees therefore said among themselves, “See how you accomplish nothing. Behold, the world has gone after him.”</p>
+<p><b>19</b> The Pharisees therefore said among themselves, “See how you accomplish nothing. Behold, the world has gone after him.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Thursday, February 5, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-02-05">Thursday, February 5, 2032</time></h1>
-<p class="occasion">Week of 4 Epiphany · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, you govern all things both in heaven and on earth: Mercifully hear the supplications of your people, and in our time grant us your peace; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>[70], 71</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>74</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 23:1-20</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 11:32-12:2</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 6:60-71</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2032-02-05">Feb 5, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 4 Epiphany · Y2</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms [70], 71"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>[70], 71</strong></a>
+<a href="#evening" aria-label="Evening Psalms 74"><span class="single">Evening Psalms</span><strong><i>☾</i>74</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 23:1-20">Old Testament<strong>Genesis 23:1-20</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 11:32-12:2">New Testament<strong>Hebrews 11:32-12:2</strong></a>
+<a href="#gospel" aria-label="Gospel John 6:60-71">Gospel<strong>John 6:60-71</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fourth Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, you govern all things both in heaven and on earth: Mercifully hear the supplications of your people, and in our time grant us your peace; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>[70], 71</h3>
-<p class="edition">World English Bible</p><h3>Psalm 70</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[70], 71</span><span><i>☾</i>74</span></span><span class="one">[70], 71</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 70</h3>
 <p><b>1</b> Hurry, God, to deliver me. Come quickly to help me, LORD.</p>
 <p><b>2</b> Let them be disappointed and confounded who seek my soul. Let those who desire my ruin be turned back in disgrace.</p>
 <p><b>3</b> Let them be turned because of their shame who say, “Aha! Aha!”</p>
@@ -56,13 +66,13 @@
 <p><b>21</b> Increase my honor and comfort me again.</p>
 <p><b>22</b> I will also praise you with the harp for your faithfulness, my God. I sing praises to you with the lyre, Holy One of Israel.</p>
 <p><b>23</b> My lips shall shout for joy! My soul, which you have redeemed, sings praises to you!</p>
-<p><b>24</b> My tongue will also talk about your righteousness all day long, for they are disappointed, and they are confounded, who want to harm me.</p>
+<p><b>24</b> My tongue will also talk about your righteousness all day long, for they are disappointed, and they are confounded, who want to harm me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>74</h3>
-<p class="edition">World English Bible</p><p><b>1</b> God, why have you rejected us forever? Why does your anger smolder against the sheep of your pasture?</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[70], 71</span><span><i>☾</i>74</span></span><span class="one">74</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 74</h3><p><b>1</b> God, why have you rejected us forever? Why does your anger smolder against the sheep of your pasture?</p>
 <p><b>2</b> Remember your congregation, which you purchased of old, which you have redeemed to be the tribe of your inheritance: Mount Zion, in which you have lived.</p>
 <p><b>3</b> Lift up your feet to the perpetual ruins, all the evil that the enemy has done in the sanctuary.</p>
 <p><b>4</b> Your adversaries have roared in the middle of your assembly. They have set up their standards as signs.</p>
@@ -84,13 +94,13 @@
 <p><b>20</b> Honor your covenant, for haunts of violence fill the dark places of the earth.</p>
 <p><b>21</b> Don’t let the oppressed return ashamed. Let the poor and needy praise your name.</p>
 <p><b>22</b> Arise, God! Plead your own cause. Remember how the foolish man mocks you all day.</p>
-<p><b>23</b> Don’t forget the voice of your adversaries. The tumult of those who rise up against you ascends continually.</p>
+<p><b>23</b> Don’t forget the voice of your adversaries. The tumult of those who rise up against you ascends continually.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 23:1-20</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Sarah lived one hundred twenty-seven years. This was the length of Sarah’s life.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 23:1-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 23:1-20</h3><p><b>1</b> Sarah lived one hundred twenty-seven years. This was the length of Sarah’s life.</p>
 <p><b>2</b> Sarah died in Kiriath Arba (also called Hebron), in the land of Canaan. Abraham came to mourn for Sarah, and to weep for her.</p>
 <p><b>3</b> Abraham rose up from before his dead and spoke to the children of Heth, saying,</p>
 <p><b>4</b> “I am a stranger and a foreigner living with you. Give me a possession of a burying-place with you, that I may bury my dead out of my sight.”</p>
@@ -109,13 +119,13 @@
 <p><b>17</b> So the field of Ephron, which was in Machpelah, which was before Mamre, the field, the cave which was in it, and all the trees that were in the field, that were in all of its borders, were deeded</p>
 <p><b>18</b> to Abraham for a possession in the presence of the children of Heth, before all who went in at the gate of his city.</p>
 <p><b>19</b> After this, Abraham buried Sarah his wife in the cave of the field of Machpelah before Mamre (that is, Hebron), in the land of Canaan.</p>
-<p><b>20</b> The field, and the cave that is in it, were deeded to Abraham by the children of Heth as a possession for a burial place.</p>
+<p><b>20</b> The field, and the cave that is in it, were deeded to Abraham by the children of Heth as a possession for a burial place.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 11:32-12:2</h3>
-<p class="edition">World English Bible</p><h3>Hebrews 11</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 11:32-12:2</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 11:32-12:2</h3><h3>Hebrews 11</h3>
 <p><b>32</b> What more shall I say? For the time would fail me if I told of Gideon, Barak, Samson, Jephthah, David, Samuel, and the prophets—</p>
 <p><b>33</b> who through faith subdued kingdoms, worked out righteousness, obtained promises, stopped the mouths of lions,</p>
 <p><b>34</b> quenched the power of fire, escaped the edge of the sword, from weakness were made strong, grew mighty in war, and caused foreign armies to flee.</p>
@@ -127,13 +137,13 @@
 <p><b>40</b> God having provided some better thing concerning us, so that apart from us they should not be made perfect.</p>
 <h3>Hebrews 12</h3>
 <p><b>1</b> Therefore let’s also, seeing we are surrounded by so great a cloud of witnesses, lay aside every weight and the sin which so easily entangles us, and let’s run with perseverance the race that is set before us,</p>
-<p><b>2</b> looking to Jesus, the author and perfecter of faith, who for the joy that was set before him endured the cross, despising its shame, and has sat down at the right hand of the throne of God.</p>
+<p><b>2</b> looking to Jesus, the author and perfecter of faith, who for the joy that was set before him endured the cross, despising its shame, and has sat down at the right hand of the throne of God.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 6:60-71</h3>
-<p class="edition">World English Bible</p><p><b>60</b> Therefore many of his disciples, when they heard this, said, “This is a hard saying! Who can listen to it?”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 6:60-71</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 6:60-71</h3><p><b>60</b> Therefore many of his disciples, when they heard this, said, “This is a hard saying! Who can listen to it?”</p>
 <p><b>61</b> But Jesus knowing in himself that his disciples murmured at this, said to them, “Does this cause you to stumble?</p>
 <p><b>62</b> Then what if you would see the Son of Man ascending to where he was before?</p>
 <p><b>63</b> It is the spirit who gives life. The flesh profits nothing. The words that I speak to you are spirit, and are life.</p>
@@ -144,13 +154,49 @@
 <p><b>68</b> Simon Peter answered him, “Lord, to whom would we go? You have the words of eternal life.</p>
 <p><b>69</b> We have come to believe and know that you are the Christ, the Son of the living God.”</p>
 <p><b>70</b> Jesus answered them, “Didn’t I choose you, the twelve, and one of you is a devil?”</p>
-<p><b>71</b> Now he spoke of Judas, the son of Simon Iscariot, for it was he who would betray him, being one of the twelve.</p>
+<p><b>71</b> Now he spoke of Judas, the son of Simon Iscariot, for it was he who would betray him, being one of the twelve.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

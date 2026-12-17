@@ -7,26 +7,36 @@
   <title>Tuesday, March 25, 2031 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2031-03-25">Tuesday, March 25, 2031</time></h1>
-<p class="occasion">The Annunciation · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Pour your grace into our hearts, O Lord, that we who have known the incarnation of your Son Jesus Christ, announced by an angel to the Virgin Mary, may by his cross and passion be brought to the glory of his resurrection; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>85, 87</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>110:1-5(6-7), 132</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 52:7-12</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 2:5-10</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 1:9-14</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span><span class="feast">The Annunciation</span>
+<br><time datetime="2031-03-25">Mar 25, 2031</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 4 Lent · Y1</p>
+<img class="icon" src="saint-03-st-mary.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 85, 87"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>85, 87</strong></a>
+<a href="#evening" aria-label="Evening Psalms 110:1-5(6-7), 132"><span class="single">Evening Psalms</span><strong><i>☾</i>110:1-5(6-7), 132</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 52:7-12">Old Testament<strong>Isaiah 52:7-12</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 2:5-10">New Testament<strong>Hebrews 2:5-10</strong></a>
+<a href="#gospel" aria-label="Gospel John 1:9-14">Gospel<strong>John 1:9-14</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for The Annunciation</span></h2>
+
+<div class="text prayer"><p>Pour your grace into our hearts, O Lord, that we who have known the incarnation of your Son Jesus Christ, announced by an angel to the Virgin Mary, may by his cross and passion be brought to the glory of his resurrection; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>85, 87</h3>
-<p class="edition">World English Bible</p><h3>Psalm 85</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>85, 87</span><span><i>☾</i>110:1-5(6-7), 132</span></span><span class="one">85, 87</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 85</h3>
 <p><b>1</b> LORD, you have been favorable to your land. You have restored the fortunes of Jacob.</p>
 <p><b>2</b> You have forgiven the iniquity of your people. You have covered all their sin. Selah.</p>
 <p><b>3</b> You have taken away all your wrath. You have turned from the fierceness of your anger.</p>
@@ -47,13 +57,13 @@
 <p><b>4</b> I will record Rahab and Babylon among those who acknowledge me. Behold, Philistia, Tyre, and also Ethiopia: “This one was born there.”</p>
 <p><b>5</b> Yes, of Zion it will be said, “This one and that one was born in her;” the Most High himself will establish her.</p>
 <p><b>6</b> The LORD will count, when he writes up the peoples, “This one was born there.” Selah.</p>
-<p><b>7</b> Those who sing as well as those who dance say, “All my springs are in you.”</p>
+<p><b>7</b> Those who sing as well as those who dance say, “All my springs are in you.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>110:1-5(6-7), 132</h3>
-<p class="edition">World English Bible</p><h3>Psalm 110</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>85, 87</span><span><i>☾</i>110:1-5(6-7), 132</span></span><span class="one">110:1-5(6-7), 132</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 110</h3>
 <p><b>1</b> The LORD says to my Lord, “Sit at my right hand, until I make your enemies your footstool for your feet.”</p>
 <p><b>2</b> The LORD will send out the rod of your strength out of Zion. Rule among your enemies.</p>
 <p><b>3</b> Your people offer themselves willingly in the day of your power, in holy array. Out of the womb of the morning, you have the dew of your youth.</p>
@@ -79,46 +89,82 @@
 <p><b>15</b> I will abundantly bless her provision. I will satisfy her poor with bread.</p>
 <p><b>16</b> I will also clothe her priests with salvation. Her saints will shout aloud for joy.</p>
 <p><b>17</b> I will make the horn of David to bud there. I have ordained a lamp for my anointed.</p>
-<p><b>18</b> I will clothe his enemies with shame, but on himself, his crown will shine.”</p>
+<p><b>18</b> I will clothe his enemies with shame, but on himself, his crown will shine.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 52:7-12</h3>
-<p class="edition">World English Bible</p><p><b>7</b> How beautiful on the mountains are the feet of him who brings good news, who publishes peace, who brings good news, who proclaims salvation, who says to Zion, “Your God reigns!”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 52:7-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 52:7-12</h3><p><b>7</b> How beautiful on the mountains are the feet of him who brings good news, who publishes peace, who brings good news, who proclaims salvation, who says to Zion, “Your God reigns!”</p>
 <p><b>8</b> Your watchmen lift up their voice. Together they sing; for they shall see eye to eye when the LORD returns to Zion.</p>
 <p><b>9</b> Break out into joy! Sing together, you waste places of Jerusalem; for the LORD has comforted his people. He has redeemed Jerusalem.</p>
 <p><b>10</b> The LORD has made his holy arm bare in the eyes of all the nations. All the ends of the earth have seen the salvation of our God.</p>
 <p><b>11</b> Depart! Depart! Go out from there! Touch no unclean thing! Go out from among her! Cleanse yourselves, you who carry the LORD’s vessels.</p>
-<p><b>12</b> For you shall not go out in haste, neither shall you go by flight; for the LORD will go before you, and the God of Israel will be your rear guard.</p>
+<p><b>12</b> For you shall not go out in haste, neither shall you go by flight; for the LORD will go before you, and the God of Israel will be your rear guard.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 2:5-10</h3>
-<p class="edition">World English Bible</p><p><b>5</b> For he didn’t subject the world to come, of which we speak, to angels.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 2:5-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 2:5-10</h3><p><b>5</b> For he didn’t subject the world to come, of which we speak, to angels.</p>
 <p><b>6</b> But one has somewhere testified, saying, “What is man, that you think of him? Or the son of man, that you care for him?</p>
 <p><b>7</b> You made him a little lower than the angels. You crowned him with glory and honor.</p>
 <p><b>8</b> You have put all things in subjection under his feet.” For in that he subjected all things to him, he left nothing that is not subject to him. But now we don’t yet see all things subjected to him.</p>
 <p><b>9</b> But we see him who has been made a little lower than the angels, Jesus, because of the suffering of death crowned with glory and honor, that by the grace of God he should taste of death for everyone.</p>
-<p><b>10</b> For it became him, for whom are all things and through whom are all things, in bringing many children to glory, to make the author of their salvation perfect through sufferings.</p>
+<p><b>10</b> For it became him, for whom are all things and through whom are all things, in bringing many children to glory, to make the author of their salvation perfect through sufferings.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 1:9-14</h3>
-<p class="edition">World English Bible</p><p><b>9</b> The true light that enlightens everyone was coming into the world.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 1:9-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 1:9-14</h3><p><b>9</b> The true light that enlightens everyone was coming into the world.</p>
 <p><b>10</b> He was in the world, and the world was made through him, and the world didn’t recognize him.</p>
 <p><b>11</b> He came to his own, and those who were his own didn’t receive him.</p>
 <p><b>12</b> But as many as received him, to them he gave the right to become God’s children, to those who believe in his name:</p>
 <p><b>13</b> who were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.</p>
-<p><b>14</b> The Word became flesh and lived among us. We saw his glory, such glory as of the only born Son of the Father, full of grace and truth.</p>
+<p><b>14</b> The Word became flesh and lived among us. We saw his glory, such glory as of the only born Son of the Father, full of grace and truth.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

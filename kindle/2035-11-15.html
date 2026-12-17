@@ -7,26 +7,36 @@
   <title>Thursday, November 15, 2035 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2035-11-15">Thursday, November 15, 2035</time></h1>
-<p class="occasion">Week of Proper 27 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, whose blessed Son came into the world that he might destroy the works of the devil and make us children of God and heirs of eternal life: Grant that, having this hope, we may purify ourselves as he is pure; that, when he comes again with power and great glory, we may be made like him in his eternal and glorious kingdom; where he lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>[83] or 23, 27</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>85, 86</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Maccabees 1:1-28</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 19:1-10</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 16:1-12</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2035-11-15">Nov 15, 2035</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 27 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms [83] or 23, 27"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>[83] or 23, 27</strong></a>
+<a href="#evening" aria-label="Evening Psalms 85, 86"><span class="single">Evening Psalms</span><strong><i>☾</i>85, 86</strong></a>
+<a href="#first" aria-label="Old Testament 1 Maccabees 1:1-28">Old Testament<strong>1 Maccabees 1:1-28</strong></a>
+<a href="#second" aria-label="New Testament Revelation 19:1-10">New Testament<strong>Revelation 19:1-10</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 16:1-12">Gospel<strong>Matthew 16:1-12</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 27</span></h2>
+
+<div class="text prayer"><p>O God, whose blessed Son came into the world that he might destroy the works of the devil and make us children of God and heirs of eternal life: Grant that, having this hope, we may purify ourselves as he is pure; that, when he comes again with power and great glory, we may be made like him in his eternal and glorious kingdom; where he lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>[83] or 23, 27</h3>
-<p class="edition">World English Bible</p><h3>Psalm 83</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[83] or 23, 27</span><span><i>☾</i>85, 86</span></span><span class="one">[83] or 23, 27</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 83</h3>
 <p><b>1</b> God, don’t keep silent. Don’t keep silent, and don’t be still, God.</p>
 <p><b>2</b> For, behold, your enemies are stirred up. Those who hate you have lifted up their heads.</p>
 <p><b>3</b> They conspire with cunning against your people. They plot against your cherished ones.</p>
@@ -59,13 +69,13 @@
 <p><b>11</b> Teach me your way, LORD. Lead me in a straight path, because of my enemies.</p>
 <p><b>12</b> Don’t deliver me over to the desire of my adversaries, for false witnesses have risen up against me, such as breathe out cruelty.</p>
 <p><b>13</b> I am still confident of this: I will see the goodness of the LORD in the land of the living.</p>
-<p><b>14</b> Wait for the LORD. Be strong, and let your heart take courage. Yes, wait for the LORD.</p>
+<p><b>14</b> Wait for the LORD. Be strong, and let your heart take courage. Yes, wait for the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>85, 86</h3>
-<p class="edition">World English Bible</p><h3>Psalm 85</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[83] or 23, 27</span><span><i>☾</i>85, 86</span></span><span class="one">85, 86</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 85</h3>
 <p><b>1</b> LORD, you have been favorable to your land. You have restored the fortunes of Jacob.</p>
 <p><b>2</b> You have forgiven the iniquity of your people. You have covered all their sin. Selah.</p>
 <p><b>3</b> You have taken away all your wrath. You have turned from the fierceness of your anger.</p>
@@ -96,13 +106,13 @@
 <p><b>14</b> God, the proud have risen up against me. A company of violent men have sought after my soul, and they don’t hold regard for you before them.</p>
 <p><b>15</b> But you, Lord, are a merciful and gracious God, slow to anger, and abundant in loving kindness and truth.</p>
 <p><b>16</b> Turn to me, and have mercy on me! Give your strength to your servant. Save the son of your servant.</p>
-<p><b>17</b> Show me a sign of your goodness, that those who hate me may see it, and be shamed, because you, LORD, have helped me, and comforted me.</p>
+<p><b>17</b> Show me a sign of your goodness, that those who hate me may see it, and be shamed, because you, LORD, have helped me, and comforted me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Maccabees 1:1-28</h3>
-<p class="edition">King James Version</p><p><b>1</b> And it happened, after that Alexander son of Philip, the Macedonian, who came out of the land of Chettiim, had smitten Darius king of the Persians and Medes, that he reigned in his stead, the first over Greece,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Maccabees 1:1-28</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">1 Maccabees 1:1-28</h3><p><b>1</b> And it happened, after that Alexander son of Philip, the Macedonian, who came out of the land of Chettiim, had smitten Darius king of the Persians and Medes, that he reigned in his stead, the first over Greece,</p>
 <p><b>2</b> And made many wars, and won many strong holds, and slew the kings of the earth,</p>
 <p><b>3</b> And went through to the ends of the earth, and took spoils of many nations, insomuch that the earth was quiet before him; whereupon he was exalted and his heart was lifted up.</p>
 <p><b>4</b> And he gathered a mighty strong host and ruled over countries, and nations, and kings, who became tributaries unto him.</p>
@@ -129,13 +139,13 @@
 <p><b>25</b> Therefore there was a great mourning in Israel, in every place where they were;</p>
 <p><b>26</b> So that the princes and elders mourned, the virgins and young men were made feeble, and the beauty of women was changed.</p>
 <p><b>27</b> Every bridegroom took up lamentation, and she that sat in the marriage chamber was in heaviness,</p>
-<p><b>28</b> The land also was moved for the inhabitants thereof, and all the house of Jacob was covered with confusion.</p>
+<p><b>28</b> The land also was moved for the inhabitants thereof, and all the house of Jacob was covered with confusion.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 19:1-10</h3>
-<p class="edition">World English Bible</p><p><b>1</b> After these things I heard something like a loud voice of a great multitude in heaven, saying, “Hallelujah! Salvation, power, and glory belong to our God;</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 19:1-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 19:1-10</h3><p><b>1</b> After these things I heard something like a loud voice of a great multitude in heaven, saying, “Hallelujah! Salvation, power, and glory belong to our God;</p>
 <p><b>2</b> for his judgments are true and righteous. For he has judged the great prostitute who corrupted the earth with her sexual immorality, and he has avenged the blood of his servants at her hand.”</p>
 <p><b>3</b> A second said, “Hallelujah! Her smoke goes up forever and ever.”</p>
 <p><b>4</b> The twenty-four elders and the four living creatures fell down and worshiped God who sits on the throne, saying, “Amen! Hallelujah!”</p>
@@ -144,13 +154,13 @@
 <p><b>7</b> Let’s rejoice and be exceedingly glad, and let’s give the glory to him. For the wedding of the Lamb has come, and his wife has made herself ready.”</p>
 <p><b>8</b> It was given to her that she would array herself in bright, pure, fine linen, for the fine linen is the righteous acts of the saints.</p>
 <p><b>9</b> He said to me, “Write, ‘Blessed are those who are invited to the wedding supper of the Lamb.’” He said to me, “These are true words of God.”</p>
-<p><b>10</b> I fell down before his feet to worship him. He said to me, “Look! Don’t do it! I am a fellow bondservant with you and with your brothers who hold the testimony of Jesus. Worship God, for the testimony of Jesus is the Spirit of Prophecy.”</p>
+<p><b>10</b> I fell down before his feet to worship him. He said to me, “Look! Don’t do it! I am a fellow bondservant with you and with your brothers who hold the testimony of Jesus. Worship God, for the testimony of Jesus is the Spirit of Prophecy.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 16:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The Pharisees and Sadducees came, and testing him, asked him to show them a sign from heaven.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 16:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 16:1-12</h3><p><b>1</b> The Pharisees and Sadducees came, and testing him, asked him to show them a sign from heaven.</p>
 <p><b>2</b> But he answered them, “When it is evening, you say, ‘It will be fair weather, for the sky is red.’</p>
 <p><b>3</b> In the morning, ‘It will be foul weather today, for the sky is red and threatening.’ Hypocrites! You know how to discern the appearance of the sky, but you can’t discern the signs of the times!</p>
 <p><b>4</b> An evil and adulterous generation seeks after a sign, and there will be no sign given to it, except the sign of the prophet Jonah.” He left them and departed.</p>
@@ -161,13 +171,49 @@
 <p><b>9</b> Don’t you yet perceive or remember the five loaves for the five thousand, and how many baskets you took up,</p>
 <p><b>10</b> or the seven loaves for the four thousand, and how many baskets you took up?</p>
 <p><b>11</b> How is it that you don’t perceive that I didn’t speak to you concerning bread? But beware of the yeast of the Pharisees and Sadducees.”</p>
-<p><b>12</b> Then they understood that he didn’t tell them to beware of the yeast of bread, but of the teaching of the Pharisees and Sadducees.</p>
+<p><b>12</b> Then they understood that he didn’t tell them to beware of the yeast of bread, but of the teaching of the Pharisees and Sadducees.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

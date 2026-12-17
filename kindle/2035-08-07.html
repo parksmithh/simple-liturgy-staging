@@ -7,26 +7,36 @@
   <title>Tuesday, August 7, 2035 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2035-08-07">Tuesday, August 7, 2035</time></h1>
-<p class="occasion">Week of Proper 13 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Let your continual mercy, O Lord, cleanse and defend your Church; and, because it cannot continue in safety without your help, protect and govern it always by your goodness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>78:1-39</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>78:40-72</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>2 Samuel 7:18-29</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 18:12-28</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 8:22-33</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2035-08-07">Aug 7, 2035</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 13 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 78:1-39"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>78:1-39</strong></a>
+<a href="#evening" aria-label="Evening Psalms 78:40-72"><span class="single">Evening Psalms</span><strong><i>☾</i>78:40-72</strong></a>
+<a href="#first" aria-label="Old Testament 2 Samuel 7:18-29">Old Testament<strong>2 Samuel 7:18-29</strong></a>
+<a href="#second" aria-label="New Testament Acts 18:12-28">New Testament<strong>Acts 18:12-28</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 8:22-33">Gospel<strong>Mark 8:22-33</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 13</span></h2>
+
+<div class="text prayer"><p>Let your continual mercy, O Lord, cleanse and defend your Church; and, because it cannot continue in safety without your help, protect and govern it always by your goodness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>78:1-39</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Hear my teaching, my people. Turn your ears to the words of my mouth.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>78:1-39</span><span><i>☾</i>78:40-72</span></span><span class="one">78:1-39</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 78:1-39</h3><p><b>1</b> Hear my teaching, my people. Turn your ears to the words of my mouth.</p>
 <p><b>2</b> I will open my mouth in a parable. I will utter dark sayings of old,</p>
 <p><b>3</b> which we have heard and known, and our fathers have told us.</p>
 <p><b>4</b> We will not hide them from their children, telling to the generation to come the praises of the LORD, his strength, and his wondrous deeds that he has done.</p>
@@ -64,13 +74,13 @@
 <p><b>36</b> But they flattered him with their mouth, and lied to him with their tongue.</p>
 <p><b>37</b> For their heart was not right with him, neither were they faithful in his covenant.</p>
 <p><b>38</b> But he, being merciful, forgave iniquity, and didn’t destroy them. Yes, many times he turned his anger away, and didn’t stir up all his wrath.</p>
-<p><b>39</b> He remembered that they were but flesh, a wind that passes away, and doesn’t come again.</p>
+<p><b>39</b> He remembered that they were but flesh, a wind that passes away, and doesn’t come again.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>78:40-72</h3>
-<p class="edition">World English Bible</p><p><b>40</b> How often they rebelled against him in the wilderness, and grieved him in the desert!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>78:1-39</span><span><i>☾</i>78:40-72</span></span><span class="one">78:40-72</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 78:40-72</h3><p><b>40</b> How often they rebelled against him in the wilderness, and grieved him in the desert!</p>
 <p><b>41</b> They turned again and tempted God, and provoked the Holy One of Israel.</p>
 <p><b>42</b> They didn’t remember his hand, nor the day when he redeemed them from the adversary;</p>
 <p><b>43</b> how he set his signs in Egypt, his wonders in the field of Zoan,</p>
@@ -102,13 +112,13 @@
 <p><b>69</b> He built his sanctuary like the heights, like the earth which he has established forever.</p>
 <p><b>70</b> He also chose David his servant, and took him from the sheepfolds;</p>
 <p><b>71</b> from following the ewes that have their young, he brought him to be the shepherd of Jacob, his people, and Israel, his inheritance.</p>
-<p><b>72</b> So he was their shepherd according to the integrity of his heart, and guided them by the skillfulness of his hands.</p>
+<p><b>72</b> So he was their shepherd according to the integrity of his heart, and guided them by the skillfulness of his hands.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>2 Samuel 7:18-29</h3>
-<p class="edition">World English Bible</p><p><b>18</b> Then David the king went in and sat before the LORD; and he said, “Who am I, Lord GOD, and what is my house, that you have brought me this far?</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">2 Samuel 7:18-29</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Samuel 7:18-29</h3><p><b>18</b> Then David the king went in and sat before the LORD; and he said, “Who am I, Lord GOD, and what is my house, that you have brought me this far?</p>
 <p><b>19</b> This was yet a small thing in your eyes, Lord GOD, but you have spoken also of your servant’s house for a great while to come; and this among men, Lord GOD!</p>
 <p><b>20</b> What more can David say to you? For you know your servant, Lord GOD.</p>
 <p><b>21</b> For your word’s sake, and according to your own heart, you have worked all this greatness, to make your servant know it.</p>
@@ -119,13 +129,13 @@
 <p><b>26</b> Let your name be magnified forever, saying, ‘The LORD of Armies is God over Israel; and the house of your servant David will be established before you.’</p>
 <p><b>27</b> For you, LORD of Armies, the God of Israel, have revealed to your servant, saying, ‘I will build you a house.’ Therefore your servant has found in his heart to pray this prayer to you.</p>
 <p><b>28</b> “Now, O Lord GOD, you are God, and your words are truth, and you have promised this good thing to your servant.</p>
-<p><b>29</b> Now therefore, let it please you to bless the house of your servant, that it may continue forever before you; for you, Lord GOD, have spoken it. Let the house of your servant be blessed forever with your blessing.”</p>
+<p><b>29</b> Now therefore, let it please you to bless the house of your servant, that it may continue forever before you; for you, Lord GOD, have spoken it. Let the house of your servant be blessed forever with your blessing.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 18:12-28</h3>
-<p class="edition">World English Bible</p><p><b>12</b> But when Gallio was proconsul of Achaia, the Jews with one accord rose up against Paul and brought him before the judgment seat,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 18:12-28</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 18:12-28</h3><p><b>12</b> But when Gallio was proconsul of Achaia, the Jews with one accord rose up against Paul and brought him before the judgment seat,</p>
 <p><b>13</b> saying, “This man persuades men to worship God contrary to the law.”</p>
 <p><b>14</b> But when Paul was about to open his mouth, Gallio said to the Jews, “If indeed it were a matter of wrong or of wicked crime, you Jews, it would be reasonable that I should bear with you;</p>
 <p><b>15</b> but if they are questions about words and names and your own law, look to it yourselves. For I don’t want to be a judge of these matters.”</p>
@@ -141,13 +151,13 @@
 <p><b>25</b> This man had been instructed in the way of the Lord; and being fervent in spirit, he spoke and taught accurately the things concerning Jesus, although he knew only the baptism of John.</p>
 <p><b>26</b> He began to speak boldly in the synagogue. But when Priscilla and Aquila heard him, they took him aside, and explained to him the way of God more accurately.</p>
 <p><b>27</b> When he had determined to pass over into Achaia, the brothers encouraged him; and wrote to the disciples to receive him. When he had come, he greatly helped those who had believed through grace;</p>
-<p><b>28</b> for he powerfully refuted the Jews, publicly showing by the Scriptures that Jesus was the Christ.</p>
+<p><b>28</b> for he powerfully refuted the Jews, publicly showing by the Scriptures that Jesus was the Christ.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 8:22-33</h3>
-<p class="edition">World English Bible</p><p><b>22</b> He came to Bethsaida. They brought a blind man to him and begged him to touch him.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 8:22-33</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 8:22-33</h3><p><b>22</b> He came to Bethsaida. They brought a blind man to him and begged him to touch him.</p>
 <p><b>23</b> He took hold of the blind man by the hand, and brought him out of the village. When he had spat on his eyes, and laid his hands on him, he asked him if he saw anything.</p>
 <p><b>24</b> He looked up, and said, “I see men, but I see them like walking trees.”</p>
 <p><b>25</b> Then again he laid his hands on his eyes. He looked intently, and was restored, and saw everyone clearly.</p>
@@ -158,13 +168,49 @@
 <p><b>30</b> He commanded them that they should tell no one about him.</p>
 <p><b>31</b> He began to teach them that the Son of Man must suffer many things, and be rejected by the elders, the chief priests, and the scribes, and be killed, and after three days rise again.</p>
 <p><b>32</b> He spoke to them openly. Peter took him and began to rebuke him.</p>
-<p><b>33</b> But he, turning around and seeing his disciples, rebuked Peter, and said, “Get behind me, Satan! For you have in mind not the things of God, but the things of men.”</p>
+<p><b>33</b> But he, turning around and seeing his disciples, rebuked Peter, and said, “Get behind me, Satan! For you have in mind not the things of God, but the things of men.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

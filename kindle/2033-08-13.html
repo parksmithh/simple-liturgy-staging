@@ -7,26 +7,36 @@
   <title>Saturday, August 13, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-08-13">Saturday, August 13, 2033</time></h1>
-<p class="occasion">Week of Proper 14 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Grant to us, Lord, we pray, the spirit to think and do always those things that are right, that we, who cannot exist without you, may by you be enabled to live according to your will; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>107:33-43, 108:1-6(7-13)</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>33</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>2 Samuel 16:1-23</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 22:17-29</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 11:1-11</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2033-08-13">Aug 13, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 14 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 107:33-43, 108:1-6(7-13)"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>107:33-43, 108:1-6(7-13)</strong></a>
+<a href="#evening" aria-label="Evening Psalms 33"><span class="single">Evening Psalms</span><strong><i>☾</i>33</strong></a>
+<a href="#first" aria-label="Old Testament 2 Samuel 16:1-23">Old Testament<strong>2 Samuel 16:1-23</strong></a>
+<a href="#second" aria-label="New Testament Acts 22:17-29">New Testament<strong>Acts 22:17-29</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 11:1-11">Gospel<strong>Mark 11:1-11</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 14</span></h2>
+
+<div class="text prayer"><p>Grant to us, Lord, we pray, the spirit to think and do always those things that are right, that we, who cannot exist without you, may by you be enabled to live according to your will; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>107:33-43, 108:1-6(7-13)</h3>
-<p class="edition">World English Bible</p><h3>Psalm 107</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>107:33-43, 108:1-6(7-13)</span><span><i>☾</i>33</span></span><span class="one">107:33-43, 108:1-6(7-13)</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 107</h3>
 <p><b>33</b> He turns rivers into a desert, water springs into a thirsty ground,</p>
 <p><b>34</b> and a fruitful land into a salt waste, for the wickedness of those who dwell in it.</p>
 <p><b>35</b> He turns a desert into a pool of water, and a dry land into water springs.</p>
@@ -51,13 +61,13 @@
 <p><b>10</b> Who will bring me into the fortified city? Who will lead me to Edom?</p>
 <p><b>11</b> Haven’t you rejected us, God? You don’t go out, God, with our armies.</p>
 <p><b>12</b> Give us help against the enemy, for the help of man is vain.</p>
-<p><b>13</b> Through God, we will do valiantly, for it is he who will tread down our enemies.</p>
+<p><b>13</b> Through God, we will do valiantly, for it is he who will tread down our enemies.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>33</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Rejoice in the LORD, you righteous! Praise is fitting for the upright.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>107:33-43, 108:1-6(7-13)</span><span><i>☾</i>33</span></span><span class="one">33</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 33</h3><p><b>1</b> Rejoice in the LORD, you righteous! Praise is fitting for the upright.</p>
 <p><b>2</b> Give thanks to the LORD with the lyre. Sing praises to him with the harp of ten strings.</p>
 <p><b>3</b> Sing to him a new song. Play skillfully with a shout of joy!</p>
 <p><b>4</b> For the LORD’s word is right. All his work is done in faithfulness.</p>
@@ -78,13 +88,13 @@
 <p><b>19</b> to deliver their soul from death, to keep them alive in famine.</p>
 <p><b>20</b> Our soul has waited for the LORD. He is our help and our shield.</p>
 <p><b>21</b> For our heart rejoices in him, because we have trusted in his holy name.</p>
-<p><b>22</b> Let your loving kindness be on us, LORD, since we have hoped in you.</p>
+<p><b>22</b> Let your loving kindness be on us, LORD, since we have hoped in you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>2 Samuel 16:1-23</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When David was a little past the top, behold, Ziba the servant of Mephibosheth met him with a couple of donkeys saddled, and on them two hundred loaves of bread, and one hundred clusters of raisins, and one hundred summer fruits, and a container of wine.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">2 Samuel 16:1-23</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Samuel 16:1-23</h3><p><b>1</b> When David was a little past the top, behold, Ziba the servant of Mephibosheth met him with a couple of donkeys saddled, and on them two hundred loaves of bread, and one hundred clusters of raisins, and one hundred summer fruits, and a container of wine.</p>
 <p><b>2</b> The king said to Ziba, “What do you mean by these?” Ziba said, “The donkeys are for the king’s household to ride on; and the bread and summer fruit for the young men to eat; and the wine, that those who are faint in the wilderness may drink.”</p>
 <p><b>3</b> The king said, “Where is your master’s son?” Ziba said to the king, “Behold, he is staying in Jerusalem; for he said, ‘Today the house of Israel will restore me the kingdom of my father.’”</p>
 <p><b>4</b> Then the king said to Ziba, “Behold, all that belongs to Mephibosheth is yours.” Ziba said, “I bow down. Let me find favor in your sight, my lord, O king.”</p>
@@ -106,13 +116,13 @@
 <p><b>20</b> Then Absalom said to Ahithophel, “Give your counsel what we shall do.”</p>
 <p><b>21</b> Ahithophel said to Absalom, “Go in to your father’s concubines that he has left to keep the house. Then all Israel will hear that you are abhorred by your father. Then the hands of all who are with you will be strong.”</p>
 <p><b>22</b> So they spread a tent for Absalom on the top of the house, and Absalom went in to his father’s concubines in the sight of all Israel.</p>
-<p><b>23</b> The counsel of Ahithophel, which he gave in those days, was as if a man inquired at the inner sanctuary of God. All the counsel of Ahithophel was like this both with David and with Absalom.</p>
+<p><b>23</b> The counsel of Ahithophel, which he gave in those days, was as if a man inquired at the inner sanctuary of God. All the counsel of Ahithophel was like this both with David and with Absalom.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 22:17-29</h3>
-<p class="edition">World English Bible</p><p><b>17</b> “When I had returned to Jerusalem and while I prayed in the temple, I fell into a trance</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 22:17-29</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 22:17-29</h3><p><b>17</b> “When I had returned to Jerusalem and while I prayed in the temple, I fell into a trance</p>
 <p><b>18</b> and saw him saying to me, ‘Hurry and get out of Jerusalem quickly, because they will not receive testimony concerning me from you.’</p>
 <p><b>19</b> I said, ‘Lord, they themselves know that I imprisoned and beat in every synagogue those who believed in you.</p>
 <p><b>20</b> When the blood of Stephen, your witness, was shed, I also was standing by, consenting to his death, and guarding the cloaks of those who killed him.’</p>
@@ -124,13 +134,13 @@
 <p><b>26</b> When the centurion heard it, he went to the commanding officer and told him, “Watch what you are about to do, for this man is a Roman!”</p>
 <p><b>27</b> The commanding officer came and asked him, “Tell me, are you a Roman?” He said, “Yes.”</p>
 <p><b>28</b> The commanding officer answered, “I bought my citizenship for a great price.” Paul said, “But I was born a Roman.”</p>
-<p><b>29</b> Immediately those who were about to examine him departed from him, and the commanding officer also was afraid when he realized that he was a Roman, because he had bound him.</p>
+<p><b>29</b> Immediately those who were about to examine him departed from him, and the commanding officer also was afraid when he realized that he was a Roman, because he had bound him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 11:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When they came near to Jerusalem, to Bethsphage and Bethany, at the Mount of Olives, he sent two of his disciples</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 11:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 11:1-11</h3><p><b>1</b> When they came near to Jerusalem, to Bethsphage and Bethany, at the Mount of Olives, he sent two of his disciples</p>
 <p><b>2</b> and said to them, “Go your way into the village that is opposite you. Immediately as you enter into it, you will find a young donkey tied, on which no one has sat. Untie him and bring him.</p>
 <p><b>3</b> If anyone asks you, ‘Why are you doing this?’ say, ‘The Lord needs him;’ and immediately he will send him back here.”</p>
 <p><b>4</b> They went away, and found a young donkey tied at the door outside in the open street, and they untied him.</p>
@@ -140,13 +150,49 @@
 <p><b>8</b> Many spread their garments on the way, and others were cutting down branches from the trees and spreading them on the road.</p>
 <p><b>9</b> Those who went in front and those who followed cried out, “Hosanna! Blessed is he who comes in the name of the Lord!</p>
 <p><b>10</b> Blessed is the kingdom of our father David that is coming in the name of the Lord! Hosanna in the highest!”</p>
-<p><b>11</b> Jesus entered into the temple in Jerusalem. When he had looked around at everything, it being now evening, he went out to Bethany with the twelve.</p>
+<p><b>11</b> Jesus entered into the temple in Jerusalem. When he had looked around at everything, it being now evening, he went out to Bethany with the twelve.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

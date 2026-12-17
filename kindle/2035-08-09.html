@@ -7,26 +7,36 @@
   <title>Thursday, August 9, 2035 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2035-08-09">Thursday, August 9, 2035</time></h1>
-<p class="occasion">Week of Proper 13 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Let your continual mercy, O Lord, cleanse and defend your Church; and, because it cannot continue in safety without your help, protect and govern it always by your goodness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>[83] or 145</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>85, 86</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>2 Samuel 11:1-27</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 19:11-20</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 9:2-13</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2035-08-09">Aug 9, 2035</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 13 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms [83] or 145"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>[83] or 145</strong></a>
+<a href="#evening" aria-label="Evening Psalms 85, 86"><span class="single">Evening Psalms</span><strong><i>☾</i>85, 86</strong></a>
+<a href="#first" aria-label="Old Testament 2 Samuel 11:1-27">Old Testament<strong>2 Samuel 11:1-27</strong></a>
+<a href="#second" aria-label="New Testament Acts 19:11-20">New Testament<strong>Acts 19:11-20</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 9:2-13">Gospel<strong>Mark 9:2-13</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 13</span></h2>
+
+<div class="text prayer"><p>Let your continual mercy, O Lord, cleanse and defend your Church; and, because it cannot continue in safety without your help, protect and govern it always by your goodness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>[83] or 145</h3>
-<p class="edition">World English Bible</p><p><b>1</b> God, don’t keep silent. Don’t keep silent, and don’t be still, God.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[83] or 145</span><span><i>☾</i>85, 86</span></span><span class="one">[83] or 145</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm [83] or 145</h3><p><b>1</b> God, don’t keep silent. Don’t keep silent, and don’t be still, God.</p>
 <p><b>2</b> For, behold, your enemies are stirred up. Those who hate you have lifted up their heads.</p>
 <p><b>3</b> They conspire with cunning against your people. They plot against your cherished ones.</p>
 <p><b>4</b> “Come,” they say, “let’s destroy them as a nation, that the name of Israel may be remembered no more.”</p>
@@ -43,13 +53,13 @@
 <p><b>15</b> so pursue them with your tempest, and terrify them with your storm.</p>
 <p><b>16</b> Fill their faces with confusion, that they may seek your name, LORD.</p>
 <p><b>17</b> Let them be disappointed and dismayed forever. Yes, let them be confounded and perish;</p>
-<p><b>18</b> that they may know that you alone, whose name is the LORD, are the Most High over all the earth.</p>
+<p><b>18</b> that they may know that you alone, whose name is the LORD, are the Most High over all the earth.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>85, 86</h3>
-<p class="edition">World English Bible</p><h3>Psalm 85</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[83] or 145</span><span><i>☾</i>85, 86</span></span><span class="one">85, 86</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 85</h3>
 <p><b>1</b> LORD, you have been favorable to your land. You have restored the fortunes of Jacob.</p>
 <p><b>2</b> You have forgiven the iniquity of your people. You have covered all their sin. Selah.</p>
 <p><b>3</b> You have taken away all your wrath. You have turned from the fierceness of your anger.</p>
@@ -80,13 +90,13 @@
 <p><b>14</b> God, the proud have risen up against me. A company of violent men have sought after my soul, and they don’t hold regard for you before them.</p>
 <p><b>15</b> But you, Lord, are a merciful and gracious God, slow to anger, and abundant in loving kindness and truth.</p>
 <p><b>16</b> Turn to me, and have mercy on me! Give your strength to your servant. Save the son of your servant.</p>
-<p><b>17</b> Show me a sign of your goodness, that those who hate me may see it, and be shamed, because you, LORD, have helped me, and comforted me.</p>
+<p><b>17</b> Show me a sign of your goodness, that those who hate me may see it, and be shamed, because you, LORD, have helped me, and comforted me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>2 Samuel 11:1-27</h3>
-<p class="edition">World English Bible</p><p><b>1</b> At the return of the year, at the time when kings go out, David sent Joab and his servants with him, and all Israel; and they destroyed the children of Ammon and besieged Rabbah. But David stayed at Jerusalem.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">2 Samuel 11:1-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Samuel 11:1-27</h3><p><b>1</b> At the return of the year, at the time when kings go out, David sent Joab and his servants with him, and all Israel; and they destroyed the children of Ammon and besieged Rabbah. But David stayed at Jerusalem.</p>
 <p><b>2</b> At evening, David arose from his bed and walked on the roof of the king’s house. From the roof, he saw a woman bathing, and the woman was very beautiful to look at.</p>
 <p><b>3</b> David sent and inquired after the woman. One said, “Isn’t this Bathsheba, the daughter of Eliam, Uriah the Hittite’s wife?”</p>
 <p><b>4</b> David sent messengers, and took her; and she came in to him, and he lay with her (for she was purified from her uncleanness); and she returned to her house.</p>
@@ -112,13 +122,13 @@
 <p><b>24</b> The shooters shot at your servants from off the wall; and some of the king’s servants are dead, and your servant Uriah the Hittite is also dead.”</p>
 <p><b>25</b> Then David said to the messenger, “Tell Joab, ‘Don’t let this thing displease you, for the sword devours one as well as another. Make your battle stronger against the city, and overthrow it.’ Encourage him.”</p>
 <p><b>26</b> When Uriah’s wife heard that Uriah her husband was dead, she mourned for her husband.</p>
-<p><b>27</b> When the mourning was past, David sent and took her home to his house, and she became his wife and bore him a son. But the thing that David had done displeased the LORD.</p>
+<p><b>27</b> When the mourning was past, David sent and took her home to his house, and she became his wife and bore him a son. But the thing that David had done displeased the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 19:11-20</h3>
-<p class="edition">World English Bible</p><p><b>11</b> God worked special miracles by the hands of Paul,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 19:11-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 19:11-20</h3><p><b>11</b> God worked special miracles by the hands of Paul,</p>
 <p><b>12</b> so that even handkerchiefs or aprons were carried away from his body to the sick, and the diseases departed from them, and the evil spirits went out.</p>
 <p><b>13</b> But some of the itinerant Jews, exorcists, took on themselves to invoke over those who had the evil spirits the name of the Lord Jesus, saying, “We adjure you by Jesus whom Paul preaches.”</p>
 <p><b>14</b> There were seven sons of one Sceva, a Jewish chief priest, who did this.</p>
@@ -127,13 +137,13 @@
 <p><b>17</b> This became known to all, both Jews and Greeks, who lived at Ephesus. Fear fell on them all, and the name of the Lord Jesus was magnified.</p>
 <p><b>18</b> Many also of those who had believed came, confessing and declaring their deeds.</p>
 <p><b>19</b> Many of those who practiced magical arts brought their books together and burned them in the sight of all. They counted their price, and found it to be fifty thousand pieces of silver.</p>
-<p><b>20</b> So the word of the Lord was growing and becoming mighty.</p>
+<p><b>20</b> So the word of the Lord was growing and becoming mighty.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 9:2-13</h3>
-<p class="edition">World English Bible</p><p><b>2</b> After six days Jesus took with him Peter, James, and John, and brought them up onto a high mountain privately by themselves, and he was changed into another form in front of them.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 9:2-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 9:2-13</h3><p><b>2</b> After six days Jesus took with him Peter, James, and John, and brought them up onto a high mountain privately by themselves, and he was changed into another form in front of them.</p>
 <p><b>3</b> His clothing became glistening, exceedingly white, like snow, such as no launderer on earth can whiten them.</p>
 <p><b>4</b> Elijah and Moses appeared to them, and they were talking with Jesus.</p>
 <p><b>5</b> Peter answered Jesus, “Rabbi, it is good for us to be here. Let’s make three tents: one for you, one for Moses, and one for Elijah.”</p>
@@ -144,13 +154,49 @@
 <p><b>10</b> They kept this saying to themselves, questioning what the “rising from the dead” meant.</p>
 <p><b>11</b> They asked him, saying, “Why do the scribes say that Elijah must come first?”</p>
 <p><b>12</b> He said to them, “Elijah indeed comes first, and restores all things. How is it written about the Son of Man, that he should suffer many things and be despised?</p>
-<p><b>13</b> But I tell you that Elijah has come, and they have also done to him whatever they wanted to, even as it is written about him.”</p>
+<p><b>13</b> But I tell you that Elijah has come, and they have also done to him whatever they wanted to, even as it is written about him.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Wednesday, January 15, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-01-15">Wednesday, January 15, 2025</time></h1>
-<p class="occasion">Week of 1 Epiphany · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Father in heaven, who at the baptism of Jesus in the River Jordan proclaimed him your beloved Son and anointed him with the Holy Spirit: Grant that all who are baptized into his Name may keep the covenant they have made, and boldly confess him as Lord and Savior; who with you and the Holy Spirit lives and reigns, one God, in glory everlasting. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:1-24</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>12, 13, 14</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 41:1-16</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Ephesians 2:1-10</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 1:29-45</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2025-01-15">Jan 15, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 1 Epiphany · Y1</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:1-24"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:1-24</strong></a>
+<a href="#evening" aria-label="Evening Psalms 12, 13, 14"><span class="single">Evening Psalms</span><strong><i>☾</i>12, 13, 14</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 41:1-16">Old Testament<strong>Isaiah 41:1-16</strong></a>
+<a href="#second" aria-label="New Testament Ephesians 2:1-10">New Testament<strong>Ephesians 2:1-10</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 1:29-45">Gospel<strong>Mark 1:29-45</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for First Sunday after the Epiphany: The Baptism of our Lord</span></h2>
+
+<div class="text prayer"><p>Father in heaven, who at the baptism of Jesus in the River Jordan proclaimed him your beloved Son and anointed him with the Holy Spirit: Grant that all who are baptized into his Name may keep the covenant they have made, and boldly confess him as Lord and Savior; who with you and the Holy Spirit lives and reigns, one God, in glory everlasting. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:1-24</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Blessed are those whose ways are blameless, who walk according to the LORD’s law.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:1-24</span><span><i>☾</i>12, 13, 14</span></span><span class="one">119:1-24</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:1-24</h3><p><b>1</b> Blessed are those whose ways are blameless, who walk according to the LORD’s law.</p>
 <p><b>2</b> Blessed are those who keep his statutes, who seek him with their whole heart.</p>
 <p><b>3</b> Yes, they do nothing wrong. They walk in his ways.</p>
 <p><b>4</b> You have commanded your precepts, that we should fully obey them.</p>
@@ -49,13 +59,13 @@
 <p><b>21</b> You have rebuked the proud who are cursed, who wander from your commandments.</p>
 <p><b>22</b> Take reproach and contempt away from me, for I have kept your statutes.</p>
 <p><b>23</b> Though princes sit and slander me, your servant will meditate on your statutes.</p>
-<p><b>24</b> Indeed your statutes are my delight, and my counselors.</p>
+<p><b>24</b> Indeed your statutes are my delight, and my counselors.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>12, 13, 14</h3>
-<p class="edition">World English Bible</p><h3>Psalm 12</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:1-24</span><span><i>☾</i>12, 13, 14</span></span><span class="one">12, 13, 14</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 12</h3>
 <p><b>1</b> Help, LORD; for the godly man ceases. For the faithful fail from among the children of men.</p>
 <p><b>2</b> Everyone lies to his neighbor. They speak with flattering lips, and with a double heart.</p>
 <p><b>3</b> May the LORD cut off all flattering lips, and the tongue that boasts,</p>
@@ -78,13 +88,13 @@
 <p><b>4</b> Have all the workers of iniquity no knowledge, who eat up my people as they eat bread, and don’t call on the LORD?</p>
 <p><b>5</b> There they were in great fear, for God is in the generation of the righteous.</p>
 <p><b>6</b> You frustrate the plan of the poor, because the LORD is his refuge.</p>
-<p><b>7</b> Oh that the salvation of Israel would come out of Zion! When the LORD restores the fortunes of his people, then Jacob shall rejoice, and Israel shall be glad.</p>
+<p><b>7</b> Oh that the salvation of Israel would come out of Zion! When the LORD restores the fortunes of his people, then Jacob shall rejoice, and Israel shall be glad.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 41:1-16</h3>
-<p class="edition">World English Bible</p><p><b>1</b> “Keep silent before me, islands, and let the peoples renew their strength. Let them come near, then let them speak. Let’s meet together for judgment.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 41:1-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 41:1-16</h3><p><b>1</b> “Keep silent before me, islands, and let the peoples renew their strength. Let them come near, then let them speak. Let’s meet together for judgment.</p>
 <p><b>2</b> Who has raised up one from the east? Who called him to his feet in righteousness? He hands over nations to him and makes him rule over kings. He gives them like the dust to his sword, like the driven stubble to his bow.</p>
 <p><b>3</b> He pursues them and passes by safely, even by a way that he had not gone with his feet.</p>
 <p><b>4</b> Who has worked and done it, calling the generations from the beginning? I, the LORD, the first, and with the last, I am he.”</p>
@@ -99,13 +109,13 @@
 <p><b>13</b> For I, the LORD your God, will hold your right hand, saying to you, ‘Don’t be afraid. I will help you.’</p>
 <p><b>14</b> Don’t be afraid, you worm Jacob, and you men of Israel. I will help you,” says the LORD. “Your Redeemer is the Holy One of Israel.</p>
 <p><b>15</b> Behold, I have made you into a new sharp threshing instrument with teeth. You will thresh the mountains, and beat them small, and will make the hills like chaff.</p>
-<p><b>16</b> You will winnow them, and the wind will carry them away, and the whirlwind will scatter them. You will rejoice in the LORD. You will glory in the Holy One of Israel.</p>
+<p><b>16</b> You will winnow them, and the wind will carry them away, and the whirlwind will scatter them. You will rejoice in the LORD. You will glory in the Holy One of Israel.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Ephesians 2:1-10</h3>
-<p class="edition">World English Bible</p><p><b>1</b> You were made alive when you were dead in transgressions and sins,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Ephesians 2:1-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ephesians 2:1-10</h3><p><b>1</b> You were made alive when you were dead in transgressions and sins,</p>
 <p><b>2</b> in which you once walked according to the course of this world, according to the prince of the power of the air, the spirit who now works in the children of disobedience.</p>
 <p><b>3</b> We also all once lived among them in the lusts of our flesh, doing the desires of the flesh and of the mind, and were by nature children of wrath, even as the rest.</p>
 <p><b>4</b> But God, being rich in mercy, for his great love with which he loved us,</p>
@@ -114,13 +124,13 @@
 <p><b>7</b> that in the ages to come he might show the exceeding riches of his grace in kindness toward us in Christ Jesus;</p>
 <p><b>8</b> for by grace you have been saved through faith, and that not of yourselves; it is the gift of God,</p>
 <p><b>9</b> not of works, that no one would boast.</p>
-<p><b>10</b> For we are his workmanship, created in Christ Jesus for good works, which God prepared before that we would walk in them.</p>
+<p><b>10</b> For we are his workmanship, created in Christ Jesus for good works, which God prepared before that we would walk in them.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 1:29-45</h3>
-<p class="edition">World English Bible</p><p><b>29</b> Immediately, when they had come out of the synagogue, they came into the house of Simon and Andrew, with James and John.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 1:29-45</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 1:29-45</h3><p><b>29</b> Immediately, when they had come out of the synagogue, they came into the house of Simon and Andrew, with James and John.</p>
 <p><b>30</b> Now Simon’s wife’s mother lay sick with a fever, and immediately they told him about her.</p>
 <p><b>31</b> He came and took her by the hand and raised her up. The fever left her immediately, and she served them.</p>
 <p><b>32</b> At evening, when the sun had set, they brought to him all who were sick and those who were possessed by demons.</p>
@@ -136,13 +146,49 @@
 <p><b>42</b> When he had said this, immediately the leprosy departed from him and he was made clean.</p>
 <p><b>43</b> He strictly warned him and immediately sent him out,</p>
 <p><b>44</b> and said to him, “See that you say nothing to anybody, but go show yourself to the priest and offer for your cleansing the things which Moses commanded, for a testimony to them.”</p>
-<p><b>45</b> But he went out, and began to proclaim it much, and to spread about the matter, so that Jesus could no more openly enter into a city, but was outside in desert places. People came to him from everywhere.</p>
+<p><b>45</b> But he went out, and began to proclaim it much, and to spread about the matter, so that Jesus could no more openly enter into a city, but was outside in desert places. People came to him from everywhere.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

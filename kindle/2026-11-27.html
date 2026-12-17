@@ -7,26 +7,36 @@
   <title>Friday, November 27, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-11-27">Friday, November 27, 2026</time></h1>
-<p class="occasion">Week of Proper 29 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, whose will it is to restore all things in your well-beloved Son, the King of kings and Lord of lords: Mercifully grant that the peoples of the earth, divided and enslaved by sin, may be freed and brought together under his most gracious rule; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>140, 142</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>141, 143:1-11(12)</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Zechariah 14:1-11</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Romans 15:7-13</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 19:28-40</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2026-11-27">Nov 27, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 29 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 140, 142"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>140, 142</strong></a>
+<a href="#evening" aria-label="Evening Psalms 141, 143:1-11(12)"><span class="single">Evening Psalms</span><strong><i>☾</i>141, 143:1-11(12)</strong></a>
+<a href="#first" aria-label="Old Testament Zechariah 14:1-11">Old Testament<strong>Zechariah 14:1-11</strong></a>
+<a href="#second" aria-label="New Testament Romans 15:7-13">New Testament<strong>Romans 15:7-13</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 19:28-40">Gospel<strong>Luke 19:28-40</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 29</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, whose will it is to restore all things in your well-beloved Son, the King of kings and Lord of lords: Mercifully grant that the peoples of the earth, divided and enslaved by sin, may be freed and brought together under his most gracious rule; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>140, 142</h3>
-<p class="edition">World English Bible</p><h3>Psalm 140</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>140, 142</span><span><i>☾</i>141, 143:1-11(12)</span></span><span class="one">140, 142</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 140</h3>
 <p><b>1</b> Deliver me, LORD, from evil men. Preserve me from violent men:</p>
 <p><b>2</b> those who devise mischief in their hearts. They continually gather themselves together for war.</p>
 <p><b>3</b> They have sharpened their tongues like a serpent. Viper’s poison is under their lips. Selah.</p>
@@ -47,13 +57,13 @@
 <p><b>4</b> Look on my right, and see; for there is no one who is concerned for me. Refuge has fled from me. No one cares for my soul.</p>
 <p><b>5</b> I cried to you, LORD. I said, “You are my refuge, my portion in the land of the living.”</p>
 <p><b>6</b> Listen to my cry, for I am in desperate need. Deliver me from my persecutors, for they are too strong for me.</p>
-<p><b>7</b> Bring my soul out of prison, that I may give thanks to your name. The righteous will surround me, for you will be good to me.</p>
+<p><b>7</b> Bring my soul out of prison, that I may give thanks to your name. The righteous will surround me, for you will be good to me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>141, 143:1-11(12)</h3>
-<p class="edition">World English Bible</p><h3>Psalm 141</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>140, 142</span><span><i>☾</i>141, 143:1-11(12)</span></span><span class="one">141, 143:1-11(12)</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 141</h3>
 <p><b>1</b> LORD, I have called on you. Come to me quickly! Listen to my voice when I call to you.</p>
 <p><b>2</b> Let my prayer be set before you like incense; the lifting up of my hands like the evening sacrifice.</p>
 <p><b>3</b> Set a watch, LORD, before my mouth. Keep the door of my lips.</p>
@@ -76,13 +86,13 @@
 <p><b>9</b> Deliver me, LORD, from my enemies. I flee to you to hide me.</p>
 <p><b>10</b> Teach me to do your will, for you are my God. Your Spirit is good. Lead me in the land of uprightness.</p>
 <p><b>11</b> Revive me, LORD, for your name’s sake. In your righteousness, bring my soul out of trouble.</p>
-<p><b>12</b> In your loving kindness, cut off my enemies, and destroy all those who afflict my soul, for I am your servant.</p>
+<p><b>12</b> In your loving kindness, cut off my enemies, and destroy all those who afflict my soul, for I am your servant.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Zechariah 14:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Behold, a day of the LORD comes, when your plunder will be divided within you.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Zechariah 14:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Zechariah 14:1-11</h3><p><b>1</b> Behold, a day of the LORD comes, when your plunder will be divided within you.</p>
 <p><b>2</b> For I will gather all nations against Jerusalem to battle; and the city will be taken, the houses rifled, and the women ravished. Half of the city will go out into captivity, and the rest of the people will not be cut off from the city.</p>
 <p><b>3</b> Then the LORD will go out and fight against those nations, as when he fought in the day of battle.</p>
 <p><b>4</b> His feet will stand in that day on the Mount of Olives, which is before Jerusalem on the east; and the Mount of Olives will be split in two from east to west, making a very great valley. Half of the mountain will move toward the north, and half of it toward the south.</p>
@@ -92,25 +102,25 @@
 <p><b>8</b> It will happen in that day that living waters will go out from Jerusalem, half of them toward the eastern sea, and half of them toward the western sea. It will be so in summer and in winter.</p>
 <p><b>9</b> The LORD will be King over all the earth. In that day the LORD will be one, and his name one.</p>
 <p><b>10</b> All the land will be made like the Arabah, from Geba to Rimmon south of Jerusalem; and she will be lifted up and will dwell in her place, from Benjamin’s gate to the place of the first gate, to the corner gate, and from the tower of Hananel to the king’s wine presses.</p>
-<p><b>11</b> Men will dwell therein, and there will be no more curse; but Jerusalem will dwell safely.</p>
+<p><b>11</b> Men will dwell therein, and there will be no more curse; but Jerusalem will dwell safely.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Romans 15:7-13</h3>
-<p class="edition">World English Bible</p><p><b>7</b> Therefore accept one another, even as Christ also accepted you, to the glory of God.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Romans 15:7-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Romans 15:7-13</h3><p><b>7</b> Therefore accept one another, even as Christ also accepted you, to the glory of God.</p>
 <p><b>8</b> Now I say that Christ has been made a servant of the circumcision for the truth of God, that he might confirm the promises given to the fathers,</p>
 <p><b>9</b> and that the Gentiles might glorify God for his mercy. As it is written, “Therefore I will give praise to you among the Gentiles and sing to your name.”</p>
 <p><b>10</b> Again he says, “Rejoice, you Gentiles, with his people.”</p>
 <p><b>11</b> Again, “Praise the Lord, all you Gentiles! Let all the peoples praise him.”</p>
 <p><b>12</b> Again, Isaiah says, “There will be the root of Jesse, he who arises to rule over the Gentiles; in him the Gentiles will hope.”</p>
-<p><b>13</b> Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope in the power of the Holy Spirit.</p>
+<p><b>13</b> Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope in the power of the Holy Spirit.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 19:28-40</h3>
-<p class="edition">World English Bible</p><p><b>28</b> Having said these things, he went on ahead, going up to Jerusalem.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 19:28-40</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 19:28-40</h3><p><b>28</b> Having said these things, he went on ahead, going up to Jerusalem.</p>
 <p><b>29</b> When he came near to Bethsphage and Bethany, at the mountain that is called Olivet, he sent two of his disciples,</p>
 <p><b>30</b> saying, “Go your way into the village on the other side, in which, as you enter, you will find a colt tied, which no man has ever sat upon. Untie it and bring it.</p>
 <p><b>31</b> If anyone asks you, ‘Why are you untying it?’ say to him: ‘The Lord needs it.’”</p>
@@ -122,13 +132,49 @@
 <p><b>37</b> As he was now getting near, at the descent of the Mount of Olives, the whole multitude of the disciples began to rejoice and praise God with a loud voice for all the mighty works which they had seen,</p>
 <p><b>38</b> saying, “Blessed is the King who comes in the name of the Lord! Peace in heaven, and glory in the highest!”</p>
 <p><b>39</b> Some of the Pharisees from the multitude said to him, “Teacher, rebuke your disciples!”</p>
-<p><b>40</b> He answered them, “I tell you that if these were silent, the stones would cry out.”</p>
+<p><b>40</b> He answered them, “I tell you that if these were silent, the stones would cry out.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

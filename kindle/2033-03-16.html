@@ -7,26 +7,36 @@
   <title>Wednesday, March 16, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-03-16">Wednesday, March 16, 2033</time></h1>
-<p class="occasion">Week of 2 Lent · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, whose glory it is always to have mercy: Be gracious to all who have gone astray from your ways, and bring them again with penitent hearts and steadfast faith to embrace and hold fast the unchangeable truth of your Word, Jesus Christ your Son; who with you and the Holy Spirit lives and reigns, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>72</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>119:73-96</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Jeremiah 3:6-18</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Romans 1:28-2:11</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 5:1-18</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2033-03-16">Mar 16, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 2 Lent · Y1</p>
+<img class="icon" src="lit-37-prayer.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 72"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>72</strong></a>
+<a href="#evening" aria-label="Evening Psalms 119:73-96"><span class="single">Evening Psalms</span><strong><i>☾</i>119:73-96</strong></a>
+<a href="#first" aria-label="Old Testament Jeremiah 3:6-18">Old Testament<strong>Jeremiah 3:6-18</strong></a>
+<a href="#second" aria-label="New Testament Romans 1:28-2:11">New Testament<strong>Romans 1:28-2:11</strong></a>
+<a href="#gospel" aria-label="Gospel John 5:1-18">Gospel<strong>John 5:1-18</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Second Sunday in Lent</span></h2>
+
+<div class="text prayer"><p>O God, whose glory it is always to have mercy: Be gracious to all who have gone astray from your ways, and bring them again with penitent hearts and steadfast faith to embrace and hold fast the unchangeable truth of your Word, Jesus Christ your Son; who with you and the Holy Spirit lives and reigns, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>72</h3>
-<p class="edition">World English Bible</p><p><b>1</b> God, give the king your justice; your righteousness to the royal son.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>72</span><span><i>☾</i>119:73-96</span></span><span class="one">72</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 72</h3><p><b>1</b> God, give the king your justice; your righteousness to the royal son.</p>
 <p><b>2</b> He will judge your people with righteousness, and your poor with justice.</p>
 <p><b>3</b> The mountains shall bring prosperity to the people. The hills bring the fruit of righteousness.</p>
 <p><b>4</b> He will judge the poor of the people. He will save the children of the needy, and will break the oppressor in pieces.</p>
@@ -45,13 +55,13 @@
 <p><b>17</b> His name endures forever. His name continues as long as the sun. Men shall be blessed by him. All nations will call him blessed.</p>
 <p><b>18</b> Praise be to the LORD God, the God of Israel, who alone does marvelous deeds.</p>
 <p><b>19</b> Blessed be his glorious name forever! Let the whole earth be filled with his glory! Amen and amen.</p>
-<p><b>20</b> This ends the prayers by David, the son of Jesse.</p>
+<p><b>20</b> This ends the prayers by David, the son of Jesse.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>119:73-96</h3>
-<p class="edition">World English Bible</p><p><b>73</b> Your hands have made me and formed me. Give me understanding, that I may learn your commandments.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>72</span><span><i>☾</i>119:73-96</span></span><span class="one">119:73-96</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:73-96</h3><p><b>73</b> Your hands have made me and formed me. Give me understanding, that I may learn your commandments.</p>
 <p><b>74</b> Those who fear you will see me and be glad, because I have put my hope in your word.</p>
 <p><b>75</b> LORD, I know that your judgments are righteous, that in faithfulness you have afflicted me.</p>
 <p><b>76</b> Please let your loving kindness be for my comfort, according to your word to your servant.</p>
@@ -74,13 +84,13 @@
 <p><b>93</b> I will never forget your precepts, for with them, you have revived me.</p>
 <p><b>94</b> I am yours. Save me, for I have sought your precepts.</p>
 <p><b>95</b> The wicked have waited for me, to destroy me. I will consider your statutes.</p>
-<p><b>96</b> I have seen a limit to all perfection, but your commands are boundless.</p>
+<p><b>96</b> I have seen a limit to all perfection, but your commands are boundless.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Jeremiah 3:6-18</h3>
-<p class="edition">World English Bible</p><p><b>6</b> Moreover, the LORD said to me in the days of Josiah the king, “Have you seen that which backsliding Israel has done? She has gone up on every high mountain and under every green tree, and has played the prostitute there.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Jeremiah 3:6-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Jeremiah 3:6-18</h3><p><b>6</b> Moreover, the LORD said to me in the days of Josiah the king, “Have you seen that which backsliding Israel has done? She has gone up on every high mountain and under every green tree, and has played the prostitute there.</p>
 <p><b>7</b> I said after she had done all these things, ‘She will return to me;’ but she didn’t return, and her treacherous sister Judah saw it.</p>
 <p><b>8</b> I saw when, for this very cause, that backsliding Israel had committed adultery, I had put her away and given her a certificate of divorce, yet treacherous Judah, her sister, had no fear, but she also went and played the prostitute.</p>
 <p><b>9</b> Because she took her prostitution lightly, the land was polluted, and she committed adultery with stones and with wood.</p>
@@ -92,13 +102,13 @@
 <p><b>15</b> I will give you shepherds according to my heart, who will feed you with knowledge and understanding.</p>
 <p><b>16</b> It will come to pass, when you are multiplied and increased in the land in those days,” says the LORD, “they will no longer say, ‘the ark of the LORD’s covenant!’ It will not come to mind. They won’t remember it. They won’t miss it, nor will another be made.</p>
 <p><b>17</b> At that time they will call Jerusalem ‘The LORD’s Throne;’ and all the nations will be gathered to it, to the LORD’s name, to Jerusalem. They will no longer walk after the stubbornness of their evil heart.</p>
-<p><b>18</b> In those days the house of Judah will walk with the house of Israel, and they will come together out of the land of the north to the land that I gave for an inheritance to your fathers.</p>
+<p><b>18</b> In those days the house of Judah will walk with the house of Israel, and they will come together out of the land of the north to the land that I gave for an inheritance to your fathers.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Romans 1:28-2:11</h3>
-<p class="edition">World English Bible</p><h3>Romans 1</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Romans 1:28-2:11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Romans 1:28-2:11</h3><h3>Romans 1</h3>
 <p><b>28</b> Even as they refused to have God in their knowledge, God gave them up to a reprobate mind, to do those things which are not fitting;</p>
 <p><b>29</b> being filled with all unrighteousness, sexual immorality, wickedness, covetousness, malice; full of envy, murder, strife, deceit, evil habits, secret slanderers,</p>
 <p><b>30</b> backbiters, hateful to God, insolent, arrogant, boastful, inventors of evil things, disobedient to parents,</p>
@@ -115,13 +125,13 @@
 <p><b>8</b> but to those who are self-seeking and don’t obey the truth, but obey unrighteousness, will be wrath, indignation,</p>
 <p><b>9</b> oppression, and anguish on every soul of man who does evil, to the Jew first, and also to the Greek.</p>
 <p><b>10</b> But glory, honor, and peace go to every man who does good, to the Jew first, and also to the Greek.</p>
-<p><b>11</b> For there is no partiality with God.</p>
+<p><b>11</b> For there is no partiality with God.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 5:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> After these things, there was a feast of the Jews, and Jesus went up to Jerusalem.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 5:1-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 5:1-18</h3><p><b>1</b> After these things, there was a feast of the Jews, and Jesus went up to Jerusalem.</p>
 <p><b>2</b> Now in Jerusalem by the sheep gate, there is a pool, which is called in Hebrew, “Bethesda”, having five porches.</p>
 <p><b>3</b> In these lay a great multitude of those who were sick, blind, lame, or paralyzed, waiting for the moving of the water;</p>
 <p><b>4</b> for an angel went down at certain times into the pool and stirred up the water. Whoever stepped in first after the stirring of the water was healed of whatever disease he had.</p>
@@ -138,13 +148,49 @@
 <p><b>15</b> The man went away, and told the Jews that it was Jesus who had made him well.</p>
 <p><b>16</b> For this cause the Jews persecuted Jesus and sought to kill him, because he did these things on the Sabbath.</p>
 <p><b>17</b> But Jesus answered them, “My Father is still working, so I am working, too.”</p>
-<p><b>18</b> For this cause therefore the Jews sought all the more to kill him, because he not only broke the Sabbath, but also called God his own Father, making himself equal with God.</p>
+<p><b>18</b> For this cause therefore the Jews sought all the more to kill him, because he not only broke the Sabbath, but also called God his own Father, making himself equal with God.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

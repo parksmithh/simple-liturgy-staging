@@ -7,26 +7,36 @@
   <title>Tuesday, March 16, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-03-16">Tuesday, March 16, 2027</time></h1>
-<p class="occasion">Week of 5 Lent · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, you alone can bring into order the unruly wills and affections of sinners: Grant your people grace to love what you command and desire what you promise; that, among the swift and varied changes of the world, our hearts may surely there be fixed where true joys are to be found; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>[120], 121, 122, 123</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>124, 125, 126, [127]</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Jeremiah 25:8-17</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Romans 10:1-13</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 9:18-41</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2027-03-16">Mar 16, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 5 Lent · Y1</p>
+<img class="icon" src="lit-37-prayer.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms [120], 121, 122, 123"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>[120], 121, 122, 123</strong></a>
+<a href="#evening" aria-label="Evening Psalms 124, 125, 126, [127]"><span class="single">Evening Psalms</span><strong><i>☾</i>124, 125, 126, [127]</strong></a>
+<a href="#first" aria-label="Old Testament Jeremiah 25:8-17">Old Testament<strong>Jeremiah 25:8-17</strong></a>
+<a href="#second" aria-label="New Testament Romans 10:1-13">New Testament<strong>Romans 10:1-13</strong></a>
+<a href="#gospel" aria-label="Gospel John 9:18-41">Gospel<strong>John 9:18-41</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fifth Sunday in Lent</span></h2>
+
+<div class="text prayer"><p>Almighty God, you alone can bring into order the unruly wills and affections of sinners: Grant your people grace to love what you command and desire what you promise; that, among the swift and varied changes of the world, our hearts may surely there be fixed where true joys are to be found; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>[120], 121, 122, 123</h3>
-<p class="edition">World English Bible</p><h3>Psalm 120</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[120], 121, 122, 123</span><span><i>☾</i>124, 125, 126, [127]</span></span><span class="one">[120], 121, 122, 123</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 120</h3>
 <p><b>1</b> In my distress, I cried to the LORD. He answered me.</p>
 <p><b>2</b> Deliver my soul, LORD, from lying lips, from a deceitful tongue.</p>
 <p><b>3</b> What will be given to you, and what will be done more to you, you deceitful tongue?</p>
@@ -57,13 +67,13 @@
 <p><b>1</b> I lift up my eyes to you, you who sit in the heavens.</p>
 <p><b>2</b> Behold, as the eyes of servants look to the hand of their master, as the eyes of a maid to the hand of her mistress, so our eyes look to the LORD, our God, until he has mercy on us.</p>
 <p><b>3</b> Have mercy on us, LORD, have mercy on us, for we have endured much contempt.</p>
-<p><b>4</b> Our soul is exceedingly filled with the scoffing of those who are at ease, with the contempt of the proud.</p>
+<p><b>4</b> Our soul is exceedingly filled with the scoffing of those who are at ease, with the contempt of the proud.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>124, 125, 126, [127]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 124</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[120], 121, 122, 123</span><span><i>☾</i>124, 125, 126, [127]</span></span><span class="one">124, 125, 126, [127]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 124</h3>
 <p><b>1</b> If it had not been the LORD who was on our side, let Israel now say,</p>
 <p><b>2</b> if it had not been the LORD who was on our side, when men rose up against us,</p>
 <p><b>3</b> then they would have swallowed us up alive, when their wrath was kindled against us,</p>
@@ -90,13 +100,13 @@
 <p><b>2</b> It is vain for you to rise up early, to stay up late, eating the bread of toil, for he gives sleep to his loved ones.</p>
 <p><b>3</b> Behold, children are a heritage of the LORD. The fruit of the womb is his reward.</p>
 <p><b>4</b> As arrows in the hand of a mighty man, so are the children of youth.</p>
-<p><b>5</b> Happy is the man who has his quiver full of them. They won’t be disappointed when they speak with their enemies in the gate.</p>
+<p><b>5</b> Happy is the man who has his quiver full of them. They won’t be disappointed when they speak with their enemies in the gate.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Jeremiah 25:8-17</h3>
-<p class="edition">World English Bible</p><p><b>8</b> Therefore the LORD of Armies says: “Because you have not heard my words,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Jeremiah 25:8-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Jeremiah 25:8-17</h3><p><b>8</b> Therefore the LORD of Armies says: “Because you have not heard my words,</p>
 <p><b>9</b> behold, I will send and take all the families of the north,” says the LORD, “and I will send to Nebuchadnezzar the king of Babylon, my servant, and will bring them against this land, and against its inhabitants, and against all these nations around. I will utterly destroy them, and make them an astonishment, and a hissing, and perpetual desolations.</p>
 <p><b>10</b> Moreover I will take from them the voice of mirth and the voice of gladness, the voice of the bridegroom and the voice of the bride, the sound of the millstones, and the light of the lamp.</p>
 <p><b>11</b> This whole land will be a desolation, and an astonishment; and these nations will serve the king of Babylon seventy years.</p>
@@ -105,13 +115,13 @@
 <p><b>14</b> For many nations and great kings will make bondservants of them, even of them. I will recompense them according to their deeds, and according to the work of their hands.”</p>
 <p><b>15</b> For the LORD, the God of Israel, says to me: “Take this cup of the wine of wrath from my hand, and cause all the nations to whom I send you to drink it.</p>
 <p><b>16</b> They will drink, and reel back and forth, and be insane, because of the sword that I will send among them.”</p>
-<p><b>17</b> Then I took the cup at the LORD’s hand, and made all the nations to drink, to whom the LORD had sent me:</p>
+<p><b>17</b> Then I took the cup at the LORD’s hand, and made all the nations to drink, to whom the LORD had sent me:</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Romans 10:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Brothers, my heart’s desire and my prayer to God is for Israel, that they may be saved.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Romans 10:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Romans 10:1-13</h3><p><b>1</b> Brothers, my heart’s desire and my prayer to God is for Israel, that they may be saved.</p>
 <p><b>2</b> For I testify about them that they have a zeal for God, but not according to knowledge.</p>
 <p><b>3</b> For being ignorant of God’s righteousness, and seeking to establish their own righteousness, they didn’t subject themselves to the righteousness of God.</p>
 <p><b>4</b> For Christ is the fulfillment of the law for righteousness to everyone who believes.</p>
@@ -123,13 +133,13 @@
 <p><b>10</b> For with the heart one believes resulting in righteousness; and with the mouth confession is made resulting in salvation.</p>
 <p><b>11</b> For the Scripture says, “Whoever believes in him will not be disappointed.”</p>
 <p><b>12</b> For there is no distinction between Jew and Greek; for the same Lord is Lord of all, and is rich to all who call on him.</p>
-<p><b>13</b> For, “Whoever will call on the name of the Lord will be saved.”</p>
+<p><b>13</b> For, “Whoever will call on the name of the Lord will be saved.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 9:18-41</h3>
-<p class="edition">World English Bible</p><p><b>18</b> The Jews therefore didn’t believe concerning him, that he had been blind and had received his sight, until they called the parents of him who had received his sight,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 9:18-41</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 9:18-41</h3><p><b>18</b> The Jews therefore didn’t believe concerning him, that he had been blind and had received his sight, until they called the parents of him who had received his sight,</p>
 <p><b>19</b> and asked them, “Is this your son, whom you say was born blind? How then does he now see?”</p>
 <p><b>20</b> His parents answered them, “We know that this is our son, and that he was born blind;</p>
 <p><b>21</b> but how he now sees, we don’t know; or who opened his eyes, we don’t know. He is of age. Ask him. He will speak for himself.”</p>
@@ -152,13 +162,49 @@
 <p><b>38</b> He said, “Lord, I believe!” and he worshiped him.</p>
 <p><b>39</b> Jesus said, “I came into this world for judgment, that those who don’t see may see; and that those who see may become blind.”</p>
 <p><b>40</b> Those of the Pharisees who were with him heard these things, and said to him, “Are we also blind?”</p>
-<p><b>41</b> Jesus said to them, “If you were blind, you would have no sin; but now you say, ‘We see.’ Therefore your sin remains.</p>
+<p><b>41</b> Jesus said to them, “If you were blind, you would have no sin; but now you say, ‘We see.’ Therefore your sin remains.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

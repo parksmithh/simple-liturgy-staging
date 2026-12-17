@@ -7,31 +7,41 @@
   <title>Saturday, March 27, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-03-27">Saturday, March 27, 2027</time></h1>
-<p class="occasion">Holy Week · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, Creator of heaven and earth: Grant that, as the crucified body of your dear Son was laid in the tomb and rested on this holy Sabbath, so we may await with him the coming of the third day, and rise with him to newness of life; who now lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>95* &amp; 88</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>27</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Job 19:21-27a</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 4:1-16</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2027-03-27">Mar 27, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Holy Week · Y1</p>
+<img class="icon" src="lit-07-holy-saturday.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 95* &amp; 88"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>95* &amp; 88</strong></a>
+<a href="#evening" aria-label="Evening Psalms 27"><span class="single">Evening Psalms</span><strong><i>☾</i>27</strong></a>
+<a href="#first" aria-label="Old Testament Job 19:21-27a">Old Testament<strong>Job 19:21-27a</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 4:1-16">New Testament<strong>Hebrews 4:1-16</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Holy Saturday</span></h2>
+
+<div class="text prayer"><p>O God, Creator of heaven and earth: Grant that, as the crucified body of your dear Son was laid in the tomb and rested on this holy Sabbath, so we may await with him the coming of the third day, and rise with him to newness of life; who now lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>95* &amp; 88</h3>
-<p>Only the citation is available for this reading.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>95* &amp; 88</span><span><i>☾</i>27</span></span><span class="one">95* &amp; 88</span></h3>
+<p class="edition"></p><div class="text" data-source="kjv"><h3 class="cite">Psalm 95* &amp; 88</h3>This passage is not in this translation.</div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>27</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The LORD is my light and my salvation. Whom shall I fear? The LORD is the strength of my life. Of whom shall I be afraid?</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>95* &amp; 88</span><span><i>☾</i>27</span></span><span class="one">27</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 27</h3><p><b>1</b> The LORD is my light and my salvation. Whom shall I fear? The LORD is the strength of my life. Of whom shall I be afraid?</p>
 <p><b>2</b> When evildoers came at me to eat up my flesh, even my adversaries and my foes, they stumbled and fell.</p>
 <p><b>3</b> Though an army should encamp against me, my heart shall not fear. Though war should rise against me, even then I will be confident.</p>
 <p><b>4</b> One thing I have asked of the LORD, that I will seek after: that I may dwell in the LORD’s house all the days of my life, to see the LORD’s beauty, and to inquire in his temple.</p>
@@ -44,25 +54,25 @@
 <p><b>11</b> Teach me your way, LORD. Lead me in a straight path, because of my enemies.</p>
 <p><b>12</b> Don’t deliver me over to the desire of my adversaries, for false witnesses have risen up against me, such as breathe out cruelty.</p>
 <p><b>13</b> I am still confident of this: I will see the goodness of the LORD in the land of the living.</p>
-<p><b>14</b> Wait for the LORD. Be strong, and let your heart take courage. Yes, wait for the LORD.</p>
+<p><b>14</b> Wait for the LORD. Be strong, and let your heart take courage. Yes, wait for the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Job 19:21-27a</h3>
-<p class="edition">World English Bible</p><p><b>21</b> “Have pity on me. Have pity on me, you my friends, for the hand of God has touched me.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Job 19:21-27a</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Job 19:21-27a</h3><p><b>21</b> “Have pity on me. Have pity on me, you my friends, for the hand of God has touched me.</p>
 <p><b>22</b> Why do you persecute me as God, and are not satisfied with my flesh?</p>
 <p><b>23</b> “Oh that my words were now written! Oh that they were inscribed in a book!</p>
 <p><b>24</b> That with an iron pen and lead they were engraved in the rock forever!</p>
 <p><b>25</b> But as for me, I know that my Redeemer lives. In the end, he will stand upon the earth.</p>
 <p><b>26</b> After my skin is destroyed, then I will see God in my flesh,</p>
-<p><b>27</b> whom I, even I, will see on my side. My eyes will see, and not as a stranger. “My heart is consumed within me.</p>
+<p><b>27</b> whom I, even I, will see on my side. My eyes will see, and not as a stranger. “My heart is consumed within me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 4:1-16</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Let’s fear therefore, lest perhaps anyone of you should seem to have come short of a promise of entering into his rest.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 4:1-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 4:1-16</h3><p><b>1</b> Let’s fear therefore, lest perhaps anyone of you should seem to have come short of a promise of entering into his rest.</p>
 <p><b>2</b> For indeed we have had good news preached to us, even as they also did, but the word they heard didn’t profit them, because it wasn’t mixed with faith by those who heard.</p>
 <p><b>3</b> For we who have believed do enter into that rest, even as he has said, “As I swore in my wrath, they will not enter into my rest;” although the works were finished from the foundation of the world.</p>
 <p><b>4</b> For he has said this somewhere about the seventh day, “God rested on the seventh day from all his works;”</p>
@@ -77,13 +87,49 @@
 <p><b>13</b> There is no creature that is hidden from his sight, but all things are naked and laid open before the eyes of him to whom we must give an account.</p>
 <p><b>14</b> Having then a great high priest who has passed through the heavens, Jesus, the Son of God, let’s hold tightly to our confession.</p>
 <p><b>15</b> For we don’t have a high priest who can’t be touched with the feeling of our infirmities, but one who has been in all points tempted like we are, yet without sin.</p>
-<p><b>16</b> Let’s therefore draw near with boldness to the throne of grace, that we may receive mercy and may find grace for help in time of need.</p>
+<p><b>16</b> Let’s therefore draw near with boldness to the throne of grace, that we may receive mercy and may find grace for help in time of need.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

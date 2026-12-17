@@ -7,26 +7,36 @@
   <title>Thursday, January 27, 2028 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2028-01-27">Thursday, January 27, 2028</time></h1>
-<p class="occasion">Week of 3 Epiphany · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Give us grace, O Lord, to answer readily the call of our Savior Jesus Christ and proclaim to all people the Good News of his salvation, that we and the whole world may perceive the glory of his marvelous works; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>50</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>[59, 60] or 118</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 16:15-17:14</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 10:1-10</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 5:30-47</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2028-01-27">Jan 27, 2028</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 3 Epiphany · Y2</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 50"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>50</strong></a>
+<a href="#evening" aria-label="Evening Psalms [59, 60] or 118"><span class="single">Evening Psalms</span><strong><i>☾</i>[59, 60] or 118</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 16:15-17:14">Old Testament<strong>Genesis 16:15-17:14</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 10:1-10">New Testament<strong>Hebrews 10:1-10</strong></a>
+<a href="#gospel" aria-label="Gospel John 5:30-47">Gospel<strong>John 5:30-47</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Third Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>Give us grace, O Lord, to answer readily the call of our Savior Jesus Christ and proclaim to all people the Good News of his salvation, that we and the whole world may perceive the glory of his marvelous works; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>50</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The Mighty One, God, the LORD, speaks, and calls the earth from sunrise to sunset.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>50</span><span><i>☾</i>[59, 60] or 118</span></span><span class="one">50</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 50</h3><p><b>1</b> The Mighty One, God, the LORD, speaks, and calls the earth from sunrise to sunset.</p>
 <p><b>2</b> Out of Zion, the perfection of beauty, God shines out.</p>
 <p><b>3</b> Our God comes, and does not keep silent. A fire devours before him. It is very stormy around him.</p>
 <p><b>4</b> He calls to the heavens above, to the earth, that he may judge his people:</p>
@@ -48,13 +58,13 @@
 <p><b>20</b> You sit and speak against your brother. You slander your own mother’s son.</p>
 <p><b>21</b> You have done these things, and I kept silent. You thought that I was just like you. I will rebuke you, and accuse you in front of your eyes.</p>
 <p><b>22</b> “Now consider this, you who forget God, lest I tear you into pieces, and there be no one to deliver.</p>
-<p><b>23</b> Whoever offers the sacrifice of thanksgiving glorifies me, and prepares his way so that I will show God’s salvation to him.”</p>
+<p><b>23</b> Whoever offers the sacrifice of thanksgiving glorifies me, and prepares his way so that I will show God’s salvation to him.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>[59, 60] or 118</h3>
-<p class="edition">World English Bible</p><h3>Psalm 59</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>50</span><span><i>☾</i>[59, 60] or 118</span></span><span class="one">[59, 60] or 118</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 59</h3>
 <p><b>1</b> Deliver me from my enemies, my God. Set me on high from those who rise up against me.</p>
 <p><b>2</b> Deliver me from the workers of iniquity. Save me from the bloodthirsty men.</p>
 <p><b>3</b> For, behold, they lie in wait for my soul. The mighty gather themselves together against me, not for my disobedience, nor for my sin, LORD.</p>
@@ -84,13 +94,13 @@
 <p><b>9</b> Who will bring me into the strong city? Who has led me to Edom?</p>
 <p><b>10</b> Haven’t you, God, rejected us? You don’t go out with our armies, God.</p>
 <p><b>11</b> Give us help against the adversary, for the help of man is vain.</p>
-<p><b>12</b> Through God we will do valiantly, for it is he who will tread down our adversaries.</p>
+<p><b>12</b> Through God we will do valiantly, for it is he who will tread down our adversaries.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 16:15-17:14</h3>
-<p class="edition">World English Bible</p><h3>Genesis 16</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 16:15-17:14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 16:15-17:14</h3><h3>Genesis 16</h3>
 <p><b>15</b> Hagar bore a son for Abram. Abram called the name of his son, whom Hagar bore, Ishmael.</p>
 <p><b>16</b> Abram was eighty-six years old when Hagar bore Ishmael to Abram.</p>
 <h3>Genesis 17</h3>
@@ -107,13 +117,13 @@
 <p><b>11</b> You shall be circumcised in the flesh of your foreskin. It will be a token of the covenant between me and you.</p>
 <p><b>12</b> He who is eight days old shall be circumcised among you, every male throughout your generations, he who is born in the house, or bought with money from any foreigner who is not of your offspring.</p>
 <p><b>13</b> He who is born in your house, and he who is bought with your money, must be circumcised. My covenant shall be in your flesh for an everlasting covenant.</p>
-<p><b>14</b> The uncircumcised male who is not circumcised in the flesh of his foreskin, that soul shall be cut off from his people. He has broken my covenant.”</p>
+<p><b>14</b> The uncircumcised male who is not circumcised in the flesh of his foreskin, that soul shall be cut off from his people. He has broken my covenant.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 10:1-10</h3>
-<p class="edition">World English Bible</p><p><b>1</b> For the law, having a shadow of the good to come, not the very image of the things, can never with the same sacrifices year by year, which they offer continually, make perfect those who draw near.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 10:1-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 10:1-10</h3><p><b>1</b> For the law, having a shadow of the good to come, not the very image of the things, can never with the same sacrifices year by year, which they offer continually, make perfect those who draw near.</p>
 <p><b>2</b> Or else wouldn’t they have ceased to be offered, because the worshipers, having been once cleansed, would have had no more consciousness of sins?</p>
 <p><b>3</b> But in those sacrifices there is a yearly reminder of sins.</p>
 <p><b>4</b> For it is impossible that the blood of bulls and goats should take away sins.</p>
@@ -122,13 +132,13 @@
 <p><b>7</b> Then I said, ‘Behold, I have come (in the scroll of the book it is written of me) to do your will, O God.’”</p>
 <p><b>8</b> Previously saying, “Sacrifices and offerings and whole burnt offerings and sacrifices for sin you didn’t desire, neither had pleasure in them” (those which are offered according to the law),</p>
 <p><b>9</b> then he has said, “Behold, I have come to do your will.” He takes away the first, that he may establish the second,</p>
-<p><b>10</b> by which will we have been sanctified through the offering of the body of Jesus Christ once for all.</p>
+<p><b>10</b> by which will we have been sanctified through the offering of the body of Jesus Christ once for all.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 5:30-47</h3>
-<p class="edition">World English Bible</p><p><b>30</b> I can of myself do nothing. As I hear, I judge; and my judgment is righteous, because I don’t seek my own will, but the will of my Father who sent me.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 5:30-47</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 5:30-47</h3><p><b>30</b> I can of myself do nothing. As I hear, I judge; and my judgment is righteous, because I don’t seek my own will, but the will of my Father who sent me.</p>
 <p><b>31</b> “If I testify about myself, my witness is not valid.</p>
 <p><b>32</b> It is another who testifies about me. I know that the testimony which he testifies about me is true.</p>
 <p><b>33</b> You have sent to John, and he has testified to the truth.</p>
@@ -145,13 +155,49 @@
 <p><b>44</b> How can you believe, who receive glory from one another, and you don’t seek the glory that comes from the only God?</p>
 <p><b>45</b> “Don’t think that I will accuse you to the Father. There is one who accuses you, even Moses, on whom you have set your hope.</p>
 <p><b>46</b> For if you believed Moses, you would believe me; for he wrote about me.</p>
-<p><b>47</b> But if you don’t believe his writings, how will you believe my words?”</p>
+<p><b>47</b> But if you don’t believe his writings, how will you believe my words?”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

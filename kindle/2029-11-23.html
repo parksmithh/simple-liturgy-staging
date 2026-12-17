@@ -7,26 +7,36 @@
   <title>Friday, November 23, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-11-23">Friday, November 23, 2029</time></h1>
-<p class="occasion">Week of Proper 28 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Blessed Lord, who caused all holy Scriptures to be written for our learning: Grant us so to hear them, read, mark, learn, and inwardly digest them, that we may embrace and ever hold fast the blessed hope of everlasting life, which you have given us in our Savior Jesus Christ; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>102</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>107:1-32</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Maccabees 4:36-59</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 22:6-13</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 18:10-20</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2029-11-23">Nov 23, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 28 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 102"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>102</strong></a>
+<a href="#evening" aria-label="Evening Psalms 107:1-32"><span class="single">Evening Psalms</span><strong><i>☾</i>107:1-32</strong></a>
+<a href="#first" aria-label="Old Testament 1 Maccabees 4:36-59">Old Testament<strong>1 Maccabees 4:36-59</strong></a>
+<a href="#second" aria-label="New Testament Revelation 22:6-13">New Testament<strong>Revelation 22:6-13</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 18:10-20">Gospel<strong>Matthew 18:10-20</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 28</span></h2>
+
+<div class="text prayer"><p>Blessed Lord, who caused all holy Scriptures to be written for our learning: Grant us so to hear them, read, mark, learn, and inwardly digest them, that we may embrace and ever hold fast the blessed hope of everlasting life, which you have given us in our Savior Jesus Christ; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>102</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Hear my prayer, LORD! Let my cry come to you.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>102</span><span><i>☾</i>107:1-32</span></span><span class="one">102</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 102</h3><p><b>1</b> Hear my prayer, LORD! Let my cry come to you.</p>
 <p><b>2</b> Don’t hide your face from me in the day of my distress. Turn your ear to me. Answer me quickly in the day when I call.</p>
 <p><b>3</b> For my days consume away like smoke. My bones are burned as a torch.</p>
 <p><b>4</b> My heart is blighted like grass, and withered, for I forget to eat my bread.</p>
@@ -53,13 +63,13 @@
 <p><b>25</b> Of old, you laid the foundation of the earth. The heavens are the work of your hands.</p>
 <p><b>26</b> They will perish, but you will endure. Yes, all of them will wear out like a garment. You will change them like a cloak, and they will be changed.</p>
 <p><b>27</b> But you are the same. Your years will have no end.</p>
-<p><b>28</b> The children of your servants will continue. Their offspring will be established before you.”</p>
+<p><b>28</b> The children of your servants will continue. Their offspring will be established before you.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>107:1-32</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>102</span><span><i>☾</i>107:1-32</span></span><span class="one">107:1-32</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 107:1-32</h3><p><b>1</b> Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
 <p><b>2</b> Let the redeemed by the LORD say so, whom he has redeemed from the hand of the adversary,</p>
 <p><b>3</b> and gathered out of the lands, from the east and from the west, from the north and from the south.</p>
 <p><b>4</b> They wandered in the wilderness in a desert way. They found no city to live in.</p>
@@ -90,13 +100,13 @@
 <p><b>29</b> He makes the storm a calm, so that its waves are still.</p>
 <p><b>30</b> Then they are glad because it is calm, so he brings them to their desired haven.</p>
 <p><b>31</b> Let them praise the LORD for his loving kindness, for his wonderful deeds for the children of men!</p>
-<p><b>32</b> Let them exalt him also in the assembly of the people, and praise him in the seat of the elders.</p>
+<p><b>32</b> Let them exalt him also in the assembly of the people, and praise him in the seat of the elders.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Maccabees 4:36-59</h3>
-<p class="edition">King James Version</p><p><b>36</b> Then said Judas and his brethren, Behold, our enemies are discomfited: let us go up to cleanse and dedicate the sanctuary.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Maccabees 4:36-59</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">1 Maccabees 4:36-59</h3><p><b>36</b> Then said Judas and his brethren, Behold, our enemies are discomfited: let us go up to cleanse and dedicate the sanctuary.</p>
 <p><b>37</b> Upon this all the host assembled themselves together, and went up into mount Sion.</p>
 <p><b>38</b> And when they saw the sanctuary desolate, and the altar profaned, and the gates burned up, and shrubs growing in the courts as in a forest, or in one of the mountains, yea, and the priests’ chambers pulled down;</p>
 <p><b>39</b> They rent their clothes, and made great lamentation, and cast ashes upon their heads,</p>
@@ -119,26 +129,26 @@
 <p><b>56</b> And so they kept the dedication of the altar eight days and offered burnt offerings with gladness, and sacrificed the sacrifice of deliverance and praise.</p>
 <p><b>57</b> They decked also the forefront of the temple with crowns of gold, and with shields; and the gates and the chambers they renewed, and hanged doors upon them.</p>
 <p><b>58</b> Thus was there very great gladness among the people, for that the reproach of the heathen was put away.</p>
-<p><b>59</b> Moreover Judas and his brethren with the whole congregation of Israel ordained, that the days of the dedication of the altar should be kept in their season from year to year by the space of eight days, from the five and twentieth day of the month Casleu, with mirth and gladness.</p>
+<p><b>59</b> Moreover Judas and his brethren with the whole congregation of Israel ordained, that the days of the dedication of the altar should be kept in their season from year to year by the space of eight days, from the five and twentieth day of the month Casleu, with mirth and gladness.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 22:6-13</h3>
-<p class="edition">World English Bible</p><p><b>6</b> He said to me, “These words are faithful and true. The Lord God of the spirits of the prophets sent his angel to show to his bondservants the things which must happen soon.”</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 22:6-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 22:6-13</h3><p><b>6</b> He said to me, “These words are faithful and true. The Lord God of the spirits of the prophets sent his angel to show to his bondservants the things which must happen soon.”</p>
 <p><b>7</b> “Behold, I am coming soon! Blessed is he who keeps the words of the prophecy of this book.”</p>
 <p><b>8</b> Now I, John, am the one who heard and saw these things. When I heard and saw, I fell down to worship before the feet of the angel who had shown me these things.</p>
 <p><b>9</b> He said to me, “You must not do that! I am a fellow bondservant with you and with your brothers, the prophets, and with those who keep the words of this book. Worship God.”</p>
 <p><b>10</b> He said to me, “Don’t seal up the words of the prophecy of this book, for the time is at hand.</p>
 <p><b>11</b> He who acts unjustly, let him act unjustly still. He who is filthy, let him be filthy still. He who is righteous, let him do righteousness still. He who is holy, let him be holy still.”</p>
 <p><b>12</b> “Behold, I am coming soon! My reward is with me, to repay to each man according to his work.</p>
-<p><b>13</b> I am the Alpha and the Omega, the First and the Last, the Beginning and the End.</p>
+<p><b>13</b> I am the Alpha and the Omega, the First and the Last, the Beginning and the End.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 18:10-20</h3>
-<p class="edition">World English Bible</p><p><b>10</b> See that you don’t despise one of these little ones, for I tell you that in heaven their angels always see the face of my Father who is in heaven.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 18:10-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 18:10-20</h3><p><b>10</b> See that you don’t despise one of these little ones, for I tell you that in heaven their angels always see the face of my Father who is in heaven.</p>
 <p><b>11</b> For the Son of Man came to save that which was lost.</p>
 <p><b>12</b> “What do you think? If a man has one hundred sheep, and one of them goes astray, doesn’t he leave the ninety-nine, go to the mountains, and seek that which has gone astray?</p>
 <p><b>13</b> If he finds it, most certainly I tell you, he rejoices over it more than over the ninety-nine which have not gone astray.</p>
@@ -148,13 +158,49 @@
 <p><b>17</b> If he refuses to listen to them, tell it to the assembly. If he refuses to hear the assembly also, let him be to you as a Gentile or a tax collector.</p>
 <p><b>18</b> Most certainly I tell you, whatever things you bind on earth will have been bound in heaven, and whatever things you release on earth will have been released in heaven.</p>
 <p><b>19</b> Again, assuredly I tell you, that if two of you will agree on earth concerning anything that they will ask, it will be done for them by my Father who is in heaven.</p>
-<p><b>20</b> For where two or three are gathered together in my name, there I am in the middle of them.”</p>
+<p><b>20</b> For where two or three are gathered together in my name, there I am in the middle of them.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

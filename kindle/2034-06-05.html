@@ -7,26 +7,36 @@
   <title>Monday, June 5, 2034 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2034-06-05">Monday, June 5, 2034</time></h1>
-<p class="occasion">Week of Proper 4 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, your never-failing providence sets in order all things both in heaven and earth: Put away from us, we entreat you, all hurtful things, and give us those things which are profitable for us; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>41, 52</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>44</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Eccles. 2:1-15</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Galatians 1:1-17</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 13:44-52</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2034-06-05">Jun 5, 2034</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 4 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 41, 52"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>41, 52</strong></a>
+<a href="#evening" aria-label="Evening Psalms 44"><span class="single">Evening Psalms</span><strong><i>☾</i>44</strong></a>
+<a href="#first" aria-label="Old Testament Eccles. 2:1-15">Old Testament<strong>Eccles. 2:1-15</strong></a>
+<a href="#second" aria-label="New Testament Galatians 1:1-17">New Testament<strong>Galatians 1:1-17</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 13:44-52">Gospel<strong>Matthew 13:44-52</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 4</span></h2>
+
+<div class="text prayer"><p>O God, your never-failing providence sets in order all things both in heaven and earth: Put away from us, we entreat you, all hurtful things, and give us those things which are profitable for us; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>41, 52</h3>
-<p class="edition">World English Bible</p><h3>Psalm 41</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>41, 52</span><span><i>☾</i>44</span></span><span class="one">41, 52</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 41</h3>
 <p><b>1</b> Blessed is he who considers the poor. The LORD will deliver him in the day of evil.</p>
 <p><b>2</b> The LORD will preserve him, and keep him alive. He shall be blessed on the earth, and he will not surrender him to the will of his enemies.</p>
 <p><b>3</b> The LORD will sustain him on his sickbed, and restore him from his bed of illness.</p>
@@ -49,13 +59,13 @@
 <p><b>6</b> The righteous also will see it, and fear, and laugh at him, saying,</p>
 <p><b>7</b> “Behold, this is the man who didn’t make God his strength, but trusted in the abundance of his riches, and strengthened himself in his wickedness.”</p>
 <p><b>8</b> But as for me, I am like a green olive tree in God’s house. I trust in God’s loving kindness forever and ever.</p>
-<p><b>9</b> I will give you thanks forever, because you have done it. I will hope in your name, for it is good, in the presence of your saints.</p>
+<p><b>9</b> I will give you thanks forever, because you have done it. I will hope in your name, for it is good, in the presence of your saints.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>44</h3>
-<p class="edition">World English Bible</p><p><b>1</b> We have heard with our ears, God; our fathers have told us what work you did in their days, in the days of old.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>41, 52</span><span><i>☾</i>44</span></span><span class="one">44</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 44</h3><p><b>1</b> We have heard with our ears, God; our fathers have told us what work you did in their days, in the days of old.</p>
 <p><b>2</b> You drove out the nations with your hand, but you planted them. You afflicted the peoples, but you spread them abroad.</p>
 <p><b>3</b> For they didn’t get the land in possession by their own sword, neither did their own arm save them; but your right hand, your arm, and the light of your face, because you were favorable to them.</p>
 <p><b>4</b> God, you are my King. Command victories for Jacob!</p>
@@ -80,13 +90,13 @@
 <p><b>23</b> Wake up! Why do you sleep, Lord? Arise! Don’t reject us forever.</p>
 <p><b>24</b> Why do you hide your face, and forget our affliction and our oppression?</p>
 <p><b>25</b> For our soul is bowed down to the dust. Our body clings to the earth.</p>
-<p><b>26</b> Rise up to help us. Redeem us for your loving kindness’ sake.</p>
+<p><b>26</b> Rise up to help us. Redeem us for your loving kindness’ sake.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Eccles. 2:1-15</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I said in my heart, “Come now, I will test you with mirth; therefore enjoy pleasure;” and behold, this also was vanity.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Eccles. 2:1-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Eccles. 2:1-15</h3><p><b>1</b> I said in my heart, “Come now, I will test you with mirth; therefore enjoy pleasure;” and behold, this also was vanity.</p>
 <p><b>2</b> I said of laughter, “It is foolishness;” and of mirth, “What does it accomplish?”</p>
 <p><b>3</b> I searched in my heart how to cheer my flesh with wine, my heart yet guiding me with wisdom, and how to lay hold of folly, until I might see what it was good for the sons of men that they should do under heaven all the days of their lives.</p>
 <p><b>4</b> I made myself great works. I built myself houses. I planted myself vineyards.</p>
@@ -100,13 +110,13 @@
 <p><b>12</b> I turned myself to consider wisdom, madness, and folly; for what can the king’s successor do? Just that which has been done long ago.</p>
 <p><b>13</b> Then I saw that wisdom excels folly, as far as light excels darkness.</p>
 <p><b>14</b> The wise man’s eyes are in his head, and the fool walks in darkness—and yet I perceived that one event happens to them all.</p>
-<p><b>15</b> Then I said in my heart, “As it happens to the fool, so will it happen even to me; and why was I then more wise?” Then I said in my heart that this also is vanity.</p>
+<p><b>15</b> Then I said in my heart, “As it happens to the fool, so will it happen even to me; and why was I then more wise?” Then I said in my heart that this also is vanity.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Galatians 1:1-17</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Paul, an apostle—not from men, nor through man, but through Jesus Christ, and God the Father, who raised him from the dead—</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Galatians 1:1-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Galatians 1:1-17</h3><p><b>1</b> Paul, an apostle—not from men, nor through man, but through Jesus Christ, and God the Father, who raised him from the dead—</p>
 <p><b>2</b> and all the brothers who are with me, to the assemblies of Galatia:</p>
 <p><b>3</b> Grace to you and peace from God the Father and our Lord Jesus Christ,</p>
 <p><b>4</b> who gave himself for our sins, that he might deliver us out of this present evil age, according to the will of our God and Father—</p>
@@ -122,13 +132,13 @@
 <p><b>14</b> I advanced in the Jews’ religion beyond many of my own age among my countrymen, being more exceedingly zealous for the traditions of my fathers.</p>
 <p><b>15</b> But when it was the good pleasure of God, who separated me from my mother’s womb and called me through his grace,</p>
 <p><b>16</b> to reveal his Son in me, that I might preach him among the Gentiles, I didn’t immediately confer with flesh and blood,</p>
-<p><b>17</b> nor did I go up to Jerusalem to those who were apostles before me, but I went away into Arabia. Then I returned to Damascus.</p>
+<p><b>17</b> nor did I go up to Jerusalem to those who were apostles before me, but I went away into Arabia. Then I returned to Damascus.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 13:44-52</h3>
-<p class="edition">World English Bible</p><p><b>44</b> “Again, the Kingdom of Heaven is like treasure hidden in the field, which a man found and hid. In his joy, he goes and sells all that he has and buys that field.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 13:44-52</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 13:44-52</h3><p><b>44</b> “Again, the Kingdom of Heaven is like treasure hidden in the field, which a man found and hid. In his joy, he goes and sells all that he has and buys that field.</p>
 <p><b>45</b> “Again, the Kingdom of Heaven is like a man who is a merchant seeking fine pearls,</p>
 <p><b>46</b> who having found one pearl of great price, he went and sold all that he had and bought it.</p>
 <p><b>47</b> “Again, the Kingdom of Heaven is like a dragnet that was cast into the sea and gathered some fish of every kind,</p>
@@ -136,13 +146,49 @@
 <p><b>49</b> So it will be in the end of the world. The angels will come and separate the wicked from among the righteous,</p>
 <p><b>50</b> and will cast them into the furnace of fire. There will be weeping and gnashing of teeth.”</p>
 <p><b>51</b> Jesus said to them, “Have you understood all these things?” They answered him, “Yes, Lord.”</p>
-<p><b>52</b> He said to them, “Therefore every scribe who has been made a disciple in the Kingdom of Heaven is like a man who is a householder, who brings out of his treasure new and old things.”</p>
+<p><b>52</b> He said to them, “Therefore every scribe who has been made a disciple in the Kingdom of Heaven is like a man who is a householder, who brings out of his treasure new and old things.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

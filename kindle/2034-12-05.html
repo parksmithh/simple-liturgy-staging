@@ -7,26 +7,36 @@
   <title>Tuesday, December 5, 2034 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2034-12-05">Tuesday, December 5, 2034</time></h1>
-<p class="occasion">Week of 1 Advent · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, give us grace to cast away the works of darkness, and put on the armor of light, now in the time of this mortal life in which your Son Jesus Christ came to visit us in great humility; that in the last day, when he shall come again in his glorious majesty to judge both the living and the dead, we may rise to the life immortal; through him who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>5, 6</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>10, 11</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 1:21-31</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Thessalonians 2:1-12</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 20:9-18</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2034-12-05">Dec 5, 2034</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 1 Advent · Y1</p>
+<img class="icon" src="lit-21-advent.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 5, 6"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>5, 6</strong></a>
+<a href="#evening" aria-label="Evening Psalms 10, 11"><span class="single">Evening Psalms</span><strong><i>☾</i>10, 11</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 1:21-31">Old Testament<strong>Isaiah 1:21-31</strong></a>
+<a href="#second" aria-label="New Testament 1 Thessalonians 2:1-12">New Testament<strong>1 Thessalonians 2:1-12</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 20:9-18">Gospel<strong>Luke 20:9-18</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for First Sunday of Advent</span></h2>
+
+<div class="text prayer"><p>Almighty God, give us grace to cast away the works of darkness, and put on the armor of light, now in the time of this mortal life in which your Son Jesus Christ came to visit us in great humility; that in the last day, when he shall come again in his glorious majesty to judge both the living and the dead, we may rise to the life immortal; through him who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>5, 6</h3>
-<p class="edition">World English Bible</p><h3>Psalm 5</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>5, 6</span><span><i>☾</i>10, 11</span></span><span class="one">5, 6</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 5</h3>
 <p><b>1</b> Give ear to my words, LORD. Consider my meditation.</p>
 <p><b>2</b> Listen to the voice of my cry, my King and my God, for I pray to you.</p>
 <p><b>3</b> LORD, in the morning you will hear my voice. In the morning I will lay my requests before you, and will watch expectantly.</p>
@@ -49,13 +59,13 @@
 <p><b>7</b> My eye wastes away because of grief. It grows old because of all my adversaries.</p>
 <p><b>8</b> Depart from me, all you workers of iniquity, for the LORD has heard the voice of my weeping.</p>
 <p><b>9</b> The LORD has heard my supplication. The LORD accepts my prayer.</p>
-<p><b>10</b> May all my enemies be ashamed and dismayed. They shall turn back, they shall be disgraced suddenly.</p>
+<p><b>10</b> May all my enemies be ashamed and dismayed. They shall turn back, they shall be disgraced suddenly.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>10, 11</h3>
-<p class="edition">World English Bible</p><h3>Psalm 10</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>5, 6</span><span><i>☾</i>10, 11</span></span><span class="one">10, 11</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 10</h3>
 <p><b>1</b> Why do you stand far off, LORD? Why do you hide yourself in times of trouble?</p>
 <p><b>2</b> In arrogance, the wicked hunt down the weak. They are caught in the schemes that they devise.</p>
 <p><b>3</b> For the wicked boasts of his heart’s cravings. He blesses the greedy and condemns the LORD.</p>
@@ -81,13 +91,13 @@
 <p><b>4</b> The LORD is in his holy temple. The LORD is on his throne in heaven. His eyes observe. His eyes examine the children of men.</p>
 <p><b>5</b> The LORD examines the righteous, but his soul hates the wicked and him who loves violence.</p>
 <p><b>6</b> On the wicked he will rain blazing coals; fire, sulfur, and scorching wind shall be the portion of their cup.</p>
-<p><b>7</b> For the LORD is righteous. He loves righteousness. The upright shall see his face.</p>
+<p><b>7</b> For the LORD is righteous. He loves righteousness. The upright shall see his face.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 1:21-31</h3>
-<p class="edition">World English Bible</p><p><b>21</b> How the faithful city has become a prostitute! She was full of justice. Righteousness lodged in her, but now there are murderers.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 1:21-31</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 1:21-31</h3><p><b>21</b> How the faithful city has become a prostitute! She was full of justice. Righteousness lodged in her, but now there are murderers.</p>
 <p><b>22</b> Your silver has become dross, your wine mixed with water.</p>
 <p><b>23</b> Your princes are rebellious and companions of thieves. Everyone loves bribes and follows after rewards. They don’t defend the fatherless, neither does the cause of the widow come to them.</p>
 <p><b>24</b> Therefore the Lord, GOD of Armies, the Mighty One of Israel, says: “Ah, I will get relief from my adversaries, and avenge myself on my enemies.</p>
@@ -97,13 +107,13 @@
 <p><b>28</b> But the destruction of transgressors and sinners shall be together, and those who forsake the LORD shall be consumed.</p>
 <p><b>29</b> For they shall be ashamed of the oaks which you have desired, and you shall be confounded for the gardens that you have chosen.</p>
 <p><b>30</b> For you shall be as an oak whose leaf fades, and as a garden that has no water.</p>
-<p><b>31</b> The strong will be like tinder, and his work like a spark. They will both burn together, and no one will quench them.”</p>
+<p><b>31</b> The strong will be like tinder, and his work like a spark. They will both burn together, and no one will quench them.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Thessalonians 2:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> For you yourselves know, brothers, our visit to you wasn’t in vain,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Thessalonians 2:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Thessalonians 2:1-12</h3><p><b>1</b> For you yourselves know, brothers, our visit to you wasn’t in vain,</p>
 <p><b>2</b> but having suffered before and been shamefully treated, as you know, at Philippi, we grew bold in our God to tell you the Good News of God in much conflict.</p>
 <p><b>3</b> For our exhortation is not of error, nor of uncleanness, nor in deception.</p>
 <p><b>4</b> But even as we have been approved by God to be entrusted with the Good News, so we speak—not as pleasing men, but God, who tests our hearts.</p>
@@ -114,13 +124,13 @@
 <p><b>9</b> For you remember, brothers, our labor and travail; for working night and day, that we might not burden any of you, we preached to you the Good News of God.</p>
 <p><b>10</b> You are witnesses with God how holy, righteously, and blamelessly we behaved ourselves toward you who believe.</p>
 <p><b>11</b> As you know, we exhorted, comforted, and implored every one of you, as a father does his own children,</p>
-<p><b>12</b> to the end that you should walk worthily of God, who calls you into his own Kingdom and glory.</p>
+<p><b>12</b> to the end that you should walk worthily of God, who calls you into his own Kingdom and glory.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 20:9-18</h3>
-<p class="edition">World English Bible</p><p><b>9</b> He began to tell the people this parable: “A man planted a vineyard and rented it out to some farmers, and went into another country for a long time.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 20:9-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 20:9-18</h3><p><b>9</b> He began to tell the people this parable: “A man planted a vineyard and rented it out to some farmers, and went into another country for a long time.</p>
 <p><b>10</b> At the proper season, he sent a servant to the farmers to collect his share of the fruit of the vineyard. But the farmers beat him and sent him away empty.</p>
 <p><b>11</b> He sent yet another servant, and they also beat him and treated him shamefully, and sent him away empty.</p>
 <p><b>12</b> He sent yet a third, and they also wounded him and threw him out.</p>
@@ -129,13 +139,49 @@
 <p><b>15</b> Then they threw him out of the vineyard and killed him. What therefore will the lord of the vineyard do to them?</p>
 <p><b>16</b> He will come and destroy these farmers, and will give the vineyard to others.” When they heard that, they said, “May that never be!”</p>
 <p><b>17</b> But he looked at them and said, “Then what is this that is written, ‘The stone which the builders rejected was made the chief cornerstone’?</p>
-<p><b>18</b> Everyone who falls on that stone will be broken to pieces, but it will crush whomever it falls on to dust.”</p>
+<p><b>18</b> Everyone who falls on that stone will be broken to pieces, but it will crush whomever it falls on to dust.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

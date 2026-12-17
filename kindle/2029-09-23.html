@@ -7,26 +7,36 @@
   <title>Sunday, September 23, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-09-23">Sunday, September 23, 2029</time></h1>
-<p class="occasion">Week of Proper 20 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Grant us, Lord, not to be anxious about earthly things, but to love things heavenly; and even now, while we are placed among things that are passing away, to hold fast to those that shall endure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>93, 96</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>34</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>2 Kings 4:8-37</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 9:10-31</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 3:7-18</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2029-09-23">Sep 23, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 20 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 93, 96"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>93, 96</strong></a>
+<a href="#evening" aria-label="Evening Psalms 34"><span class="single">Evening Psalms</span><strong><i>☾</i>34</strong></a>
+<a href="#first" aria-label="Old Testament 2 Kings 4:8-37">Old Testament<strong>2 Kings 4:8-37</strong></a>
+<a href="#second" aria-label="New Testament Acts 9:10-31">New Testament<strong>Acts 9:10-31</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 3:7-18">Gospel<strong>Luke 3:7-18</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 20</span></h2>
+
+<div class="text prayer"><p>Grant us, Lord, not to be anxious about earthly things, but to love things heavenly; and even now, while we are placed among things that are passing away, to hold fast to those that shall endure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>93, 96</h3>
-<p class="edition">World English Bible</p><h3>Psalm 93</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>93, 96</span><span><i>☾</i>34</span></span><span class="one">93, 96</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 93</h3>
 <p><b>1</b> The LORD reigns! He is clothed with majesty! The LORD is armed with strength. The world also is established. It can’t be moved.</p>
 <p><b>2</b> Your throne is established from long ago. You are from everlasting.</p>
 <p><b>3</b> The floods have lifted up, LORD, the floods have lifted up their voice. The floods lift up their waves.</p>
@@ -45,13 +55,13 @@
 <p><b>10</b> Say among the nations, “The LORD reigns.” The world is also established. It can’t be moved. He will judge the peoples with equity.</p>
 <p><b>11</b> Let the heavens be glad, and let the earth rejoice. Let the sea roar, and its fullness!</p>
 <p><b>12</b> Let the field and all that is in it exult! Then all the trees of the woods shall sing for joy</p>
-<p><b>13</b> before the LORD; for he comes, for he comes to judge the earth. He will judge the world with righteousness, the peoples with his truth.</p>
+<p><b>13</b> before the LORD; for he comes, for he comes to judge the earth. He will judge the world with righteousness, the peoples with his truth.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>34</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I will bless the LORD at all times. His praise will always be in my mouth.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>93, 96</span><span><i>☾</i>34</span></span><span class="one">34</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 34</h3><p><b>1</b> I will bless the LORD at all times. His praise will always be in my mouth.</p>
 <p><b>2</b> My soul shall boast in the LORD. The humble shall hear of it and be glad.</p>
 <p><b>3</b> Oh magnify the LORD with me. Let’s exalt his name together.</p>
 <p><b>4</b> I sought the LORD, and he answered me, and delivered me from all my fears.</p>
@@ -72,13 +82,13 @@
 <p><b>19</b> Many are the afflictions of the righteous, but the LORD delivers him out of them all.</p>
 <p><b>20</b> He protects all of his bones. Not one of them is broken.</p>
 <p><b>21</b> Evil shall kill the wicked. Those who hate the righteous shall be condemned.</p>
-<p><b>22</b> The LORD redeems the soul of his servants. None of those who take refuge in him shall be condemned.</p>
+<p><b>22</b> The LORD redeems the soul of his servants. None of those who take refuge in him shall be condemned.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>2 Kings 4:8-37</h3>
-<p class="edition">World English Bible</p><p><b>8</b> One day Elisha went to Shunem, where there was a prominent woman; and she persuaded him to eat bread. So it was, that as often as he passed by, he turned in there to eat bread.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">2 Kings 4:8-37</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Kings 4:8-37</h3><p><b>8</b> One day Elisha went to Shunem, where there was a prominent woman; and she persuaded him to eat bread. So it was, that as often as he passed by, he turned in there to eat bread.</p>
 <p><b>9</b> She said to her husband, “See now, I perceive that this is a holy man of God who passes by us continually.</p>
 <p><b>10</b> Please, let’s make a little room on the roof. Let’s set a bed, a table, a chair, and a lamp stand for him there. When he comes to us, he can stay there.”</p>
 <p><b>11</b> One day he came there, and he went to the room and lay there.</p>
@@ -107,13 +117,13 @@
 <p><b>34</b> He went up and lay on the child, and put his mouth on his mouth, and his eyes on his eyes, and his hands on his hands. He stretched himself on him; and the child’s flesh grew warm.</p>
 <p><b>35</b> Then he returned, and walked in the house once back and forth, then went up and stretched himself out on him. Then the child sneezed seven times, and the child opened his eyes.</p>
 <p><b>36</b> He called Gehazi, and said, “Call this Shunammite!” So he called her. When she had come in to him, he said, “Take up your son.”</p>
-<p><b>37</b> Then she went in, fell at his feet, and bowed herself to the ground; then she picked up her son, and went out.</p>
+<p><b>37</b> Then she went in, fell at his feet, and bowed herself to the ground; then she picked up her son, and went out.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 9:10-31</h3>
-<p class="edition">World English Bible</p><p><b>10</b> Now there was a certain disciple at Damascus named Ananias. The Lord said to him in a vision, “Ananias!” He said, “Behold, it’s me, Lord.”</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 9:10-31</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 9:10-31</h3><p><b>10</b> Now there was a certain disciple at Damascus named Ananias. The Lord said to him in a vision, “Ananias!” He said, “Behold, it’s me, Lord.”</p>
 <p><b>11</b> The Lord said to him, “Arise and go to the street which is called Straight, and inquire in the house of Judah for one named Saul, a man of Tarsus. For behold, he is praying,</p>
 <p><b>12</b> and in a vision he has seen a man named Ananias coming in and laying his hands on him, that he might receive his sight.”</p>
 <p><b>13</b> But Ananias answered, “Lord, I have heard from many about this man, how much evil he did to your saints at Jerusalem.</p>
@@ -134,13 +144,13 @@
 <p><b>28</b> He was with them entering into Jerusalem,</p>
 <p><b>29</b> preaching boldly in the name of the Lord Jesus. He spoke and disputed against the Hellenists, but they were seeking to kill him.</p>
 <p><b>30</b> When the brothers knew it, they brought him down to Caesarea and sent him off to Tarsus.</p>
-<p><b>31</b> So the assemblies throughout all Judea, Galilee, and Samaria had peace and were built up. They were multiplied, walking in the fear of the Lord and in the comfort of the Holy Spirit.</p>
+<p><b>31</b> So the assemblies throughout all Judea, Galilee, and Samaria had peace and were built up. They were multiplied, walking in the fear of the Lord and in the comfort of the Holy Spirit.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 3:7-18</h3>
-<p class="edition">World English Bible</p><p><b>7</b> He said therefore to the multitudes who went out to be baptized by him, “You offspring of vipers, who warned you to flee from the wrath to come?</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 3:7-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 3:7-18</h3><p><b>7</b> He said therefore to the multitudes who went out to be baptized by him, “You offspring of vipers, who warned you to flee from the wrath to come?</p>
 <p><b>8</b> Therefore produce fruits worthy of repentance, and don’t begin to say among yourselves, ‘We have Abraham for our father;’ for I tell you that God is able to raise up children to Abraham from these stones!</p>
 <p><b>9</b> Even now the ax also lies at the root of the trees. Every tree therefore that doesn’t produce good fruit is cut down and thrown into the fire.”</p>
 <p><b>10</b> The multitudes asked him, “What then must we do?”</p>
@@ -151,13 +161,49 @@
 <p><b>15</b> As the people were in expectation, and all men reasoned in their hearts concerning John, whether perhaps he was the Christ,</p>
 <p><b>16</b> John answered them all, “I indeed baptize you with water, but he comes who is mightier than I, the strap of whose sandals I am not worthy to loosen. He will baptize you in the Holy Spirit and fire.</p>
 <p><b>17</b> His winnowing fan is in his hand, and he will thoroughly cleanse his threshing floor, and will gather the wheat into his barn; but he will burn up the chaff with unquenchable fire.”</p>
-<p><b>18</b> Then with many other exhortations he preached good news to the people,</p>
+<p><b>18</b> Then with many other exhortations he preached good news to the people,</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

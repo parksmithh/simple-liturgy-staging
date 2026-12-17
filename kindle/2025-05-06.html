@@ -7,26 +7,36 @@
   <title>Tuesday, May 6, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-05-06">Tuesday, May 6, 2025</time></h1>
-<p class="occasion">Week of 3 Easter · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, whose blessed Son made himself known to his disciples in the breaking of bread: Open the eyes of our faith, that we may behold him in all his redeeming work; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>26, 28</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>36, 39</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Daniel 4:28-37</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 John 4:7-21</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 4:31-37</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2025-05-06">May 6, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 3 Easter · Y1</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 26, 28"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>26, 28</strong></a>
+<a href="#evening" aria-label="Evening Psalms 36, 39"><span class="single">Evening Psalms</span><strong><i>☾</i>36, 39</strong></a>
+<a href="#first" aria-label="Old Testament Daniel 4:28-37">Old Testament<strong>Daniel 4:28-37</strong></a>
+<a href="#second" aria-label="New Testament 1 John 4:7-21">New Testament<strong>1 John 4:7-21</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 4:31-37">Gospel<strong>Luke 4:31-37</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Third Sunday of Easter</span></h2>
+
+<div class="text prayer"><p>O God, whose blessed Son made himself known to his disciples in the breaking of bread: Open the eyes of our faith, that we may behold him in all his redeeming work; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>26, 28</h3>
-<p class="edition">World English Bible</p><h3>Psalm 26</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>26, 28</span><span><i>☾</i>36, 39</span></span><span class="one">26, 28</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 26</h3>
 <p><b>1</b> Judge me, LORD, for I have walked in my integrity. I have trusted also in the LORD without wavering.</p>
 <p><b>2</b> Examine me, LORD, and prove me. Try my heart and my mind.</p>
 <p><b>3</b> For your loving kindness is before my eyes. I have walked in your truth.</p>
@@ -48,13 +58,13 @@
 <p><b>6</b> Blessed be the LORD, because he has heard the voice of my petitions.</p>
 <p><b>7</b> The LORD is my strength and my shield. My heart has trusted in him, and I am helped. Therefore my heart greatly rejoices. With my song I will thank him.</p>
 <p><b>8</b> The LORD is their strength. He is a stronghold of salvation to his anointed.</p>
-<p><b>9</b> Save your people, and bless your inheritance. Be their shepherd also, and bear them up forever.</p>
+<p><b>9</b> Save your people, and bless your inheritance. Be their shepherd also, and bear them up forever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>36, 39</h3>
-<p class="edition">World English Bible</p><h3>Psalm 36</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>26, 28</span><span><i>☾</i>36, 39</span></span><span class="one">36, 39</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 36</h3>
 <p><b>1</b> A revelation is within my heart about the disobedience of the wicked: There is no fear of God before his eyes.</p>
 <p><b>2</b> For he flatters himself in his own eyes, too much to detect and hate his sin.</p>
 <p><b>3</b> The words of his mouth are iniquity and deceit. He has ceased to be wise and to do good.</p>
@@ -80,13 +90,13 @@
 <p><b>10</b> Remove your scourge away from me. I am overcome by the blow of your hand.</p>
 <p><b>11</b> When you rebuke and correct man for iniquity, you consume his wealth like a moth. Surely every man is but a breath.” Selah.</p>
 <p><b>12</b> “Hear my prayer, LORD, and give ear to my cry. Don’t be silent at my tears. For I am a stranger with you, a foreigner, as all my fathers were.</p>
-<p><b>13</b> Oh spare me, that I may recover strength, before I go away and exist no more.”</p>
+<p><b>13</b> Oh spare me, that I may recover strength, before I go away and exist no more.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Daniel 4:28-37</h3>
-<p class="edition">World English Bible</p><p><b>28</b> All this came on the King Nebuchadnezzar.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Daniel 4:28-37</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Daniel 4:28-37</h3><p><b>28</b> All this came on the King Nebuchadnezzar.</p>
 <p><b>29</b> At the end of twelve months he was walking in the royal palace of Babylon.</p>
 <p><b>30</b> The king spoke and said, “Is not this great Babylon, which I have built for the royal dwelling place by the might of my power and for the glory of my majesty?”</p>
 <p><b>31</b> While the word was in the king’s mouth, a voice came from the sky, saying, “O King Nebuchadnezzar, to you it is spoken: ‘The kingdom has departed from you.</p>
@@ -95,13 +105,13 @@
 <p><b>34</b> At the end of the days I, Nebuchadnezzar, lifted up my eyes to heaven, and my understanding returned to me; and I blessed the Most High, and I praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom from generation to generation.</p>
 <p><b>35</b> All the inhabitants of the earth are reputed as nothing; and he does according to his will in the army of heaven, and among the inhabitants of the earth; and no one can stop his hand, or ask him, “What are you doing?”</p>
 <p><b>36</b> At the same time my understanding returned to me; and for the glory of my kingdom, my majesty and brightness returned to me. My counselors and my lords sought me; and I was established in my kingdom, and excellent greatness was added to me.</p>
-<p><b>37</b> Now I, Nebuchadnezzar, praise and extol and honor the King of heaven; for all his works are truth, and his ways justice; and those who walk in pride he is able to abase.</p>
+<p><b>37</b> Now I, Nebuchadnezzar, praise and extol and honor the King of heaven; for all his works are truth, and his ways justice; and those who walk in pride he is able to abase.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 John 4:7-21</h3>
-<p class="edition">World English Bible</p><p><b>7</b> Beloved, let’s love one another, for love is of God; and everyone who loves has been born of God and knows God.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 John 4:7-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 John 4:7-21</h3><p><b>7</b> Beloved, let’s love one another, for love is of God; and everyone who loves has been born of God and knows God.</p>
 <p><b>8</b> He who doesn’t love doesn’t know God, for God is love.</p>
 <p><b>9</b> By this God’s love was revealed in us, that God has sent his only born Son into the world that we might live through him.</p>
 <p><b>10</b> In this is love, not that we loved God, but that he loved us, and sent his Son as the atoning sacrifice for our sins.</p>
@@ -115,25 +125,61 @@
 <p><b>18</b> There is no fear in love; but perfect love casts out fear, because fear has punishment. He who fears is not made perfect in love.</p>
 <p><b>19</b> We love him, because he first loved us.</p>
 <p><b>20</b> If a man says, “I love God,” and hates his brother, he is a liar; for he who doesn’t love his brother whom he has seen, how can he love God whom he has not seen?</p>
-<p><b>21</b> This commandment we have from him, that he who loves God should also love his brother.</p>
+<p><b>21</b> This commandment we have from him, that he who loves God should also love his brother.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 4:31-37</h3>
-<p class="edition">World English Bible</p><p><b>31</b> He came down to Capernaum, a city of Galilee. He was teaching them on the Sabbath day,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 4:31-37</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 4:31-37</h3><p><b>31</b> He came down to Capernaum, a city of Galilee. He was teaching them on the Sabbath day,</p>
 <p><b>32</b> and they were astonished at his teaching, for his word was with authority.</p>
 <p><b>33</b> In the synagogue there was a man who had a spirit of an unclean demon; and he cried out with a loud voice,</p>
 <p><b>34</b> saying, “Ah! what have we to do with you, Jesus of Nazareth? Have you come to destroy us? I know who you are: the Holy One of God!”</p>
 <p><b>35</b> Jesus rebuked him, saying, “Be silent and come out of him!” When the demon had thrown him down in the middle of them, he came out of him, having done him no harm.</p>
 <p><b>36</b> Amazement came on all and they spoke together, one with another, saying, “What is this word? For with authority and power he commands the unclean spirits, and they come out!”</p>
-<p><b>37</b> News about him went out into every place of the surrounding region.</p>
+<p><b>37</b> News about him went out into every place of the surrounding region.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

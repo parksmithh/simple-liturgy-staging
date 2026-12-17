@@ -7,26 +7,36 @@
   <title>Saturday, October 24, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-10-24">Saturday, October 24, 2026</time></h1>
-<p class="occasion">Week of Proper 24 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, in Christ you have revealed your glory among the nations: Preserve the works of your mercy, that your Church throughout the world may persevere with steadfast faith in the confession of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>30, 32</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>42, 43</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ecclus. 15:9-20</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 10:1-11</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 11:1-13</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2026-10-24">Oct 24, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 24 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 30, 32"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>30, 32</strong></a>
+<a href="#evening" aria-label="Evening Psalms 42, 43"><span class="single">Evening Psalms</span><strong><i>☾</i>42, 43</strong></a>
+<a href="#first" aria-label="Old Testament Ecclus. 15:9-20">Old Testament<strong>Ecclus. 15:9-20</strong></a>
+<a href="#second" aria-label="New Testament Revelation 10:1-11">New Testament<strong>Revelation 10:1-11</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 11:1-13">Gospel<strong>Luke 11:1-13</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 24</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, in Christ you have revealed your glory among the nations: Preserve the works of your mercy, that your Church throughout the world may persevere with steadfast faith in the confession of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>30, 32</h3>
-<p class="edition">World English Bible</p><h3>Psalm 30</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>30, 32</span><span><i>☾</i>42, 43</span></span><span class="one">30, 32</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 30</h3>
 <p><b>1</b> I will extol you, LORD, for you have raised me up, and have not made my foes to rejoice over me.</p>
 <p><b>2</b> LORD my God, I cried to you, and you have healed me.</p>
 <p><b>3</b> LORD, you have brought up my soul from Sheol. You have kept me alive, that I should not go down to the pit.</p>
@@ -50,13 +60,13 @@
 <p><b>8</b> I will instruct you and teach you in the way which you shall go. I will counsel you with my eye on you.</p>
 <p><b>9</b> Don’t be like the horse, or like the mule, which have no understanding, who are controlled by bit and bridle, or else they will not come near to you.</p>
 <p><b>10</b> Many sorrows come to the wicked, but loving kindness shall surround him who trusts in the LORD.</p>
-<p><b>11</b> Be glad in the LORD, and rejoice, you righteous! Shout for joy, all you who are upright in heart!</p>
+<p><b>11</b> Be glad in the LORD, and rejoice, you righteous! Shout for joy, all you who are upright in heart!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>42, 43</h3>
-<p class="edition">World English Bible</p><h3>Psalm 42</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>30, 32</span><span><i>☾</i>42, 43</span></span><span class="one">42, 43</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 42</h3>
 <p><b>1</b> As the deer pants for the water brooks, so my soul pants after you, God.</p>
 <p><b>2</b> My soul thirsts for God, for the living God. When shall I come and appear before God?</p>
 <p><b>3</b> My tears have been my food day and night, while they continually ask me, “Where is your God?”</p>
@@ -73,13 +83,13 @@
 <p><b>2</b> For you are the God of my strength. Why have you rejected me? Why do I go mourning because of the oppression of the enemy?</p>
 <p><b>3</b> Oh, send out your light and your truth. Let them lead me. Let them bring me to your holy hill, to your tents.</p>
 <p><b>4</b> Then I will go to the altar of God, to God, my exceeding joy. I will praise you on the harp, God, my God.</p>
-<p><b>5</b> Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him: my Savior, my helper, and my God.</p>
+<p><b>5</b> Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him: my Savior, my helper, and my God.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ecclus. 15:9-20</h3>
-<p class="edition">King James Version</p><p><b>9</b> Praise is not seemly in the mouth of a sinner, for it was not sent him of the Lord.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ecclus. 15:9-20</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">Ecclus. 15:9-20</h3><p><b>9</b> Praise is not seemly in the mouth of a sinner, for it was not sent him of the Lord.</p>
 <p><b>10</b> For praise shall be uttered in wisdom, and the Lord will prosper it.</p>
 <p><b>11</b> Say not thou, It is through the Lord that I fell away: for thou oughtest not to do the things that he hateth.</p>
 <p><b>12</b> Say not thou, He hath caused me to err: for he hath no need of the sinful man.</p>
@@ -90,13 +100,13 @@
 <p><b>17</b> Before man is life and death; and whether him liketh shall be given him.</p>
 <p><b>18</b> For the wisdom of the Lord is great, and he is mighty in power, and beholdeth all things:</p>
 <p><b>19</b> And his eyes are upon them that fear him, and he knoweth every work of man.</p>
-<p><b>20</b> He hath commanded no man to do wickedly, neither hath he given any man licence to sin.</p>
+<p><b>20</b> He hath commanded no man to do wickedly, neither hath he given any man licence to sin.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 10:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I saw a mighty angel coming down out of the sky, clothed with a cloud. A rainbow was on his head. His face was like the sun, and his feet like pillars of fire.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 10:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 10:1-11</h3><p><b>1</b> I saw a mighty angel coming down out of the sky, clothed with a cloud. A rainbow was on his head. His face was like the sun, and his feet like pillars of fire.</p>
 <p><b>2</b> He had in his hand a little open book. He set his right foot on the sea, and his left on the land.</p>
 <p><b>3</b> He cried with a loud voice, as a lion roars. When he cried, the seven thunders uttered their voices.</p>
 <p><b>4</b> When the seven thunders sounded, I was about to write; but I heard a voice from the sky saying, “Seal up the things which the seven thunders said, and don’t write them.”</p>
@@ -106,13 +116,13 @@
 <p><b>8</b> The voice which I heard from heaven, again speaking with me, said, “Go, take the book which is open in the hand of the angel who stands on the sea and on the land.”</p>
 <p><b>9</b> I went to the angel, telling him to give me the little book. He said to me, “Take it and eat it. It will make your stomach bitter, but in your mouth it will be as sweet as honey.”</p>
 <p><b>10</b> I took the little book out of the angel’s hand, and ate it. It was as sweet as honey in my mouth. When I had eaten it, my stomach was made bitter.</p>
-<p><b>11</b> They told me, “You must prophesy again over many peoples, nations, languages, and kings.”</p>
+<p><b>11</b> They told me, “You must prophesy again over many peoples, nations, languages, and kings.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 11:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When he finished praying in a certain place, one of his disciples said to him, “Lord, teach us to pray, just as John also taught his disciples.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 11:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 11:1-13</h3><p><b>1</b> When he finished praying in a certain place, one of his disciples said to him, “Lord, teach us to pray, just as John also taught his disciples.”</p>
 <p><b>2</b> He said to them, “When you pray, say, ‘Our Father in heaven, may your name be kept holy. May your Kingdom come. May your will be done on earth, as it is in heaven.</p>
 <p><b>3</b> Give us day by day our daily bread.</p>
 <p><b>4</b> Forgive us our sins, for we ourselves also forgive everyone who is indebted to us. Bring us not into temptation, but deliver us from the evil one.’”</p>
@@ -124,13 +134,49 @@
 <p><b>10</b> For everyone who asks receives. He who seeks finds. To him who knocks it will be opened.</p>
 <p><b>11</b> “Which of you fathers, if your son asks for bread, will give him a stone? Or if he asks for a fish, he won’t give him a snake instead of a fish, will he?</p>
 <p><b>12</b> Or if he asks for an egg, he won’t give him a scorpion, will he?</p>
-<p><b>13</b> If you then, being evil, know how to give good gifts to your children, how much more will your heavenly Father give the Holy Spirit to those who ask him?”</p>
+<p><b>13</b> If you then, being evil, know how to give good gifts to your children, how much more will your heavenly Father give the Holy Spirit to those who ask him?”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,25 +7,35 @@
   <title>Wednesday, May 5, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-05-05">Wednesday, May 5, 2027</time></h1>
-<p class="occasion">Week of 6 Easter · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, you have prepared for those who love you such good things as surpass our understanding: Pour into our hearts such love towards you, that we, loving you in all things and above all things, may obtain your promises, which exceed all that we can desire; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:97-120</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Baruch 3:24-37</strong></a>
-<a href="#second"><span>New Testament</span> <strong>James 5:13-18</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 12:22-31</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2027-05-05">May 5, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 6 Easter · Y1</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:97-120"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:97-120</strong></a>
+<a href="#first" aria-label="Old Testament Baruch 3:24-37">Old Testament<strong>Baruch 3:24-37</strong></a>
+<a href="#second" aria-label="New Testament James 5:13-18">New Testament<strong>James 5:13-18</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 12:22-31">Gospel<strong>Luke 12:22-31</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Sixth Sunday of Easter</span></h2>
+
+<div class="text prayer"><p>O God, you have prepared for those who love you such good things as surpass our understanding: Pour into our hearts such love towards you, that we, loving you in all things and above all things, may obtain your promises, which exceed all that we can desire; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:97-120</h3>
-<p class="edition">World English Bible</p><p><b>97</b> How I love your law! It is my meditation all day.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:97-120</span></span><span class="one">119:97-120</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:97-120</h3><p><b>97</b> How I love your law! It is my meditation all day.</p>
 <p><b>98</b> Your commandments make me wiser than my enemies, for your commandments are always with me.</p>
 <p><b>99</b> I have more understanding than all my teachers, for your testimonies are my meditation.</p>
 <p><b>100</b> I understand more than the aged, because I have kept your precepts.</p>
@@ -48,13 +58,13 @@
 <p><b>117</b> Hold me up, and I will be safe, and will have respect for your statutes continually.</p>
 <p><b>118</b> You reject all those who stray from your statutes, for their deceit is in vain.</p>
 <p><b>119</b> You put away all the wicked of the earth like dross. Therefore I love your testimonies.</p>
-<p><b>120</b> My flesh trembles for fear of you. I am afraid of your judgments.</p>
+<p><b>120</b> My flesh trembles for fear of you. I am afraid of your judgments.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Baruch 3:24-37</h3>
-<p class="edition">King James Version</p><p><b>24</b> O Israel, how great is the house of God! and how large is the place of his possession!</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Baruch 3:24-37</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">Baruch 3:24-37</h3><p><b>24</b> O Israel, how great is the house of God! and how large is the place of his possession!</p>
 <p><b>25</b> Great, and hath none end; high, and unmeasurable.</p>
 <p><b>26</b> There were the giants famous from the beginning, that were of so great stature, and so expert in war.</p>
 <p><b>27</b> Those did not the Lord choose, neither gave he the way of knowledge unto them:</p>
@@ -67,24 +77,24 @@
 <p><b>34</b> The stars shined in their watches, and rejoiced: when he calleth them, they say, Here we be; and so with cheerfulness they shewed light unto him that made them.</p>
 <p><b>35</b> This is our God, and there shall none other be accounted of in comparison of him</p>
 <p><b>36</b> He hath found out all the way of knowledge, and hath given it unto Jacob his servant, and to Israel his beloved.</p>
-<p><b>37</b> Afterward did he shew himself upon earth, and conversed with men.</p>
+<p><b>37</b> Afterward did he shew himself upon earth, and conversed with men.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>James 5:13-18</h3>
-<p class="edition">World English Bible</p><p><b>13</b> Is any among you suffering? Let him pray. Is any cheerful? Let him sing praises.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">James 5:13-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">James 5:13-18</h3><p><b>13</b> Is any among you suffering? Let him pray. Is any cheerful? Let him sing praises.</p>
 <p><b>14</b> Is any among you sick? Let him call for the elders of the assembly, and let them pray over him, anointing him with oil in the name of the Lord;</p>
 <p><b>15</b> and the prayer of faith will heal him who is sick, and the Lord will raise him up. If he has committed sins, he will be forgiven.</p>
 <p><b>16</b> Confess your sins to one another and pray for one another, that you may be healed. The insistent prayer of a righteous person is powerfully effective.</p>
 <p><b>17</b> Elijah was a man with a nature like ours, and he prayed earnestly that it might not rain, and it didn’t rain on the earth for three years and six months.</p>
-<p><b>18</b> He prayed again, and the sky gave rain, and the earth produced its fruit.</p>
+<p><b>18</b> He prayed again, and the sky gave rain, and the earth produced its fruit.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 12:22-31</h3>
-<p class="edition">World English Bible</p><p><b>22</b> He said to his disciples, “Therefore I tell you, don’t be anxious for your life, what you will eat, nor yet for your body, what you will wear.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 12:22-31</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 12:22-31</h3><p><b>22</b> He said to his disciples, “Therefore I tell you, don’t be anxious for your life, what you will eat, nor yet for your body, what you will wear.</p>
 <p><b>23</b> Life is more than food, and the body is more than clothing.</p>
 <p><b>24</b> Consider the ravens: they don’t sow, they don’t reap, they have no warehouse or barn, and God feeds them. How much more valuable are you than birds!</p>
 <p><b>25</b> Which of you by being anxious can add a cubit to his height?</p>
@@ -93,13 +103,49 @@
 <p><b>28</b> But if this is how God clothes the grass in the field, which today exists and tomorrow is cast into the oven, how much more will he clothe you, O you of little faith?</p>
 <p><b>29</b> “Don’t seek what you will eat or what you will drink; neither be anxious.</p>
 <p><b>30</b> For the nations of the world seek after all of these things, but your Father knows that you need these things.</p>
-<p><b>31</b> But seek God’s Kingdom, and all these things will be added to you.</p>
+<p><b>31</b> But seek God’s Kingdom, and all these things will be added to you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Monday, February 21, 2028 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2028-02-21">Monday, February 21, 2028</time></h1>
-<p class="occasion">Week of 7 Epiphany · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O Lord, you have taught us that without love whatever we do is worth nothing; Send your Holy Spirit and pour into our hearts your greatest gift, which is love, the true bond of peace and of all virtue, without which whoever lives is accounted dead before you. Grant this for the sake of your only Son Jesus Christ, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>106:1-18</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>106:19-48</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Proverbs 3:11-20</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 John 3:18-4:6</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 11:17-29</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2028-02-21">Feb 21, 2028</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 7 Epiphany · Y2</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 106:1-18"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>106:1-18</strong></a>
+<a href="#evening" aria-label="Evening Psalms 106:19-48"><span class="single">Evening Psalms</span><strong><i>☾</i>106:19-48</strong></a>
+<a href="#first" aria-label="Old Testament Proverbs 3:11-20">Old Testament<strong>Proverbs 3:11-20</strong></a>
+<a href="#second" aria-label="New Testament 1 John 3:18-4:6">New Testament<strong>1 John 3:18-4:6</strong></a>
+<a href="#gospel" aria-label="Gospel John 11:17-29">Gospel<strong>John 11:17-29</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Seventh Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>O Lord, you have taught us that without love whatever we do is worth nothing; Send your Holy Spirit and pour into our hearts your greatest gift, which is love, the true bond of peace and of all virtue, without which whoever lives is accounted dead before you. Grant this for the sake of your only Son Jesus Christ, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>106:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Praise the LORD! Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>106:1-18</span><span><i>☾</i>106:19-48</span></span><span class="one">106:1-18</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 106:1-18</h3><p><b>1</b> Praise the LORD! Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
 <p><b>2</b> Who can utter the mighty acts of the LORD, or fully declare all his praise?</p>
 <p><b>3</b> Blessed are those who keep justice. Blessed is one who does what is right at all times.</p>
 <p><b>4</b> Remember me, LORD, with the favor that you show to your people. Visit me with your salvation,</p>
@@ -43,13 +53,13 @@
 <p><b>15</b> He gave them their request, but sent leanness into their soul.</p>
 <p><b>16</b> They envied Moses also in the camp, and Aaron, the LORD’s saint.</p>
 <p><b>17</b> The earth opened and swallowed up Dathan, and covered the company of Abiram.</p>
-<p><b>18</b> A fire was kindled in their company. The flame burned up the wicked.</p>
+<p><b>18</b> A fire was kindled in their company. The flame burned up the wicked.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>106:19-48</h3>
-<p class="edition">World English Bible</p><p><b>19</b> They made a calf in Horeb, and worshiped a molten image.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>106:1-18</span><span><i>☾</i>106:19-48</span></span><span class="one">106:19-48</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 106:19-48</h3><p><b>19</b> They made a calf in Horeb, and worshiped a molten image.</p>
 <p><b>20</b> Thus they exchanged their glory for an image of a bull that eats grass.</p>
 <p><b>21</b> They forgot God, their Savior, who had done great things in Egypt,</p>
 <p><b>22</b> wondrous works in the land of Ham, and awesome things by the Red Sea.</p>
@@ -78,13 +88,13 @@
 <p><b>45</b> He remembered for them his covenant, and repented according to the multitude of his loving kindnesses.</p>
 <p><b>46</b> He made them also to be pitied by all those who carried them captive.</p>
 <p><b>47</b> Save us, LORD, our God, gather us from among the nations, to give thanks to your holy name, to triumph in your praise!</p>
-<p><b>48</b> Blessed be the LORD, the God of Israel, from everlasting even to everlasting! Let all the people say, “Amen.” Praise the LORD!</p>
+<p><b>48</b> Blessed be the LORD, the God of Israel, from everlasting even to everlasting! Let all the people say, “Amen.” Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Proverbs 3:11-20</h3>
-<p class="edition">World English Bible</p><p><b>11</b> My son, don’t despise the LORD’s discipline, neither be weary of his correction;</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Proverbs 3:11-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Proverbs 3:11-20</h3><p><b>11</b> My son, don’t despise the LORD’s discipline, neither be weary of his correction;</p>
 <p><b>12</b> for whom the LORD loves, he corrects, even as a father reproves the son in whom he delights.</p>
 <p><b>13</b> Happy is the man who finds wisdom, the man who gets understanding.</p>
 <p><b>14</b> For her good profit is better than getting silver, and her return is better than fine gold.</p>
@@ -93,13 +103,13 @@
 <p><b>17</b> Her ways are ways of pleasantness. All her paths are peace.</p>
 <p><b>18</b> She is a tree of life to those who lay hold of her. Happy is everyone who retains her.</p>
 <p><b>19</b> By wisdom the LORD founded the earth. By understanding, he established the heavens.</p>
-<p><b>20</b> By his knowledge, the depths were broken up, and the skies drop down the dew.</p>
+<p><b>20</b> By his knowledge, the depths were broken up, and the skies drop down the dew.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 John 3:18-4:6</h3>
-<p class="edition">World English Bible</p><h3>1 John 3</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 John 3:18-4:6</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 John 3:18-4:6</h3><h3>1 John 3</h3>
 <p><b>18</b> My little children, let’s not love in word only, or with the tongue only, but in deed and truth.</p>
 <p><b>19</b> And by this we know that we are of the truth and persuade our hearts before him,</p>
 <p><b>20</b> because if our heart condemns us, God is greater than our heart, and knows all things.</p>
@@ -113,13 +123,13 @@
 <p><b>3</b> and every spirit who doesn’t confess that Jesus Christ has come in the flesh is not of God; and this is the spirit of the Antichrist, of whom you have heard that it comes. Now it is in the world already.</p>
 <p><b>4</b> You are of God, little children, and have overcome them, because greater is he who is in you than he who is in the world.</p>
 <p><b>5</b> They are of the world. Therefore they speak of the world, and the world hears them.</p>
-<p><b>6</b> We are of God. He who knows God listens to us. He who is not of God doesn’t listen to us. By this we know the spirit of truth, and the spirit of error.</p>
+<p><b>6</b> We are of God. He who knows God listens to us. He who is not of God doesn’t listen to us. By this we know the spirit of truth, and the spirit of error.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 11:17-29</h3>
-<p class="edition">World English Bible</p><p><b>17</b> So when Jesus came, he found that he had been in the tomb four days already.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 11:17-29</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 11:17-29</h3><p><b>17</b> So when Jesus came, he found that he had been in the tomb four days already.</p>
 <p><b>18</b> Now Bethany was near Jerusalem, about fifteen stadia away.</p>
 <p><b>19</b> Many of the Jews had joined the women around Martha and Mary, to console them concerning their brother.</p>
 <p><b>20</b> Then when Martha heard that Jesus was coming, she went and met him, but Mary stayed in the house.</p>
@@ -131,13 +141,49 @@
 <p><b>26</b> Whoever lives and believes in me will never die. Do you believe this?”</p>
 <p><b>27</b> She said to him, “Yes, Lord. I have come to believe that you are the Christ, God’s Son, he who comes into the world.”</p>
 <p><b>28</b> When she had said this, she went away and called Mary, her sister, secretly, saying, “The Teacher is here and is calling you.”</p>
-<p><b>29</b> When she heard this, she arose quickly and went to him.</p>
+<p><b>29</b> When she heard this, she arose quickly and went to him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

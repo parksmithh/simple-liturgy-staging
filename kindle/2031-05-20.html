@@ -7,26 +7,36 @@
   <title>Tuesday, May 20, 2031 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2031-05-20">Tuesday, May 20, 2031</time></h1>
-<p class="occasion">Week of 6 Easter · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, you have prepared for those who love you such good things as surpass our understanding: Pour into our hearts such love towards you, that we, loving you in all things and above all things, may obtain your promises, which exceed all that we can desire; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>78:1-39</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>78:40-72</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Deuteronomy 8:11-20</strong></a>
-<a href="#second"><span>New Testament</span> <strong>James 1:16-27</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 11:1-13</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2031-05-20">May 20, 2031</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 6 Easter · Y1</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 78:1-39"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>78:1-39</strong></a>
+<a href="#evening" aria-label="Evening Psalms 78:40-72"><span class="single">Evening Psalms</span><strong><i>☾</i>78:40-72</strong></a>
+<a href="#first" aria-label="Old Testament Deuteronomy 8:11-20">Old Testament<strong>Deuteronomy 8:11-20</strong></a>
+<a href="#second" aria-label="New Testament James 1:16-27">New Testament<strong>James 1:16-27</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 11:1-13">Gospel<strong>Luke 11:1-13</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Sixth Sunday of Easter</span></h2>
+
+<div class="text prayer"><p>O God, you have prepared for those who love you such good things as surpass our understanding: Pour into our hearts such love towards you, that we, loving you in all things and above all things, may obtain your promises, which exceed all that we can desire; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>78:1-39</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Hear my teaching, my people. Turn your ears to the words of my mouth.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>78:1-39</span><span><i>☾</i>78:40-72</span></span><span class="one">78:1-39</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 78:1-39</h3><p><b>1</b> Hear my teaching, my people. Turn your ears to the words of my mouth.</p>
 <p><b>2</b> I will open my mouth in a parable. I will utter dark sayings of old,</p>
 <p><b>3</b> which we have heard and known, and our fathers have told us.</p>
 <p><b>4</b> We will not hide them from their children, telling to the generation to come the praises of the LORD, his strength, and his wondrous deeds that he has done.</p>
@@ -64,13 +74,13 @@
 <p><b>36</b> But they flattered him with their mouth, and lied to him with their tongue.</p>
 <p><b>37</b> For their heart was not right with him, neither were they faithful in his covenant.</p>
 <p><b>38</b> But he, being merciful, forgave iniquity, and didn’t destroy them. Yes, many times he turned his anger away, and didn’t stir up all his wrath.</p>
-<p><b>39</b> He remembered that they were but flesh, a wind that passes away, and doesn’t come again.</p>
+<p><b>39</b> He remembered that they were but flesh, a wind that passes away, and doesn’t come again.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>78:40-72</h3>
-<p class="edition">World English Bible</p><p><b>40</b> How often they rebelled against him in the wilderness, and grieved him in the desert!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>78:1-39</span><span><i>☾</i>78:40-72</span></span><span class="one">78:40-72</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 78:40-72</h3><p><b>40</b> How often they rebelled against him in the wilderness, and grieved him in the desert!</p>
 <p><b>41</b> They turned again and tempted God, and provoked the Holy One of Israel.</p>
 <p><b>42</b> They didn’t remember his hand, nor the day when he redeemed them from the adversary;</p>
 <p><b>43</b> how he set his signs in Egypt, his wonders in the field of Zoan,</p>
@@ -102,13 +112,13 @@
 <p><b>69</b> He built his sanctuary like the heights, like the earth which he has established forever.</p>
 <p><b>70</b> He also chose David his servant, and took him from the sheepfolds;</p>
 <p><b>71</b> from following the ewes that have their young, he brought him to be the shepherd of Jacob, his people, and Israel, his inheritance.</p>
-<p><b>72</b> So he was their shepherd according to the integrity of his heart, and guided them by the skillfulness of his hands.</p>
+<p><b>72</b> So he was their shepherd according to the integrity of his heart, and guided them by the skillfulness of his hands.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Deuteronomy 8:11-20</h3>
-<p class="edition">World English Bible</p><p><b>11</b> Beware lest you forget the LORD your God, in not keeping his commandments, his ordinances, and his statutes, which I command you today;</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Deuteronomy 8:11-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Deuteronomy 8:11-20</h3><p><b>11</b> Beware lest you forget the LORD your God, in not keeping his commandments, his ordinances, and his statutes, which I command you today;</p>
 <p><b>12</b> lest, when you have eaten and are full, and have built fine houses and lived in them;</p>
 <p><b>13</b> and when your herds and your flocks multiply, and your silver and your gold is multiplied, and all that you have is multiplied;</p>
 <p><b>14</b> then your heart might be lifted up, and you forget the LORD your God, who brought you out of the land of Egypt, out of the house of bondage;</p>
@@ -117,13 +127,13 @@
 <p><b>17</b> and lest you say in your heart, “My power and the might of my hand has gotten me this wealth.”</p>
 <p><b>18</b> But you shall remember the LORD your God, for it is he who gives you power to get wealth, that he may establish his covenant which he swore to your fathers, as it is today.</p>
 <p><b>19</b> It shall be, if you shall forget the LORD your God, and walk after other gods, and serve them and worship them, I testify against you today that you shall surely perish.</p>
-<p><b>20</b> As the nations that the LORD makes to perish before you, so you shall perish, because you wouldn’t listen to the LORD your God’s voice.</p>
+<p><b>20</b> As the nations that the LORD makes to perish before you, so you shall perish, because you wouldn’t listen to the LORD your God’s voice.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>James 1:16-27</h3>
-<p class="edition">World English Bible</p><p><b>16</b> Don’t be deceived, my beloved brothers.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">James 1:16-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">James 1:16-27</h3><p><b>16</b> Don’t be deceived, my beloved brothers.</p>
 <p><b>17</b> Every good gift and every perfect gift is from above, coming down from the Father of lights, with whom can be no variation nor turning shadow.</p>
 <p><b>18</b> Of his own will he gave birth to us by the word of truth, that we should be a kind of first fruits of his creatures.</p>
 <p><b>19</b> So, then, my beloved brothers, let every man be swift to hear, slow to speak, and slow to anger;</p>
@@ -134,13 +144,13 @@
 <p><b>24</b> for he sees himself, and goes away, and immediately forgets what kind of man he was.</p>
 <p><b>25</b> But he who looks into the perfect law of freedom and continues, not being a hearer who forgets but a doer of the work, this man will be blessed in what he does.</p>
 <p><b>26</b> If anyone among you thinks himself to be religious while he doesn’t bridle his tongue, but deceives his heart, this man’s religion is worthless.</p>
-<p><b>27</b> Pure religion and undefiled before our God and Father is this: to visit the fatherless and widows in their affliction, and to keep oneself unstained by the world.</p>
+<p><b>27</b> Pure religion and undefiled before our God and Father is this: to visit the fatherless and widows in their affliction, and to keep oneself unstained by the world.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 11:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When he finished praying in a certain place, one of his disciples said to him, “Lord, teach us to pray, just as John also taught his disciples.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 11:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 11:1-13</h3><p><b>1</b> When he finished praying in a certain place, one of his disciples said to him, “Lord, teach us to pray, just as John also taught his disciples.”</p>
 <p><b>2</b> He said to them, “When you pray, say, ‘Our Father in heaven, may your name be kept holy. May your Kingdom come. May your will be done on earth, as it is in heaven.</p>
 <p><b>3</b> Give us day by day our daily bread.</p>
 <p><b>4</b> Forgive us our sins, for we ourselves also forgive everyone who is indebted to us. Bring us not into temptation, but deliver us from the evil one.’”</p>
@@ -152,13 +162,49 @@
 <p><b>10</b> For everyone who asks receives. He who seeks finds. To him who knocks it will be opened.</p>
 <p><b>11</b> “Which of you fathers, if your son asks for bread, will give him a stone? Or if he asks for a fish, he won’t give him a snake instead of a fish, will he?</p>
 <p><b>12</b> Or if he asks for an egg, he won’t give him a scorpion, will he?</p>
-<p><b>13</b> If you then, being evil, know how to give good gifts to your children, how much more will your heavenly Father give the Holy Spirit to those who ask him?”</p>
+<p><b>13</b> If you then, being evil, know how to give good gifts to your children, how much more will your heavenly Father give the Holy Spirit to those who ask him?”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

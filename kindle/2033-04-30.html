@@ -7,26 +7,36 @@
   <title>Saturday, April 30, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-04-30">Saturday, April 30, 2033</time></h1>
-<p class="occasion">Week of 2 Easter · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, who in the Paschal mystery established the new covenant of reconciliation: Grant that all who have been reborn into the fellowship of Christ's Body may show forth in their lives what they profess by their faith; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>20, 21:1-7(8-14)</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>110:1-5(6-7), 116, 117</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Daniel 3:19-30</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 John 3:11-18</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 4:1-13</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2033-04-30">Apr 30, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 2 Easter · Y1</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 20, 21:1-7(8-14)"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>20, 21:1-7(8-14)</strong></a>
+<a href="#evening" aria-label="Evening Psalms 110:1-5(6-7), 116, 117"><span class="single">Evening Psalms</span><strong><i>☾</i>110:1-5(6-7), 116, 117</strong></a>
+<a href="#first" aria-label="Old Testament Daniel 3:19-30">Old Testament<strong>Daniel 3:19-30</strong></a>
+<a href="#second" aria-label="New Testament 1 John 3:11-18">New Testament<strong>1 John 3:11-18</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 4:1-13">Gospel<strong>Luke 4:1-13</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Second Sunday of Easter</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, who in the Paschal mystery established the new covenant of reconciliation: Grant that all who have been reborn into the fellowship of Christ's Body may show forth in their lives what they profess by their faith; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>20, 21:1-7(8-14)</h3>
-<p class="edition">World English Bible</p><h3>Psalm 20</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>20, 21:1-7(8-14)</span><span><i>☾</i>110:1-5(6-7), 116, 117</span></span><span class="one">20, 21:1-7(8-14)</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 20</h3>
 <p><b>1</b> May the LORD answer you in the day of trouble. May the name of the God of Jacob set you up on high,</p>
 <p><b>2</b> send you help from the sanctuary, grant you support from Zion,</p>
 <p><b>3</b> remember all your offerings, and accept your burned sacrifice. Selah.</p>
@@ -49,13 +59,13 @@
 <p><b>10</b> You will destroy their descendants from the earth, their posterity from among the children of men.</p>
 <p><b>11</b> For they intended evil against you. They plotted evil against you which cannot succeed.</p>
 <p><b>12</b> For you will make them turn their back, when you aim drawn bows at their face.</p>
-<p><b>13</b> Be exalted, LORD, in your strength, so we will sing and praise your power.</p>
+<p><b>13</b> Be exalted, LORD, in your strength, so we will sing and praise your power.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>110:1-5(6-7), 116, 117</h3>
-<p class="edition">World English Bible</p><h3>Psalm 110</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>20, 21:1-7(8-14)</span><span><i>☾</i>110:1-5(6-7), 116, 117</span></span><span class="one">110:1-5(6-7), 116, 117</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 110</h3>
 <p><b>1</b> The LORD says to my Lord, “Sit at my right hand, until I make your enemies your footstool for your feet.”</p>
 <p><b>2</b> The LORD will send out the rod of your strength out of Zion. Rule among your enemies.</p>
 <p><b>3</b> Your people offer themselves willingly in the day of your power, in holy array. Out of the womb of the morning, you have the dew of your youth.</p>
@@ -85,13 +95,13 @@
 <p><b>19</b> in the courts of the LORD’s house, in the middle of you, Jerusalem. Praise the LORD!</p>
 <h3>Psalm 117</h3>
 <p><b>1</b> Praise the LORD, all you nations! Extol him, all you peoples!</p>
-<p><b>2</b> For his loving kindness is great toward us. The LORD’s faithfulness endures forever. Praise the LORD!</p>
+<p><b>2</b> For his loving kindness is great toward us. The LORD’s faithfulness endures forever. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Daniel 3:19-30</h3>
-<p class="edition">World English Bible</p><p><b>19</b> Then Nebuchadnezzar was full of fury, and the form of his appearance was changed against Shadrach, Meshach, and Abednego. He spoke, and commanded that they should heat the furnace seven times more than it was usually heated.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Daniel 3:19-30</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Daniel 3:19-30</h3><p><b>19</b> Then Nebuchadnezzar was full of fury, and the form of his appearance was changed against Shadrach, Meshach, and Abednego. He spoke, and commanded that they should heat the furnace seven times more than it was usually heated.</p>
 <p><b>20</b> He commanded certain mighty men who were in his army to bind Shadrach, Meshach, and Abednego, and to cast them into the burning fiery furnace.</p>
 <p><b>21</b> Then these men were bound in their pants, their tunics, and their mantles, and their other clothes, and were cast into the middle of the burning fiery furnace.</p>
 <p><b>22</b> Therefore because the king’s commandment was urgent and the furnace exceedingly hot, the flame of the fire killed those men who took up Shadrach, Meshach, and Abednego.</p>
@@ -102,26 +112,26 @@
 <p><b>27</b> The local governors, the deputies, and the governors, and the king’s counselors, being gathered together, saw these men, that the fire had no power on their bodies. The hair of their head wasn’t singed. Their pants weren’t changed. The smell of fire wasn’t even on them.</p>
 <p><b>28</b> Nebuchadnezzar spoke and said, “Blessed be the God of Shadrach, Meshach, and Abednego, who has sent his angel and delivered his servants who trusted in him, and have changed the king’s word, and have yielded their bodies, that they might not serve nor worship any god except their own God.</p>
 <p><b>29</b> Therefore I make a decree that every people, nation, and language which speak anything evil against the God of Shadrach, Meshach, and Abednego shall be cut in pieces, and their houses shall be made a dunghill, because there is no other god who is able to deliver like this.”</p>
-<p><b>30</b> Then the king promoted Shadrach, Meshach, and Abednego in the province of Babylon.</p>
+<p><b>30</b> Then the king promoted Shadrach, Meshach, and Abednego in the province of Babylon.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 John 3:11-18</h3>
-<p class="edition">World English Bible</p><p><b>11</b> For this is the message which you heard from the beginning, that we should love one another—</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 John 3:11-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 John 3:11-18</h3><p><b>11</b> For this is the message which you heard from the beginning, that we should love one another—</p>
 <p><b>12</b> unlike Cain, who was of the evil one and killed his brother. Why did he kill him? Because his deeds were evil, and his brother’s righteous.</p>
 <p><b>13</b> Don’t be surprised, my brothers, if the world hates you.</p>
 <p><b>14</b> We know that we have passed out of death into life, because we love the brothers. He who doesn’t love his brother remains in death.</p>
 <p><b>15</b> Whoever hates his brother is a murderer, and you know that no murderer has eternal life remaining in him.</p>
 <p><b>16</b> By this we know love, because he laid down his life for us. And we ought to lay down our lives for the brothers.</p>
 <p><b>17</b> But whoever has the world’s goods and sees his brother in need, then closes his heart of compassion against him, how does God’s love remain in him?</p>
-<p><b>18</b> My little children, let’s not love in word only, or with the tongue only, but in deed and truth.</p>
+<p><b>18</b> My little children, let’s not love in word only, or with the tongue only, but in deed and truth.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 4:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Jesus, full of the Holy Spirit, returned from the Jordan and was led by the Spirit into the wilderness</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 4:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 4:1-13</h3><p><b>1</b> Jesus, full of the Holy Spirit, returned from the Jordan and was led by the Spirit into the wilderness</p>
 <p><b>2</b> for forty days, being tempted by the devil. He ate nothing in those days. Afterward, when they were completed, he was hungry.</p>
 <p><b>3</b> The devil said to him, “If you are the Son of God, command this stone to become bread.”</p>
 <p><b>4</b> Jesus answered him, saying, “It is written, ‘Man shall not live by bread alone, but by every word of God.’”</p>
@@ -133,13 +143,49 @@
 <p><b>10</b> for it is written, ‘He will put his angels in charge of you, to guard you;’</p>
 <p><b>11</b> and, ‘On their hands they will bear you up, lest perhaps you dash your foot against a stone.’”</p>
 <p><b>12</b> Jesus answering, said to him, “It has been said, ‘You shall not tempt the Lord your God.’”</p>
-<p><b>13</b> When the devil had completed every temptation, he departed from him until another time.</p>
+<p><b>13</b> When the devil had completed every temptation, he departed from him until another time.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

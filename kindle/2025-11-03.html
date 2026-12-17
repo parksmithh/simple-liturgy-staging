@@ -7,26 +7,36 @@
   <title>Monday, November 3, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-11-03">Monday, November 3, 2025</time></h1>
-<p class="occasion">Week of Proper 26 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and merciful God, it is only by your gift that your faithful people offer you true and laudable service: Grant that we may run without stumbling to obtain your heavenly promises; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>56, 57, [58]</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>64, 65</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Nehemiah 6:1-19</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 10:1-11</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 13:36-43</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2025-11-03">Nov 3, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 26 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 56, 57, [58]"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>56, 57, [58]</strong></a>
+<a href="#evening" aria-label="Evening Psalms 64, 65"><span class="single">Evening Psalms</span><strong><i>☾</i>64, 65</strong></a>
+<a href="#first" aria-label="Old Testament Nehemiah 6:1-19">Old Testament<strong>Nehemiah 6:1-19</strong></a>
+<a href="#second" aria-label="New Testament Revelation 10:1-11">New Testament<strong>Revelation 10:1-11</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 13:36-43">Gospel<strong>Matthew 13:36-43</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 26</span></h2>
+
+<div class="text prayer"><p>Almighty and merciful God, it is only by your gift that your faithful people offer you true and laudable service: Grant that we may run without stumbling to obtain your heavenly promises; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>56, 57, [58]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 56</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>56, 57, [58]</span><span><i>☾</i>64, 65</span></span><span class="one">56, 57, [58]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 56</h3>
 <p><b>1</b> Be merciful to me, God, for man wants to swallow me up. All day long, he attacks and oppresses me.</p>
 <p><b>2</b> My enemies want to swallow me up all day long, for they are many who fight proudly against me.</p>
 <p><b>3</b> When I am afraid, I will put my trust in you.</p>
@@ -63,13 +73,13 @@
 <p><b>8</b> Let them be like a snail which melts and passes away, like the stillborn child, who has not seen the sun.</p>
 <p><b>9</b> Before your pots can feel the heat of the thorns, he will sweep away the green and the burning alike.</p>
 <p><b>10</b> The righteous shall rejoice when he sees the vengeance. He shall wash his feet in the blood of the wicked,</p>
-<p><b>11</b> so that men shall say, “Most certainly there is a reward for the righteous. Most certainly there is a God who judges the earth.”</p>
+<p><b>11</b> so that men shall say, “Most certainly there is a reward for the righteous. Most certainly there is a God who judges the earth.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>64, 65</h3>
-<p class="edition">World English Bible</p><h3>Psalm 64</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>56, 57, [58]</span><span><i>☾</i>64, 65</span></span><span class="one">64, 65</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 64</h3>
 <p><b>1</b> Hear my voice, God, in my complaint. Preserve my life from fear of the enemy.</p>
 <p><b>2</b> Hide me from the conspiracy of the wicked, from the noisy crowd of the ones doing evil;</p>
 <p><b>3</b> who sharpen their tongue like a sword, and aim their arrows, deadly words,</p>
@@ -93,13 +103,13 @@
 <p><b>10</b> You drench its furrows. You level its ridges. You soften it with showers. You bless it with a crop.</p>
 <p><b>11</b> You crown the year with your bounty. Your carts overflow with abundance.</p>
 <p><b>12</b> The wilderness grasslands overflow. The hills are clothed with gladness.</p>
-<p><b>13</b> The pastures are covered with flocks. The valleys also are clothed with grain. They shout for joy! They also sing.</p>
+<p><b>13</b> The pastures are covered with flocks. The valleys also are clothed with grain. They shout for joy! They also sing.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Nehemiah 6:1-19</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now when it was reported to Sanballat, Tobiah, Geshem the Arabian, and to the rest of our enemies that I had built the wall, and that there was no breach left in it (though even to that time I had not set up the doors in the gates),</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Nehemiah 6:1-19</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Nehemiah 6:1-19</h3><p><b>1</b> Now when it was reported to Sanballat, Tobiah, Geshem the Arabian, and to the rest of our enemies that I had built the wall, and that there was no breach left in it (though even to that time I had not set up the doors in the gates),</p>
 <p><b>2</b> Sanballat and Geshem sent to me, saying, “Come! Let’s meet together in the villages in the plain of Ono.” But they intended to harm me.</p>
 <p><b>3</b> I sent messengers to them, saying, “I am doing a great work, so that I can’t come down. Why should the work cease while I leave it and come down to you?”</p>
 <p><b>4</b> They sent to me four times like this; and I answered them the same way.</p>
@@ -117,13 +127,13 @@
 <p><b>16</b> When all our enemies heard of it, all the nations that were around us were afraid, and they lost their confidence; for they perceived that this work was done by our God.</p>
 <p><b>17</b> Moreover in those days the nobles of Judah sent many letters to Tobiah, and Tobiah’s letters came to them.</p>
 <p><b>18</b> For there were many in Judah sworn to him because he was the son-in-law of Shecaniah the son of Arah; and his son Jehohanan had taken the daughter of Meshullam the son of Berechiah as wife.</p>
-<p><b>19</b> Also they spoke of his good deeds before me, and reported my words to him. Tobiah sent letters to put me in fear.</p>
+<p><b>19</b> Also they spoke of his good deeds before me, and reported my words to him. Tobiah sent letters to put me in fear.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 10:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I saw a mighty angel coming down out of the sky, clothed with a cloud. A rainbow was on his head. His face was like the sun, and his feet like pillars of fire.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 10:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 10:1-11</h3><p><b>1</b> I saw a mighty angel coming down out of the sky, clothed with a cloud. A rainbow was on his head. His face was like the sun, and his feet like pillars of fire.</p>
 <p><b>2</b> He had in his hand a little open book. He set his right foot on the sea, and his left on the land.</p>
 <p><b>3</b> He cried with a loud voice, as a lion roars. When he cried, the seven thunders uttered their voices.</p>
 <p><b>4</b> When the seven thunders sounded, I was about to write; but I heard a voice from the sky saying, “Seal up the things which the seven thunders said, and don’t write them.”</p>
@@ -133,26 +143,62 @@
 <p><b>8</b> The voice which I heard from heaven, again speaking with me, said, “Go, take the book which is open in the hand of the angel who stands on the sea and on the land.”</p>
 <p><b>9</b> I went to the angel, telling him to give me the little book. He said to me, “Take it and eat it. It will make your stomach bitter, but in your mouth it will be as sweet as honey.”</p>
 <p><b>10</b> I took the little book out of the angel’s hand, and ate it. It was as sweet as honey in my mouth. When I had eaten it, my stomach was made bitter.</p>
-<p><b>11</b> They told me, “You must prophesy again over many peoples, nations, languages, and kings.”</p>
+<p><b>11</b> They told me, “You must prophesy again over many peoples, nations, languages, and kings.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 13:36-43</h3>
-<p class="edition">World English Bible</p><p><b>36</b> Then Jesus sent the multitudes away, and went into the house. His disciples came to him, saying, “Explain to us the parable of the darnel weeds of the field.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 13:36-43</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 13:36-43</h3><p><b>36</b> Then Jesus sent the multitudes away, and went into the house. His disciples came to him, saying, “Explain to us the parable of the darnel weeds of the field.”</p>
 <p><b>37</b> He answered them, “He who sows the good seed is the Son of Man,</p>
 <p><b>38</b> the field is the world, the good seeds are the children of the Kingdom, and the darnel weeds are the children of the evil one.</p>
 <p><b>39</b> The enemy who sowed them is the devil. The harvest is the end of the age, and the reapers are angels.</p>
 <p><b>40</b> As therefore the darnel weeds are gathered up and burned with fire; so will it be at the end of this age.</p>
 <p><b>41</b> The Son of Man will send out his angels, and they will gather out of his Kingdom all things that cause stumbling and those who do iniquity,</p>
 <p><b>42</b> and will cast them into the furnace of fire. There will be weeping and gnashing of teeth.</p>
-<p><b>43</b> Then the righteous will shine like the sun in the Kingdom of their Father. He who has ears to hear, let him hear.</p>
+<p><b>43</b> Then the righteous will shine like the sun in the Kingdom of their Father. He who has ears to hear, let him hear.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

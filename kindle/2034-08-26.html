@@ -7,26 +7,36 @@
   <title>Saturday, August 26, 2034 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2034-08-26">Saturday, August 26, 2034</time></h1>
-<p class="occasion">Week of Proper 15 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, you have given your only Son to be for us a sacrifice for sin, and also an example of godly life: Give us grace to receive thankfully the fruits of his redeeming work, and to follow daily in the blessed steps of his most holy life; through Jesus Christ your Son our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>137:1-6)7-9), 144</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>104</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Job 3:1-26</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 9:10-19a</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 6:41-51</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2034-08-26">Aug 26, 2034</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 15 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 137:1-6)7-9), 144"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>137:1-6)7-9), 144</strong></a>
+<a href="#evening" aria-label="Evening Psalms 104"><span class="single">Evening Psalms</span><strong><i>☾</i>104</strong></a>
+<a href="#first" aria-label="Old Testament Job 3:1-26">Old Testament<strong>Job 3:1-26</strong></a>
+<a href="#second" aria-label="New Testament Acts 9:10-19a">New Testament<strong>Acts 9:10-19a</strong></a>
+<a href="#gospel" aria-label="Gospel John 6:41-51">Gospel<strong>John 6:41-51</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 15</span></h2>
+
+<div class="text prayer"><p>Almighty God, you have given your only Son to be for us a sacrifice for sin, and also an example of godly life: Give us grace to receive thankfully the fruits of his redeeming work, and to follow daily in the blessed steps of his most holy life; through Jesus Christ your Son our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>137:1-6)7-9), 144</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Blessed be the LORD, my rock, who trains my hands to war, and my fingers to battle—</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>137:1-6)7-9), 144</span><span><i>☾</i>104</span></span><span class="one">137:1-6)7-9), 144</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 137:1-6)7-9), 144</h3><p><b>1</b> Blessed be the LORD, my rock, who trains my hands to war, and my fingers to battle—</p>
 <p><b>2</b> my loving kindness, my fortress, my high tower, my deliverer, my shield, and he in whom I take refuge, who subdues my people under me.</p>
 <p><b>3</b> LORD, what is man, that you care for him? Or the son of man, that you think of him?</p>
 <p><b>4</b> Man is like a breath. His days are like a shadow that passes away.</p>
@@ -40,13 +50,13 @@
 <p><b>12</b> Then our sons will be like well-nurtured plants, our daughters like pillars carved to adorn a palace.</p>
 <p><b>13</b> Our barns are full, filled with all kinds of provision. Our sheep produce thousands and ten thousands in our fields.</p>
 <p><b>14</b> Our oxen will pull heavy loads. There is no breaking in, and no going away, and no outcry in our streets.</p>
-<p><b>15</b> Happy are the people who are in such a situation. Happy are the people whose God is the LORD.</p>
+<p><b>15</b> Happy are the people who are in such a situation. Happy are the people whose God is the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>104</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Bless the LORD, my soul. The LORD, my God, you are very great. You are clothed with honor and majesty.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>137:1-6)7-9), 144</span><span><i>☾</i>104</span></span><span class="one">104</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 104</h3><p><b>1</b> Bless the LORD, my soul. The LORD, my God, you are very great. You are clothed with honor and majesty.</p>
 <p><b>2</b> He covers himself with light as with a garment. He stretches out the heavens like a curtain.</p>
 <p><b>3</b> He lays the beams of his rooms in the waters. He makes the clouds his chariot. He walks on the wings of the wind.</p>
 <p><b>4</b> He makes his messengers winds, and his servants flames of fire.</p>
@@ -80,13 +90,13 @@
 <p><b>32</b> He looks at the earth, and it trembles. He touches the mountains, and they smoke.</p>
 <p><b>33</b> I will sing to the LORD as long as I live. I will sing praise to my God while I have any being.</p>
 <p><b>34</b> Let my meditation be sweet to him. I will rejoice in the LORD.</p>
-<p><b>35</b> Let sinners be consumed out of the earth. Let the wicked be no more. Bless the LORD, my soul. Praise the LORD!</p>
+<p><b>35</b> Let sinners be consumed out of the earth. Let the wicked be no more. Bless the LORD, my soul. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Job 3:1-26</h3>
-<p class="edition">World English Bible</p><p><b>1</b> After this Job opened his mouth, and cursed the day of his birth.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Job 3:1-26</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Job 3:1-26</h3><p><b>1</b> After this Job opened his mouth, and cursed the day of his birth.</p>
 <p><b>2</b> Job answered:</p>
 <p><b>3</b> “Let the day perish in which I was born, the night which said, ‘There is a boy conceived.’</p>
 <p><b>4</b> Let that day be darkness. Don’t let God from above seek for it, neither let the light shine on it.</p>
@@ -111,13 +121,13 @@
 <p><b>23</b> Why is light given to a man whose way is hidden, whom God has hedged in?</p>
 <p><b>24</b> For my sighing comes before I eat. My groanings are poured out like water.</p>
 <p><b>25</b> For the thing which I fear comes on me, that which I am afraid of comes to me.</p>
-<p><b>26</b> I am not at ease, neither am I quiet, neither do I have rest; but trouble comes.”</p>
+<p><b>26</b> I am not at ease, neither am I quiet, neither do I have rest; but trouble comes.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 9:10-19a</h3>
-<p class="edition">World English Bible</p><p><b>10</b> Now there was a certain disciple at Damascus named Ananias. The Lord said to him in a vision, “Ananias!” He said, “Behold, it’s me, Lord.”</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 9:10-19a</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 9:10-19a</h3><p><b>10</b> Now there was a certain disciple at Damascus named Ananias. The Lord said to him in a vision, “Ananias!” He said, “Behold, it’s me, Lord.”</p>
 <p><b>11</b> The Lord said to him, “Arise and go to the street which is called Straight, and inquire in the house of Judah for one named Saul, a man of Tarsus. For behold, he is praying,</p>
 <p><b>12</b> and in a vision he has seen a man named Ananias coming in and laying his hands on him, that he might receive his sight.”</p>
 <p><b>13</b> But Ananias answered, “Lord, I have heard from many about this man, how much evil he did to your saints at Jerusalem.</p>
@@ -126,13 +136,13 @@
 <p><b>16</b> For I will show him how many things he must suffer for my name’s sake.”</p>
 <p><b>17</b> Ananias departed and entered into the house. Laying his hands on him, he said, “Brother Saul, the Lord, who appeared to you on the road by which you came, has sent me that you may receive your sight and be filled with the Holy Spirit.”</p>
 <p><b>18</b> Immediately something like scales fell from his eyes, and he received his sight. He arose and was baptized.</p>
-<p><b>19</b> He took food and was strengthened. Saul stayed several days with the disciples who were at Damascus.</p>
+<p><b>19</b> He took food and was strengthened. Saul stayed several days with the disciples who were at Damascus.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 6:41-51</h3>
-<p class="edition">World English Bible</p><p><b>41</b> The Jews therefore murmured concerning him, because he said, “I am the bread which came down out of heaven.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 6:41-51</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 6:41-51</h3><p><b>41</b> The Jews therefore murmured concerning him, because he said, “I am the bread which came down out of heaven.”</p>
 <p><b>42</b> They said, “Isn’t this Jesus, the son of Joseph, whose father and mother we know? How then does he say, ‘I have come down out of heaven’?”</p>
 <p><b>43</b> Therefore Jesus answered them, “Don’t murmur among yourselves.</p>
 <p><b>44</b> No one can come to me unless the Father who sent me draws him; and I will raise him up in the last day.</p>
@@ -142,13 +152,49 @@
 <p><b>48</b> I am the bread of life.</p>
 <p><b>49</b> Your fathers ate the manna in the wilderness and they died.</p>
 <p><b>50</b> This is the bread which comes down out of heaven, that anyone may eat of it and not die.</p>
-<p><b>51</b> I am the living bread which came down out of heaven. If anyone eats of this bread, he will live forever. Yes, the bread which I will give for the life of the world is my flesh.”</p>
+<p><b>51</b> I am the living bread which came down out of heaven. If anyone eats of this bread, he will live forever. Yes, the bread which I will give for the life of the world is my flesh.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

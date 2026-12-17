@@ -7,26 +7,36 @@
   <title>Wednesday, April 5, 2028 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2028-04-05">Wednesday, April 5, 2028</time></h1>
-<p class="occasion">Week of 5 Lent · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, you alone can bring into order the unruly wills and affections of sinners: Grant your people grace to love what you command and desire what you promise; that, among the swift and varied changes of the world, our hearts may surely there be fixed where true joys are to be found; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:145-176</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>128, 129, 130</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Exodus 7:8-24</strong></a>
-<a href="#second"><span>New Testament</span> <strong>2 Corinthians 2:14-3:6</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 10:1-16</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2028-04-05">Apr 5, 2028</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 5 Lent · Y2</p>
+<img class="icon" src="lit-37-prayer.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:145-176"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:145-176</strong></a>
+<a href="#evening" aria-label="Evening Psalms 128, 129, 130"><span class="single">Evening Psalms</span><strong><i>☾</i>128, 129, 130</strong></a>
+<a href="#first" aria-label="Old Testament Exodus 7:8-24">Old Testament<strong>Exodus 7:8-24</strong></a>
+<a href="#second" aria-label="New Testament 2 Corinthians 2:14-3:6">New Testament<strong>2 Corinthians 2:14-3:6</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 10:1-16">Gospel<strong>Mark 10:1-16</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fifth Sunday in Lent</span></h2>
+
+<div class="text prayer"><p>Almighty God, you alone can bring into order the unruly wills and affections of sinners: Grant your people grace to love what you command and desire what you promise; that, among the swift and varied changes of the world, our hearts may surely there be fixed where true joys are to be found; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:145-176</h3>
-<p class="edition">World English Bible</p><p><b>145</b> I have called with my whole heart. Answer me, LORD! I will keep your statutes.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:145-176</span><span><i>☾</i>128, 129, 130</span></span><span class="one">119:145-176</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:145-176</h3><p><b>145</b> I have called with my whole heart. Answer me, LORD! I will keep your statutes.</p>
 <p><b>146</b> I have called to you. Save me! I will obey your statutes.</p>
 <p><b>147</b> I rise before dawn and cry for help. I put my hope in your words.</p>
 <p><b>148</b> My eyes stay open through the night watches, that I might meditate on your word.</p>
@@ -57,13 +67,13 @@
 <p><b>173</b> Let your hand be ready to help me, for I have chosen your precepts.</p>
 <p><b>174</b> I have longed for your salvation, LORD. Your law is my delight.</p>
 <p><b>175</b> Let my soul live, that I may praise you. Let your ordinances help me.</p>
-<p><b>176</b> I have gone astray like a lost sheep. Seek your servant, for I don’t forget your commandments.</p>
+<p><b>176</b> I have gone astray like a lost sheep. Seek your servant, for I don’t forget your commandments.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>128, 129, 130</h3>
-<p class="edition">World English Bible</p><h3>Psalm 128</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:145-176</span><span><i>☾</i>128, 129, 130</span></span><span class="one">128, 129, 130</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 128</h3>
 <p><b>1</b> Blessed is everyone who fears the LORD, who walks in his ways.</p>
 <p><b>2</b> For you will eat the labor of your hands. You will be happy, and it will be well with you.</p>
 <p><b>3</b> Your wife will be as a fruitful vine in the innermost parts of your house, your children like olive shoots around your table.</p>
@@ -87,13 +97,13 @@
 <p><b>5</b> I wait for the LORD. My soul waits. I hope in his word.</p>
 <p><b>6</b> My soul longs for the Lord more than watchmen long for the morning, more than watchmen for the morning.</p>
 <p><b>7</b> Israel, hope in the LORD, for there is loving kindness with the LORD. Abundant redemption is with him.</p>
-<p><b>8</b> He will redeem Israel from all their sins.</p>
+<p><b>8</b> He will redeem Israel from all their sins.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Exodus 7:8-24</h3>
-<p class="edition">World English Bible</p><p><b>8</b> The LORD spoke to Moses and to Aaron, saying,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Exodus 7:8-24</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Exodus 7:8-24</h3><p><b>8</b> The LORD spoke to Moses and to Aaron, saying,</p>
 <p><b>9</b> “When Pharaoh speaks to you, saying, ‘Perform a miracle!’ then you shall tell Aaron, ‘Take your rod, and cast it down before Pharaoh, and it will become a serpent.’”</p>
 <p><b>10</b> Moses and Aaron went in to Pharaoh, and they did so, as the LORD had commanded. Aaron cast down his rod before Pharaoh and before his servants, and it became a serpent.</p>
 <p><b>11</b> Then Pharaoh also called for the wise men and the sorcerers. They also, the magicians of Egypt, did the same thing with their enchantments.</p>
@@ -109,13 +119,13 @@
 <p><b>21</b> The fish that were in the river died. The river became foul. The Egyptians couldn’t drink water from the river. The blood was throughout all the land of Egypt.</p>
 <p><b>22</b> The magicians of Egypt did the same thing with their enchantments. So Pharaoh’s heart was hardened, and he didn’t listen to them, as the LORD had spoken.</p>
 <p><b>23</b> Pharaoh turned and went into his house, and he didn’t even take this to heart.</p>
-<p><b>24</b> All the Egyptians dug around the river for water to drink; for they couldn’t drink the river water.</p>
+<p><b>24</b> All the Egyptians dug around the river for water to drink; for they couldn’t drink the river water.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>2 Corinthians 2:14-3:6</h3>
-<p class="edition">World English Bible</p><h3>2 Corinthians 2</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">2 Corinthians 2:14-3:6</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Corinthians 2:14-3:6</h3><h3>2 Corinthians 2</h3>
 <p><b>14</b> Now thanks be to God who always leads us in triumph in Christ, and reveals through us the sweet aroma of his knowledge in every place.</p>
 <p><b>15</b> For we are a sweet aroma of Christ to God in those who are being saved and in those who perish:</p>
 <p><b>16</b> to the one a stench from death to death, to the other a sweet aroma from life to life. Who is sufficient for these things?</p>
@@ -126,13 +136,13 @@
 <p><b>3</b> being revealed that you are a letter of Christ, served by us, written not with ink, but with the Spirit of the living God; not in tablets of stone, but in tablets that are hearts of flesh.</p>
 <p><b>4</b> Such confidence we have through Christ toward God,</p>
 <p><b>5</b> not that we are sufficient of ourselves to account anything as from ourselves; but our sufficiency is from God,</p>
-<p><b>6</b> who also made us sufficient as servants of a new covenant, not of the letter but of the Spirit. For the letter kills, but the Spirit gives life.</p>
+<p><b>6</b> who also made us sufficient as servants of a new covenant, not of the letter but of the Spirit. For the letter kills, but the Spirit gives life.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 10:1-16</h3>
-<p class="edition">World English Bible</p><p><b>1</b> He arose from there and came into the borders of Judea and beyond the Jordan. Multitudes came together to him again. As he usually did, he was again teaching them.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 10:1-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 10:1-16</h3><p><b>1</b> He arose from there and came into the borders of Judea and beyond the Jordan. Multitudes came together to him again. As he usually did, he was again teaching them.</p>
 <p><b>2</b> Pharisees came to him testing him, and asked him, “Is it lawful for a man to divorce his wife?”</p>
 <p><b>3</b> He answered, “What did Moses command you?”</p>
 <p><b>4</b> They said, “Moses allowed a certificate of divorce to be written, and to divorce her.”</p>
@@ -147,13 +157,49 @@
 <p><b>13</b> They were bringing to him little children, that he should touch them, but the disciples rebuked those who were bringing them.</p>
 <p><b>14</b> But when Jesus saw it, he was moved with indignation and said to them, “Allow the little children to come to me! Don’t forbid them, for God’s Kingdom belongs to such as these.</p>
 <p><b>15</b> Most certainly I tell you, whoever will not receive God’s Kingdom like a little child, he will in no way enter into it.”</p>
-<p><b>16</b> He took them in his arms and blessed them, laying his hands on them.</p>
+<p><b>16</b> He took them in his arms and blessed them, laying his hands on them.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

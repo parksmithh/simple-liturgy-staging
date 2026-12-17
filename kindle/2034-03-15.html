@@ -7,26 +7,36 @@
   <title>Wednesday, March 15, 2034 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2034-03-15">Wednesday, March 15, 2034</time></h1>
-<p class="occasion">Week of 3 Lent · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, you know that we have no power in ourselves to help ourselves: Keep us both outwardly in our bodies and inwardly in our souls, that we may be defended from all adversities which may happen to the body, and from all evil thoughts which may assault and hurt the soul; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:97-120</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>81, 82</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 45:16-28</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 8:1-13</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 6:13-29</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2034-03-15">Mar 15, 2034</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 3 Lent · Y2</p>
+<img class="icon" src="lit-37-prayer.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:97-120"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:97-120</strong></a>
+<a href="#evening" aria-label="Evening Psalms 81, 82"><span class="single">Evening Psalms</span><strong><i>☾</i>81, 82</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 45:16-28">Old Testament<strong>Genesis 45:16-28</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 8:1-13">New Testament<strong>1 Corinthians 8:1-13</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 6:13-29">Gospel<strong>Mark 6:13-29</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Third Sunday in Lent</span></h2>
+
+<div class="text prayer"><p>Almighty God, you know that we have no power in ourselves to help ourselves: Keep us both outwardly in our bodies and inwardly in our souls, that we may be defended from all adversities which may happen to the body, and from all evil thoughts which may assault and hurt the soul; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:97-120</h3>
-<p class="edition">World English Bible</p><p><b>97</b> How I love your law! It is my meditation all day.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:97-120</span><span><i>☾</i>81, 82</span></span><span class="one">119:97-120</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:97-120</h3><p><b>97</b> How I love your law! It is my meditation all day.</p>
 <p><b>98</b> Your commandments make me wiser than my enemies, for your commandments are always with me.</p>
 <p><b>99</b> I have more understanding than all my teachers, for your testimonies are my meditation.</p>
 <p><b>100</b> I understand more than the aged, because I have kept your precepts.</p>
@@ -49,13 +59,13 @@
 <p><b>117</b> Hold me up, and I will be safe, and will have respect for your statutes continually.</p>
 <p><b>118</b> You reject all those who stray from your statutes, for their deceit is in vain.</p>
 <p><b>119</b> You put away all the wicked of the earth like dross. Therefore I love your testimonies.</p>
-<p><b>120</b> My flesh trembles for fear of you. I am afraid of your judgments.</p>
+<p><b>120</b> My flesh trembles for fear of you. I am afraid of your judgments.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>81, 82</h3>
-<p class="edition">World English Bible</p><h3>Psalm 81</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:97-120</span><span><i>☾</i>81, 82</span></span><span class="one">81, 82</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 81</h3>
 <p><b>1</b> Sing aloud to God, our strength! Make a joyful shout to the God of Jacob!</p>
 <p><b>2</b> Raise a song, and bring here the tambourine, the pleasant lyre with the harp.</p>
 <p><b>3</b> Blow the trumpet at the New Moon, at the full moon, on our feast day.</p>
@@ -80,13 +90,13 @@
 <p><b>5</b> They don’t know, neither do they understand. They walk back and forth in darkness. All the foundations of the earth are shaken.</p>
 <p><b>6</b> I said, “You are gods, all of you are sons of the Most High.</p>
 <p><b>7</b> Nevertheless you shall die like men, and fall like one of the rulers.”</p>
-<p><b>8</b> Arise, God, judge the earth, for you inherit all of the nations.</p>
+<p><b>8</b> Arise, God, judge the earth, for you inherit all of the nations.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 45:16-28</h3>
-<p class="edition">World English Bible</p><p><b>16</b> The report of it was heard in Pharaoh’s house, saying, “Joseph’s brothers have come.” It pleased Pharaoh well, and his servants.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 45:16-28</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 45:16-28</h3><p><b>16</b> The report of it was heard in Pharaoh’s house, saying, “Joseph’s brothers have come.” It pleased Pharaoh well, and his servants.</p>
 <p><b>17</b> Pharaoh said to Joseph, “Tell your brothers, ‘Do this: Load your animals, and go, travel to the land of Canaan.</p>
 <p><b>18</b> Take your father and your households, and come to me, and I will give you the good of the land of Egypt, and you will eat the fat of the land.’</p>
 <p><b>19</b> Now you are commanded to do this: Take wagons out of the land of Egypt for your little ones, and for your wives, and bring your father, and come.</p>
@@ -98,13 +108,13 @@
 <p><b>25</b> They went up out of Egypt, and came into the land of Canaan, to Jacob their father.</p>
 <p><b>26</b> They told him, saying, “Joseph is still alive, and he is ruler over all the land of Egypt.” His heart fainted, for he didn’t believe them.</p>
 <p><b>27</b> They told him all the words of Joseph, which he had said to them. When he saw the wagons which Joseph had sent to carry him, the spirit of Jacob, their father, revived.</p>
-<p><b>28</b> Israel said, “It is enough. Joseph my son is still alive. I will go and see him before I die.”</p>
+<p><b>28</b> Israel said, “It is enough. Joseph my son is still alive. I will go and see him before I die.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 8:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now concerning things sacrificed to idols: We know that we all have knowledge. Knowledge puffs up, but love builds up.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 8:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 8:1-13</h3><p><b>1</b> Now concerning things sacrificed to idols: We know that we all have knowledge. Knowledge puffs up, but love builds up.</p>
 <p><b>2</b> But if anyone thinks that he knows anything, he doesn’t yet know as he ought to know.</p>
 <p><b>3</b> But anyone who loves God is known by him.</p>
 <p><b>4</b> Therefore concerning the eating of things sacrificed to idols, we know that no idol is anything in the world, and that there is no other God but one.</p>
@@ -116,13 +126,13 @@
 <p><b>10</b> For if a man sees you who have knowledge sitting in an idol’s temple, won’t his conscience, if he is weak, be emboldened to eat things sacrificed to idols?</p>
 <p><b>11</b> And through your knowledge, he who is weak perishes, the brother for whose sake Christ died.</p>
 <p><b>12</b> Thus, sinning against the brothers, and wounding their conscience when it is weak, you sin against Christ.</p>
-<p><b>13</b> Therefore, if food causes my brother to stumble, I will eat no meat forever more, that I don’t cause my brother to stumble.</p>
+<p><b>13</b> Therefore, if food causes my brother to stumble, I will eat no meat forever more, that I don’t cause my brother to stumble.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 6:13-29</h3>
-<p class="edition">World English Bible</p><p><b>13</b> They cast out many demons, and anointed many with oil who were sick and healed them.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 6:13-29</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 6:13-29</h3><p><b>13</b> They cast out many demons, and anointed many with oil who were sick and healed them.</p>
 <p><b>14</b> King Herod heard this, for his name had become known, and he said, “John the Baptizer has risen from the dead, and therefore these powers are at work in him.”</p>
 <p><b>15</b> But others said, “He is Elijah.” Others said, “He is a prophet, or like one of the prophets.”</p>
 <p><b>16</b> But Herod, when he heard this, said, “This is John, whom I beheaded. He has risen from the dead.”</p>
@@ -138,13 +148,49 @@
 <p><b>26</b> The king was exceedingly sorry, but for the sake of his oaths and of his dinner guests, he didn’t wish to refuse her.</p>
 <p><b>27</b> Immediately the king sent out a soldier of his guard and commanded to bring John’s head; and he went and beheaded him in the prison,</p>
 <p><b>28</b> and brought his head on a platter, and gave it to the young lady; and the young lady gave it to her mother.</p>
-<p><b>29</b> When his disciples heard this, they came and took up his corpse and laid it in a tomb.</p>
+<p><b>29</b> When his disciples heard this, they came and took up his corpse and laid it in a tomb.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

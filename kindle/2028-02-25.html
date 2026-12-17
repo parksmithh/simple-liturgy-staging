@@ -7,26 +7,36 @@
   <title>Friday, February 25, 2028 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2028-02-25">Friday, February 25, 2028</time></h1>
-<p class="occasion">Week of 7 Epiphany · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O Lord, you have taught us that without love whatever we do is worth nothing; Send your Holy Spirit and pour into our hearts your greatest gift, which is love, the true bond of peace and of all virtue, without which whoever lives is accounted dead before you. Grant this for the sake of your only Son Jesus Christ, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>140, 142</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>141, 143:1-11(12)</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Proverbs 8:1-21</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Philemon 1-25</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 12:9-19</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2028-02-25">Feb 25, 2028</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 7 Epiphany · Y2</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 140, 142"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>140, 142</strong></a>
+<a href="#evening" aria-label="Evening Psalms 141, 143:1-11(12)"><span class="single">Evening Psalms</span><strong><i>☾</i>141, 143:1-11(12)</strong></a>
+<a href="#first" aria-label="Old Testament Proverbs 8:1-21">Old Testament<strong>Proverbs 8:1-21</strong></a>
+<a href="#second" aria-label="New Testament Philemon 1-25">New Testament<strong>Philemon 1-25</strong></a>
+<a href="#gospel" aria-label="Gospel John 12:9-19">Gospel<strong>John 12:9-19</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Seventh Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>O Lord, you have taught us that without love whatever we do is worth nothing; Send your Holy Spirit and pour into our hearts your greatest gift, which is love, the true bond of peace and of all virtue, without which whoever lives is accounted dead before you. Grant this for the sake of your only Son Jesus Christ, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>140, 142</h3>
-<p class="edition">World English Bible</p><h3>Psalm 140</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>140, 142</span><span><i>☾</i>141, 143:1-11(12)</span></span><span class="one">140, 142</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 140</h3>
 <p><b>1</b> Deliver me, LORD, from evil men. Preserve me from violent men:</p>
 <p><b>2</b> those who devise mischief in their hearts. They continually gather themselves together for war.</p>
 <p><b>3</b> They have sharpened their tongues like a serpent. Viper’s poison is under their lips. Selah.</p>
@@ -47,13 +57,13 @@
 <p><b>4</b> Look on my right, and see; for there is no one who is concerned for me. Refuge has fled from me. No one cares for my soul.</p>
 <p><b>5</b> I cried to you, LORD. I said, “You are my refuge, my portion in the land of the living.”</p>
 <p><b>6</b> Listen to my cry, for I am in desperate need. Deliver me from my persecutors, for they are too strong for me.</p>
-<p><b>7</b> Bring my soul out of prison, that I may give thanks to your name. The righteous will surround me, for you will be good to me.</p>
+<p><b>7</b> Bring my soul out of prison, that I may give thanks to your name. The righteous will surround me, for you will be good to me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>141, 143:1-11(12)</h3>
-<p class="edition">World English Bible</p><h3>Psalm 141</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>140, 142</span><span><i>☾</i>141, 143:1-11(12)</span></span><span class="one">141, 143:1-11(12)</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 141</h3>
 <p><b>1</b> LORD, I have called on you. Come to me quickly! Listen to my voice when I call to you.</p>
 <p><b>2</b> Let my prayer be set before you like incense; the lifting up of my hands like the evening sacrifice.</p>
 <p><b>3</b> Set a watch, LORD, before my mouth. Keep the door of my lips.</p>
@@ -76,13 +86,13 @@
 <p><b>9</b> Deliver me, LORD, from my enemies. I flee to you to hide me.</p>
 <p><b>10</b> Teach me to do your will, for you are my God. Your Spirit is good. Lead me in the land of uprightness.</p>
 <p><b>11</b> Revive me, LORD, for your name’s sake. In your righteousness, bring my soul out of trouble.</p>
-<p><b>12</b> In your loving kindness, cut off my enemies, and destroy all those who afflict my soul, for I am your servant.</p>
+<p><b>12</b> In your loving kindness, cut off my enemies, and destroy all those who afflict my soul, for I am your servant.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Proverbs 8:1-21</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Doesn’t wisdom cry out? Doesn’t understanding raise her voice?</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Proverbs 8:1-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Proverbs 8:1-21</h3><p><b>1</b> Doesn’t wisdom cry out? Doesn’t understanding raise her voice?</p>
 <p><b>2</b> On the top of high places by the way, where the paths meet, she stands.</p>
 <p><b>3</b> Beside the gates, at the entry of the city, at the entry doors, she cries aloud:</p>
 <p><b>4</b> “I call to you men! I send my voice to the sons of mankind.</p>
@@ -102,19 +112,19 @@
 <p><b>18</b> With me are riches, honor, enduring wealth, and prosperity.</p>
 <p><b>19</b> My fruit is better than gold, yes, than fine gold, my yield than choice silver.</p>
 <p><b>20</b> I walk in the way of righteousness, in the middle of the paths of justice,</p>
-<p><b>21</b> that I may give wealth to those who love me. I fill their treasuries.</p>
+<p><b>21</b> that I may give wealth to those who love me. I fill their treasuries.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Philemon 1-25</h3>
-<p>Only the citation is available for this reading.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Philemon 1-25</h3>
+<p class="edition"></p><div class="text" data-source="kjv"><h3 class="cite">Philemon 1-25</h3>This passage is not in this translation.</div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 12:9-19</h3>
-<p class="edition">World English Bible</p><p><b>9</b> A large crowd therefore of the Jews learned that he was there; and they came, not for Jesus’ sake only, but that they might see Lazarus also, whom he had raised from the dead.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 12:9-19</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 12:9-19</h3><p><b>9</b> A large crowd therefore of the Jews learned that he was there; and they came, not for Jesus’ sake only, but that they might see Lazarus also, whom he had raised from the dead.</p>
 <p><b>10</b> But the chief priests conspired to put Lazarus to death also,</p>
 <p><b>11</b> because on account of him many of the Jews went away and believed in Jesus.</p>
 <p><b>12</b> On the next day a great multitude had come to the feast. When they heard that Jesus was coming to Jerusalem,</p>
@@ -124,13 +134,49 @@
 <p><b>16</b> His disciples didn’t understand these things at first, but when Jesus was glorified, then they remembered that these things were written about him, and that they had done these things to him.</p>
 <p><b>17</b> The multitude therefore that was with him when he called Lazarus out of the tomb and raised him from the dead was testifying about it.</p>
 <p><b>18</b> For this cause also the multitude went and met him, because they heard that he had done this sign.</p>
-<p><b>19</b> The Pharisees therefore said among themselves, “See how you accomplish nothing. Behold, the world has gone after him.”</p>
+<p><b>19</b> The Pharisees therefore said among themselves, “See how you accomplish nothing. Behold, the world has gone after him.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

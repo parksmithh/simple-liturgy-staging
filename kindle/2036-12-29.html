@@ -7,25 +7,35 @@
   <title>Monday, December 29, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-12-29">Monday, December 29, 2036</time></h1>
-<p class="occasion">The Holy Innocents · Year One</p>
-<h2>Opening Prayer</h2>
-<p>We remember today, O God, the slaughter of the holy innocents of Bethlehem by King Herod. Receive, we pray, into the arms of your mercy all innocent victims; and by your great might frustrate the designs of evil tyrants and establish your rule of justice, love, and peace; through Jesus Christ our Lord, who lives and reigns with you, in the unity of the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>2, 26</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>19, 126</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 49:13-23</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 18:1-14</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span><span class="feast">The Holy Innocents</span>
+<br><time datetime="2036-12-29">Dec 29, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Christmas and Following · Y1</p>
+<img class="icon" src="lit-17-martyrdom.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 2, 26"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>2, 26</strong></a>
+<a href="#evening" aria-label="Evening Psalms 19, 126"><span class="single">Evening Psalms</span><strong><i>☾</i>19, 126</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 49:13-23">Old Testament<strong>Isaiah 49:13-23</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 18:1-14">Gospel<strong>Matthew 18:1-14</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer of the Holy Innocents</span></h2>
+
+<div class="text prayer"><p>We remember today, O God, the slaughter of the holy innocents of Bethlehem by King Herod. Receive, we pray, into the arms of your mercy all innocent victims; and by your great might frustrate the designs of evil tyrants and establish your rule of justice, love, and peace; through Jesus Christ our Lord, who lives and reigns with you, in the unity of the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>2, 26</h3>
-<p class="edition">World English Bible</p><h3>Psalm 2</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>2, 26</span><span><i>☾</i>19, 126</span></span><span class="one">2, 26</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 2</h3>
 <p><b>1</b> Why do the nations rage, and the peoples plot a vain thing?</p>
 <p><b>2</b> The kings of the earth take a stand, and the rulers take counsel together, against the LORD, and against his Anointed, saying,</p>
 <p><b>3</b> “Let’s break their bonds apart, and cast their cords from us.”</p>
@@ -50,13 +60,13 @@
 <p><b>9</b> Don’t gather my soul with sinners, nor my life with bloodthirsty men</p>
 <p><b>10</b> in whose hands is wickedness; their right hand is full of bribes.</p>
 <p><b>11</b> But as for me, I will walk in my integrity. Redeem me, and be merciful to me.</p>
-<p><b>12</b> My foot stands in an even place. In the congregations I will bless the LORD.</p>
+<p><b>12</b> My foot stands in an even place. In the congregations I will bless the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>19, 126</h3>
-<p class="edition">World English Bible</p><h3>Psalm 19</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>2, 26</span><span><i>☾</i>19, 126</span></span><span class="one">19, 126</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 19</h3>
 <p><b>1</b> The heavens declare the glory of God. The expanse shows his handiwork.</p>
 <p><b>2</b> Day after day they pour out speech, and night after night they display knowledge.</p>
 <p><b>3</b> There is no speech nor language where their voice is not heard.</p>
@@ -77,13 +87,13 @@
 <p><b>3</b> The LORD has done great things for us, and we are glad.</p>
 <p><b>4</b> Restore our fortunes again, LORD, like the streams in the Negev.</p>
 <p><b>5</b> Those who sow in tears will reap in joy.</p>
-<p><b>6</b> He who goes out weeping, carrying seed for sowing, will certainly come again with joy, carrying his sheaves.</p>
+<p><b>6</b> He who goes out weeping, carrying seed for sowing, will certainly come again with joy, carrying his sheaves.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 49:13-23</h3>
-<p class="edition">World English Bible</p><p><b>13</b> Sing, heavens, and be joyful, earth! Break out into singing, mountains! For the LORD has comforted his people, and will have compassion on his afflicted.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 49:13-23</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 49:13-23</h3><p><b>13</b> Sing, heavens, and be joyful, earth! Break out into singing, mountains! For the LORD has comforted his people, and will have compassion on his afflicted.</p>
 <p><b>14</b> But Zion said, “The LORD has forsaken me, and the Lord has forgotten me.”</p>
 <p><b>15</b> “Can a woman forget her nursing child, that she should not have compassion on the son of her womb? Yes, these may forget, yet I will not forget you!</p>
 <p><b>16</b> Behold, I have engraved you on the palms of my hands. Your walls are continually before me.</p>
@@ -93,13 +103,13 @@
 <p><b>20</b> The children of your bereavement will say in your ears, ‘This place is too small for me. Give me a place to live in.’</p>
 <p><b>21</b> Then you will say in your heart, ‘Who has conceived these for me, since I have been bereaved of my children and am alone, an exile, and wandering back and forth? Who has brought these up? Behold, I was left alone. Where were these?’”</p>
 <p><b>22</b> The Lord GOD says, “Behold, I will lift up my hand to the nations, and lift up my banner to the peoples. They shall bring your sons in their bosom, and your daughters shall be carried on their shoulders.</p>
-<p><b>23</b> Kings shall be your foster fathers, and their queens your nursing mothers. They will bow down to you with their faces to the earth, and lick the dust of your feet. Then you will know that I am the LORD; and those who wait for me won’t be disappointed.”</p>
+<p><b>23</b> Kings shall be your foster fathers, and their queens your nursing mothers. They will bow down to you with their faces to the earth, and lick the dust of your feet. Then you will know that I am the LORD; and those who wait for me won’t be disappointed.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 18:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In that hour the disciples came to Jesus, saying, “Who then is greatest in the Kingdom of Heaven?”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 18:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 18:1-14</h3><p><b>1</b> In that hour the disciples came to Jesus, saying, “Who then is greatest in the Kingdom of Heaven?”</p>
 <p><b>2</b> Jesus called a little child to himself, and set him in the middle of them</p>
 <p><b>3</b> and said, “Most certainly I tell you, unless you turn and become as little children, you will in no way enter into the Kingdom of Heaven.</p>
 <p><b>4</b> Whoever therefore humbles himself as this little child is the greatest in the Kingdom of Heaven.</p>
@@ -112,13 +122,49 @@
 <p><b>11</b> For the Son of Man came to save that which was lost.</p>
 <p><b>12</b> “What do you think? If a man has one hundred sheep, and one of them goes astray, doesn’t he leave the ninety-nine, go to the mountains, and seek that which has gone astray?</p>
 <p><b>13</b> If he finds it, most certainly I tell you, he rejoices over it more than over the ninety-nine which have not gone astray.</p>
-<p><b>14</b> Even so it is not the will of your Father who is in heaven that one of these little ones should perish.</p>
+<p><b>14</b> Even so it is not the will of your Father who is in heaven that one of these little ones should perish.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

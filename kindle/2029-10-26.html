@@ -7,26 +7,36 @@
   <title>Friday, October 26, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-10-26">Friday, October 26, 2029</time></h1>
-<p class="occasion">Week of Proper 24 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, in Christ you have revealed your glory among the nations: Preserve the works of your mercy, that your Church throughout the world may persevere with steadfast faith in the confession of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>31</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>35</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ezra 3:1-13</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 16:10-24</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 12:22-32</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2029-10-26">Oct 26, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 24 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 31"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>31</strong></a>
+<a href="#evening" aria-label="Evening Psalms 35"><span class="single">Evening Psalms</span><strong><i>☾</i>35</strong></a>
+<a href="#first" aria-label="Old Testament Ezra 3:1-13">Old Testament<strong>Ezra 3:1-13</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 16:10-24">New Testament<strong>1 Corinthians 16:10-24</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 12:22-32">Gospel<strong>Matthew 12:22-32</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 24</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, in Christ you have revealed your glory among the nations: Preserve the works of your mercy, that your Church throughout the world may persevere with steadfast faith in the confession of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>31</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In you, LORD, I take refuge. Let me never be disappointed. Deliver me in your righteousness.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>31</span><span><i>☾</i>35</span></span><span class="one">31</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 31</h3><p><b>1</b> In you, LORD, I take refuge. Let me never be disappointed. Deliver me in your righteousness.</p>
 <p><b>2</b> Bow down your ear to me. Deliver me speedily. Be to me a strong rock, a house of defense to save me.</p>
 <p><b>3</b> For you are my rock and my fortress, therefore for your name’s sake lead me and guide me.</p>
 <p><b>4</b> Pluck me out of the net that they have laid secretly for me, for you are my stronghold.</p>
@@ -49,13 +59,13 @@
 <p><b>21</b> Praise be to the LORD, for he has shown me his marvelous loving kindness in a strong city.</p>
 <p><b>22</b> As for me, I said in my haste, “I am cut off from before your eyes.” Nevertheless you heard the voice of my petitions when I cried to you.</p>
 <p><b>23</b> Oh love the LORD, all you his saints! The LORD preserves the faithful, and fully recompenses him who behaves arrogantly.</p>
-<p><b>24</b> Be strong, and let your heart take courage, all you who hope in the LORD.</p>
+<p><b>24</b> Be strong, and let your heart take courage, all you who hope in the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>35</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Contend, LORD, with those who contend with me. Fight against those who fight against me.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>31</span><span><i>☾</i>35</span></span><span class="one">35</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 35</h3><p><b>1</b> Contend, LORD, with those who contend with me. Fight against those who fight against me.</p>
 <p><b>2</b> Take hold of shield and buckler, and stand up for my help.</p>
 <p><b>3</b> Brandish the spear and block those who pursue me. Tell my soul, “I am your salvation.”</p>
 <p><b>4</b> Let those who seek after my soul be disappointed and brought to dishonor. Let those who plot my ruin be turned back and confounded.</p>
@@ -82,13 +92,13 @@
 <p><b>25</b> Don’t let them say in their heart, “Aha! That’s the way we want it!” Don’t let them say, “We have swallowed him up!”</p>
 <p><b>26</b> Let them be disappointed and confounded together who rejoice at my calamity. Let them be clothed with shame and dishonor who magnify themselves against me.</p>
 <p><b>27</b> Let those who favor my righteous cause shout for joy and be glad. Yes, let them say continually, “May the LORD be magnified, who has pleasure in the prosperity of his servant!”</p>
-<p><b>28</b> My tongue shall talk about your righteousness and about your praise all day long.</p>
+<p><b>28</b> My tongue shall talk about your righteousness and about your praise all day long.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ezra 3:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When the seventh month had come, and the children of Israel were in the cities, the people gathered themselves together as one man to Jerusalem.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ezra 3:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ezra 3:1-13</h3><p><b>1</b> When the seventh month had come, and the children of Israel were in the cities, the people gathered themselves together as one man to Jerusalem.</p>
 <p><b>2</b> Then Jeshua the son of Jozadak stood up with his brothers the priests and Zerubbabel the son of Shealtiel and his relatives, and built the altar of the God of Israel, to offer burnt offerings on it, as it is written in the law of Moses the man of God.</p>
 <p><b>3</b> In spite of their fear because of the peoples of the surrounding lands, they set the altar on its base; and they offered burnt offerings on it to the LORD, even burnt offerings morning and evening.</p>
 <p><b>4</b> They kept the feast of booths, as it is written, and offered the daily burnt offerings by number, according to the ordinance, as the duty of every day required;</p>
@@ -100,13 +110,13 @@
 <p><b>10</b> When the builders laid the foundation of the LORD’s temple, they set the priests in their vestments with trumpets, with the Levites the sons of Asaph with cymbals, to praise the LORD, according to the directions of David king of Israel.</p>
 <p><b>11</b> They sang to one another in praising and giving thanks to the LORD, “For he is good, for his loving kindness endures forever toward Israel.” All the people shouted with a great shout, when they praised the LORD, because the foundation of the LORD’s house had been laid.</p>
 <p><b>12</b> But many of the priests and Levites and heads of fathers’ households, the old men who had seen the first house, when the foundation of this house was laid before their eyes, wept with a loud voice. Many also shouted aloud for joy,</p>
-<p><b>13</b> so that the people could not discern the noise of the shout of joy from the noise of the weeping of the people; for the people shouted with a loud shout, and the noise was heard far away.</p>
+<p><b>13</b> so that the people could not discern the noise of the shout of joy from the noise of the weeping of the people; for the people shouted with a loud shout, and the noise was heard far away.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 16:10-24</h3>
-<p class="edition">World English Bible</p><p><b>10</b> Now if Timothy comes, see that he is with you without fear, for he does the work of the Lord, as I also do.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 16:10-24</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 16:10-24</h3><p><b>10</b> Now if Timothy comes, see that he is with you without fear, for he does the work of the Lord, as I also do.</p>
 <p><b>11</b> Therefore let no one despise him. But set him forward on his journey in peace, that he may come to me; for I expect him with the brothers.</p>
 <p><b>12</b> Now concerning Apollos the brother, I strongly urged him to come to you with the brothers, but it was not at all his desire to come now; but he will come when he has an opportunity.</p>
 <p><b>13</b> Watch! Stand firm in the faith! Be courageous! Be strong!</p>
@@ -120,13 +130,13 @@
 <p><b>21</b> This greeting is by me, Paul, with my own hand.</p>
 <p><b>22</b> If any man doesn’t love the Lord Jesus Christ, let him be cursed. Come, Lord!</p>
 <p><b>23</b> The grace of the Lord Jesus Christ be with you.</p>
-<p><b>24</b> My love to all of you in Christ Jesus. Amen.</p>
+<p><b>24</b> My love to all of you in Christ Jesus. Amen.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 12:22-32</h3>
-<p class="edition">World English Bible</p><p><b>22</b> Then one possessed by a demon, blind and mute, was brought to him; and he healed him, so that the blind and mute man both spoke and saw.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 12:22-32</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 12:22-32</h3><p><b>22</b> Then one possessed by a demon, blind and mute, was brought to him; and he healed him, so that the blind and mute man both spoke and saw.</p>
 <p><b>23</b> All the multitudes were amazed, and said, “Can this be the son of David?”</p>
 <p><b>24</b> But when the Pharisees heard it, they said, “This man does not cast out demons except by Beelzebul, the prince of the demons.”</p>
 <p><b>25</b> Knowing their thoughts, Jesus said to them, “Every kingdom divided against itself is brought to desolation, and every city or house divided against itself will not stand.</p>
@@ -136,13 +146,49 @@
 <p><b>29</b> Or how can one enter into the house of the strong man and plunder his goods, unless he first bind the strong man? Then he will plunder his house.</p>
 <p><b>30</b> “He who is not with me is against me, and he who doesn’t gather with me, scatters.</p>
 <p><b>31</b> Therefore I tell you, every sin and blasphemy will be forgiven men, but the blasphemy against the Spirit will not be forgiven men.</p>
-<p><b>32</b> Whoever speaks a word against the Son of Man, it will be forgiven him; but whoever speaks against the Holy Spirit, it will not be forgiven him, either in this age, or in that which is to come.</p>
+<p><b>32</b> Whoever speaks a word against the Son of Man, it will be forgiven him; but whoever speaks against the Holy Spirit, it will not be forgiven him, either in this age, or in that which is to come.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

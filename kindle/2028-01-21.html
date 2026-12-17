@@ -7,26 +7,36 @@
   <title>Friday, January 21, 2028 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2028-01-21">Friday, January 21, 2028</time></h1>
-<p class="occasion">Week of 2 Epiphany · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, whose Son our Savior Jesus Christ is the light of the world: Grant that your people, illumined by your Word and Sacraments, may shine with the radiance of Christ's glory, that he may be known, worshiped, and obeyed to the ends of the earth; through Jesus Christ our Lord, who with you and the Holy Spirit lives and reigns, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>31</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>35</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 11:27-12:8</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 7:1-17</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 4:16-26</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2028-01-21">Jan 21, 2028</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 2 Epiphany · Y2</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 31"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>31</strong></a>
+<a href="#evening" aria-label="Evening Psalms 35"><span class="single">Evening Psalms</span><strong><i>☾</i>35</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 11:27-12:8">Old Testament<strong>Genesis 11:27-12:8</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 7:1-17">New Testament<strong>Hebrews 7:1-17</strong></a>
+<a href="#gospel" aria-label="Gospel John 4:16-26">Gospel<strong>John 4:16-26</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Second Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>Almighty God, whose Son our Savior Jesus Christ is the light of the world: Grant that your people, illumined by your Word and Sacraments, may shine with the radiance of Christ's glory, that he may be known, worshiped, and obeyed to the ends of the earth; through Jesus Christ our Lord, who with you and the Holy Spirit lives and reigns, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>31</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In you, LORD, I take refuge. Let me never be disappointed. Deliver me in your righteousness.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>31</span><span><i>☾</i>35</span></span><span class="one">31</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 31</h3><p><b>1</b> In you, LORD, I take refuge. Let me never be disappointed. Deliver me in your righteousness.</p>
 <p><b>2</b> Bow down your ear to me. Deliver me speedily. Be to me a strong rock, a house of defense to save me.</p>
 <p><b>3</b> For you are my rock and my fortress, therefore for your name’s sake lead me and guide me.</p>
 <p><b>4</b> Pluck me out of the net that they have laid secretly for me, for you are my stronghold.</p>
@@ -49,13 +59,13 @@
 <p><b>21</b> Praise be to the LORD, for he has shown me his marvelous loving kindness in a strong city.</p>
 <p><b>22</b> As for me, I said in my haste, “I am cut off from before your eyes.” Nevertheless you heard the voice of my petitions when I cried to you.</p>
 <p><b>23</b> Oh love the LORD, all you his saints! The LORD preserves the faithful, and fully recompenses him who behaves arrogantly.</p>
-<p><b>24</b> Be strong, and let your heart take courage, all you who hope in the LORD.</p>
+<p><b>24</b> Be strong, and let your heart take courage, all you who hope in the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>35</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Contend, LORD, with those who contend with me. Fight against those who fight against me.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>31</span><span><i>☾</i>35</span></span><span class="one">35</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 35</h3><p><b>1</b> Contend, LORD, with those who contend with me. Fight against those who fight against me.</p>
 <p><b>2</b> Take hold of shield and buckler, and stand up for my help.</p>
 <p><b>3</b> Brandish the spear and block those who pursue me. Tell my soul, “I am your salvation.”</p>
 <p><b>4</b> Let those who seek after my soul be disappointed and brought to dishonor. Let those who plot my ruin be turned back and confounded.</p>
@@ -82,13 +92,13 @@
 <p><b>25</b> Don’t let them say in their heart, “Aha! That’s the way we want it!” Don’t let them say, “We have swallowed him up!”</p>
 <p><b>26</b> Let them be disappointed and confounded together who rejoice at my calamity. Let them be clothed with shame and dishonor who magnify themselves against me.</p>
 <p><b>27</b> Let those who favor my righteous cause shout for joy and be glad. Yes, let them say continually, “May the LORD be magnified, who has pleasure in the prosperity of his servant!”</p>
-<p><b>28</b> My tongue shall talk about your righteousness and about your praise all day long.</p>
+<p><b>28</b> My tongue shall talk about your righteousness and about your praise all day long.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 11:27-12:8</h3>
-<p class="edition">World English Bible</p><h3>Genesis 11</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 11:27-12:8</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 11:27-12:8</h3><h3>Genesis 11</h3>
 <p><b>27</b> Now this is the history of the generations of Terah. Terah became the father of Abram, Nahor, and Haran. Haran became the father of Lot.</p>
 <p><b>28</b> Haran died in the land of his birth, in Ur of the Chaldees, while his father Terah was still alive.</p>
 <p><b>29</b> Abram and Nahor married wives. The name of Abram’s wife was Sarai, and the name of Nahor’s wife was Milcah, the daughter of Haran, who was also the father of Iscah.</p>
@@ -103,13 +113,13 @@
 <p><b>5</b> Abram took Sarai his wife, Lot his brother’s son, all their possessions that they had gathered, and the people whom they had acquired in Haran, and they went to go into the land of Canaan. They entered into the land of Canaan.</p>
 <p><b>6</b> Abram passed through the land to the place of Shechem, to the oak of Moreh. At that time, Canaanites were in the land.</p>
 <p><b>7</b> The LORD appeared to Abram and said, “I will give this land to your offspring.” He built an altar there to the LORD, who had appeared to him.</p>
-<p><b>8</b> He left from there to go to the mountain on the east of Bethel and pitched his tent, having Bethel on the west, and Ai on the east. There he built an altar to the LORD and called on the LORD’s name.</p>
+<p><b>8</b> He left from there to go to the mountain on the east of Bethel and pitched his tent, having Bethel on the west, and Ai on the east. There he built an altar to the LORD and called on the LORD’s name.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 7:1-17</h3>
-<p class="edition">World English Bible</p><p><b>1</b> For this Melchizedek, king of Salem, priest of God Most High, who met Abraham returning from the slaughter of the kings and blessed him,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 7:1-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 7:1-17</h3><p><b>1</b> For this Melchizedek, king of Salem, priest of God Most High, who met Abraham returning from the slaughter of the kings and blessed him,</p>
 <p><b>2</b> to whom also Abraham divided a tenth part of all (being first, by interpretation, “king of righteousness”, and then also “king of Salem”, which means “king of peace”,</p>
 <p><b>3</b> without father, without mother, without genealogy, having neither beginning of days nor end of life, but made like the Son of God), remains a priest continually.</p>
 <p><b>4</b> Now consider how great this man was, to whom even Abraham the patriarch gave a tenth out of the best plunder.</p>
@@ -125,13 +135,13 @@
 <p><b>14</b> For it is evident that our Lord has sprung out of Judah, about which tribe Moses spoke nothing concerning priesthood.</p>
 <p><b>15</b> This is yet more abundantly evident, if after the likeness of Melchizedek there arises another priest,</p>
 <p><b>16</b> who has been made, not after the law of a fleshly commandment, but after the power of an endless life;</p>
-<p><b>17</b> for it is testified, “You are a priest forever, according to the order of Melchizedek.”</p>
+<p><b>17</b> for it is testified, “You are a priest forever, according to the order of Melchizedek.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 4:16-26</h3>
-<p class="edition">World English Bible</p><p><b>16</b> Jesus said to her, “Go, call your husband, and come here.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 4:16-26</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 4:16-26</h3><p><b>16</b> Jesus said to her, “Go, call your husband, and come here.”</p>
 <p><b>17</b> The woman answered, “I have no husband.” Jesus said to her, “You said well, ‘I have no husband,’</p>
 <p><b>18</b> for you have had five husbands; and he whom you now have is not your husband. This you have said truly.”</p>
 <p><b>19</b> The woman said to him, “Sir, I perceive that you are a prophet.</p>
@@ -141,13 +151,49 @@
 <p><b>23</b> But the hour comes, and now is, when the true worshipers will worship the Father in spirit and truth, for the Father seeks such to be his worshipers.</p>
 <p><b>24</b> God is spirit, and those who worship him must worship in spirit and truth.”</p>
 <p><b>25</b> The woman said to him, “I know that Messiah is coming, he who is called Christ. When he has come, he will declare to us all things.”</p>
-<p><b>26</b> Jesus said to her, “I am he, the one who speaks to you.”</p>
+<p><b>26</b> Jesus said to her, “I am he, the one who speaks to you.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

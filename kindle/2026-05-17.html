@@ -7,26 +7,36 @@
   <title>Sunday, May 17, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-05-17">Sunday, May 17, 2026</time></h1>
-<p class="occasion">Week of 7 Easter · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, the King of glory, you have exalted your only Son Jesus Christ with great triumph to your kingdom in heaven: Do not leave us comfortless, but send us your Holy Spirit to strengthen us, and exalt us to that place where our Savior Christ has gone before; who lives and reigns with you and the Holy Spirit, one God, in glory everlasting. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>66, 67</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>19, 46</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Exodus 3:1-12</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 12:18-29</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 10:17-24</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2026-05-17">May 17, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 7 Easter · Y2</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 66, 67"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>66, 67</strong></a>
+<a href="#evening" aria-label="Evening Psalms 19, 46"><span class="single">Evening Psalms</span><strong><i>☾</i>19, 46</strong></a>
+<a href="#first" aria-label="Old Testament Exodus 3:1-12">Old Testament<strong>Exodus 3:1-12</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 12:18-29">New Testament<strong>Hebrews 12:18-29</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 10:17-24">Gospel<strong>Luke 10:17-24</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Seventh Sunday of Easter: The Sunday after Ascension Day</span></h2>
+
+<div class="text prayer"><p>O God, the King of glory, you have exalted your only Son Jesus Christ with great triumph to your kingdom in heaven: Do not leave us comfortless, but send us your Holy Spirit to strengthen us, and exalt us to that place where our Savior Christ has gone before; who lives and reigns with you and the Holy Spirit, one God, in glory everlasting. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>66, 67</h3>
-<p class="edition">World English Bible</p><h3>Psalm 66</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>66, 67</span><span><i>☾</i>19, 46</span></span><span class="one">66, 67</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 66</h3>
 <p><b>1</b> Make a joyful shout to God, all the earth!</p>
 <p><b>2</b> Sing to the glory of his name! Offer glory and praise!</p>
 <p><b>3</b> Tell God, “How awesome are your deeds! Through the greatness of your power, your enemies submit themselves to you.</p>
@@ -54,13 +64,13 @@
 <p><b>4</b> Oh let the nations be glad and sing for joy, for you will judge the peoples with equity, and govern the nations on earth. Selah.</p>
 <p><b>5</b> Let the peoples praise you, God. Let all the peoples praise you.</p>
 <p><b>6</b> The earth has yielded its increase. God, even our own God, will bless us.</p>
-<p><b>7</b> God will bless us. All the ends of the earth shall fear him.</p>
+<p><b>7</b> God will bless us. All the ends of the earth shall fear him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>19, 46</h3>
-<p class="edition">World English Bible</p><h3>Psalm 19</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>66, 67</span><span><i>☾</i>19, 46</span></span><span class="one">19, 46</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 19</h3>
 <p><b>1</b> The heavens declare the glory of God. The expanse shows his handiwork.</p>
 <p><b>2</b> Day after day they pour out speech, and night after night they display knowledge.</p>
 <p><b>3</b> There is no speech nor language where their voice is not heard.</p>
@@ -86,13 +96,13 @@
 <p><b>8</b> Come, see the LORD’s works, what desolations he has made on the earth.</p>
 <p><b>9</b> He makes wars cease to the end of the earth. He breaks the bow, and shatters the spear. He burns the chariots in the fire.</p>
 <p><b>10</b> “Be still, and know that I am God. I will be exalted among the nations. I will be exalted on the earth.”</p>
-<p><b>11</b> The LORD of Armies is with us. The God of Jacob is our refuge. Selah.</p>
+<p><b>11</b> The LORD of Armies is with us. The God of Jacob is our refuge. Selah.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Exodus 3:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now Moses was keeping the flock of Jethro, his father-in-law, the priest of Midian, and he led the flock to the back of the wilderness, and came to God’s mountain, to Horeb.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Exodus 3:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Exodus 3:1-12</h3><p><b>1</b> Now Moses was keeping the flock of Jethro, his father-in-law, the priest of Midian, and he led the flock to the back of the wilderness, and came to God’s mountain, to Horeb.</p>
 <p><b>2</b> The LORD’s angel appeared to him in a flame of fire out of the middle of a bush. He looked, and behold, the bush burned with fire, and the bush was not consumed.</p>
 <p><b>3</b> Moses said, “I will go now, and see this great sight, why the bush is not burned.”</p>
 <p><b>4</b> When the LORD saw that he came over to see, God called to him out of the middle of the bush, and said, “Moses! Moses!” He said, “Here I am.”</p>
@@ -103,13 +113,13 @@
 <p><b>9</b> Now, behold, the cry of the children of Israel has come to me. Moreover I have seen the oppression with which the Egyptians oppress them.</p>
 <p><b>10</b> Come now therefore, and I will send you to Pharaoh, that you may bring my people, the children of Israel, out of Egypt.”</p>
 <p><b>11</b> Moses said to God, “Who am I, that I should go to Pharaoh, and that I should bring the children of Israel out of Egypt?”</p>
-<p><b>12</b> He said, “Certainly I will be with you. This will be the token to you, that I have sent you: when you have brought the people out of Egypt, you shall serve God on this mountain.”</p>
+<p><b>12</b> He said, “Certainly I will be with you. This will be the token to you, that I have sent you: when you have brought the people out of Egypt, you shall serve God on this mountain.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 12:18-29</h3>
-<p class="edition">World English Bible</p><p><b>18</b> For you have not come to a mountain that might be touched and that burned with fire, and to blackness, darkness, storm,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 12:18-29</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 12:18-29</h3><p><b>18</b> For you have not come to a mountain that might be touched and that burned with fire, and to blackness, darkness, storm,</p>
 <p><b>19</b> the sound of a trumpet, and the voice of words; which those who heard it begged that not one more word should be spoken to them,</p>
 <p><b>20</b> for they could not stand that which was commanded, “If even an animal touches the mountain, it shall be stoned”.</p>
 <p><b>21</b> So fearful was the appearance that Moses said, “I am terrified and trembling.”</p>
@@ -120,26 +130,62 @@
 <p><b>26</b> whose voice shook the earth then, but now he has promised, saying, “Yet once more I will shake not only the earth, but also the heavens.”</p>
 <p><b>27</b> This phrase, “Yet once more” signifies the removing of those things that are shaken, as of things that have been made, that those things which are not shaken may remain.</p>
 <p><b>28</b> Therefore, receiving a Kingdom that can’t be shaken, let’s have grace, through which we serve God acceptably, with reverence and awe,</p>
-<p><b>29</b> for our God is a consuming fire.</p>
+<p><b>29</b> for our God is a consuming fire.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 10:17-24</h3>
-<p class="edition">World English Bible</p><p><b>17</b> The seventy returned with joy, saying, “Lord, even the demons are subject to us in your name!”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 10:17-24</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 10:17-24</h3><p><b>17</b> The seventy returned with joy, saying, “Lord, even the demons are subject to us in your name!”</p>
 <p><b>18</b> He said to them, “I saw Satan having fallen like lightning from heaven.</p>
 <p><b>19</b> Behold, I give you authority to tread on serpents and scorpions, and over all the power of the enemy. Nothing will in any way hurt you.</p>
 <p><b>20</b> Nevertheless, don’t rejoice in this, that the spirits are subject to you, but rejoice that your names are written in heaven.”</p>
 <p><b>21</b> In that same hour, Jesus rejoiced in the Holy Spirit, and said, “I thank you, O Father, Lord of heaven and earth, that you have hidden these things from the wise and understanding, and revealed them to little children. Yes, Father, for so it was well-pleasing in your sight.”</p>
 <p><b>22</b> Turning to the disciples, he said, “All things have been delivered to me by my Father. No one knows who the Son is, except the Father, and who the Father is, except the Son, and he to whomever the Son desires to reveal him.”</p>
 <p><b>23</b> Turning to the disciples, he said privately, “Blessed are the eyes which see the things that you see,</p>
-<p><b>24</b> for I tell you that many prophets and kings desired to see the things which you see, and didn’t see them, and to hear the things which you hear, and didn’t hear them.”</p>
+<p><b>24</b> for I tell you that many prophets and kings desired to see the things which you see, and didn’t see them, and to hear the things which you hear, and didn’t hear them.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

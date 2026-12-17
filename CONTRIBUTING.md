@@ -31,9 +31,13 @@ Downloaded ZIPs cache under `.cache/ebible/` (not committed). Shipping pack or r
 
 ### Kindle reader
 
-Both publish workflows run `node scripts/build-kindle.mjs` in the site copy. For a local preview, run it in a disposable copy and serve that directory over HTTP. Keep the generated `kindle/*.html` pages out of the source commit.
+Both publish workflows run `node scripts/build-kindle.mjs` in the site copy. For a local preview, run it in a disposable copy and serve that directory over HTTP. Keep generated pages, icons and daily KJV files out of the source commit.
 
-Open `/kindle/` to check today's Simple Prayer. The bookmark uses the device's local date. Without JavaScript, choose a year and day. The build resolves the readings from the existing Scripture packs, preferring WEB and labeling KJV where it supplies a missing passage. A citation stays visible if neither pack resolves it.
+Open `/kindle/` to check today's Simple Prayer. The bookmark uses the device's local date. Tap any overview entry to begin with the opening prayer. Turn pages in both directions, check that the center button returns to the overview and finish the Gloria to get back to the overview. Browsers without CSS columns can scroll within a reading.
+
+The three-dot menu shares the web reader's appearance, Scripture and Psalm preferences. Check that Off shows only citations and Together shows both Psalm appointments in a single step. With WEB or KJV, the Psalm text follows local time, switching to Evening at noon. KJV loads one extra file for the selected date. Page turns should make no network requests.
+
+Without JavaScript, choose a year and day. The dated document includes both Psalm appointments, direct links and full readings, preferring WEB and labeling KJV where it supplies a missing passage. A citation stays visible if neither pack resolves it.
 
 When testing the homepage with a Kindle user agent, check the actual network requests. A redirect alone can still let the browser preload the full app. Keep the app styles and module behind the browser check and the Kindle pages outside the service worker's navigation fallback.
 

@@ -7,26 +7,36 @@
   <title>Tuesday, November 30, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-11-30">Tuesday, November 30, 2027</time></h1>
-<p class="occasion">St. Andrew · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, who gave such grace to your apostle Andrew that he readily obeyed the call of your Son Jesus Christ, and brought his brother with him: Give us, who are called by your holy Word, grace to follow him without delay, and to bring those near to us into his gracious presence; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>34</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>96, 100</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 49:1-6</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 4:1-16</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 1:35-42</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span><span class="feast">St. Andrew</span>
+<br><time datetime="2027-11-30">Nov 30, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 1 Advent · Y2</p>
+<img class="icon" src="saint-30-all-saints.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 34"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>34</strong></a>
+<a href="#evening" aria-label="Evening Psalms 96, 100"><span class="single">Evening Psalms</span><strong><i>☾</i>96, 100</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 49:1-6">Old Testament<strong>Isaiah 49:1-6</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 4:1-16">New Testament<strong>1 Corinthians 4:1-16</strong></a>
+<a href="#gospel" aria-label="Gospel John 1:35-42">Gospel<strong>John 1:35-42</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer of St. Andrew</span></h2>
+
+<div class="text prayer"><p>Almighty God, who gave such grace to your apostle Andrew that he readily obeyed the call of your Son Jesus Christ, and brought his brother with him: Give us, who are called by your holy Word, grace to follow him without delay, and to bring those near to us into his gracious presence; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>34</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I will bless the LORD at all times. His praise will always be in my mouth.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>34</span><span><i>☾</i>96, 100</span></span><span class="one">34</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 34</h3><p><b>1</b> I will bless the LORD at all times. His praise will always be in my mouth.</p>
 <p><b>2</b> My soul shall boast in the LORD. The humble shall hear of it and be glad.</p>
 <p><b>3</b> Oh magnify the LORD with me. Let’s exalt his name together.</p>
 <p><b>4</b> I sought the LORD, and he answered me, and delivered me from all my fears.</p>
@@ -47,13 +57,13 @@
 <p><b>19</b> Many are the afflictions of the righteous, but the LORD delivers him out of them all.</p>
 <p><b>20</b> He protects all of his bones. Not one of them is broken.</p>
 <p><b>21</b> Evil shall kill the wicked. Those who hate the righteous shall be condemned.</p>
-<p><b>22</b> The LORD redeems the soul of his servants. None of those who take refuge in him shall be condemned.</p>
+<p><b>22</b> The LORD redeems the soul of his servants. None of those who take refuge in him shall be condemned.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>96, 100</h3>
-<p class="edition">World English Bible</p><h3>Psalm 96</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>34</span><span><i>☾</i>96, 100</span></span><span class="one">96, 100</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 96</h3>
 <p><b>1</b> Sing to the LORD a new song! Sing to the LORD, all the earth.</p>
 <p><b>2</b> Sing to the LORD! Bless his name! Proclaim his salvation from day to day!</p>
 <p><b>3</b> Declare his glory among the nations, his marvelous works among all the peoples.</p>
@@ -72,24 +82,24 @@
 <p><b>2</b> Serve the LORD with gladness. Come before his presence with singing.</p>
 <p><b>3</b> Know that the LORD, he is God. It is he who has made us, and we are his. We are his people, and the sheep of his pasture.</p>
 <p><b>4</b> Enter into his gates with thanksgiving, and into his courts with praise. Give thanks to him, and bless his name.</p>
-<p><b>5</b> For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.</p>
+<p><b>5</b> For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 49:1-6</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Listen, islands, to me. Listen, you peoples, from afar: the LORD has called me from the womb; from the inside of my mother, he has mentioned my name.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 49:1-6</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 49:1-6</h3><p><b>1</b> Listen, islands, to me. Listen, you peoples, from afar: the LORD has called me from the womb; from the inside of my mother, he has mentioned my name.</p>
 <p><b>2</b> He has made my mouth like a sharp sword. He has hidden me in the shadow of his hand. He has made me a polished shaft. He has kept me close in his quiver.</p>
 <p><b>3</b> He said to me, “You are my servant, Israel, in whom I will be glorified.”</p>
 <p><b>4</b> But I said, “I have labored in vain. I have spent my strength in vain for nothing; yet surely the justice due to me is with the LORD, and my reward with my God.”</p>
 <p><b>5</b> Now the LORD, he who formed me from the womb to be his servant, says to bring Jacob again to him, and to gather Israel to him, for I am honorable in the LORD’s eyes, and my God has become my strength.</p>
-<p><b>6</b> Indeed, he says, “It is too light a thing that you should be my servant to raise up the tribes of Jacob, and to restore the preserved of Israel. I will also give you as a light to the nations, that you may be my salvation to the end of the earth.”</p>
+<p><b>6</b> Indeed, he says, “It is too light a thing that you should be my servant to raise up the tribes of Jacob, and to restore the preserved of Israel. I will also give you as a light to the nations, that you may be my salvation to the end of the earth.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 4:1-16</h3>
-<p class="edition">World English Bible</p><p><b>1</b> So let a man think of us as Christ’s servants and stewards of God’s mysteries.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 4:1-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 4:1-16</h3><p><b>1</b> So let a man think of us as Christ’s servants and stewards of God’s mysteries.</p>
 <p><b>2</b> Here, moreover, it is required of stewards that they be found faithful.</p>
 <p><b>3</b> But with me it is a very small thing that I should be judged by you, or by a human court. Yes, I don’t even judge my own self.</p>
 <p><b>4</b> For I know nothing against myself. Yet I am not justified by this, but he who judges me is the Lord.</p>
@@ -104,26 +114,62 @@
 <p><b>13</b> Being defamed, we entreat. We are made as the filth of the world, the dirt wiped off by all, even until now.</p>
 <p><b>14</b> I don’t write these things to shame you, but to admonish you as my beloved children.</p>
 <p><b>15</b> For though you have ten thousand tutors in Christ, you don’t have many fathers. For in Christ Jesus, I became your father through the Good News.</p>
-<p><b>16</b> I beg you therefore, be imitators of me.</p>
+<p><b>16</b> I beg you therefore, be imitators of me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 1:35-42</h3>
-<p class="edition">World English Bible</p><p><b>35</b> Again, the next day, John was standing with two of his disciples,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 1:35-42</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 1:35-42</h3><p><b>35</b> Again, the next day, John was standing with two of his disciples,</p>
 <p><b>36</b> and he looked at Jesus as he walked, and said, “Behold, the Lamb of God!”</p>
 <p><b>37</b> The two disciples heard him speak, and they followed Jesus.</p>
 <p><b>38</b> Jesus turned and saw them following, and said to them, “What are you looking for?” They said to him, “Rabbi” (which is to say, being interpreted, Teacher), “where are you staying?”</p>
 <p><b>39</b> He said to them, “Come and see.” They came and saw where he was staying, and they stayed with him that day. It was about the tenth hour.</p>
 <p><b>40</b> One of the two who heard John and followed him was Andrew, Simon Peter’s brother.</p>
 <p><b>41</b> He first found his own brother, Simon, and said to him, “We have found the Messiah!” (which is, being interpreted, Christ).</p>
-<p><b>42</b> He brought him to Jesus. Jesus looked at him and said, “You are Simon the son of Jonah. You shall be called Cephas” (which is by interpretation, Peter).</p>
+<p><b>42</b> He brought him to Jesus. Jesus looked at him and said, “You are Simon the son of Jonah. You shall be called Cephas” (which is by interpretation, Peter).</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

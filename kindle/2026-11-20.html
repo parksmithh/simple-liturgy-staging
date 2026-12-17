@@ -7,26 +7,36 @@
   <title>Friday, November 20, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-11-20">Friday, November 20, 2026</time></h1>
-<p class="occasion">Week of Proper 28 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Blessed Lord, who caused all holy Scriptures to be written for our learning: Grant us so to hear them, read, mark, learn, and inwardly digest them, that we may embrace and ever hold fast the blessed hope of everlasting life, which you have given us in our Savior Jesus Christ; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>102</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>107:1-32</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Malachi 3:1-12</strong></a>
-<a href="#second"><span>New Testament</span> <strong>James 5:7-12</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 18:1-8</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2026-11-20">Nov 20, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 28 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 102"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>102</strong></a>
+<a href="#evening" aria-label="Evening Psalms 107:1-32"><span class="single">Evening Psalms</span><strong><i>☾</i>107:1-32</strong></a>
+<a href="#first" aria-label="Old Testament Malachi 3:1-12">Old Testament<strong>Malachi 3:1-12</strong></a>
+<a href="#second" aria-label="New Testament James 5:7-12">New Testament<strong>James 5:7-12</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 18:1-8">Gospel<strong>Luke 18:1-8</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 28</span></h2>
+
+<div class="text prayer"><p>Blessed Lord, who caused all holy Scriptures to be written for our learning: Grant us so to hear them, read, mark, learn, and inwardly digest them, that we may embrace and ever hold fast the blessed hope of everlasting life, which you have given us in our Savior Jesus Christ; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>102</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Hear my prayer, LORD! Let my cry come to you.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>102</span><span><i>☾</i>107:1-32</span></span><span class="one">102</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 102</h3><p><b>1</b> Hear my prayer, LORD! Let my cry come to you.</p>
 <p><b>2</b> Don’t hide your face from me in the day of my distress. Turn your ear to me. Answer me quickly in the day when I call.</p>
 <p><b>3</b> For my days consume away like smoke. My bones are burned as a torch.</p>
 <p><b>4</b> My heart is blighted like grass, and withered, for I forget to eat my bread.</p>
@@ -53,13 +63,13 @@
 <p><b>25</b> Of old, you laid the foundation of the earth. The heavens are the work of your hands.</p>
 <p><b>26</b> They will perish, but you will endure. Yes, all of them will wear out like a garment. You will change them like a cloak, and they will be changed.</p>
 <p><b>27</b> But you are the same. Your years will have no end.</p>
-<p><b>28</b> The children of your servants will continue. Their offspring will be established before you.”</p>
+<p><b>28</b> The children of your servants will continue. Their offspring will be established before you.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>107:1-32</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>102</span><span><i>☾</i>107:1-32</span></span><span class="one">107:1-32</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 107:1-32</h3><p><b>1</b> Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
 <p><b>2</b> Let the redeemed by the LORD say so, whom he has redeemed from the hand of the adversary,</p>
 <p><b>3</b> and gathered out of the lands, from the east and from the west, from the north and from the south.</p>
 <p><b>4</b> They wandered in the wilderness in a desert way. They found no city to live in.</p>
@@ -90,13 +100,13 @@
 <p><b>29</b> He makes the storm a calm, so that its waves are still.</p>
 <p><b>30</b> Then they are glad because it is calm, so he brings them to their desired haven.</p>
 <p><b>31</b> Let them praise the LORD for his loving kindness, for his wonderful deeds for the children of men!</p>
-<p><b>32</b> Let them exalt him also in the assembly of the people, and praise him in the seat of the elders.</p>
+<p><b>32</b> Let them exalt him also in the assembly of the people, and praise him in the seat of the elders.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Malachi 3:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> “Behold, I send my messenger, and he will prepare the way before me! The Lord, whom you seek, will suddenly come to his temple. Behold, the messenger of the covenant, whom you desire, is coming!” says the LORD of Armies.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Malachi 3:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Malachi 3:1-12</h3><p><b>1</b> “Behold, I send my messenger, and he will prepare the way before me! The Lord, whom you seek, will suddenly come to his temple. Behold, the messenger of the covenant, whom you desire, is coming!” says the LORD of Armies.</p>
 <p><b>2</b> “But who can endure the day of his coming? And who will stand when he appears? For he is like a refiner’s fire, and like launderers’ soap;</p>
 <p><b>3</b> and he will sit as a refiner and purifier of silver, and he will purify the sons of Levi, and refine them as gold and silver; and they shall offer to the LORD offerings in righteousness.</p>
 <p><b>4</b> Then the offering of Judah and Jerusalem will be pleasant to the LORD as in the days of old and as in ancient years.</p>
@@ -107,37 +117,73 @@
 <p><b>9</b> You are cursed with the curse; for you rob me, even this whole nation.</p>
 <p><b>10</b> Bring the whole tithe into the storehouse, that there may be food in my house, and test me now in this,” says the LORD of Armies, “if I will not open you the windows of heaven, and pour you out a blessing, that there will not be enough room for.</p>
 <p><b>11</b> I will rebuke the devourer for your sakes, and he shall not destroy the fruits of your ground; neither shall your vine cast its fruit before its time in the field,” says the LORD of Armies.</p>
-<p><b>12</b> “All nations shall call you blessed, for you will be a delightful land,” says the LORD of Armies.</p>
+<p><b>12</b> “All nations shall call you blessed, for you will be a delightful land,” says the LORD of Armies.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>James 5:7-12</h3>
-<p class="edition">World English Bible</p><p><b>7</b> Be patient therefore, brothers, until the coming of the Lord. Behold, the farmer waits for the precious fruit of the earth, being patient over it, until it receives the early and late rain.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">James 5:7-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">James 5:7-12</h3><p><b>7</b> Be patient therefore, brothers, until the coming of the Lord. Behold, the farmer waits for the precious fruit of the earth, being patient over it, until it receives the early and late rain.</p>
 <p><b>8</b> You also be patient. Establish your hearts, for the coming of the Lord is at hand.</p>
 <p><b>9</b> Don’t grumble, brothers, against one another, so that you won’t be judged. Behold, the judge stands at the door.</p>
 <p><b>10</b> Take, brothers, for an example of suffering and of perseverance, the prophets who spoke in the name of the Lord.</p>
 <p><b>11</b> Behold, we call them blessed who endured. You have heard of the perseverance of Job and have seen the Lord in the outcome, and how the Lord is full of compassion and mercy.</p>
-<p><b>12</b> But above all things, my brothers, don’t swear—not by heaven, or by the earth, or by any other oath; but let your “yes” be “yes”, and your “no”, “no”, so that you don’t fall into hypocrisy.</p>
+<p><b>12</b> But above all things, my brothers, don’t swear—not by heaven, or by the earth, or by any other oath; but let your “yes” be “yes”, and your “no”, “no”, so that you don’t fall into hypocrisy.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 18:1-8</h3>
-<p class="edition">World English Bible</p><p><b>1</b> He also spoke a parable to them that they must always pray and not give up,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 18:1-8</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 18:1-8</h3><p><b>1</b> He also spoke a parable to them that they must always pray and not give up,</p>
 <p><b>2</b> saying, “There was a judge in a certain city who didn’t fear God and didn’t respect man.</p>
 <p><b>3</b> A widow was in that city, and she often came to him, saying, ‘Defend me from my adversary!’</p>
 <p><b>4</b> He wouldn’t for a while; but afterward he said to himself, ‘Though I neither fear God nor respect man,</p>
 <p><b>5</b> yet because this widow bothers me, I will defend her, or else she will wear me out by her continual coming.’”</p>
 <p><b>6</b> The Lord said, “Listen to what the unrighteous judge says.</p>
 <p><b>7</b> Won’t God avenge his chosen ones who are crying out to him day and night, and yet he exercises patience with them?</p>
-<p><b>8</b> I tell you that he will avenge them quickly. Nevertheless, when the Son of Man comes, will he find faith on the earth?”</p>
+<p><b>8</b> I tell you that he will avenge them quickly. Nevertheless, when the Son of Man comes, will he find faith on the earth?”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

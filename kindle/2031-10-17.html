@@ -7,26 +7,36 @@
   <title>Friday, October 17, 2031 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2031-10-17">Friday, October 17, 2031</time></h1>
-<p class="occasion">Week of Proper 23 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Lord, we pray that your grace may always precede and follow us, that we may continually be given to good works; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>16, 17</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>22</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Jeremiah 38:14-28</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 15:1-11</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 11:1-6</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2031-10-17">Oct 17, 2031</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 23 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 16, 17"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>16, 17</strong></a>
+<a href="#evening" aria-label="Evening Psalms 22"><span class="single">Evening Psalms</span><strong><i>☾</i>22</strong></a>
+<a href="#first" aria-label="Old Testament Jeremiah 38:14-28">Old Testament<strong>Jeremiah 38:14-28</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 15:1-11">New Testament<strong>1 Corinthians 15:1-11</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 11:1-6">Gospel<strong>Matthew 11:1-6</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 23</span></h2>
+
+<div class="text prayer"><p>Lord, we pray that your grace may always precede and follow us, that we may continually be given to good works; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>16, 17</h3>
-<p class="edition">World English Bible</p><h3>Psalm 16</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>16, 17</span><span><i>☾</i>22</span></span><span class="one">16, 17</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 16</h3>
 <p><b>1</b> Preserve me, God, for I take refuge in you.</p>
 <p><b>2</b> My soul, you have said to the LORD, “You are my Lord. Apart from you I have no good thing.”</p>
 <p><b>3</b> As for the saints who are on the earth, they are the excellent ones in whom is all my delight.</p>
@@ -53,13 +63,13 @@
 <p><b>12</b> He is like a lion that is greedy of his prey, as it were a young lion lurking in secret places.</p>
 <p><b>13</b> Arise, LORD, confront him. Cast him down. Deliver my soul from the wicked by your sword,</p>
 <p><b>14</b> from men by your hand, LORD, from men of the world, whose portion is in this life. You fill the belly of your cherished ones. Your sons have plenty, and they store up wealth for their children.</p>
-<p><b>15</b> As for me, I shall see your face in righteousness. I shall be satisfied, when I awake, with seeing your form.</p>
+<p><b>15</b> As for me, I shall see your face in righteousness. I shall be satisfied, when I awake, with seeing your form.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>22</h3>
-<p class="edition">World English Bible</p><p><b>1</b> My God, my God, why have you forsaken me? Why are you so far from helping me, and from the words of my groaning?</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>16, 17</span><span><i>☾</i>22</span></span><span class="one">22</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 22</h3><p><b>1</b> My God, my God, why have you forsaken me? Why are you so far from helping me, and from the words of my groaning?</p>
 <p><b>2</b> My God, I cry in the daytime, but you don’t answer; in the night season, and am not silent.</p>
 <p><b>3</b> But you are holy, you who inhabit the praises of Israel.</p>
 <p><b>4</b> Our fathers trusted in you. They trusted, and you delivered them.</p>
@@ -89,13 +99,13 @@
 <p><b>28</b> For the kingdom is the LORD’s. He is the ruler over the nations.</p>
 <p><b>29</b> All the rich ones of the earth shall eat and worship. All those who go down to the dust shall bow before him, even he who can’t keep his soul alive.</p>
 <p><b>30</b> Posterity shall serve him. Future generations shall be told about the Lord.</p>
-<p><b>31</b> They shall come and shall declare his righteousness to a people that shall be born, for he has done it.</p>
+<p><b>31</b> They shall come and shall declare his righteousness to a people that shall be born, for he has done it.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Jeremiah 38:14-28</h3>
-<p class="edition">World English Bible</p><p><b>14</b> Then Zedekiah the king sent and took Jeremiah the prophet to himself into the third entry that is in the LORD’s house. Then the king said to Jeremiah, “I will ask you something. Hide nothing from me.”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Jeremiah 38:14-28</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Jeremiah 38:14-28</h3><p><b>14</b> Then Zedekiah the king sent and took Jeremiah the prophet to himself into the third entry that is in the LORD’s house. Then the king said to Jeremiah, “I will ask you something. Hide nothing from me.”</p>
 <p><b>15</b> Then Jeremiah said to Zedekiah, “If I declare it to you, will you not surely put me to death? If I give you counsel, you will not listen to me.”</p>
 <p><b>16</b> So Zedekiah the king swore secretly to Jeremiah, saying, “As the LORD lives, who made our souls, I will not put you to death, neither will I give you into the hand of these men who seek your life.”</p>
 <p><b>17</b> Then Jeremiah said to Zedekiah, “The LORD, the God of Armies, the God of Israel, says: ‘If you will go out to the king of Babylon’s princes, then your soul will live, and this city will not be burned with fire. You will live, along with your house.</p>
@@ -109,13 +119,13 @@
 <p><b>25</b> But if the princes hear that I have talked with you, and they come to you, and tell you, ‘Declare to us now what you have said to the king; don’t hide it from us, and we will not put you to death; also tell us what the king said to you;’</p>
 <p><b>26</b> then you shall tell them, ‘I presented my supplication before the king, that he would not cause me to return to Jonathan’s house, to die there.’”</p>
 <p><b>27</b> Then all the princes came to Jeremiah, and asked him; and he told them according to all these words that the king had commanded. So they stopped speaking with him, for the matter was not perceived.</p>
-<p><b>28</b> So Jeremiah stayed in the court of the guard until the day that Jerusalem was taken.</p>
+<p><b>28</b> So Jeremiah stayed in the court of the guard until the day that Jerusalem was taken.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 15:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now I declare to you, brothers, the Good News which I preached to you, which also you received, in which you also stand,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 15:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 15:1-11</h3><p><b>1</b> Now I declare to you, brothers, the Good News which I preached to you, which also you received, in which you also stand,</p>
 <p><b>2</b> by which also you are saved, if you hold firmly the word which I preached to you—unless you believed in vain.</p>
 <p><b>3</b> For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures,</p>
 <p><b>4</b> that he was buried, that he was raised on the third day according to the Scriptures,</p>
@@ -125,24 +135,60 @@
 <p><b>8</b> and last of all, as to the child born at the wrong time, he appeared to me also.</p>
 <p><b>9</b> For I am the least of the apostles, who is not worthy to be called an apostle, because I persecuted the assembly of God.</p>
 <p><b>10</b> But by the grace of God I am what I am. His grace which was given to me was not futile, but I worked more than all of them; yet not I, but the grace of God which was with me.</p>
-<p><b>11</b> Whether then it is I or they, so we preach, and so you believed.</p>
+<p><b>11</b> Whether then it is I or they, so we preach, and so you believed.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 11:1-6</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When Jesus had finished directing his twelve disciples, he departed from there to teach and preach in their cities.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 11:1-6</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 11:1-6</h3><p><b>1</b> When Jesus had finished directing his twelve disciples, he departed from there to teach and preach in their cities.</p>
 <p><b>2</b> Now when John heard in the prison the works of Christ, he sent two of his disciples</p>
 <p><b>3</b> and said to him, “Are you he who comes, or should we look for another?”</p>
 <p><b>4</b> Jesus answered them, “Go and tell John the things which you hear and see:</p>
 <p><b>5</b> the blind receive their sight, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised up, and the poor have good news preached to them.</p>
-<p><b>6</b> Blessed is he who finds no occasion for stumbling in me.”</p>
+<p><b>6</b> Blessed is he who finds no occasion for stumbling in me.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

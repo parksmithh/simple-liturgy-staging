@@ -7,26 +7,36 @@
   <title>Wednesday, October 27, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-10-27">Wednesday, October 27, 2027</time></h1>
-<p class="occasion">Week of Proper 25 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, increase in us the gifts of faith, hope, and charity; and, that we may obtain what you promise, make us love what you command; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:49-72</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>49, [53]</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ezra 6:1-22</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 5:1-10</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 13:10-17</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2027-10-27">Oct 27, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 25 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:49-72"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:49-72</strong></a>
+<a href="#evening" aria-label="Evening Psalms 49, [53]"><span class="single">Evening Psalms</span><strong><i>☾</i>49, [53]</strong></a>
+<a href="#first" aria-label="Old Testament Ezra 6:1-22">Old Testament<strong>Ezra 6:1-22</strong></a>
+<a href="#second" aria-label="New Testament Revelation 5:1-10">New Testament<strong>Revelation 5:1-10</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 13:10-17">Gospel<strong>Matthew 13:10-17</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 25</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, increase in us the gifts of faith, hope, and charity; and, that we may obtain what you promise, make us love what you command; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:49-72</h3>
-<p class="edition">World English Bible</p><p><b>49</b> Remember your word to your servant, because you gave me hope.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:49-72</span><span><i>☾</i>49, [53]</span></span><span class="one">119:49-72</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:49-72</h3><p><b>49</b> Remember your word to your servant, because you gave me hope.</p>
 <p><b>50</b> This is my comfort in my affliction, for your word has revived me.</p>
 <p><b>51</b> The arrogant mock me excessively, but I don’t swerve from your law.</p>
 <p><b>52</b> I remember your ordinances of old, LORD, and have comforted myself.</p>
@@ -49,13 +59,13 @@
 <p><b>69</b> The proud have smeared a lie upon me. With my whole heart, I will keep your precepts.</p>
 <p><b>70</b> Their heart is as callous as the fat, but I delight in your law.</p>
 <p><b>71</b> It is good for me that I have been afflicted, that I may learn your statutes.</p>
-<p><b>72</b> The law of your mouth is better to me than thousands of pieces of gold and silver.</p>
+<p><b>72</b> The law of your mouth is better to me than thousands of pieces of gold and silver.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>49, [53]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 49</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:49-72</span><span><i>☾</i>49, [53]</span></span><span class="one">49, [53]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 49</h3>
 <p><b>1</b> Hear this, all you peoples. Listen, all you inhabitants of the world,</p>
 <p><b>2</b> both low and high, rich and poor together.</p>
 <p><b>3</b> My mouth will speak words of wisdom. My heart will utter understanding.</p>
@@ -82,13 +92,13 @@
 <p><b>3</b> Every one of them has gone back. They have become filthy together. There is no one who does good, no, not one.</p>
 <p><b>4</b> Have the workers of iniquity no knowledge, who eat up my people as they eat bread, and don’t call on God?</p>
 <p><b>5</b> There they were in great fear, where no fear was, for God has scattered the bones of him who encamps against you. You have put them to shame, because God has rejected them.</p>
-<p><b>6</b> Oh that the salvation of Israel would come out of Zion! When God brings back his people from captivity, then Jacob shall rejoice, and Israel shall be glad.</p>
+<p><b>6</b> Oh that the salvation of Israel would come out of Zion! When God brings back his people from captivity, then Jacob shall rejoice, and Israel shall be glad.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ezra 6:1-22</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Then Darius the king made a decree, and the house of the archives, where the treasures were laid up in Babylon, was searched.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ezra 6:1-22</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ezra 6:1-22</h3><p><b>1</b> Then Darius the king made a decree, and the house of the archives, where the treasures were laid up in Babylon, was searched.</p>
 <p><b>2</b> A scroll was found at Achmetha, in the palace that is in the province of Media, and in it this was written for a record:</p>
 <p><b>3</b> In the first year of Cyrus the king, Cyrus the king made a decree: Concerning God’s house at Jerusalem, let the house be built, the place where they offer sacrifices, and let its foundations be strongly laid, with its height sixty cubits and its width sixty cubits;</p>
 <p><b>4</b> with three courses of great stones and a course of new timber. Let the expenses be given out of the king’s house.</p>
@@ -109,13 +119,13 @@
 <p><b>19</b> The children of the captivity kept the Passover on the fourteenth day of the first month.</p>
 <p><b>20</b> Because the priests and the Levites had purified themselves together, all of them were pure. They killed the Passover for all the children of the captivity, for their brothers the priests, and for themselves.</p>
 <p><b>21</b> The children of Israel who had returned out of the captivity, and all who had separated themselves to them from the filthiness of the nations of the land to seek the LORD, the God of Israel, ate,</p>
-<p><b>22</b> and kept the feast of unleavened bread seven days with joy; because the LORD had made them joyful, and had turned the heart of the king of Assyria to them, to strengthen their hands in the work of God, the God of Israel’s house.</p>
+<p><b>22</b> and kept the feast of unleavened bread seven days with joy; because the LORD had made them joyful, and had turned the heart of the king of Assyria to them, to strengthen their hands in the work of God, the God of Israel’s house.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 5:1-10</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I saw, in the right hand of him who sat on the throne, a book written inside and outside, sealed shut with seven seals.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 5:1-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 5:1-10</h3><p><b>1</b> I saw, in the right hand of him who sat on the throne, a book written inside and outside, sealed shut with seven seals.</p>
 <p><b>2</b> I saw a mighty angel proclaiming with a loud voice, “Who is worthy to open the book, and to break its seals?”</p>
 <p><b>3</b> No one in heaven above, or on the earth, or under the earth, was able to open the book or to look in it.</p>
 <p><b>4</b> Then I wept much, because no one was found worthy to open the book or to look in it.</p>
@@ -124,26 +134,62 @@
 <p><b>7</b> Then he came, and he took it out of the right hand of him who sat on the throne.</p>
 <p><b>8</b> Now when he had taken the book, the four living creatures and the twenty-four elders fell down before the Lamb, each one having a harp, and golden bowls full of incense, which are the prayers of the saints.</p>
 <p><b>9</b> They sang a new song, saying, “You are worthy to take the book and to open its seals, for you were killed, and bought us for God with your blood out of every tribe, language, people, and nation,</p>
-<p><b>10</b> and made us kings and priests to our God; and we will reign on the earth.”</p>
+<p><b>10</b> and made us kings and priests to our God; and we will reign on the earth.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 13:10-17</h3>
-<p class="edition">World English Bible</p><p><b>10</b> The disciples came, and said to him, “Why do you speak to them in parables?”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 13:10-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 13:10-17</h3><p><b>10</b> The disciples came, and said to him, “Why do you speak to them in parables?”</p>
 <p><b>11</b> He answered them, “To you it is given to know the mysteries of the Kingdom of Heaven, but it is not given to them.</p>
 <p><b>12</b> For whoever has, to him will be given, and he will have abundance; but whoever doesn’t have, from him will be taken away even that which he has.</p>
 <p><b>13</b> Therefore I speak to them in parables, because seeing they don’t see, and hearing, they don’t hear, neither do they understand.</p>
 <p><b>14</b> In them the prophecy of Isaiah is fulfilled, which says, ‘By hearing you will hear, and will in no way understand; Seeing you will see, and will in no way perceive;</p>
 <p><b>15</b> for this people’s heart has grown callous, their ears are dull of hearing, and they have closed their eyes; or else perhaps they might perceive with their eyes, hear with their ears, understand with their heart, and would turn again, and I would heal them.’</p>
 <p><b>16</b> “But blessed are your eyes, for they see; and your ears, for they hear.</p>
-<p><b>17</b> For most certainly I tell you that many prophets and righteous men desired to see the things which you see, and didn’t see them; and to hear the things which you hear, and didn’t hear them.</p>
+<p><b>17</b> For most certainly I tell you that many prophets and righteous men desired to see the things which you see, and didn’t see them; and to hear the things which you hear, and didn’t hear them.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

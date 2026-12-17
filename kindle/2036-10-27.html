@@ -7,26 +7,36 @@
   <title>Monday, October 27, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-10-27">Monday, October 27, 2036</time></h1>
-<p class="occasion">Week of Proper 25 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, increase in us the gifts of faith, hope, and charity; and, that we may obtain what you promise, make us love what you command; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>41, 52</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>44</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ecclus. 19:4-17</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 11:1-14</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 11:14-26</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2036-10-27">Oct 27, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 25 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 41, 52"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>41, 52</strong></a>
+<a href="#evening" aria-label="Evening Psalms 44"><span class="single">Evening Psalms</span><strong><i>☾</i>44</strong></a>
+<a href="#first" aria-label="Old Testament Ecclus. 19:4-17">Old Testament<strong>Ecclus. 19:4-17</strong></a>
+<a href="#second" aria-label="New Testament Revelation 11:1-14">New Testament<strong>Revelation 11:1-14</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 11:14-26">Gospel<strong>Luke 11:14-26</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 25</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, increase in us the gifts of faith, hope, and charity; and, that we may obtain what you promise, make us love what you command; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>41, 52</h3>
-<p class="edition">World English Bible</p><h3>Psalm 41</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>41, 52</span><span><i>☾</i>44</span></span><span class="one">41, 52</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 41</h3>
 <p><b>1</b> Blessed is he who considers the poor. The LORD will deliver him in the day of evil.</p>
 <p><b>2</b> The LORD will preserve him, and keep him alive. He shall be blessed on the earth, and he will not surrender him to the will of his enemies.</p>
 <p><b>3</b> The LORD will sustain him on his sickbed, and restore him from his bed of illness.</p>
@@ -49,13 +59,13 @@
 <p><b>6</b> The righteous also will see it, and fear, and laugh at him, saying,</p>
 <p><b>7</b> “Behold, this is the man who didn’t make God his strength, but trusted in the abundance of his riches, and strengthened himself in his wickedness.”</p>
 <p><b>8</b> But as for me, I am like a green olive tree in God’s house. I trust in God’s loving kindness forever and ever.</p>
-<p><b>9</b> I will give you thanks forever, because you have done it. I will hope in your name, for it is good, in the presence of your saints.</p>
+<p><b>9</b> I will give you thanks forever, because you have done it. I will hope in your name, for it is good, in the presence of your saints.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>44</h3>
-<p class="edition">World English Bible</p><p><b>1</b> We have heard with our ears, God; our fathers have told us what work you did in their days, in the days of old.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>41, 52</span><span><i>☾</i>44</span></span><span class="one">44</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 44</h3><p><b>1</b> We have heard with our ears, God; our fathers have told us what work you did in their days, in the days of old.</p>
 <p><b>2</b> You drove out the nations with your hand, but you planted them. You afflicted the peoples, but you spread them abroad.</p>
 <p><b>3</b> For they didn’t get the land in possession by their own sword, neither did their own arm save them; but your right hand, your arm, and the light of your face, because you were favorable to them.</p>
 <p><b>4</b> God, you are my King. Command victories for Jacob!</p>
@@ -80,13 +90,13 @@
 <p><b>23</b> Wake up! Why do you sleep, Lord? Arise! Don’t reject us forever.</p>
 <p><b>24</b> Why do you hide your face, and forget our affliction and our oppression?</p>
 <p><b>25</b> For our soul is bowed down to the dust. Our body clings to the earth.</p>
-<p><b>26</b> Rise up to help us. Redeem us for your loving kindness’ sake.</p>
+<p><b>26</b> Rise up to help us. Redeem us for your loving kindness’ sake.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ecclus. 19:4-17</h3>
-<p class="edition">King James Version</p><p><b>4</b> He that is hasty to give credit is lightminded; and he that sinneth shall offend against his own soul.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ecclus. 19:4-17</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">Ecclus. 19:4-17</h3><p><b>4</b> He that is hasty to give credit is lightminded; and he that sinneth shall offend against his own soul.</p>
 <p><b>5</b> Whoso taketh pleasure in wickedness shall be condemned: but he that resisteth pleasures crowneth his life.</p>
 <p><b>6</b> He that can rule his tongue shall live without strife; and he that hateth babbling shall have less evil.</p>
 <p><b>7</b> Rehearse not unto another that which is told unto thee, and thou shalt fare never the worse.</p>
@@ -99,13 +109,13 @@
 <p><b>14</b> Admonish thy friend, it may be he hath not said it: and if he have, that he speak it not again.</p>
 <p><b>15</b> Admonish a friend: for many times it is a slander, and believe not every tale.</p>
 <p><b>16</b> There is one that slippeth in his speech, but not from his heart; and who is he that hath not offended with his tongue?</p>
-<p><b>17</b> Admonish thy neighbour before thou threaten him; and not being angry, give place to the law of the most High.</p>
+<p><b>17</b> Admonish thy neighbour before thou threaten him; and not being angry, give place to the law of the most High.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 11:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> A reed like a rod was given to me. Someone said, “Rise and measure God’s temple, and the altar, and those who worship in it.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 11:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 11:1-14</h3><p><b>1</b> A reed like a rod was given to me. Someone said, “Rise and measure God’s temple, and the altar, and those who worship in it.</p>
 <p><b>2</b> Leave out the court which is outside of the temple, and don’t measure it, for it has been given to the nations. They will tread the holy city under foot for forty-two months.</p>
 <p><b>3</b> I will give power to my two witnesses, and they will prophesy one thousand two hundred sixty days, clothed in sackcloth.”</p>
 <p><b>4</b> These are the two olive trees and the two lamp stands, standing before the Lord of the earth.</p>
@@ -118,13 +128,13 @@
 <p><b>11</b> After the three and a half days, the breath of life from God entered into them, and they stood on their feet. Great fear fell on those who saw them.</p>
 <p><b>12</b> I heard a loud voice from heaven saying to them, “Come up here!” They went up into heaven in a cloud, and their enemies saw them.</p>
 <p><b>13</b> In that day there was a great earthquake, and a tenth of the city fell. Seven thousand people were killed in the earthquake, and the rest were terrified and gave glory to the God of heaven.</p>
-<p><b>14</b> The second woe is past. Behold, the third woe comes quickly.</p>
+<p><b>14</b> The second woe is past. Behold, the third woe comes quickly.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 11:14-26</h3>
-<p class="edition">World English Bible</p><p><b>14</b> He was casting out a demon, and it was mute. When the demon had gone out, the mute man spoke; and the multitudes marveled.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 11:14-26</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 11:14-26</h3><p><b>14</b> He was casting out a demon, and it was mute. When the demon had gone out, the mute man spoke; and the multitudes marveled.</p>
 <p><b>15</b> But some of them said, “He casts out demons by Beelzebul, the prince of the demons.”</p>
 <p><b>16</b> Others, testing him, sought from him a sign from heaven.</p>
 <p><b>17</b> But he, knowing their thoughts, said to them, “Every kingdom divided against itself is brought to desolation. A house divided against itself falls.</p>
@@ -136,13 +146,49 @@
 <p><b>23</b> “He who is not with me is against me. He who doesn’t gather with me scatters.</p>
 <p><b>24</b> The unclean spirit, when he has gone out of the man, passes through dry places, seeking rest; and finding none, he says, ‘I will turn back to my house from which I came out.’</p>
 <p><b>25</b> When he returns, he finds it swept and put in order.</p>
-<p><b>26</b> Then he goes and takes seven other spirits more evil than himself, and they enter in and dwell there. The last state of that man becomes worse than the first.”</p>
+<p><b>26</b> Then he goes and takes seven other spirits more evil than himself, and they enter in and dwell there. The last state of that man becomes worse than the first.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

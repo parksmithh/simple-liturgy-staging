@@ -7,26 +7,36 @@
   <title>Sunday, June 8, 2031 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2031-06-08">Sunday, June 8, 2031</time></h1>
-<p class="occasion">Trinity Sunday · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, you have given to us your servants grace, by the confession of a true faith, to acknowledge the glory of the eternal Trinity, and in the power of your divine Majesty to worship the Unity: Keep us steadfast in this faith and worship, and bring us at last to see you in your one and eternal glory, O Father; who with the Son and the Holy Spirit live and reign, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>146, 147</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>111, 112, 113</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ecclesiasticus 43:1-12(27-33)</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Ephesians 4:1-16</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 1:1-18</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2031-06-08">Jun 8, 2031</time><span id="office"></span></a></h1>
+<p class="occasion">Trinity Sunday · Y1</p>
+<img class="icon" src="lit-11-trinity-sunday.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 146, 147"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>146, 147</strong></a>
+<a href="#evening" aria-label="Evening Psalms 111, 112, 113"><span class="single">Evening Psalms</span><strong><i>☾</i>111, 112, 113</strong></a>
+<a href="#first" aria-label="Old Testament Ecclesiasticus 43:1-12(27-33)">Old Testament<strong>Ecclesiasticus 43:1-12(27-33)</strong></a>
+<a href="#second" aria-label="New Testament Ephesians 4:1-16">New Testament<strong>Ephesians 4:1-16</strong></a>
+<a href="#gospel" aria-label="Gospel John 1:1-18">Gospel<strong>John 1:1-18</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for First Sunday after Pentecost: Trinity Sunday</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, you have given to us your servants grace, by the confession of a true faith, to acknowledge the glory of the eternal Trinity, and in the power of your divine Majesty to worship the Unity: Keep us steadfast in this faith and worship, and bring us at last to see you in your one and eternal glory, O Father; who with the Son and the Holy Spirit live and reign, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>146, 147</h3>
-<p class="edition">World English Bible</p><h3>Psalm 146</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>146, 147</span><span><i>☾</i>111, 112, 113</span></span><span class="one">146, 147</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 146</h3>
 <p><b>1</b> Praise the LORD! Praise the LORD, my soul.</p>
 <p><b>2</b> While I live, I will praise the LORD. I will sing praises to my God as long as I exist.</p>
 <p><b>3</b> Don’t put your trust in princes, in a son of man in whom there is no help.</p>
@@ -57,13 +67,13 @@
 <p><b>17</b> He hurls down his hail like pebbles. Who can stand before his cold?</p>
 <p><b>18</b> He sends out his word, and melts them. He causes his wind to blow, and the waters flow.</p>
 <p><b>19</b> He shows his word to Jacob, his statutes and his ordinances to Israel.</p>
-<p><b>20</b> He has not done this for just any nation. They don’t know his ordinances. Praise the LORD!</p>
+<p><b>20</b> He has not done this for just any nation. They don’t know his ordinances. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>111, 112, 113</h3>
-<p class="edition">World English Bible</p><h3>Psalm 111</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>146, 147</span><span><i>☾</i>111, 112, 113</span></span><span class="one">111, 112, 113</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 111</h3>
 <p><b>1</b> Praise the LORD! I will give thanks to the LORD with my whole heart, in the council of the upright, and in the congregation.</p>
 <p><b>2</b> The LORD’s works are great, pondered by all those who delight in them.</p>
 <p><b>3</b> His work is honor and majesty. His righteousness endures forever.</p>
@@ -94,13 +104,13 @@
 <p><b>6</b> who stoops down to see in heaven and on the earth?</p>
 <p><b>7</b> He raises up the poor out of the dust, and lifts up the needy from the ash heap,</p>
 <p><b>8</b> that he may set him with princes, even with the princes of his people.</p>
-<p><b>9</b> He settles the barren woman in her home as a joyful mother of children. Praise the LORD!</p>
+<p><b>9</b> He settles the barren woman in her home as a joyful mother of children. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ecclesiasticus 43:1-12(27-33)</h3>
-<p class="edition">King James Version</p><p><b>1</b> The pride of the height, the clear firmament, the beauty of heaven, with his glorious shew;</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ecclesiasticus 43:1-12(27-33)</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">Ecclesiasticus 43:1-12(27-33)</h3><p><b>1</b> The pride of the height, the clear firmament, the beauty of heaven, with his glorious shew;</p>
 <p><b>2</b> The sun when it appeareth, declaring at his rising a marvellous instrument, the work of the most High:</p>
 <p><b>3</b> At noon it parcheth the country, and who can abide the burning heat thereof?</p>
 <p><b>4</b> A man blowing a furnace is in works of heat, but the sun burneth the mountains three times more; breathing out fiery vapours, and sending forth bright beams, it dimmeth the eyes.</p>
@@ -118,13 +128,13 @@
 <p><b>30</b> When ye glorify the Lord, exalt him as much as ye can; for even yet will he far exceed: and when ye exalt him, put forth all your strength, and be not weary; for ye can never go far enough.</p>
 <p><b>31</b> Who hath seen him, that he might tell us? and who can magnify him as he is?</p>
 <p><b>32</b> There are yet hid greater things than these be, for we have seen but a few of his works.</p>
-<p><b>33</b> For the Lord hath made all things; and to the godly hath he given wisdom.</p>
+<p><b>33</b> For the Lord hath made all things; and to the godly hath he given wisdom.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Ephesians 4:1-16</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I therefore, the prisoner in the Lord, beg you to walk worthily of the calling with which you were called,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Ephesians 4:1-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ephesians 4:1-16</h3><p><b>1</b> I therefore, the prisoner in the Lord, beg you to walk worthily of the calling with which you were called,</p>
 <p><b>2</b> with all lowliness and humility, with patience, bearing with one another in love,</p>
 <p><b>3</b> being eager to keep the unity of the Spirit in the bond of peace.</p>
 <p><b>4</b> There is one body and one Spirit, even as you also were called in one hope of your calling,</p>
@@ -139,13 +149,13 @@
 <p><b>13</b> until we all attain to the unity of the faith and of the knowledge of the Son of God, to a full grown man, to the measure of the stature of the fullness of Christ,</p>
 <p><b>14</b> that we may no longer be children, tossed back and forth and carried about with every wind of doctrine, by the trickery of men, in craftiness, after the wiles of error;</p>
 <p><b>15</b> but speaking truth in love, we may grow up in all things into him who is the head, Christ,</p>
-<p><b>16</b> from whom all the body, being fitted and knit together through that which every joint supplies, according to the working in measure of each individual part, makes the body increase to the building up of itself in love.</p>
+<p><b>16</b> from whom all the body, being fitted and knit together through that which every joint supplies, according to the working in measure of each individual part, makes the body increase to the building up of itself in love.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 1:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In the beginning was the Word, and the Word was with God, and the Word was God.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 1:1-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 1:1-18</h3><p><b>1</b> In the beginning was the Word, and the Word was with God, and the Word was God.</p>
 <p><b>2</b> The same was in the beginning with God.</p>
 <p><b>3</b> All things were made through him. Without him, nothing was made that has been made.</p>
 <p><b>4</b> In him was life, and the life was the light of men.</p>
@@ -162,13 +172,49 @@
 <p><b>15</b> John testified about him. He cried out, saying, “This was he of whom I said, ‘He who comes after me has surpassed me, for he was before me.’”</p>
 <p><b>16</b> From his fullness we all received grace upon grace.</p>
 <p><b>17</b> For the law was given through Moses. Grace and truth were realized through Jesus Christ.</p>
-<p><b>18</b> No one has seen God at any time. The only born Son, who is in the bosom of the Father, has declared him.</p>
+<p><b>18</b> No one has seen God at any time. The only born Son, who is in the bosom of the Father, has declared him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

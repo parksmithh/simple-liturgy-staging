@@ -7,26 +7,36 @@
   <title>Wednesday, November 15, 2028 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2028-11-15">Wednesday, November 15, 2028</time></h1>
-<p class="occasion">Week of Proper 27 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, whose blessed Son came into the world that he might destroy the works of the devil and make us children of God and heirs of eternal life: Grant that, having this hope, we may purify ourselves as he is pure; that, when he comes again with power and great glory, we may be made like him in his eternal and glorious kingdom; where he lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:97-120</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>81, 82</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Joel 2:12-19</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 19:11-21</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 15:1-10</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2028-11-15">Nov 15, 2028</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 27 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:97-120"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:97-120</strong></a>
+<a href="#evening" aria-label="Evening Psalms 81, 82"><span class="single">Evening Psalms</span><strong><i>☾</i>81, 82</strong></a>
+<a href="#first" aria-label="Old Testament Joel 2:12-19">Old Testament<strong>Joel 2:12-19</strong></a>
+<a href="#second" aria-label="New Testament Revelation 19:11-21">New Testament<strong>Revelation 19:11-21</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 15:1-10">Gospel<strong>Luke 15:1-10</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 27</span></h2>
+
+<div class="text prayer"><p>O God, whose blessed Son came into the world that he might destroy the works of the devil and make us children of God and heirs of eternal life: Grant that, having this hope, we may purify ourselves as he is pure; that, when he comes again with power and great glory, we may be made like him in his eternal and glorious kingdom; where he lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:97-120</h3>
-<p class="edition">World English Bible</p><p><b>97</b> How I love your law! It is my meditation all day.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:97-120</span><span><i>☾</i>81, 82</span></span><span class="one">119:97-120</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:97-120</h3><p><b>97</b> How I love your law! It is my meditation all day.</p>
 <p><b>98</b> Your commandments make me wiser than my enemies, for your commandments are always with me.</p>
 <p><b>99</b> I have more understanding than all my teachers, for your testimonies are my meditation.</p>
 <p><b>100</b> I understand more than the aged, because I have kept your precepts.</p>
@@ -49,13 +59,13 @@
 <p><b>117</b> Hold me up, and I will be safe, and will have respect for your statutes continually.</p>
 <p><b>118</b> You reject all those who stray from your statutes, for their deceit is in vain.</p>
 <p><b>119</b> You put away all the wicked of the earth like dross. Therefore I love your testimonies.</p>
-<p><b>120</b> My flesh trembles for fear of you. I am afraid of your judgments.</p>
+<p><b>120</b> My flesh trembles for fear of you. I am afraid of your judgments.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>81, 82</h3>
-<p class="edition">World English Bible</p><h3>Psalm 81</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:97-120</span><span><i>☾</i>81, 82</span></span><span class="one">81, 82</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 81</h3>
 <p><b>1</b> Sing aloud to God, our strength! Make a joyful shout to the God of Jacob!</p>
 <p><b>2</b> Raise a song, and bring here the tambourine, the pleasant lyre with the harp.</p>
 <p><b>3</b> Blow the trumpet at the New Moon, at the full moon, on our feast day.</p>
@@ -80,26 +90,26 @@
 <p><b>5</b> They don’t know, neither do they understand. They walk back and forth in darkness. All the foundations of the earth are shaken.</p>
 <p><b>6</b> I said, “You are gods, all of you are sons of the Most High.</p>
 <p><b>7</b> Nevertheless you shall die like men, and fall like one of the rulers.”</p>
-<p><b>8</b> Arise, God, judge the earth, for you inherit all of the nations.</p>
+<p><b>8</b> Arise, God, judge the earth, for you inherit all of the nations.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Joel 2:12-19</h3>
-<p class="edition">World English Bible</p><p><b>12</b> “Yet even now,” says the LORD, “turn to me with all your heart, and with fasting, and with weeping, and with mourning.”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Joel 2:12-19</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Joel 2:12-19</h3><p><b>12</b> “Yet even now,” says the LORD, “turn to me with all your heart, and with fasting, and with weeping, and with mourning.”</p>
 <p><b>13</b> Tear your heart and not your garments, and turn to the LORD, your God; for he is gracious and merciful, slow to anger, and abundant in loving kindness, and relents from sending calamity.</p>
 <p><b>14</b> Who knows? He may turn and relent, and leave a blessing behind him, even a meal offering and a drink offering to the LORD, your God.</p>
 <p><b>15</b> Blow the trumpet in Zion! Sanctify a fast. Call a solemn assembly.</p>
 <p><b>16</b> Gather the people. Sanctify the assembly. Assemble the elders. Gather the children, and those who nurse from breasts. Let the bridegroom go out of his room, and the bride out of her chamber.</p>
 <p><b>17</b> Let the priests, the ministers of the LORD, weep between the porch and the altar, and let them say, “Spare your people, LORD, and don’t give your heritage to reproach, that the nations should rule over them. Why should they say among the peoples, ‘Where is their God?’”</p>
 <p><b>18</b> Then the LORD was jealous for his land, and had pity on his people.</p>
-<p><b>19</b> The LORD answered his people, “Behold, I will send you grain, new wine, and oil, and you will be satisfied with them; and I will no more make you a reproach among the nations.</p>
+<p><b>19</b> The LORD answered his people, “Behold, I will send you grain, new wine, and oil, and you will be satisfied with them; and I will no more make you a reproach among the nations.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 19:11-21</h3>
-<p class="edition">World English Bible</p><p><b>11</b> I saw heaven opened, and behold, a white horse, and he who sat on it is called Faithful and True. In righteousness he judges and makes war.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 19:11-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 19:11-21</h3><p><b>11</b> I saw heaven opened, and behold, a white horse, and he who sat on it is called Faithful and True. In righteousness he judges and makes war.</p>
 <p><b>12</b> His eyes are a flame of fire, and on his head are many crowns. He has names written and a name written which no one knows but he himself.</p>
 <p><b>13</b> He is clothed in a garment sprinkled with blood. His name is called “The Word of God.”</p>
 <p><b>14</b> The armies which are in heaven, clothed in white, pure, fine linen, followed him on white horses.</p>
@@ -109,13 +119,13 @@
 <p><b>18</b> that you may eat the flesh of kings, the flesh of captains, the flesh of mighty men, and the flesh of horses and of those who sit on them, and the flesh of all men, both free and slave, small and great.”</p>
 <p><b>19</b> I saw the beast, the kings of the earth, and their armies, gathered together to make war against him who sat on the horse and against his army.</p>
 <p><b>20</b> The beast was taken, and with him the false prophet who worked the signs in his sight, with which he deceived those who had received the mark of the beast and those who worshiped his image. These two were thrown alive into the lake of fire that burns with sulfur.</p>
-<p><b>21</b> The rest were killed with the sword of him who sat on the horse, the sword which came out of his mouth. So all the birds were filled with their flesh.</p>
+<p><b>21</b> The rest were killed with the sword of him who sat on the horse, the sword which came out of his mouth. So all the birds were filled with their flesh.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 15:1-10</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now all the tax collectors and sinners were coming close to him to hear him.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 15:1-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 15:1-10</h3><p><b>1</b> Now all the tax collectors and sinners were coming close to him to hear him.</p>
 <p><b>2</b> The Pharisees and the scribes murmured, saying, “This man welcomes sinners, and eats with them.”</p>
 <p><b>3</b> He told them this parable:</p>
 <p><b>4</b> “Which of you men, if you had one hundred sheep and lost one of them, wouldn’t leave the ninety-nine in the wilderness and go after the one that was lost, until he found it?</p>
@@ -124,13 +134,49 @@
 <p><b>7</b> I tell you that even so there will be more joy in heaven over one sinner who repents, than over ninety-nine righteous people who need no repentance.</p>
 <p><b>8</b> “Or what woman, if she had ten drachma coins, if she lost one drachma coin, wouldn’t light a lamp, sweep the house, and seek diligently until she found it?</p>
 <p><b>9</b> When she has found it, she calls together her friends and neighbors, saying, ‘Rejoice with me, for I have found the drachma which I had lost!’</p>
-<p><b>10</b> Even so, I tell you, there is joy in the presence of the angels of God over one sinner repenting.”</p>
+<p><b>10</b> Even so, I tell you, there is joy in the presence of the angels of God over one sinner repenting.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

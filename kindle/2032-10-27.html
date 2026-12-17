@@ -7,26 +7,36 @@
   <title>Wednesday, October 27, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-10-27">Wednesday, October 27, 2032</time></h1>
-<p class="occasion">Week of Proper 25 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, increase in us the gifts of faith, hope, and charity; and, that we may obtain what you promise, make us love what you command; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:49-72</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>49, [53]</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ecclus. 28:14-26</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 12:1-6</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 11:37-52</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2032-10-27">Oct 27, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 25 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:49-72"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:49-72</strong></a>
+<a href="#evening" aria-label="Evening Psalms 49, [53]"><span class="single">Evening Psalms</span><strong><i>☾</i>49, [53]</strong></a>
+<a href="#first" aria-label="Old Testament Ecclus. 28:14-26">Old Testament<strong>Ecclus. 28:14-26</strong></a>
+<a href="#second" aria-label="New Testament Revelation 12:1-6">New Testament<strong>Revelation 12:1-6</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 11:37-52">Gospel<strong>Luke 11:37-52</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 25</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, increase in us the gifts of faith, hope, and charity; and, that we may obtain what you promise, make us love what you command; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:49-72</h3>
-<p class="edition">World English Bible</p><p><b>49</b> Remember your word to your servant, because you gave me hope.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:49-72</span><span><i>☾</i>49, [53]</span></span><span class="one">119:49-72</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:49-72</h3><p><b>49</b> Remember your word to your servant, because you gave me hope.</p>
 <p><b>50</b> This is my comfort in my affliction, for your word has revived me.</p>
 <p><b>51</b> The arrogant mock me excessively, but I don’t swerve from your law.</p>
 <p><b>52</b> I remember your ordinances of old, LORD, and have comforted myself.</p>
@@ -49,13 +59,13 @@
 <p><b>69</b> The proud have smeared a lie upon me. With my whole heart, I will keep your precepts.</p>
 <p><b>70</b> Their heart is as callous as the fat, but I delight in your law.</p>
 <p><b>71</b> It is good for me that I have been afflicted, that I may learn your statutes.</p>
-<p><b>72</b> The law of your mouth is better to me than thousands of pieces of gold and silver.</p>
+<p><b>72</b> The law of your mouth is better to me than thousands of pieces of gold and silver.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>49, [53]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 49</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:49-72</span><span><i>☾</i>49, [53]</span></span><span class="one">49, [53]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 49</h3>
 <p><b>1</b> Hear this, all you peoples. Listen, all you inhabitants of the world,</p>
 <p><b>2</b> both low and high, rich and poor together.</p>
 <p><b>3</b> My mouth will speak words of wisdom. My heart will utter understanding.</p>
@@ -82,13 +92,13 @@
 <p><b>3</b> Every one of them has gone back. They have become filthy together. There is no one who does good, no, not one.</p>
 <p><b>4</b> Have the workers of iniquity no knowledge, who eat up my people as they eat bread, and don’t call on God?</p>
 <p><b>5</b> There they were in great fear, where no fear was, for God has scattered the bones of him who encamps against you. You have put them to shame, because God has rejected them.</p>
-<p><b>6</b> Oh that the salvation of Israel would come out of Zion! When God brings back his people from captivity, then Jacob shall rejoice, and Israel shall be glad.</p>
+<p><b>6</b> Oh that the salvation of Israel would come out of Zion! When God brings back his people from captivity, then Jacob shall rejoice, and Israel shall be glad.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ecclus. 28:14-26</h3>
-<p class="edition">King James Version</p><p><b>14</b> A backbiting tongue hath disquieted many, and driven them from nation to nation: strong cities hath it pulled down, and overthrown the houses of great men.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ecclus. 28:14-26</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">Ecclus. 28:14-26</h3><p><b>14</b> A backbiting tongue hath disquieted many, and driven them from nation to nation: strong cities hath it pulled down, and overthrown the houses of great men.</p>
 <p><b>15</b> A backbiting tongue hath cast out virtuous women, and deprived them of their labours.</p>
 <p><b>16</b> Whoso hearkeneth unto it shall never find rest, and never dwell quietly.</p>
 <p><b>17</b> The stroke of the whip maketh marks in the flesh: but the stroke of the tongue breaketh the bones.</p>
@@ -100,24 +110,24 @@
 <p><b>23</b> Such as forsake the Lord shall fall into it; and it shall burn in them, and not be quenched; it shall be sent upon them as a lion, and devour them as a leopard.</p>
 <p><b>24</b> Look that thou hedge thy possession about with thorns, and bind up thy silver and gold,</p>
 <p><b>25</b> And weigh thy words in a balance, and make a door and bar for thy mouth.</p>
-<p><b>26</b> Beware thou slide not by it, lest thou fall before him that lieth in wait.</p>
+<p><b>26</b> Beware thou slide not by it, lest thou fall before him that lieth in wait.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 12:1-6</h3>
-<p class="edition">World English Bible</p><p><b>1</b> A great sign was seen in heaven: a woman clothed with the sun, and the moon under her feet, and on her head a crown of twelve stars.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 12:1-6</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 12:1-6</h3><p><b>1</b> A great sign was seen in heaven: a woman clothed with the sun, and the moon under her feet, and on her head a crown of twelve stars.</p>
 <p><b>2</b> She was with child. She cried out in pain, laboring to give birth.</p>
 <p><b>3</b> Another sign was seen in heaven. Behold, a great red dragon, having seven heads and ten horns, and on his heads seven crowns.</p>
 <p><b>4</b> His tail drew one third of the stars of the sky, and threw them to the earth. The dragon stood before the woman who was about to give birth, so that when she gave birth he might devour her child.</p>
 <p><b>5</b> She gave birth to a son, a male child, who is to rule all the nations with a rod of iron. Her child was caught up to God and to his throne.</p>
-<p><b>6</b> The woman fled into the wilderness, where she has a place prepared by God, that there they may nourish her one thousand two hundred sixty days.</p>
+<p><b>6</b> The woman fled into the wilderness, where she has a place prepared by God, that there they may nourish her one thousand two hundred sixty days.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 11:37-52</h3>
-<p class="edition">World English Bible</p><p><b>37</b> Now as he spoke, a certain Pharisee asked him to dine with him. He went in and sat at the table.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 11:37-52</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 11:37-52</h3><p><b>37</b> Now as he spoke, a certain Pharisee asked him to dine with him. He went in and sat at the table.</p>
 <p><b>38</b> When the Pharisee saw it, he marveled that he had not first washed himself before dinner.</p>
 <p><b>39</b> The Lord said to him, “Now you Pharisees cleanse the outside of the cup and of the platter, but your inward part is full of extortion and wickedness.</p>
 <p><b>40</b> You foolish ones, didn’t he who made the outside make the inside also?</p>
@@ -132,13 +142,49 @@
 <p><b>49</b> Therefore also the wisdom of God said, ‘I will send to them prophets and apostles; and some of them they will kill and persecute,</p>
 <p><b>50</b> that the blood of all the prophets, which was shed from the foundation of the world, may be required of this generation,</p>
 <p><b>51</b> from the blood of Abel to the blood of Zachariah, who perished between the altar and the sanctuary.’ Yes, I tell you, it will be required of this generation.</p>
-<p><b>52</b> Woe to you lawyers! For you took away the key of knowledge. You didn’t enter in yourselves, and those who were entering in, you hindered.”</p>
+<p><b>52</b> Woe to you lawyers! For you took away the key of knowledge. You didn’t enter in yourselves, and those who were entering in, you hindered.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

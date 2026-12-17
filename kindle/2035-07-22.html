@@ -7,26 +7,36 @@
   <title>Sunday, July 22, 2035 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2035-07-22">Sunday, July 22, 2035</time></h1>
-<p class="occasion">Week of Proper 11 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, the fountain of all wisdom, you know our necessities before we ask and our ignorance in asking: Have compassion on our weakness, and mercifully give us those things which for our unworthiness we dare not, and for our blindness we cannot ask; through the worthiness of your Son Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>63:1-8(9-11), 98</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>103</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Samuel 23:7-18</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Romans 11:33-12:2</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 25:14-30</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2035-07-22">Jul 22, 2035</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 11 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 63:1-8(9-11), 98"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>63:1-8(9-11), 98</strong></a>
+<a href="#evening" aria-label="Evening Psalms 103"><span class="single">Evening Psalms</span><strong><i>☾</i>103</strong></a>
+<a href="#first" aria-label="Old Testament 1 Samuel 23:7-18">Old Testament<strong>1 Samuel 23:7-18</strong></a>
+<a href="#second" aria-label="New Testament Romans 11:33-12:2">New Testament<strong>Romans 11:33-12:2</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 25:14-30">Gospel<strong>Matthew 25:14-30</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 11</span></h2>
+
+<div class="text prayer"><p>Almighty God, the fountain of all wisdom, you know our necessities before we ask and our ignorance in asking: Have compassion on our weakness, and mercifully give us those things which for our unworthiness we dare not, and for our blindness we cannot ask; through the worthiness of your Son Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>63:1-8(9-11), 98</h3>
-<p class="edition">World English Bible</p><h3>Psalm 63</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>63:1-8(9-11), 98</span><span><i>☾</i>103</span></span><span class="one">63:1-8(9-11), 98</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 63</h3>
 <p><b>1</b> God, you are my God. I will earnestly seek you. My soul thirsts for you. My flesh longs for you, in a dry and weary land, where there is no water.</p>
 <p><b>2</b> So I have seen you in the sanctuary, watching your power and your glory.</p>
 <p><b>3</b> Because your loving kindness is better than life, my lips shall praise you.</p>
@@ -47,13 +57,13 @@
 <p><b>6</b> With trumpets and sound of the ram’s horn, make a joyful noise before the King, the LORD.</p>
 <p><b>7</b> Let the sea roar with its fullness; the world, and those who dwell therein.</p>
 <p><b>8</b> Let the rivers clap their hands. Let the mountains sing for joy together.</p>
-<p><b>9</b> Let them sing before the LORD, for he comes to judge the earth. He will judge the world with righteousness, and the peoples with equity.</p>
+<p><b>9</b> Let them sing before the LORD, for he comes to judge the earth. He will judge the world with righteousness, and the peoples with equity.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>103</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Praise the LORD, my soul! All that is within me, praise his holy name!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>63:1-8(9-11), 98</span><span><i>☾</i>103</span></span><span class="one">103</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 103</h3><p><b>1</b> Praise the LORD, my soul! All that is within me, praise his holy name!</p>
 <p><b>2</b> Praise the LORD, my soul, and don’t forget all his benefits,</p>
 <p><b>3</b> who forgives all your sins, who heals all your diseases,</p>
 <p><b>4</b> who redeems your life from destruction, who crowns you with loving kindness and tender mercies,</p>
@@ -74,13 +84,13 @@
 <p><b>19</b> The LORD has established his throne in the heavens. His kingdom rules over all.</p>
 <p><b>20</b> Praise the LORD, you angels of his, who are mighty in strength, who fulfill his word, obeying the voice of his word.</p>
 <p><b>21</b> Praise the LORD, all you armies of his, you servants of his, who do his pleasure.</p>
-<p><b>22</b> Praise the LORD, all you works of his, in all places of his dominion. Praise the LORD, my soul!</p>
+<p><b>22</b> Praise the LORD, all you works of his, in all places of his dominion. Praise the LORD, my soul!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Samuel 23:7-18</h3>
-<p class="edition">World English Bible</p><p><b>7</b> Saul was told that David had come to Keilah. Saul said, “God has delivered him into my hand, for he is shut in by entering into a town that has gates and bars.”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Samuel 23:7-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Samuel 23:7-18</h3><p><b>7</b> Saul was told that David had come to Keilah. Saul said, “God has delivered him into my hand, for he is shut in by entering into a town that has gates and bars.”</p>
 <p><b>8</b> Saul summoned all the people to war, to go down to Keilah to besiege David and his men.</p>
 <p><b>9</b> David knew that Saul was devising mischief against him. He said to Abiathar the priest, “Bring the ephod here.”</p>
 <p><b>10</b> Then David said, “O LORD, the God of Israel, your servant has surely heard that Saul seeks to come to Keilah to destroy the city for my sake.</p>
@@ -91,26 +101,26 @@
 <p><b>15</b> David saw that Saul had come out to seek his life. David was in the wilderness of Ziph in the woods.</p>
 <p><b>16</b> Jonathan, Saul’s son, arose and went to David into the woods, and strengthened his hand in God.</p>
 <p><b>17</b> He said to him, “Don’t be afraid, for the hand of Saul my father won’t find you; and you will be king over Israel, and I will be next to you; and Saul my father knows that also.”</p>
-<p><b>18</b> They both made a covenant before the LORD. Then David stayed in the woods and Jonathan went to his house.</p>
+<p><b>18</b> They both made a covenant before the LORD. Then David stayed in the woods and Jonathan went to his house.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Romans 11:33-12:2</h3>
-<p class="edition">World English Bible</p><h3>Romans 11</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Romans 11:33-12:2</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Romans 11:33-12:2</h3><h3>Romans 11</h3>
 <p><b>33</b> Oh the depth of the riches both of the wisdom and the knowledge of God! How unsearchable are his judgments, and his ways past tracing out!</p>
 <p><b>34</b> “For who has known the mind of the Lord? Or who has been his counselor?”</p>
 <p><b>35</b> “Or who has first given to him, and it will be repaid to him again?”</p>
 <p><b>36</b> For of him and through him and to him are all things. To him be the glory for ever! Amen.</p>
 <h3>Romans 12</h3>
 <p><b>1</b> Therefore I urge you, brothers, by the mercies of God, to present your bodies a living sacrifice, holy, acceptable to God, which is your spiritual service.</p>
-<p><b>2</b> Don’t be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what is the good, well-pleasing, and perfect will of God.</p>
+<p><b>2</b> Don’t be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what is the good, well-pleasing, and perfect will of God.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 25:14-30</h3>
-<p class="edition">World English Bible</p><p><b>14</b> “For it is like a man going into another country, who called his own servants and entrusted his goods to them.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 25:14-30</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 25:14-30</h3><p><b>14</b> “For it is like a man going into another country, who called his own servants and entrusted his goods to them.</p>
 <p><b>15</b> To one he gave five talents, to another two, to another one, to each according to his own ability. Then he went on his journey.</p>
 <p><b>16</b> Immediately he who received the five talents went and traded with them, and made another five talents.</p>
 <p><b>17</b> In the same way, he also who got the two gained another two.</p>
@@ -126,13 +136,49 @@
 <p><b>27</b> You ought therefore to have deposited my money with the bankers, and at my coming I should have received back my own with interest.</p>
 <p><b>28</b> Take away therefore the talent from him and give it to him who has the ten talents.</p>
 <p><b>29</b> For to everyone who has will be given, and he will have abundance, but from him who doesn’t have, even that which he has will be taken away.</p>
-<p><b>30</b> Throw out the unprofitable servant into the outer darkness, where there will be weeping and gnashing of teeth.’</p>
+<p><b>30</b> Throw out the unprofitable servant into the outer darkness, where there will be weeping and gnashing of teeth.’</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

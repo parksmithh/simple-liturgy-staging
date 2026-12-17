@@ -7,26 +7,36 @@
   <title>Sunday, February 4, 2035 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2035-02-04">Sunday, February 4, 2035</time></h1>
-<p class="occasion">Week of Last Epiphany · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, who before the passion of your only-begotten Son revealed his glory upon the holy mountain: Grant to us that we, beholding by faith the light of his countenance, may be strengthened to bear our cross, and be changed into his likeness from glory to glory; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>148, 149, 150</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>114, 115</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Deuteronomy 6:1-9</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 12:18-29</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 12:24-32</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2035-02-04">Feb 4, 2035</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Last Epiphany · Y1</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 148, 149, 150"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>148, 149, 150</strong></a>
+<a href="#evening" aria-label="Evening Psalms 114, 115"><span class="single">Evening Psalms</span><strong><i>☾</i>114, 115</strong></a>
+<a href="#first" aria-label="Old Testament Deuteronomy 6:1-9">Old Testament<strong>Deuteronomy 6:1-9</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 12:18-29">New Testament<strong>Hebrews 12:18-29</strong></a>
+<a href="#gospel" aria-label="Gospel John 12:24-32">Gospel<strong>John 12:24-32</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Last Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>O God, who before the passion of your only-begotten Son revealed his glory upon the holy mountain: Grant to us that we, beholding by faith the light of his countenance, may be strengthened to bear our cross, and be changed into his likeness from glory to glory; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>148, 149, 150</h3>
-<p class="edition">World English Bible</p><h3>Psalm 148</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>148, 149, 150</span><span><i>☾</i>114, 115</span></span><span class="one">148, 149, 150</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 148</h3>
 <p><b>1</b> Praise the LORD! Praise the LORD from the heavens! Praise him in the heights!</p>
 <p><b>2</b> Praise him, all his angels! Praise him, all his army!</p>
 <p><b>3</b> Praise him, sun and moon! Praise him, all you shining stars!</p>
@@ -57,13 +67,13 @@
 <p><b>3</b> Praise him with the sounding of the trumpet! Praise him with harp and lyre!</p>
 <p><b>4</b> Praise him with tambourine and dancing! Praise him with stringed instruments and flute!</p>
 <p><b>5</b> Praise him with loud cymbals! Praise him with resounding cymbals!</p>
-<p><b>6</b> Let everything that has breath praise the LORD! Praise the LORD!</p>
+<p><b>6</b> Let everything that has breath praise the LORD! Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>114, 115</h3>
-<p class="edition">World English Bible</p><h3>Psalm 114</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>148, 149, 150</span><span><i>☾</i>114, 115</span></span><span class="one">114, 115</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 114</h3>
 <p><b>1</b> When Israel went out of Egypt, the house of Jacob from a people of foreign language,</p>
 <p><b>2</b> Judah became his sanctuary, Israel his dominion.</p>
 <p><b>3</b> The sea saw it, and fled. The Jordan was driven back.</p>
@@ -90,13 +100,13 @@
 <p><b>15</b> Blessed are you by the LORD, who made heaven and earth.</p>
 <p><b>16</b> The heavens are the LORD’s heavens, but he has given the earth to the children of men.</p>
 <p><b>17</b> The dead don’t praise the LORD, nor any who go down into silence,</p>
-<p><b>18</b> but we will bless the LORD, from this time forward and forever more. Praise the LORD!</p>
+<p><b>18</b> but we will bless the LORD, from this time forward and forever more. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Deuteronomy 6:1-9</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now these are the commandments, the statutes, and the ordinances, which the LORD your God commanded to teach you, that you might do them in the land that you go over to possess;</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Deuteronomy 6:1-9</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Deuteronomy 6:1-9</h3><p><b>1</b> Now these are the commandments, the statutes, and the ordinances, which the LORD your God commanded to teach you, that you might do them in the land that you go over to possess;</p>
 <p><b>2</b> that you might fear the LORD your God, to keep all his statutes and his commandments, which I command you—you, your son, and your son’s son, all the days of your life; and that your days may be prolonged.</p>
 <p><b>3</b> Hear therefore, Israel, and observe to do it, that it may be well with you, and that you may increase mightily, as the LORD, the God of your fathers, has promised to you, in a land flowing with milk and honey.</p>
 <p><b>4</b> Hear, Israel: The LORD is our God. The LORD is one.</p>
@@ -104,13 +114,13 @@
 <p><b>6</b> These words, which I command you today, shall be on your heart;</p>
 <p><b>7</b> and you shall teach them diligently to your children, and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up.</p>
 <p><b>8</b> You shall bind them for a sign on your hand, and they shall be for frontlets between your eyes.</p>
-<p><b>9</b> You shall write them on the door posts of your house and on your gates.</p>
+<p><b>9</b> You shall write them on the door posts of your house and on your gates.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 12:18-29</h3>
-<p class="edition">World English Bible</p><p><b>18</b> For you have not come to a mountain that might be touched and that burned with fire, and to blackness, darkness, storm,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 12:18-29</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 12:18-29</h3><p><b>18</b> For you have not come to a mountain that might be touched and that burned with fire, and to blackness, darkness, storm,</p>
 <p><b>19</b> the sound of a trumpet, and the voice of words; which those who heard it begged that not one more word should be spoken to them,</p>
 <p><b>20</b> for they could not stand that which was commanded, “If even an animal touches the mountain, it shall be stoned”.</p>
 <p><b>21</b> So fearful was the appearance that Moses said, “I am terrified and trembling.”</p>
@@ -121,13 +131,13 @@
 <p><b>26</b> whose voice shook the earth then, but now he has promised, saying, “Yet once more I will shake not only the earth, but also the heavens.”</p>
 <p><b>27</b> This phrase, “Yet once more” signifies the removing of those things that are shaken, as of things that have been made, that those things which are not shaken may remain.</p>
 <p><b>28</b> Therefore, receiving a Kingdom that can’t be shaken, let’s have grace, through which we serve God acceptably, with reverence and awe,</p>
-<p><b>29</b> for our God is a consuming fire.</p>
+<p><b>29</b> for our God is a consuming fire.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 12:24-32</h3>
-<p class="edition">World English Bible</p><p><b>24</b> Most certainly I tell you, unless a grain of wheat falls into the earth and dies, it remains by itself alone. But if it dies, it bears much fruit.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 12:24-32</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 12:24-32</h3><p><b>24</b> Most certainly I tell you, unless a grain of wheat falls into the earth and dies, it remains by itself alone. But if it dies, it bears much fruit.</p>
 <p><b>25</b> He who loves his life will lose it. He who hates his life in this world will keep it to eternal life.</p>
 <p><b>26</b> If anyone serves me, let him follow me. Where I am, there my servant will also be. If anyone serves me, the Father will honor him.</p>
 <p><b>27</b> “Now my soul is troubled. What shall I say? ‘Father, save me from this time’? But I came to this time for this cause.</p>
@@ -135,13 +145,49 @@
 <p><b>29</b> Therefore the multitude who stood by and heard it said that it had thundered. Others said, “An angel has spoken to him.”</p>
 <p><b>30</b> Jesus answered, “This voice hasn’t come for my sake, but for your sakes.</p>
 <p><b>31</b> Now is the judgment of this world. Now the prince of this world will be cast out.</p>
-<p><b>32</b> And I, if I am lifted up from the earth, will draw all people to myself.”</p>
+<p><b>32</b> And I, if I am lifted up from the earth, will draw all people to myself.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Thursday, January 3, 2030 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2030-01-03">Thursday, January 3, 2030</time></h1>
-<p class="occasion">Christmas and Following · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, you make us glad by the yearly festival of the birth of your only Son Jesus Christ: Grant that we, who joyfully receive him as our Redeemer, may with sure confidence behold him when he comes to be our Judge; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>68</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>72**</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Kings 19:9-18</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Ephesians 4:17-32</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 6:15-27</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2030-01-03">Jan 3, 2030</time><span id="office"></span></a></h1>
+<p class="occasion">Christmas and Following · Y2</p>
+<img class="icon" src="lit-23-christmas-day.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 68"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>68</strong></a>
+<a href="#evening" aria-label="Evening Psalms 72**"><span class="single">Evening Psalms</span><strong><i>☾</i>72**</strong></a>
+<a href="#first" aria-label="Old Testament 1 Kings 19:9-18">Old Testament<strong>1 Kings 19:9-18</strong></a>
+<a href="#second" aria-label="New Testament Ephesians 4:17-32">New Testament<strong>Ephesians 4:17-32</strong></a>
+<a href="#gospel" aria-label="Gospel John 6:15-27">Gospel<strong>John 6:15-27</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for The Nativity of Our Lord: Christmas Day</span></h2>
+
+<div class="text prayer"><p>O God, you make us glad by the yearly festival of the birth of your only Son Jesus Christ: Grant that we, who joyfully receive him as our Redeemer, may with sure confidence behold him when he comes to be our Judge; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>68</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Let God arise! Let his enemies be scattered! Let them who hate him also flee before him.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>68</span><span><i>☾</i>72**</span></span><span class="one">68</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 68</h3><p><b>1</b> Let God arise! Let his enemies be scattered! Let them who hate him also flee before him.</p>
 <p><b>2</b> As smoke is driven away, so drive them away. As wax melts before the fire, so let the wicked perish at the presence of God.</p>
 <p><b>3</b> But let the righteous be glad. Let them rejoice before God. Yes, let them rejoice with gladness.</p>
 <p><b>4</b> Sing to God! Sing praises to his name! Extol him who rides on the clouds: to the LORD, his name! Rejoice before him!</p>
@@ -60,13 +70,13 @@
 <p><b>32</b> Sing to God, you kingdoms of the earth! Sing praises to the Lord—Selah—</p>
 <p><b>33</b> to him who rides on the heaven of heavens, which are of old; behold, he utters his voice, a mighty voice.</p>
 <p><b>34</b> Ascribe strength to God! His excellency is over Israel, his strength is in the skies.</p>
-<p><b>35</b> You are awesome, God, in your sanctuaries. The God of Israel gives strength and power to his people. Praise be to God!</p>
+<p><b>35</b> You are awesome, God, in your sanctuaries. The God of Israel gives strength and power to his people. Praise be to God!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>72**</h3>
-<p class="edition">World English Bible</p><p><b>1</b> God, give the king your justice; your righteousness to the royal son.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>68</span><span><i>☾</i>72**</span></span><span class="one">72**</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 72**</h3><p><b>1</b> God, give the king your justice; your righteousness to the royal son.</p>
 <p><b>2</b> He will judge your people with righteousness, and your poor with justice.</p>
 <p><b>3</b> The mountains shall bring prosperity to the people. The hills bring the fruit of righteousness.</p>
 <p><b>4</b> He will judge the poor of the people. He will save the children of the needy, and will break the oppressor in pieces.</p>
@@ -85,13 +95,13 @@
 <p><b>17</b> His name endures forever. His name continues as long as the sun. Men shall be blessed by him. All nations will call him blessed.</p>
 <p><b>18</b> Praise be to the LORD God, the God of Israel, who alone does marvelous deeds.</p>
 <p><b>19</b> Blessed be his glorious name forever! Let the whole earth be filled with his glory! Amen and amen.</p>
-<p><b>20</b> This ends the prayers by David, the son of Jesse.</p>
+<p><b>20</b> This ends the prayers by David, the son of Jesse.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Kings 19:9-18</h3>
-<p class="edition">World English Bible</p><p><b>9</b> He came to a cave there, and camped there; and behold, the LORD’s word came to him, and he said to him, “What are you doing here, Elijah?”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Kings 19:9-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Kings 19:9-18</h3><p><b>9</b> He came to a cave there, and camped there; and behold, the LORD’s word came to him, and he said to him, “What are you doing here, Elijah?”</p>
 <p><b>10</b> He said, “I have been very jealous for the LORD, the God of Armies; for the children of Israel have forsaken your covenant, thrown down your altars, and killed your prophets with the sword. I, even I only, am left; and they seek my life, to take it away.”</p>
 <p><b>11</b> He said, “Go out and stand on the mountain before the LORD.” Behold, the LORD passed by, and a great and strong wind tore the mountains and broke in pieces the rocks before the LORD; but the LORD was not in the wind. After the wind there was an earthquake; but the LORD was not in the earthquake.</p>
 <p><b>12</b> After the earthquake a fire passed; but the LORD was not in the fire. After the fire, there was a still small voice.</p>
@@ -100,13 +110,13 @@
 <p><b>15</b> The LORD said to him, “Go, return on your way to the wilderness of Damascus. When you arrive, anoint Hazael to be king over Syria.</p>
 <p><b>16</b> Anoint Jehu the son of Nimshi to be king over Israel; and anoint Elisha the son of Shaphat of Abel Meholah to be prophet in your place.</p>
 <p><b>17</b> He who escapes from the sword of Hazael, Jehu will kill; and he who escapes from the sword of Jehu, Elisha will kill.</p>
-<p><b>18</b> Yet I reserved seven thousand in Israel, all the knees of which have not bowed to Baal, and every mouth that has not kissed him.”</p>
+<p><b>18</b> Yet I reserved seven thousand in Israel, all the knees of which have not bowed to Baal, and every mouth that has not kissed him.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Ephesians 4:17-32</h3>
-<p class="edition">World English Bible</p><p><b>17</b> This I say therefore, and testify in the Lord, that you no longer walk as the rest of the Gentiles also walk, in the futility of their mind,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Ephesians 4:17-32</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ephesians 4:17-32</h3><p><b>17</b> This I say therefore, and testify in the Lord, that you no longer walk as the rest of the Gentiles also walk, in the futility of their mind,</p>
 <p><b>18</b> being darkened in their understanding, alienated from the life of God because of the ignorance that is in them, because of the hardening of their hearts.</p>
 <p><b>19</b> They, having become callous, gave themselves up to lust, to work all uncleanness with greediness.</p>
 <p><b>20</b> But you didn’t learn Christ that way,</p>
@@ -121,13 +131,13 @@
 <p><b>29</b> Let no corrupt speech proceed out of your mouth, but only what is good for building others up as the need may be, that it may give grace to those who hear.</p>
 <p><b>30</b> Don’t grieve the Holy Spirit of God, in whom you were sealed for the day of redemption.</p>
 <p><b>31</b> Let all bitterness, wrath, anger, outcry, and slander be put away from you, with all malice.</p>
-<p><b>32</b> And be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you.</p>
+<p><b>32</b> And be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 6:15-27</h3>
-<p class="edition">World English Bible</p><p><b>15</b> Jesus therefore, perceiving that they were about to come and take him by force to make him king, withdrew again to the mountain by himself.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 6:15-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 6:15-27</h3><p><b>15</b> Jesus therefore, perceiving that they were about to come and take him by force to make him king, withdrew again to the mountain by himself.</p>
 <p><b>16</b> When evening came, his disciples went down to the sea.</p>
 <p><b>17</b> They entered into the boat, and were going over the sea to Capernaum. It was now dark, and Jesus had not come to them.</p>
 <p><b>18</b> The sea was tossed by a great wind blowing.</p>
@@ -139,13 +149,49 @@
 <p><b>24</b> When the multitude therefore saw that Jesus wasn’t there, nor his disciples, they themselves got into the boats and came to Capernaum, seeking Jesus.</p>
 <p><b>25</b> When they found him on the other side of the sea, they asked him, “Rabbi, when did you come here?”</p>
 <p><b>26</b> Jesus answered them, “Most certainly I tell you, you seek me, not because you saw signs, but because you ate of the loaves and were filled.</p>
-<p><b>27</b> Don’t work for the food which perishes, but for the food which remains to eternal life, which the Son of Man will give to you. For God the Father has sealed him.”</p>
+<p><b>27</b> Don’t work for the food which perishes, but for the food which remains to eternal life, which the Son of Man will give to you. For God the Father has sealed him.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

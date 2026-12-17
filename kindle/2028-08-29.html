@@ -7,26 +7,36 @@
   <title>Tuesday, August 29, 2028 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2028-08-29">Tuesday, August 29, 2028</time></h1>
-<p class="occasion">Week of Proper 16 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Grant, O merciful God, that your Church, being gathered together in unity by your Holy Spirit, may show forth your power among all peoples, to the glory of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>5, 6</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>10-11</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Job 6:1-4, 8-15, 21</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 9:32-43</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 6:60-71</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2028-08-29">Aug 29, 2028</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 16 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 5, 6"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>5, 6</strong></a>
+<a href="#evening" aria-label="Evening Psalms 10-11"><span class="single">Evening Psalms</span><strong><i>☾</i>10-11</strong></a>
+<a href="#first" aria-label="Old Testament Job 6:1-4, 8-15, 21">Old Testament<strong>Job 6:1-4, 8-15, 21</strong></a>
+<a href="#second" aria-label="New Testament Acts 9:32-43">New Testament<strong>Acts 9:32-43</strong></a>
+<a href="#gospel" aria-label="Gospel John 6:60-71">Gospel<strong>John 6:60-71</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 16</span></h2>
+
+<div class="text prayer"><p>Grant, O merciful God, that your Church, being gathered together in unity by your Holy Spirit, may show forth your power among all peoples, to the glory of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>5, 6</h3>
-<p class="edition">World English Bible</p><h3>Psalm 5</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>5, 6</span><span><i>☾</i>10-11</span></span><span class="one">5, 6</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 5</h3>
 <p><b>1</b> Give ear to my words, LORD. Consider my meditation.</p>
 <p><b>2</b> Listen to the voice of my cry, my King and my God, for I pray to you.</p>
 <p><b>3</b> LORD, in the morning you will hear my voice. In the morning I will lay my requests before you, and will watch expectantly.</p>
@@ -49,19 +59,19 @@
 <p><b>7</b> My eye wastes away because of grief. It grows old because of all my adversaries.</p>
 <p><b>8</b> Depart from me, all you workers of iniquity, for the LORD has heard the voice of my weeping.</p>
 <p><b>9</b> The LORD has heard my supplication. The LORD accepts my prayer.</p>
-<p><b>10</b> May all my enemies be ashamed and dismayed. They shall turn back, they shall be disgraced suddenly.</p>
+<p><b>10</b> May all my enemies be ashamed and dismayed. They shall turn back, they shall be disgraced suddenly.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>10-11</h3>
-<p>Only the citation is available for this reading.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>5, 6</span><span><i>☾</i>10-11</span></span><span class="one">10-11</span></h3>
+<p class="edition"></p><div class="text" data-source="kjv"><h3 class="cite">Psalm 10-11</h3>This passage is not in this translation.</div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Job 6:1-4, 8-15, 21</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Then Job answered,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Job 6:1-4, 8-15, 21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Job 6:1-4, 8-15, 21</h3><p><b>1</b> Then Job answered,</p>
 <p><b>2</b> “Oh that my anguish were weighed, and all my calamity laid in the balances!</p>
 <p><b>3</b> For now it would be heavier than the sand of the seas, therefore my words have been rash.</p>
 <p><b>4</b> For the arrows of the Almighty are within me. My spirit drinks up their poison. The terrors of God set themselves in array against me.</p>
@@ -73,13 +83,13 @@
 <p><b>13</b> Isn’t it that I have no help in me, that wisdom is driven away from me?</p>
 <p><b>14</b> “To him who is ready to faint, kindness should be shown from his friend; even to him who forsakes the fear of the Almighty.</p>
 <p><b>15</b> My brothers have dealt deceitfully as a brook, as the channel of brooks that pass away;</p>
-<p><b>21</b> For now you are nothing. You see a terror, and are afraid.</p>
+<p><b>21</b> For now you are nothing. You see a terror, and are afraid.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 9:32-43</h3>
-<p class="edition">World English Bible</p><p><b>32</b> As Peter went throughout all those parts, he came down also to the saints who lived at Lydda.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 9:32-43</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 9:32-43</h3><p><b>32</b> As Peter went throughout all those parts, he came down also to the saints who lived at Lydda.</p>
 <p><b>33</b> There he found a certain man named Aeneas, who had been bedridden for eight years because he was paralyzed.</p>
 <p><b>34</b> Peter said to him, “Aeneas, Jesus Christ heals you. Get up and make your bed!” Immediately he arose.</p>
 <p><b>35</b> All who lived at Lydda and in Sharon saw him, and they turned to the Lord.</p>
@@ -90,13 +100,13 @@
 <p><b>40</b> Peter sent them all out, and knelt down and prayed. Turning to the body, he said, “Tabitha, get up!” She opened her eyes, and when she saw Peter, she sat up.</p>
 <p><b>41</b> He gave her his hand and raised her up. Calling the saints and widows, he presented her alive.</p>
 <p><b>42</b> This became known throughout all Joppa, and many believed in the Lord.</p>
-<p><b>43</b> He stayed many days in Joppa with a tanner named Simon.</p>
+<p><b>43</b> He stayed many days in Joppa with a tanner named Simon.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 6:60-71</h3>
-<p class="edition">World English Bible</p><p><b>60</b> Therefore many of his disciples, when they heard this, said, “This is a hard saying! Who can listen to it?”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 6:60-71</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 6:60-71</h3><p><b>60</b> Therefore many of his disciples, when they heard this, said, “This is a hard saying! Who can listen to it?”</p>
 <p><b>61</b> But Jesus knowing in himself that his disciples murmured at this, said to them, “Does this cause you to stumble?</p>
 <p><b>62</b> Then what if you would see the Son of Man ascending to where he was before?</p>
 <p><b>63</b> It is the spirit who gives life. The flesh profits nothing. The words that I speak to you are spirit, and are life.</p>
@@ -107,13 +117,49 @@
 <p><b>68</b> Simon Peter answered him, “Lord, to whom would we go? You have the words of eternal life.</p>
 <p><b>69</b> We have come to believe and know that you are the Christ, the Son of the living God.”</p>
 <p><b>70</b> Jesus answered them, “Didn’t I choose you, the twelve, and one of you is a devil?”</p>
-<p><b>71</b> Now he spoke of Judas, the son of Simon Iscariot, for it was he who would betray him, being one of the twelve.</p>
+<p><b>71</b> Now he spoke of Judas, the son of Simon Iscariot, for it was he who would betray him, being one of the twelve.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

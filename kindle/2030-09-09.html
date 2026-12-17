@@ -7,26 +7,36 @@
   <title>Monday, September 9, 2030 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2030-09-09">Monday, September 9, 2030</time></h1>
-<p class="occasion">Week of Proper 18 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Grant us, O Lord, to trust in you with all our hearts; for, as you always resist the proud who confide in their own strength, so you never forsake those who make their boast of your mercy; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>41, 52</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>44</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Job 32:1-10, 19-33:1, 19-28</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 13:44-52</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 10:19-30</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2030-09-09">Sep 9, 2030</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 18 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 41, 52"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>41, 52</strong></a>
+<a href="#evening" aria-label="Evening Psalms 44"><span class="single">Evening Psalms</span><strong><i>☾</i>44</strong></a>
+<a href="#first" aria-label="Old Testament Job 32:1-10, 19-33:1, 19-28">Old Testament<strong>Job 32:1-10, 19-33:1, 19-28</strong></a>
+<a href="#second" aria-label="New Testament Acts 13:44-52">New Testament<strong>Acts 13:44-52</strong></a>
+<a href="#gospel" aria-label="Gospel John 10:19-30">Gospel<strong>John 10:19-30</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 18</span></h2>
+
+<div class="text prayer"><p>Grant us, O Lord, to trust in you with all our hearts; for, as you always resist the proud who confide in their own strength, so you never forsake those who make their boast of your mercy; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>41, 52</h3>
-<p class="edition">World English Bible</p><h3>Psalm 41</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>41, 52</span><span><i>☾</i>44</span></span><span class="one">41, 52</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 41</h3>
 <p><b>1</b> Blessed is he who considers the poor. The LORD will deliver him in the day of evil.</p>
 <p><b>2</b> The LORD will preserve him, and keep him alive. He shall be blessed on the earth, and he will not surrender him to the will of his enemies.</p>
 <p><b>3</b> The LORD will sustain him on his sickbed, and restore him from his bed of illness.</p>
@@ -49,13 +59,13 @@
 <p><b>6</b> The righteous also will see it, and fear, and laugh at him, saying,</p>
 <p><b>7</b> “Behold, this is the man who didn’t make God his strength, but trusted in the abundance of his riches, and strengthened himself in his wickedness.”</p>
 <p><b>8</b> But as for me, I am like a green olive tree in God’s house. I trust in God’s loving kindness forever and ever.</p>
-<p><b>9</b> I will give you thanks forever, because you have done it. I will hope in your name, for it is good, in the presence of your saints.</p>
+<p><b>9</b> I will give you thanks forever, because you have done it. I will hope in your name, for it is good, in the presence of your saints.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>44</h3>
-<p class="edition">World English Bible</p><p><b>1</b> We have heard with our ears, God; our fathers have told us what work you did in their days, in the days of old.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>41, 52</span><span><i>☾</i>44</span></span><span class="one">44</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 44</h3><p><b>1</b> We have heard with our ears, God; our fathers have told us what work you did in their days, in the days of old.</p>
 <p><b>2</b> You drove out the nations with your hand, but you planted them. You afflicted the peoples, but you spread them abroad.</p>
 <p><b>3</b> For they didn’t get the land in possession by their own sword, neither did their own arm save them; but your right hand, your arm, and the light of your face, because you were favorable to them.</p>
 <p><b>4</b> God, you are my King. Command victories for Jacob!</p>
@@ -80,13 +90,13 @@
 <p><b>23</b> Wake up! Why do you sleep, Lord? Arise! Don’t reject us forever.</p>
 <p><b>24</b> Why do you hide your face, and forget our affliction and our oppression?</p>
 <p><b>25</b> For our soul is bowed down to the dust. Our body clings to the earth.</p>
-<p><b>26</b> Rise up to help us. Redeem us for your loving kindness’ sake.</p>
+<p><b>26</b> Rise up to help us. Redeem us for your loving kindness’ sake.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Job 32:1-10, 19-33:1, 19-28</h3>
-<p class="edition">World English Bible</p><p><b>1</b> So these three men ceased to answer Job, because he was righteous in his own eyes.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Job 32:1-10, 19-33:1, 19-28</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Job 32:1-10, 19-33:1, 19-28</h3><p><b>1</b> So these three men ceased to answer Job, because he was righteous in his own eyes.</p>
 <p><b>2</b> Then the wrath of Elihu the son of Barachel, the Buzite, of the family of Ram, was kindled against Job. His wrath was kindled because he justified himself rather than God.</p>
 <p><b>3</b> Also his wrath was kindled against his three friends, because they had found no answer, and yet had condemned Job.</p>
 <p><b>4</b> Now Elihu had waited to speak to Job, because they were older than he.</p>
@@ -99,13 +109,13 @@
 <p><b>19</b> Behold, my breast is as wine which has no vent; like new wineskins it is ready to burst.</p>
 <p><b>20</b> I will speak, that I may be refreshed. I will open my lips and answer.</p>
 <p><b>21</b> Please don’t let me respect any man’s person, neither will I give flattering titles to any man.</p>
-<p><b>22</b> For I don’t know how to give flattering titles, or else my Maker would soon take me away.</p>
+<p><b>22</b> For I don’t know how to give flattering titles, or else my Maker would soon take me away.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 13:44-52</h3>
-<p class="edition">World English Bible</p><p><b>44</b> The next Sabbath, almost the whole city was gathered together to hear the word of God.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 13:44-52</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 13:44-52</h3><p><b>44</b> The next Sabbath, almost the whole city was gathered together to hear the word of God.</p>
 <p><b>45</b> But when the Jews saw the multitudes, they were filled with jealousy, and contradicted the things which were spoken by Paul, and blasphemed.</p>
 <p><b>46</b> Paul and Barnabas spoke out boldly, and said, “It was necessary that God’s word should be spoken to you first. Since indeed you thrust it from yourselves, and judge yourselves unworthy of eternal life, behold, we turn to the Gentiles.</p>
 <p><b>47</b> For so has the Lord commanded us, saying, ‘I have set you as a light for the Gentiles, that you should bring salvation to the uttermost parts of the earth.’”</p>
@@ -113,13 +123,13 @@
 <p><b>49</b> The Lord’s word was spread abroad throughout all the region.</p>
 <p><b>50</b> But the Jews stirred up the devout and prominent women and the chief men of the city, and stirred up a persecution against Paul and Barnabas, and threw them out of their borders.</p>
 <p><b>51</b> But they shook off the dust of their feet against them, and came to Iconium.</p>
-<p><b>52</b> The disciples were filled with joy and with the Holy Spirit.</p>
+<p><b>52</b> The disciples were filled with joy and with the Holy Spirit.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 10:19-30</h3>
-<p class="edition">World English Bible</p><p><b>19</b> Therefore a division arose again among the Jews because of these words.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 10:19-30</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 10:19-30</h3><p><b>19</b> Therefore a division arose again among the Jews because of these words.</p>
 <p><b>20</b> Many of them said, “He has a demon and is insane! Why do you listen to him?”</p>
 <p><b>21</b> Others said, “These are not the sayings of one possessed by a demon. It isn’t possible for a demon to open the eyes of the blind, is it?”</p>
 <p><b>22</b> It was the Feast of the Dedication at Jerusalem.</p>
@@ -130,13 +140,49 @@
 <p><b>27</b> My sheep hear my voice, and I know them, and they follow me.</p>
 <p><b>28</b> I give eternal life to them. They will never perish, and no one will snatch them out of my hand.</p>
 <p><b>29</b> My Father who has given them to me is greater than all. No one is able to snatch them out of my Father’s hand.</p>
-<p><b>30</b> I and the Father are one.”</p>
+<p><b>30</b> I and the Father are one.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

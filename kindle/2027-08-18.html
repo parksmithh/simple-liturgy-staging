@@ -7,26 +7,36 @@
   <title>Wednesday, August 18, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-08-18">Wednesday, August 18, 2027</time></h1>
-<p class="occasion">Week of Proper 15 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, you have given your only Son to be for us a sacrifice for sin, and also an example of godly life: Give us grace to receive thankfully the fruits of his redeeming work, and to follow daily in the blessed steps of his most holy life; through Jesus Christ your Son our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:145-176</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>128, 129, 130</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>2 Samuel 18:19-33</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 23:23-35</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 12:13-27</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2027-08-18">Aug 18, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 15 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:145-176"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:145-176</strong></a>
+<a href="#evening" aria-label="Evening Psalms 128, 129, 130"><span class="single">Evening Psalms</span><strong><i>☾</i>128, 129, 130</strong></a>
+<a href="#first" aria-label="Old Testament 2 Samuel 18:19-33">Old Testament<strong>2 Samuel 18:19-33</strong></a>
+<a href="#second" aria-label="New Testament Acts 23:23-35">New Testament<strong>Acts 23:23-35</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 12:13-27">Gospel<strong>Mark 12:13-27</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 15</span></h2>
+
+<div class="text prayer"><p>Almighty God, you have given your only Son to be for us a sacrifice for sin, and also an example of godly life: Give us grace to receive thankfully the fruits of his redeeming work, and to follow daily in the blessed steps of his most holy life; through Jesus Christ your Son our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:145-176</h3>
-<p class="edition">World English Bible</p><p><b>145</b> I have called with my whole heart. Answer me, LORD! I will keep your statutes.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:145-176</span><span><i>☾</i>128, 129, 130</span></span><span class="one">119:145-176</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:145-176</h3><p><b>145</b> I have called with my whole heart. Answer me, LORD! I will keep your statutes.</p>
 <p><b>146</b> I have called to you. Save me! I will obey your statutes.</p>
 <p><b>147</b> I rise before dawn and cry for help. I put my hope in your words.</p>
 <p><b>148</b> My eyes stay open through the night watches, that I might meditate on your word.</p>
@@ -57,13 +67,13 @@
 <p><b>173</b> Let your hand be ready to help me, for I have chosen your precepts.</p>
 <p><b>174</b> I have longed for your salvation, LORD. Your law is my delight.</p>
 <p><b>175</b> Let my soul live, that I may praise you. Let your ordinances help me.</p>
-<p><b>176</b> I have gone astray like a lost sheep. Seek your servant, for I don’t forget your commandments.</p>
+<p><b>176</b> I have gone astray like a lost sheep. Seek your servant, for I don’t forget your commandments.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>128, 129, 130</h3>
-<p class="edition">World English Bible</p><h3>Psalm 128</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:145-176</span><span><i>☾</i>128, 129, 130</span></span><span class="one">128, 129, 130</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 128</h3>
 <p><b>1</b> Blessed is everyone who fears the LORD, who walks in his ways.</p>
 <p><b>2</b> For you will eat the labor of your hands. You will be happy, and it will be well with you.</p>
 <p><b>3</b> Your wife will be as a fruitful vine in the innermost parts of your house, your children like olive shoots around your table.</p>
@@ -87,13 +97,13 @@
 <p><b>5</b> I wait for the LORD. My soul waits. I hope in his word.</p>
 <p><b>6</b> My soul longs for the Lord more than watchmen long for the morning, more than watchmen for the morning.</p>
 <p><b>7</b> Israel, hope in the LORD, for there is loving kindness with the LORD. Abundant redemption is with him.</p>
-<p><b>8</b> He will redeem Israel from all their sins.</p>
+<p><b>8</b> He will redeem Israel from all their sins.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>2 Samuel 18:19-33</h3>
-<p class="edition">World English Bible</p><p><b>19</b> Then Ahimaaz the son of Zadok said, “Let me now run and carry the king news, how the LORD has avenged him of his enemies.”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">2 Samuel 18:19-33</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Samuel 18:19-33</h3><p><b>19</b> Then Ahimaaz the son of Zadok said, “Let me now run and carry the king news, how the LORD has avenged him of his enemies.”</p>
 <p><b>20</b> Joab said to him, “You must not be the bearer of news today, but you must carry news another day. But today you must carry no news, because the king’s son is dead.”</p>
 <p><b>21</b> Then Joab said to the Cushite, “Go, tell the king what you have seen!” The Cushite bowed himself to Joab, and ran.</p>
 <p><b>22</b> Then Ahimaaz the son of Zadok said yet again to Joab, “But come what may, please let me also run after the Cushite.” Joab said, “Why do you want to run, my son, since you will have no reward for the news?”</p>
@@ -107,13 +117,13 @@
 <p><b>30</b> The king said, “Come and stand here.” He came and stood still.</p>
 <p><b>31</b> Behold, the Cushite came. The Cushite said, “Good news for my lord the king, for the LORD has avenged you today of all those who rose up against you.”</p>
 <p><b>32</b> The king said to the Cushite, “Is it well with the young man Absalom?” The Cushite answered, “May the enemies of my lord the king, and all who rise up against you to do you harm, be as that young man is.”</p>
-<p><b>33</b> The king was much moved, and went up to the room over the gate and wept. As he went, he said, “My son Absalom! My son, my son Absalom! I wish I had died instead of you, Absalom, my son, my son!”</p>
+<p><b>33</b> The king was much moved, and went up to the room over the gate and wept. As he went, he said, “My son Absalom! My son, my son Absalom! I wish I had died instead of you, Absalom, my son, my son!”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 23:23-35</h3>
-<p class="edition">World English Bible</p><p><b>23</b> He called to himself two of the centurions, and said, “Prepare two hundred soldiers to go as far as Caesarea, with seventy horsemen and two hundred men armed with spears, at the third hour of the night.”</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 23:23-35</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 23:23-35</h3><p><b>23</b> He called to himself two of the centurions, and said, “Prepare two hundred soldiers to go as far as Caesarea, with seventy horsemen and two hundred men armed with spears, at the third hour of the night.”</p>
 <p><b>24</b> He asked them to provide mounts, that they might set Paul on one, and bring him safely to Felix the governor.</p>
 <p><b>25</b> He wrote a letter like this:</p>
 <p><b>26</b> “Claudius Lysias to the most excellent governor Felix: Greetings.</p>
@@ -125,13 +135,13 @@
 <p><b>32</b> But on the next day they left the horsemen to go with him, and returned to the barracks.</p>
 <p><b>33</b> When they came to Caesarea and delivered the letter to the governor, they also presented Paul to him.</p>
 <p><b>34</b> When the governor had read it, he asked what province he was from. When he understood that he was from Cilicia, he said,</p>
-<p><b>35</b> “I will hear you fully when your accusers also arrive.” He commanded that he be kept in Herod’s palace.</p>
+<p><b>35</b> “I will hear you fully when your accusers also arrive.” He commanded that he be kept in Herod’s palace.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 12:13-27</h3>
-<p class="edition">World English Bible</p><p><b>13</b> They sent some of the Pharisees and the Herodians to him, that they might trap him with words.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 12:13-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 12:13-27</h3><p><b>13</b> They sent some of the Pharisees and the Herodians to him, that they might trap him with words.</p>
 <p><b>14</b> When they had come, they asked him, “Teacher, we know that you are honest, and don’t defer to anyone; for you aren’t partial to anyone, but truly teach the way of God. Is it lawful to pay taxes to Caesar, or not?</p>
 <p><b>15</b> Shall we give, or shall we not give?” But he, knowing their hypocrisy, said to them, “Why do you test me? Bring me a denarius, that I may see it.”</p>
 <p><b>16</b> They brought it. He said to them, “Whose is this image and inscription?” They said to him, “Caesar’s.”</p>
@@ -145,13 +155,49 @@
 <p><b>24</b> Jesus answered them, “Isn’t this because you are mistaken, not knowing the Scriptures nor the power of God?</p>
 <p><b>25</b> For when they will rise from the dead, they neither marry nor are given in marriage, but are like angels in heaven.</p>
 <p><b>26</b> But about the dead, that they are raised, haven’t you read in the book of Moses about the Bush, how God spoke to him, saying, ‘I am the God of Abraham, the God of Isaac, and the God of Jacob’?</p>
-<p><b>27</b> He is not the God of the dead, but of the living. You are therefore badly mistaken.”</p>
+<p><b>27</b> He is not the God of the dead, but of the living. You are therefore badly mistaken.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

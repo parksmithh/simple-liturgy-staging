@@ -7,26 +7,36 @@
   <title>Saturday, October 21, 2028 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2028-10-21">Saturday, October 21, 2028</time></h1>
-<p class="occasion">Week of Proper 23 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Lord, we pray that your grace may always precede and follow us, that we may continually be given to good works; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>20, 21:1-7(8-14)</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>110:1-5(6-7), 116, 117</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ecclus. 3:17-31</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 28:17-31</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 9:37-50</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2028-10-21">Oct 21, 2028</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 23 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 20, 21:1-7(8-14)"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>20, 21:1-7(8-14)</strong></a>
+<a href="#evening" aria-label="Evening Psalms 110:1-5(6-7), 116, 117"><span class="single">Evening Psalms</span><strong><i>☾</i>110:1-5(6-7), 116, 117</strong></a>
+<a href="#first" aria-label="Old Testament Ecclus. 3:17-31">Old Testament<strong>Ecclus. 3:17-31</strong></a>
+<a href="#second" aria-label="New Testament Acts 28:17-31">New Testament<strong>Acts 28:17-31</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 9:37-50">Gospel<strong>Luke 9:37-50</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 23</span></h2>
+
+<div class="text prayer"><p>Lord, we pray that your grace may always precede and follow us, that we may continually be given to good works; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>20, 21:1-7(8-14)</h3>
-<p class="edition">World English Bible</p><h3>Psalm 20</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>20, 21:1-7(8-14)</span><span><i>☾</i>110:1-5(6-7), 116, 117</span></span><span class="one">20, 21:1-7(8-14)</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 20</h3>
 <p><b>1</b> May the LORD answer you in the day of trouble. May the name of the God of Jacob set you up on high,</p>
 <p><b>2</b> send you help from the sanctuary, grant you support from Zion,</p>
 <p><b>3</b> remember all your offerings, and accept your burned sacrifice. Selah.</p>
@@ -49,13 +59,13 @@
 <p><b>10</b> You will destroy their descendants from the earth, their posterity from among the children of men.</p>
 <p><b>11</b> For they intended evil against you. They plotted evil against you which cannot succeed.</p>
 <p><b>12</b> For you will make them turn their back, when you aim drawn bows at their face.</p>
-<p><b>13</b> Be exalted, LORD, in your strength, so we will sing and praise your power.</p>
+<p><b>13</b> Be exalted, LORD, in your strength, so we will sing and praise your power.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>110:1-5(6-7), 116, 117</h3>
-<p class="edition">World English Bible</p><h3>Psalm 110</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>20, 21:1-7(8-14)</span><span><i>☾</i>110:1-5(6-7), 116, 117</span></span><span class="one">110:1-5(6-7), 116, 117</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 110</h3>
 <p><b>1</b> The LORD says to my Lord, “Sit at my right hand, until I make your enemies your footstool for your feet.”</p>
 <p><b>2</b> The LORD will send out the rod of your strength out of Zion. Rule among your enemies.</p>
 <p><b>3</b> Your people offer themselves willingly in the day of your power, in holy array. Out of the womb of the morning, you have the dew of your youth.</p>
@@ -85,13 +95,13 @@
 <p><b>19</b> in the courts of the LORD’s house, in the middle of you, Jerusalem. Praise the LORD!</p>
 <h3>Psalm 117</h3>
 <p><b>1</b> Praise the LORD, all you nations! Extol him, all you peoples!</p>
-<p><b>2</b> For his loving kindness is great toward us. The LORD’s faithfulness endures forever. Praise the LORD!</p>
+<p><b>2</b> For his loving kindness is great toward us. The LORD’s faithfulness endures forever. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ecclus. 3:17-31</h3>
-<p class="edition">King James Version</p><p><b>17</b> My son, go on with thy business in meekness; so shalt thou be beloved of him that is approved.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ecclus. 3:17-31</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">Ecclus. 3:17-31</h3><p><b>17</b> My son, go on with thy business in meekness; so shalt thou be beloved of him that is approved.</p>
 <p><b>18</b> The greater thou art, the more humble thyself, and thou shalt find favour before the Lord.</p>
 <p><b>19</b> Many are in high place, and of renown: but mysteries are revealed unto the meek.</p>
 <p><b>20</b> For the power of the Lord is great, and he is honoured of the lowly.</p>
@@ -105,13 +115,13 @@
 <p><b>28</b> In the punishment of the proud there is no remedy; for the plant of wickedness hath taken root in him.</p>
 <p><b>29</b> The heart of the prudent will understand a parable; and an attentive ear is the desire of a wise man.</p>
 <p><b>30</b> Water will quench a flaming fire; and alms maketh an atonement for sins.</p>
-<p><b>31</b> And he that requiteth good turns is mindful of that which may come hereafter; and when he falleth, he shall find a stay.</p>
+<p><b>31</b> And he that requiteth good turns is mindful of that which may come hereafter; and when he falleth, he shall find a stay.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 28:17-31</h3>
-<p class="edition">World English Bible</p><p><b>17</b> After three days Paul called together those who were the leaders of the Jews. When they had come together, he said to them, “I, brothers, though I had done nothing against the people or the customs of our fathers, still was delivered prisoner from Jerusalem into the hands of the Romans,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 28:17-31</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 28:17-31</h3><p><b>17</b> After three days Paul called together those who were the leaders of the Jews. When they had come together, he said to them, “I, brothers, though I had done nothing against the people or the customs of our fathers, still was delivered prisoner from Jerusalem into the hands of the Romans,</p>
 <p><b>18</b> who, when they had examined me, desired to set me free, because there was no cause of death in me.</p>
 <p><b>19</b> But when the Jews spoke against it, I was constrained to appeal to Caesar, not that I had anything about which to accuse my nation.</p>
 <p><b>20</b> For this cause therefore I asked to see you and to speak with you. For because of the hope of Israel I am bound with this chain.”</p>
@@ -125,13 +135,13 @@
 <p><b>28</b> “Be it known therefore to you that the salvation of God is sent to the nations, and they will listen.”</p>
 <p><b>29</b> When he had said these words, the Jews departed, having a great dispute among themselves.</p>
 <p><b>30</b> Paul stayed two whole years in his own rented house and received all who were coming to him,</p>
-<p><b>31</b> preaching God’s Kingdom and teaching the things concerning the Lord Jesus Christ with all boldness, without hindrance.</p>
+<p><b>31</b> preaching God’s Kingdom and teaching the things concerning the Lord Jesus Christ with all boldness, without hindrance.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 9:37-50</h3>
-<p class="edition">World English Bible</p><p><b>37</b> On the next day, when they had come down from the mountain, a great multitude met him.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 9:37-50</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 9:37-50</h3><p><b>37</b> On the next day, when they had come down from the mountain, a great multitude met him.</p>
 <p><b>38</b> Behold, a man from the crowd called out, saying, “Teacher, I beg you to look at my son, for he is my only born child.</p>
 <p><b>39</b> Behold, a spirit takes him, he suddenly cries out, and it convulses him so that he foams; and it hardly departs from him, bruising him severely.</p>
 <p><b>40</b> I begged your disciples to cast it out, and they couldn’t.”</p>
@@ -144,13 +154,49 @@
 <p><b>47</b> Jesus, perceiving the reasoning of their hearts, took a little child, and set him by his side,</p>
 <p><b>48</b> and said to them, “Whoever receives this little child in my name receives me. Whoever receives me receives him who sent me. For whoever is least among you all, this one will be great.”</p>
 <p><b>49</b> John answered, “Master, we saw someone casting out demons in your name, and we forbade him, because he doesn’t follow with us.”</p>
-<p><b>50</b> Jesus said to him, “Don’t forbid him, for he who is not against us is for us.”</p>
+<p><b>50</b> Jesus said to him, “Don’t forbid him, for he who is not against us is for us.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

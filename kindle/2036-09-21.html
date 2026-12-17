@@ -7,26 +7,36 @@
   <title>Sunday, September 21, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-09-21">Sunday, September 21, 2036</time></h1>
-<p class="occasion">Week of Proper 20 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Grant us, Lord, not to be anxious about earthly things, but to love things heavenly; and even now, while we are placed among things that are passing away, to hold fast to those that shall endure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>93, 96</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>34</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Esther 3:1-4:3*</strong></a>
-<a href="#second"><span>New Testament</span> <strong>James 1:19-27</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 6:1-6, 16-18</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2036-09-21">Sep 21, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 20 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 93, 96"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>93, 96</strong></a>
+<a href="#evening" aria-label="Evening Psalms 34"><span class="single">Evening Psalms</span><strong><i>☾</i>34</strong></a>
+<a href="#first" aria-label="Old Testament Esther 3:1-4:3*">Old Testament<strong>Esther 3:1-4:3*</strong></a>
+<a href="#second" aria-label="New Testament James 1:19-27">New Testament<strong>James 1:19-27</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 6:1-6, 16-18">Gospel<strong>Matthew 6:1-6, 16-18</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 20</span></h2>
+
+<div class="text prayer"><p>Grant us, Lord, not to be anxious about earthly things, but to love things heavenly; and even now, while we are placed among things that are passing away, to hold fast to those that shall endure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>93, 96</h3>
-<p class="edition">World English Bible</p><h3>Psalm 93</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>93, 96</span><span><i>☾</i>34</span></span><span class="one">93, 96</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 93</h3>
 <p><b>1</b> The LORD reigns! He is clothed with majesty! The LORD is armed with strength. The world also is established. It can’t be moved.</p>
 <p><b>2</b> Your throne is established from long ago. You are from everlasting.</p>
 <p><b>3</b> The floods have lifted up, LORD, the floods have lifted up their voice. The floods lift up their waves.</p>
@@ -45,13 +55,13 @@
 <p><b>10</b> Say among the nations, “The LORD reigns.” The world is also established. It can’t be moved. He will judge the peoples with equity.</p>
 <p><b>11</b> Let the heavens be glad, and let the earth rejoice. Let the sea roar, and its fullness!</p>
 <p><b>12</b> Let the field and all that is in it exult! Then all the trees of the woods shall sing for joy</p>
-<p><b>13</b> before the LORD; for he comes, for he comes to judge the earth. He will judge the world with righteousness, the peoples with his truth.</p>
+<p><b>13</b> before the LORD; for he comes, for he comes to judge the earth. He will judge the world with righteousness, the peoples with his truth.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>34</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I will bless the LORD at all times. His praise will always be in my mouth.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>93, 96</span><span><i>☾</i>34</span></span><span class="one">34</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 34</h3><p><b>1</b> I will bless the LORD at all times. His praise will always be in my mouth.</p>
 <p><b>2</b> My soul shall boast in the LORD. The humble shall hear of it and be glad.</p>
 <p><b>3</b> Oh magnify the LORD with me. Let’s exalt his name together.</p>
 <p><b>4</b> I sought the LORD, and he answered me, and delivered me from all my fears.</p>
@@ -72,13 +82,13 @@
 <p><b>19</b> Many are the afflictions of the righteous, but the LORD delivers him out of them all.</p>
 <p><b>20</b> He protects all of his bones. Not one of them is broken.</p>
 <p><b>21</b> Evil shall kill the wicked. Those who hate the righteous shall be condemned.</p>
-<p><b>22</b> The LORD redeems the soul of his servants. None of those who take refuge in him shall be condemned.</p>
+<p><b>22</b> The LORD redeems the soul of his servants. None of those who take refuge in him shall be condemned.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Esther 3:1-4:3*</h3>
-<p class="edition">World English Bible</p><h3>Esther 3</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Esther 3:1-4:3*</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Esther 3:1-4:3*</h3><h3>Esther 3</h3>
 <p><b>1</b> After these things King Ahasuerus promoted Haman the son of Hammedatha the Agagite, and advanced him, and set his seat above all the princes who were with him.</p>
 <p><b>2</b> All the king’s servants who were in the king’s gate bowed down and paid homage to Haman, for the king had so commanded concerning him. But Mordecai didn’t bow down or pay him homage.</p>
 <p><b>3</b> Then the king’s servants who were in the king’s gate said to Mordecai, “Why do you disobey the king’s commandment?”</p>
@@ -97,13 +107,13 @@
 <h3>Esther 4</h3>
 <p><b>1</b> Now when Mordecai found out all that was done, Mordecai tore his clothes and put on sackcloth with ashes, and went out into the middle of the city, and wailed loudly and bitterly.</p>
 <p><b>2</b> He came even before the king’s gate, for no one is allowed inside the king’s gate clothed with sackcloth.</p>
-<p><b>3</b> In every province, wherever the king’s commandment and his decree came, there was great mourning among the Jews, and fasting, and weeping, and wailing; and many lay in sackcloth and ashes.</p>
+<p><b>3</b> In every province, wherever the king’s commandment and his decree came, there was great mourning among the Jews, and fasting, and weeping, and wailing; and many lay in sackcloth and ashes.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>James 1:19-27</h3>
-<p class="edition">World English Bible</p><p><b>19</b> So, then, my beloved brothers, let every man be swift to hear, slow to speak, and slow to anger;</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">James 1:19-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">James 1:19-27</h3><p><b>19</b> So, then, my beloved brothers, let every man be swift to hear, slow to speak, and slow to anger;</p>
 <p><b>20</b> for the anger of man doesn’t produce the righteousness of God.</p>
 <p><b>21</b> Therefore, putting away all filthiness and overflowing of wickedness, receive with humility the implanted word, which is able to save your souls.</p>
 <p><b>22</b> But be doers of the word, and not only hearers, deluding your own selves.</p>
@@ -111,13 +121,13 @@
 <p><b>24</b> for he sees himself, and goes away, and immediately forgets what kind of man he was.</p>
 <p><b>25</b> But he who looks into the perfect law of freedom and continues, not being a hearer who forgets but a doer of the work, this man will be blessed in what he does.</p>
 <p><b>26</b> If anyone among you thinks himself to be religious while he doesn’t bridle his tongue, but deceives his heart, this man’s religion is worthless.</p>
-<p><b>27</b> Pure religion and undefiled before our God and Father is this: to visit the fatherless and widows in their affliction, and to keep oneself unstained by the world.</p>
+<p><b>27</b> Pure religion and undefiled before our God and Father is this: to visit the fatherless and widows in their affliction, and to keep oneself unstained by the world.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 6:1-6, 16-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> “Be careful that you don’t do your charitable giving before men, to be seen by them, or else you have no reward from your Father who is in heaven.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 6:1-6, 16-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 6:1-6, 16-18</h3><p><b>1</b> “Be careful that you don’t do your charitable giving before men, to be seen by them, or else you have no reward from your Father who is in heaven.</p>
 <p><b>2</b> Therefore, when you do merciful deeds, don’t sound a trumpet before yourself, as the hypocrites do in the synagogues and in the streets, that they may get glory from men. Most certainly I tell you, they have received their reward.</p>
 <p><b>3</b> But when you do merciful deeds, don’t let your left hand know what your right hand does,</p>
 <p><b>4</b> so that your merciful deeds may be in secret, then your Father who sees in secret will reward you openly.</p>
@@ -125,13 +135,49 @@
 <p><b>6</b> But you, when you pray, enter into your inner room, and having shut your door, pray to your Father who is in secret; and your Father who sees in secret will reward you openly.</p>
 <p><b>16</b> “Moreover when you fast, don’t be like the hypocrites, with sad faces. For they disfigure their faces that they may be seen by men to be fasting. Most certainly I tell you, they have received their reward.</p>
 <p><b>17</b> But you, when you fast, anoint your head and wash your face,</p>
-<p><b>18</b> so that you are not seen by men to be fasting, but by your Father who is in secret; and your Father, who sees in secret, will reward you.</p>
+<p><b>18</b> so that you are not seen by men to be fasting, but by your Father who is in secret; and your Father, who sees in secret, will reward you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

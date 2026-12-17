@@ -7,26 +7,36 @@
   <title>Friday, December 18, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-12-18">Friday, December 18, 2026</time></h1>
-<p class="occasion">Week of 3 Advent · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Stir up your power, O Lord, and with great might come among us; and, because we are sorely hindered by our sins, let your bountiful grace and mercy speedily help and deliver us; through Jesus Christ our Lord, to whom, with you and the Holy Spirit, be honor and glory, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>40, 54</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>51</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 10:5-19</strong></a>
-<a href="#second"><span>New Testament</span> <strong>2 Peter 2:17-22</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 11:2-15</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2026-12-18">Dec 18, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 3 Advent · Y1</p>
+<img class="icon" src="lit-21-advent.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 40, 54"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>40, 54</strong></a>
+<a href="#evening" aria-label="Evening Psalms 51"><span class="single">Evening Psalms</span><strong><i>☾</i>51</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 10:5-19">Old Testament<strong>Isaiah 10:5-19</strong></a>
+<a href="#second" aria-label="New Testament 2 Peter 2:17-22">New Testament<strong>2 Peter 2:17-22</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 11:2-15">Gospel<strong>Matthew 11:2-15</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Third Sunday of Advent</span></h2>
+
+<div class="text prayer"><p>Stir up your power, O Lord, and with great might come among us; and, because we are sorely hindered by our sins, let your bountiful grace and mercy speedily help and deliver us; through Jesus Christ our Lord, to whom, with you and the Holy Spirit, be honor and glory, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>40, 54</h3>
-<p class="edition">World English Bible</p><h3>Psalm 40</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>40, 54</span><span><i>☾</i>51</span></span><span class="one">40, 54</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 40</h3>
 <p><b>1</b> I waited patiently for the LORD. He turned to me, and heard my cry.</p>
 <p><b>2</b> He brought me up also out of a horrible pit, out of the miry clay. He set my feet on a rock, and gave me a firm place to stand.</p>
 <p><b>3</b> He has put a new song in my mouth, even praise to our God. Many shall see it, and fear, and shall trust in the LORD.</p>
@@ -51,13 +61,13 @@
 <p><b>4</b> Behold, God is my helper. The Lord is the one who sustains my soul.</p>
 <p><b>5</b> He will repay the evil to my enemies. Destroy them in your truth.</p>
 <p><b>6</b> With a free will offering, I will sacrifice to you. I will give thanks to your name, LORD, for it is good.</p>
-<p><b>7</b> For he has delivered me out of all trouble. My eye has seen triumph over my enemies.</p>
+<p><b>7</b> For he has delivered me out of all trouble. My eye has seen triumph over my enemies.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>51</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>40, 54</span><span><i>☾</i>51</span></span><span class="one">51</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 51</h3><p><b>1</b> Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions.</p>
 <p><b>2</b> Wash me thoroughly from my iniquity. Cleanse me from my sin.</p>
 <p><b>3</b> For I know my transgressions. My sin is constantly before me.</p>
 <p><b>4</b> Against you, and you only, I have sinned, and done that which is evil in your sight, so you may be proved right when you speak, and justified when you judge.</p>
@@ -75,13 +85,13 @@
 <p><b>16</b> For you don’t delight in sacrifice, or else I would give it. You have no pleasure in burnt offering.</p>
 <p><b>17</b> The sacrifices of God are a broken spirit. O God, you will not despise a broken and contrite heart.</p>
 <p><b>18</b> Do well in your good pleasure to Zion. Build the walls of Jerusalem.</p>
-<p><b>19</b> Then you will delight in the sacrifices of righteousness, in burnt offerings and in whole burnt offerings. Then they will offer bulls on your altar.</p>
+<p><b>19</b> Then you will delight in the sacrifices of righteousness, in burnt offerings and in whole burnt offerings. Then they will offer bulls on your altar.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 10:5-19</h3>
-<p class="edition">World English Bible</p><p><b>5</b> Alas Assyrian, the rod of my anger, the staff in whose hand is my indignation!</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 10:5-19</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 10:5-19</h3><p><b>5</b> Alas Assyrian, the rod of my anger, the staff in whose hand is my indignation!</p>
 <p><b>6</b> I will send him against a profane nation, and against the people who anger me I will give him a command to take the plunder and to take the prey, and to tread them down like the mire of the streets.</p>
 <p><b>7</b> However, he doesn’t mean so, neither does his heart think so; but it is in his heart to destroy, and to cut off not a few nations.</p>
 <p><b>8</b> For he says, “Aren’t all of my princes kings?</p>
@@ -95,24 +105,24 @@
 <p><b>16</b> Therefore the Lord, GOD of Armies, will send among his fat ones leanness; and under his glory a burning will be kindled like the burning of fire.</p>
 <p><b>17</b> The light of Israel will be for a fire, and his Holy One for a flame; and it will burn and devour his thorns and his briers in one day.</p>
 <p><b>18</b> He will consume the glory of his forest and of his fruitful field, both soul and body. It will be as when a standard bearer faints.</p>
-<p><b>19</b> The remnant of the trees of his forest shall be few, so that a child could write their number.</p>
+<p><b>19</b> The remnant of the trees of his forest shall be few, so that a child could write their number.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>2 Peter 2:17-22</h3>
-<p class="edition">World English Bible</p><p><b>17</b> These are wells without water, clouds driven by a storm, for whom the blackness of darkness has been reserved forever.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">2 Peter 2:17-22</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Peter 2:17-22</h3><p><b>17</b> These are wells without water, clouds driven by a storm, for whom the blackness of darkness has been reserved forever.</p>
 <p><b>18</b> For, uttering great swelling words of emptiness, they entice in the lusts of the flesh, by licentiousness, those who are indeed escaping from those who live in error;</p>
 <p><b>19</b> promising them liberty, while they themselves are bondservants of corruption; for a man is brought into bondage by whoever overcomes him.</p>
 <p><b>20</b> For if, after they have escaped the defilement of the world through the knowledge of the Lord and Savior Jesus Christ, they are again entangled in it and overcome, the last state has become worse for them than the first.</p>
 <p><b>21</b> For it would be better for them not to have known the way of righteousness, than after knowing it, to turn back from the holy commandment delivered to them.</p>
-<p><b>22</b> But it has happened to them according to the true proverb, “The dog turns to his own vomit again,” and “the sow that has washed to wallowing in the mire.”</p>
+<p><b>22</b> But it has happened to them according to the true proverb, “The dog turns to his own vomit again,” and “the sow that has washed to wallowing in the mire.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 11:2-15</h3>
-<p class="edition">World English Bible</p><p><b>2</b> Now when John heard in the prison the works of Christ, he sent two of his disciples</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 11:2-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 11:2-15</h3><p><b>2</b> Now when John heard in the prison the works of Christ, he sent two of his disciples</p>
 <p><b>3</b> and said to him, “Are you he who comes, or should we look for another?”</p>
 <p><b>4</b> Jesus answered them, “Go and tell John the things which you hear and see:</p>
 <p><b>5</b> the blind receive their sight, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised up, and the poor have good news preached to them.</p>
@@ -125,13 +135,49 @@
 <p><b>12</b> From the days of John the Baptizer until now, the Kingdom of Heaven suffers violence, and the violent take it by force.</p>
 <p><b>13</b> For all the prophets and the law prophesied until John.</p>
 <p><b>14</b> If you are willing to receive it, this is Elijah, who is to come.</p>
-<p><b>15</b> He who has ears to hear, let him hear.</p>
+<p><b>15</b> He who has ears to hear, let him hear.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

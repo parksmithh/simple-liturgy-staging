@@ -7,26 +7,36 @@
   <title>Sunday, December 10, 2034 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2034-12-10">Sunday, December 10, 2034</time></h1>
-<p class="occasion">Week of 2 Advent · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Merciful God, who sent your messengers the prophets to preach repentance and prepare the way for our salvation: Give us grace to heed their warnings and forsake our sins, that we may greet with joy the coming of Jesus Christ our Redeemer; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>148, 149, 150</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>114, 115</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 5:1-7</strong></a>
-<a href="#second"><span>New Testament</span> <strong>2 Peter 3:11-18</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 7:28-35</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2034-12-10">Dec 10, 2034</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 2 Advent · Y1</p>
+<img class="icon" src="lit-21-advent.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 148, 149, 150"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>148, 149, 150</strong></a>
+<a href="#evening" aria-label="Evening Psalms 114, 115"><span class="single">Evening Psalms</span><strong><i>☾</i>114, 115</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 5:1-7">Old Testament<strong>Isaiah 5:1-7</strong></a>
+<a href="#second" aria-label="New Testament 2 Peter 3:11-18">New Testament<strong>2 Peter 3:11-18</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 7:28-35">Gospel<strong>Luke 7:28-35</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Second Sunday of Advent</span></h2>
+
+<div class="text prayer"><p>Merciful God, who sent your messengers the prophets to preach repentance and prepare the way for our salvation: Give us grace to heed their warnings and forsake our sins, that we may greet with joy the coming of Jesus Christ our Redeemer; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>148, 149, 150</h3>
-<p class="edition">World English Bible</p><h3>Psalm 148</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>148, 149, 150</span><span><i>☾</i>114, 115</span></span><span class="one">148, 149, 150</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 148</h3>
 <p><b>1</b> Praise the LORD! Praise the LORD from the heavens! Praise him in the heights!</p>
 <p><b>2</b> Praise him, all his angels! Praise him, all his army!</p>
 <p><b>3</b> Praise him, sun and moon! Praise him, all you shining stars!</p>
@@ -57,13 +67,13 @@
 <p><b>3</b> Praise him with the sounding of the trumpet! Praise him with harp and lyre!</p>
 <p><b>4</b> Praise him with tambourine and dancing! Praise him with stringed instruments and flute!</p>
 <p><b>5</b> Praise him with loud cymbals! Praise him with resounding cymbals!</p>
-<p><b>6</b> Let everything that has breath praise the LORD! Praise the LORD!</p>
+<p><b>6</b> Let everything that has breath praise the LORD! Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>114, 115</h3>
-<p class="edition">World English Bible</p><h3>Psalm 114</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>148, 149, 150</span><span><i>☾</i>114, 115</span></span><span class="one">114, 115</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 114</h3>
 <p><b>1</b> When Israel went out of Egypt, the house of Jacob from a people of foreign language,</p>
 <p><b>2</b> Judah became his sanctuary, Israel his dominion.</p>
 <p><b>3</b> The sea saw it, and fled. The Jordan was driven back.</p>
@@ -90,51 +100,87 @@
 <p><b>15</b> Blessed are you by the LORD, who made heaven and earth.</p>
 <p><b>16</b> The heavens are the LORD’s heavens, but he has given the earth to the children of men.</p>
 <p><b>17</b> The dead don’t praise the LORD, nor any who go down into silence,</p>
-<p><b>18</b> but we will bless the LORD, from this time forward and forever more. Praise the LORD!</p>
+<p><b>18</b> but we will bless the LORD, from this time forward and forever more. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 5:1-7</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Let me sing for my well beloved a song of my beloved about his vineyard. My beloved had a vineyard on a very fruitful hill.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 5:1-7</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 5:1-7</h3><p><b>1</b> Let me sing for my well beloved a song of my beloved about his vineyard. My beloved had a vineyard on a very fruitful hill.</p>
 <p><b>2</b> He dug it up, gathered out its stones, planted it with the choicest vine, built a tower in the middle of it, and also cut out a wine press in it. He looked for it to yield grapes, but it yielded wild grapes.</p>
 <p><b>3</b> “Now, inhabitants of Jerusalem and men of Judah, please judge between me and my vineyard.</p>
 <p><b>4</b> What could have been done more to my vineyard, that I have not done in it? Why, when I looked for it to yield grapes, did it yield wild grapes?</p>
 <p><b>5</b> Now I will tell you what I will do to my vineyard. I will take away its hedge, and it will be eaten up. I will break down its wall, and it will be trampled down.</p>
 <p><b>6</b> I will lay it a wasteland. It won’t be pruned or hoed, but it will grow briers and thorns. I will also command the clouds that they rain no rain on it.”</p>
-<p><b>7</b> For the vineyard of the LORD of Armies is the house of Israel, and the men of Judah his pleasant plant. He looked for justice, but behold, oppression, for righteousness, but behold, a cry of distress.</p>
+<p><b>7</b> For the vineyard of the LORD of Armies is the house of Israel, and the men of Judah his pleasant plant. He looked for justice, but behold, oppression, for righteousness, but behold, a cry of distress.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>2 Peter 3:11-18</h3>
-<p class="edition">World English Bible</p><p><b>11</b> Therefore, since all these things will be destroyed like this, what kind of people ought you to be in holy living and godliness,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">2 Peter 3:11-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Peter 3:11-18</h3><p><b>11</b> Therefore, since all these things will be destroyed like this, what kind of people ought you to be in holy living and godliness,</p>
 <p><b>12</b> looking for and earnestly desiring the coming of the day of God, which will cause the burning heavens to be dissolved, and the elements will melt with fervent heat?</p>
 <p><b>13</b> But, according to his promise, we look for new heavens and a new earth, in which righteousness dwells.</p>
 <p><b>14</b> Therefore, beloved, seeing that you look for these things, be diligent to be found in peace, without defect and blameless in his sight.</p>
 <p><b>15</b> Regard the patience of our Lord as salvation; even as our beloved brother Paul also, according to the wisdom given to him, wrote to you,</p>
 <p><b>16</b> as also in all of his letters, speaking in them of these things. In those, there are some things that are hard to understand, which the ignorant and unsettled twist, as they also do to the other Scriptures, to their own destruction.</p>
 <p><b>17</b> You therefore, beloved, knowing these things beforehand, beware, lest being carried away with the error of the wicked, you fall from your own steadfastness.</p>
-<p><b>18</b> But grow in the grace and knowledge of our Lord and Savior Jesus Christ. To him be the glory both now and forever. Amen.</p>
+<p><b>18</b> But grow in the grace and knowledge of our Lord and Savior Jesus Christ. To him be the glory both now and forever. Amen.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 7:28-35</h3>
-<p class="edition">World English Bible</p><p><b>28</b> “For I tell you, among those who are born of women there is not a greater prophet than John the Baptizer; yet he who is least in God’s Kingdom is greater than he.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 7:28-35</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 7:28-35</h3><p><b>28</b> “For I tell you, among those who are born of women there is not a greater prophet than John the Baptizer; yet he who is least in God’s Kingdom is greater than he.”</p>
 <p><b>29</b> When all the people and the tax collectors heard this, they declared God to be just, having been baptized with John’s baptism.</p>
 <p><b>30</b> But the Pharisees and the lawyers rejected the counsel of God, not being baptized by him themselves.</p>
 <p><b>31</b> “To what then should I compare the people of this generation? What are they like?</p>
 <p><b>32</b> They are like children who sit in the marketplace and call to one another, saying, ‘We piped to you, and you didn’t dance. We mourned, and you didn’t weep.’</p>
 <p><b>33</b> For John the Baptizer came neither eating bread nor drinking wine, and you say, ‘He has a demon.’</p>
 <p><b>34</b> The Son of Man has come eating and drinking, and you say, ‘Behold, a glutton and a drunkard, a friend of tax collectors and sinners!’</p>
-<p><b>35</b> Wisdom is justified by all her children.”</p>
+<p><b>35</b> Wisdom is justified by all her children.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

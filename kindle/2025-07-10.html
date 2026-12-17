@@ -7,26 +7,36 @@
   <title>Thursday, July 10, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-07-10">Thursday, July 10, 2025</time></h1>
-<p class="occasion">Week of Proper 9 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, you have taught us to keep all your commandments by loving you and our neighbor: Grant us the grace of your Holy Spirit, that we may be devoted to you with our whole heart, and united to one another with pure affection; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>18:1-20</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>18:21-50</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Samuel 16:14-17:11</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 10:17-33</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 24:36-53</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2025-07-10">Jul 10, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 9 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 18:1-20"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>18:1-20</strong></a>
+<a href="#evening" aria-label="Evening Psalms 18:21-50"><span class="single">Evening Psalms</span><strong><i>☾</i>18:21-50</strong></a>
+<a href="#first" aria-label="Old Testament 1 Samuel 16:14-17:11">Old Testament<strong>1 Samuel 16:14-17:11</strong></a>
+<a href="#second" aria-label="New Testament Acts 10:17-33">New Testament<strong>Acts 10:17-33</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 24:36-53">Gospel<strong>Luke 24:36-53</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 9</span></h2>
+
+<div class="text prayer"><p>O God, you have taught us to keep all your commandments by loving you and our neighbor: Grant us the grace of your Holy Spirit, that we may be devoted to you with our whole heart, and united to one another with pure affection; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>18:1-20</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I love you, LORD, my strength.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>18:1-20</span><span><i>☾</i>18:21-50</span></span><span class="one">18:1-20</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 18:1-20</h3><p><b>1</b> I love you, LORD, my strength.</p>
 <p><b>2</b> The LORD is my rock, my fortress, and my deliverer; my God, my rock, in whom I take refuge; my shield, and the horn of my salvation, my high tower.</p>
 <p><b>3</b> I call on the LORD, who is worthy to be praised; and I am saved from my enemies.</p>
 <p><b>4</b> The cords of death surrounded me. The floods of ungodliness made me afraid.</p>
@@ -45,13 +55,13 @@
 <p><b>17</b> He delivered me from my strong enemy, from those who hated me; for they were too mighty for me.</p>
 <p><b>18</b> They came on me in the day of my calamity, but the LORD was my support.</p>
 <p><b>19</b> He brought me out also into a large place. He delivered me, because he delighted in me.</p>
-<p><b>20</b> The LORD has rewarded me according to my righteousness. According to the cleanness of my hands, he has recompensed me.</p>
+<p><b>20</b> The LORD has rewarded me according to my righteousness. According to the cleanness of my hands, he has recompensed me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>18:21-50</h3>
-<p class="edition">World English Bible</p><p><b>21</b> For I have kept the ways of the LORD, and have not wickedly departed from my God.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>18:1-20</span><span><i>☾</i>18:21-50</span></span><span class="one">18:21-50</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 18:21-50</h3><p><b>21</b> For I have kept the ways of the LORD, and have not wickedly departed from my God.</p>
 <p><b>22</b> For all his ordinances were before me. I didn’t put away his statutes from me.</p>
 <p><b>23</b> I was also blameless with him. I kept myself from my iniquity.</p>
 <p><b>24</b> Therefore the LORD has rewarded me according to my righteousness, according to the cleanness of my hands in his eyesight.</p>
@@ -80,13 +90,13 @@
 <p><b>47</b> even the God who executes vengeance for me, and subdues peoples under me.</p>
 <p><b>48</b> He rescues me from my enemies. Yes, you lift me up above those who rise up against me. You deliver me from the violent man.</p>
 <p><b>49</b> Therefore I will give thanks to you, LORD, among the nations, and will sing praises to your name.</p>
-<p><b>50</b> He gives great deliverance to his king, and shows loving kindness to his anointed, to David and to his offspring, forever more.</p>
+<p><b>50</b> He gives great deliverance to his king, and shows loving kindness to his anointed, to David and to his offspring, forever more.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Samuel 16:14-17:11</h3>
-<p class="edition">World English Bible</p><h3>1 Samuel 16</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Samuel 16:14-17:11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Samuel 16:14-17:11</h3><h3>1 Samuel 16</h3>
 <p><b>14</b> Now the LORD’s Spirit departed from Saul, and an evil spirit from the LORD troubled him.</p>
 <p><b>15</b> Saul’s servants said to him, “See now, an evil spirit from God troubles you.</p>
 <p><b>16</b> Let our lord now command your servants who are in front of you to seek out a man who is a skillful player on the harp. Then when the evil spirit from God is on you, he will play with his hand, and you will be well.”</p>
@@ -108,13 +118,13 @@
 <p><b>8</b> He stood and cried to the armies of Israel, and said to them, “Why have you come out to set your battle in array? Am I not a Philistine, and you servants to Saul? Choose a man for yourselves, and let him come down to me.</p>
 <p><b>9</b> If he is able to fight with me and kill me, then will we be your servants; but if I prevail against him and kill him, then you will be our servants and serve us.”</p>
 <p><b>10</b> The Philistine said, “I defy the armies of Israel today! Give me a man, that we may fight together!”</p>
-<p><b>11</b> When Saul and all Israel heard those words of the Philistine, they were dismayed and greatly afraid.</p>
+<p><b>11</b> When Saul and all Israel heard those words of the Philistine, they were dismayed and greatly afraid.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 10:17-33</h3>
-<p class="edition">World English Bible</p><p><b>17</b> Now while Peter was very perplexed in himself what the vision which he had seen might mean, behold, the men who were sent by Cornelius, having made inquiry for Simon’s house, stood before the gate,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 10:17-33</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 10:17-33</h3><p><b>17</b> Now while Peter was very perplexed in himself what the vision which he had seen might mean, behold, the men who were sent by Cornelius, having made inquiry for Simon’s house, stood before the gate,</p>
 <p><b>18</b> and called and asked whether Simon, who was also called Peter, was lodging there.</p>
 <p><b>19</b> While Peter was pondering the vision, the Spirit said to him, “Behold, three men seek you.</p>
 <p><b>20</b> But arise, get down, and go with them, doubting nothing; for I have sent them.”</p>
@@ -130,13 +140,13 @@
 <p><b>30</b> Cornelius said, “Four days ago, I was fasting until this hour; and at the ninth hour, I prayed in my house, and behold, a man stood before me in bright clothing</p>
 <p><b>31</b> and said, ‘Cornelius, your prayer is heard, and your gifts to the needy are remembered in the sight of God.</p>
 <p><b>32</b> Send therefore to Joppa and summon Simon, who is also called Peter. He is staying in the house of a tanner named Simon, by the seaside. When he comes, he will speak to you.’</p>
-<p><b>33</b> Therefore I sent to you at once, and it was good of you to come. Now therefore we are all here present in the sight of God to hear all things that have been commanded you by God.”</p>
+<p><b>33</b> Therefore I sent to you at once, and it was good of you to come. Now therefore we are all here present in the sight of God to hear all things that have been commanded you by God.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 24:36-53</h3>
-<p class="edition">World English Bible</p><p><b>36</b> As they said these things, Jesus himself stood among them, and said to them, “Peace be to you.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 24:36-53</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 24:36-53</h3><p><b>36</b> As they said these things, Jesus himself stood among them, and said to them, “Peace be to you.”</p>
 <p><b>37</b> But they were terrified and filled with fear, and supposed that they had seen a spirit.</p>
 <p><b>38</b> He said to them, “Why are you troubled? Why do doubts arise in your hearts?</p>
 <p><b>39</b> See my hands and my feet, that it is truly me. Touch me and see, for a spirit doesn’t have flesh and bones, as you see that I have.”</p>
@@ -153,13 +163,49 @@
 <p><b>50</b> He led them out as far as Bethany, and he lifted up his hands and blessed them.</p>
 <p><b>51</b> While he blessed them, he withdrew from them and was carried up into heaven.</p>
 <p><b>52</b> They worshiped him and returned to Jerusalem with great joy,</p>
-<p><b>53</b> and were continually in the temple, praising and blessing God. Amen.</p>
+<p><b>53</b> and were continually in the temple, praising and blessing God. Amen.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

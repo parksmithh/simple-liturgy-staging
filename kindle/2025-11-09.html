@@ -7,26 +7,36 @@
   <title>Sunday, November 9, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-11-09">Sunday, November 9, 2025</time></h1>
-<p class="occasion">Week of Proper 27 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, whose blessed Son came into the world that he might destroy the works of the devil and make us children of God and heirs of eternal life: Grant that, having this hope, we may purify ourselves as he is pure; that, when he comes again with power and great glory, we may be made like him in his eternal and glorious kingdom; where he lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>93, 96</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>34</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ezra 10:1-17</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 24:10-21</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 14:12-24</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2025-11-09">Nov 9, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 27 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 93, 96"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>93, 96</strong></a>
+<a href="#evening" aria-label="Evening Psalms 34"><span class="single">Evening Psalms</span><strong><i>☾</i>34</strong></a>
+<a href="#first" aria-label="Old Testament Ezra 10:1-17">Old Testament<strong>Ezra 10:1-17</strong></a>
+<a href="#second" aria-label="New Testament Acts 24:10-21">New Testament<strong>Acts 24:10-21</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 14:12-24">Gospel<strong>Luke 14:12-24</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 27</span></h2>
+
+<div class="text prayer"><p>O God, whose blessed Son came into the world that he might destroy the works of the devil and make us children of God and heirs of eternal life: Grant that, having this hope, we may purify ourselves as he is pure; that, when he comes again with power and great glory, we may be made like him in his eternal and glorious kingdom; where he lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>93, 96</h3>
-<p class="edition">World English Bible</p><h3>Psalm 93</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>93, 96</span><span><i>☾</i>34</span></span><span class="one">93, 96</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 93</h3>
 <p><b>1</b> The LORD reigns! He is clothed with majesty! The LORD is armed with strength. The world also is established. It can’t be moved.</p>
 <p><b>2</b> Your throne is established from long ago. You are from everlasting.</p>
 <p><b>3</b> The floods have lifted up, LORD, the floods have lifted up their voice. The floods lift up their waves.</p>
@@ -45,13 +55,13 @@
 <p><b>10</b> Say among the nations, “The LORD reigns.” The world is also established. It can’t be moved. He will judge the peoples with equity.</p>
 <p><b>11</b> Let the heavens be glad, and let the earth rejoice. Let the sea roar, and its fullness!</p>
 <p><b>12</b> Let the field and all that is in it exult! Then all the trees of the woods shall sing for joy</p>
-<p><b>13</b> before the LORD; for he comes, for he comes to judge the earth. He will judge the world with righteousness, the peoples with his truth.</p>
+<p><b>13</b> before the LORD; for he comes, for he comes to judge the earth. He will judge the world with righteousness, the peoples with his truth.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>34</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I will bless the LORD at all times. His praise will always be in my mouth.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>93, 96</span><span><i>☾</i>34</span></span><span class="one">34</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 34</h3><p><b>1</b> I will bless the LORD at all times. His praise will always be in my mouth.</p>
 <p><b>2</b> My soul shall boast in the LORD. The humble shall hear of it and be glad.</p>
 <p><b>3</b> Oh magnify the LORD with me. Let’s exalt his name together.</p>
 <p><b>4</b> I sought the LORD, and he answered me, and delivered me from all my fears.</p>
@@ -72,13 +82,13 @@
 <p><b>19</b> Many are the afflictions of the righteous, but the LORD delivers him out of them all.</p>
 <p><b>20</b> He protects all of his bones. Not one of them is broken.</p>
 <p><b>21</b> Evil shall kill the wicked. Those who hate the righteous shall be condemned.</p>
-<p><b>22</b> The LORD redeems the soul of his servants. None of those who take refuge in him shall be condemned.</p>
+<p><b>22</b> The LORD redeems the soul of his servants. None of those who take refuge in him shall be condemned.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ezra 10:1-17</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now while Ezra prayed and made confession, weeping and casting himself down before God’s house, there was gathered together to him out of Israel a very great assembly of men and women and children; for the people wept very bitterly.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ezra 10:1-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ezra 10:1-17</h3><p><b>1</b> Now while Ezra prayed and made confession, weeping and casting himself down before God’s house, there was gathered together to him out of Israel a very great assembly of men and women and children; for the people wept very bitterly.</p>
 <p><b>2</b> Shecaniah the son of Jehiel, one of the sons of Elam, answered Ezra, “We have trespassed against our God, and have married foreign women of the peoples of the land. Yet now there is hope for Israel concerning this thing.</p>
 <p><b>3</b> Now therefore let’s make a covenant with our God to put away all the wives and those who are born of them, according to the counsel of my lord and of those who tremble at the commandment of our God. Let it be done according to the law.</p>
 <p><b>4</b> Arise, for the matter belongs to you and we are with you. Be courageous, and do it.”</p>
@@ -94,13 +104,13 @@
 <p><b>14</b> Now let our princes be appointed for all the assembly, and let all those who are in our cities who have married foreign women come at appointed times, and with them the elders of every city and its judges, until the fierce wrath of our God is turned from us, until this matter is resolved.”</p>
 <p><b>15</b> Only Jonathan the son of Asahel and Jahzeiah the son of Tikvah stood up against this; and Meshullam and Shabbethai the Levite helped them.</p>
 <p><b>16</b> The children of the captivity did so. Ezra the priest, with certain heads of fathers’ households, after their fathers’ houses, and all of them by their names, were set apart; and they sat down in the first day of the tenth month to examine the matter.</p>
-<p><b>17</b> They finished with all the men who had married foreign women by the first day of the first month.</p>
+<p><b>17</b> They finished with all the men who had married foreign women by the first day of the first month.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 24:10-21</h3>
-<p class="edition">World English Bible</p><p><b>10</b> When the governor had beckoned to him to speak, Paul answered, “Because I know that you have been a judge of this nation for many years, I cheerfully make my defense,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 24:10-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 24:10-21</h3><p><b>10</b> When the governor had beckoned to him to speak, Paul answered, “Because I know that you have been a judge of this nation for many years, I cheerfully make my defense,</p>
 <p><b>11</b> seeing that you can verify that it is not more than twelve days since I went up to worship at Jerusalem.</p>
 <p><b>12</b> In the temple they didn’t find me disputing with anyone or stirring up a crowd, either in the synagogues or in the city.</p>
 <p><b>13</b> Nor can they prove to you the things of which they now accuse me.</p>
@@ -111,13 +121,13 @@
 <p><b>18</b> amid which certain Jews from Asia found me purified in the temple, not with a mob, nor with turmoil.</p>
 <p><b>19</b> They ought to have been here before you and to make accusation if they had anything against me.</p>
 <p><b>20</b> Or else let these men themselves say what injustice they found in me when I stood before the council,</p>
-<p><b>21</b> unless it is for this one thing that I cried standing among them, ‘Concerning the resurrection of the dead I am being judged before you today!’”</p>
+<p><b>21</b> unless it is for this one thing that I cried standing among them, ‘Concerning the resurrection of the dead I am being judged before you today!’”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 14:12-24</h3>
-<p class="edition">World English Bible</p><p><b>12</b> He also said to the one who had invited him, “When you make a dinner or a supper, don’t call your friends, nor your brothers, nor your kinsmen, nor rich neighbors, or perhaps they might also return the favor, and pay you back.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 14:12-24</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 14:12-24</h3><p><b>12</b> He also said to the one who had invited him, “When you make a dinner or a supper, don’t call your friends, nor your brothers, nor your kinsmen, nor rich neighbors, or perhaps they might also return the favor, and pay you back.</p>
 <p><b>13</b> But when you make a feast, ask the poor, the maimed, the lame, or the blind;</p>
 <p><b>14</b> and you will be blessed, because they don’t have the resources to repay you. For you will be repaid in the resurrection of the righteous.”</p>
 <p><b>15</b> When one of those who sat at the table with him heard these things, he said to him, “Blessed is he who will feast in God’s Kingdom!”</p>
@@ -129,13 +139,49 @@
 <p><b>21</b> “That servant came, and told his lord these things. Then the master of the house, being angry, said to his servant, ‘Go out quickly into the streets and lanes of the city, and bring in the poor, maimed, blind, and lame.’</p>
 <p><b>22</b> “The servant said, ‘Lord, it is done as you commanded, and there is still room.’</p>
 <p><b>23</b> “The lord said to the servant, ‘Go out into the highways and hedges, and compel them to come in, that my house may be filled.</p>
-<p><b>24</b> For I tell you that none of those men who were invited will taste of my supper. For many are called, but few are chosen.’”</p>
+<p><b>24</b> For I tell you that none of those men who were invited will taste of my supper. For many are called, but few are chosen.’”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

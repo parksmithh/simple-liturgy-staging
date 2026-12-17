@@ -7,26 +7,36 @@
   <title>Saturday, November 8, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-11-08">Saturday, November 8, 2025</time></h1>
-<p class="occasion">Week of Proper 26 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and merciful God, it is only by your gift that your faithful people offer you true and laudable service: Grant that we may run without stumbling to obtain your heavenly promises; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>75, 76</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>23, 27</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ezra 9:1-15</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 17:1-14</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 14:22-36</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2025-11-08">Nov 8, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 26 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 75, 76"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>75, 76</strong></a>
+<a href="#evening" aria-label="Evening Psalms 23, 27"><span class="single">Evening Psalms</span><strong><i>☾</i>23, 27</strong></a>
+<a href="#first" aria-label="Old Testament Ezra 9:1-15">Old Testament<strong>Ezra 9:1-15</strong></a>
+<a href="#second" aria-label="New Testament Revelation 17:1-14">New Testament<strong>Revelation 17:1-14</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 14:22-36">Gospel<strong>Matthew 14:22-36</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 26</span></h2>
+
+<div class="text prayer"><p>Almighty and merciful God, it is only by your gift that your faithful people offer you true and laudable service: Grant that we may run without stumbling to obtain your heavenly promises; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>75, 76</h3>
-<p class="edition">World English Bible</p><h3>Psalm 75</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>75, 76</span><span><i>☾</i>23, 27</span></span><span class="one">75, 76</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 75</h3>
 <p><b>1</b> We give thanks to you, God. We give thanks, for your Name is near. Men tell about your wondrous works.</p>
 <p><b>2</b> When I choose the appointed time, I will judge blamelessly.</p>
 <p><b>3</b> The earth and all its inhabitants quake. I firmly hold its pillars. Selah.</p>
@@ -49,13 +59,13 @@
 <p><b>9</b> when God arose to judgment, to save all the afflicted ones of the earth. Selah.</p>
 <p><b>10</b> Surely the wrath of man praises you. The survivors of your wrath are restrained.</p>
 <p><b>11</b> Make vows to the LORD your God, and fulfill them! Let all of his neighbors bring presents to him who is to be feared.</p>
-<p><b>12</b> He will cut off the spirit of princes. He is feared by the kings of the earth.</p>
+<p><b>12</b> He will cut off the spirit of princes. He is feared by the kings of the earth.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>23, 27</h3>
-<p class="edition">World English Bible</p><h3>Psalm 23</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>75, 76</span><span><i>☾</i>23, 27</span></span><span class="one">23, 27</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 23</h3>
 <p><b>1</b> The LORD is my shepherd; I shall lack nothing.</p>
 <p><b>2</b> He makes me lie down in green pastures. He leads me beside still waters.</p>
 <p><b>3</b> He restores my soul. He guides me in the paths of righteousness for his name’s sake.</p>
@@ -76,13 +86,13 @@
 <p><b>11</b> Teach me your way, LORD. Lead me in a straight path, because of my enemies.</p>
 <p><b>12</b> Don’t deliver me over to the desire of my adversaries, for false witnesses have risen up against me, such as breathe out cruelty.</p>
 <p><b>13</b> I am still confident of this: I will see the goodness of the LORD in the land of the living.</p>
-<p><b>14</b> Wait for the LORD. Be strong, and let your heart take courage. Yes, wait for the LORD.</p>
+<p><b>14</b> Wait for the LORD. Be strong, and let your heart take courage. Yes, wait for the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ezra 9:1-15</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now when these things were done, the princes came near to me, saying, “The people of Israel, the priests, and the Levites have not separated themselves from the peoples of the lands, following their abominations, even those of the Canaanites, the Hittites, the Perizzites, the Jebusites, the Ammonites, the Moabites, the Egyptians, and the Amorites.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ezra 9:1-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ezra 9:1-15</h3><p><b>1</b> Now when these things were done, the princes came near to me, saying, “The people of Israel, the priests, and the Levites have not separated themselves from the peoples of the lands, following their abominations, even those of the Canaanites, the Hittites, the Perizzites, the Jebusites, the Ammonites, the Moabites, the Egyptians, and the Amorites.</p>
 <p><b>2</b> For they have taken of their daughters for themselves and for their sons, so that the holy offspring have mixed themselves with the peoples of the lands. Yes, the hand of the princes and rulers has been chief in this trespass.”</p>
 <p><b>3</b> When I heard this thing, I tore my garment and my robe, and pulled the hair out of my head and of my beard, and sat down confounded.</p>
 <p><b>4</b> Then everyone who trembled at the words of the God of Israel were assembled to me because of the trespass of the exiles; and I sat confounded until the evening offering.</p>
@@ -96,13 +106,13 @@
 <p><b>12</b> Now therefore don’t give your daughters to their sons. Don’t take their daughters to your sons, nor seek their peace or their prosperity forever, that you may be strong and eat the good of the land, and leave it for an inheritance to your children forever.’</p>
 <p><b>13</b> “After all that has come on us for our evil deeds and for our great guilt, since you, our God, have punished us less than our iniquities deserve, and have given us such a remnant,</p>
 <p><b>14</b> shall we again break your commandments, and join ourselves with the peoples that do these abominations? Wouldn’t you be angry with us until you had consumed us, so that there would be no remnant, nor any to escape?</p>
-<p><b>15</b> LORD, the God of Israel, you are righteous; for we are left a remnant that has escaped, as it is today. Behold, we are before you in our guiltiness; for no one can stand before you because of this.”</p>
+<p><b>15</b> LORD, the God of Israel, you are righteous; for we are left a remnant that has escaped, as it is today. Behold, we are before you in our guiltiness; for no one can stand before you because of this.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 17:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> One of the seven angels who had the seven bowls came and spoke with me, saying, “Come here. I will show you the judgment of the great prostitute who sits on many waters,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 17:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 17:1-14</h3><p><b>1</b> One of the seven angels who had the seven bowls came and spoke with me, saying, “Come here. I will show you the judgment of the great prostitute who sits on many waters,</p>
 <p><b>2</b> with whom the kings of the earth committed sexual immorality. Those who dwell on the earth were made drunken with the wine of her sexual immorality.”</p>
 <p><b>3</b> He carried me away in the Spirit into a wilderness. I saw a woman sitting on a scarlet-colored beast, full of blasphemous names, having seven heads and ten horns.</p>
 <p><b>4</b> The woman was dressed in purple and scarlet, and decked with gold and precious stones and pearls, having in her hand a golden cup full of abominations and the impurities of the sexual immorality of the earth.</p>
@@ -115,13 +125,13 @@
 <p><b>11</b> The beast that was, and is not, is himself also an eighth, and is of the seven; and he goes to destruction.</p>
 <p><b>12</b> The ten horns that you saw are ten kings who have received no kingdom as yet, but they receive authority as kings with the beast for one hour.</p>
 <p><b>13</b> These have one mind, and they give their power and authority to the beast.</p>
-<p><b>14</b> These will war against the Lamb, and the Lamb will overcome them, for he is Lord of lords and King of kings; and those who are with him are called, chosen, and faithful.”</p>
+<p><b>14</b> These will war against the Lamb, and the Lamb will overcome them, for he is Lord of lords and King of kings; and those who are with him are called, chosen, and faithful.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 14:22-36</h3>
-<p class="edition">World English Bible</p><p><b>22</b> Immediately Jesus made the disciples get into the boat and go ahead of him to the other side, while he sent the multitudes away.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 14:22-36</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 14:22-36</h3><p><b>22</b> Immediately Jesus made the disciples get into the boat and go ahead of him to the other side, while he sent the multitudes away.</p>
 <p><b>23</b> After he had sent the multitudes away, he went up into the mountain by himself to pray. When evening had come, he was there alone.</p>
 <p><b>24</b> But the boat was now in the middle of the sea, distressed by the waves, for the wind was contrary.</p>
 <p><b>25</b> In the fourth watch of the night, Jesus came to them, walking on the sea.</p>
@@ -135,13 +145,49 @@
 <p><b>33</b> Those who were in the boat came and worshiped him, saying, “You are truly the Son of God!”</p>
 <p><b>34</b> When they had crossed over, they came to the land of Gennesaret.</p>
 <p><b>35</b> When the people of that place recognized him, they sent into all that surrounding region and brought to him all who were sick;</p>
-<p><b>36</b> and they begged him that they might just touch the fringe of his garment. As many as touched it were made whole.</p>
+<p><b>36</b> and they begged him that they might just touch the fringe of his garment. As many as touched it were made whole.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

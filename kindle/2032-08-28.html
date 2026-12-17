@@ -7,26 +7,36 @@
   <title>Saturday, August 28, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-08-28">Saturday, August 28, 2032</time></h1>
-<p class="occasion">Week of Proper 16 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Grant, O merciful God, that your Church, being gathered together in unity by your Holy Spirit, may show forth your power among all peoples, to the glory of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>20, 21:1-7(8-14)</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>110:1-5(6-7), 116, 117</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Job 9:1; 10:1-9, 16-22</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 11:1-18</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 8:12-20</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2032-08-28">Aug 28, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 16 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 20, 21:1-7(8-14)"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>20, 21:1-7(8-14)</strong></a>
+<a href="#evening" aria-label="Evening Psalms 110:1-5(6-7), 116, 117"><span class="single">Evening Psalms</span><strong><i>☾</i>110:1-5(6-7), 116, 117</strong></a>
+<a href="#first" aria-label="Old Testament Job 9:1; 10:1-9, 16-22">Old Testament<strong>Job 9:1; 10:1-9, 16-22</strong></a>
+<a href="#second" aria-label="New Testament Acts 11:1-18">New Testament<strong>Acts 11:1-18</strong></a>
+<a href="#gospel" aria-label="Gospel John 8:12-20">Gospel<strong>John 8:12-20</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 16</span></h2>
+
+<div class="text prayer"><p>Grant, O merciful God, that your Church, being gathered together in unity by your Holy Spirit, may show forth your power among all peoples, to the glory of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>20, 21:1-7(8-14)</h3>
-<p class="edition">World English Bible</p><h3>Psalm 20</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>20, 21:1-7(8-14)</span><span><i>☾</i>110:1-5(6-7), 116, 117</span></span><span class="one">20, 21:1-7(8-14)</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 20</h3>
 <p><b>1</b> May the LORD answer you in the day of trouble. May the name of the God of Jacob set you up on high,</p>
 <p><b>2</b> send you help from the sanctuary, grant you support from Zion,</p>
 <p><b>3</b> remember all your offerings, and accept your burned sacrifice. Selah.</p>
@@ -49,13 +59,13 @@
 <p><b>10</b> You will destroy their descendants from the earth, their posterity from among the children of men.</p>
 <p><b>11</b> For they intended evil against you. They plotted evil against you which cannot succeed.</p>
 <p><b>12</b> For you will make them turn their back, when you aim drawn bows at their face.</p>
-<p><b>13</b> Be exalted, LORD, in your strength, so we will sing and praise your power.</p>
+<p><b>13</b> Be exalted, LORD, in your strength, so we will sing and praise your power.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>110:1-5(6-7), 116, 117</h3>
-<p class="edition">World English Bible</p><h3>Psalm 110</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>20, 21:1-7(8-14)</span><span><i>☾</i>110:1-5(6-7), 116, 117</span></span><span class="one">110:1-5(6-7), 116, 117</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 110</h3>
 <p><b>1</b> The LORD says to my Lord, “Sit at my right hand, until I make your enemies your footstool for your feet.”</p>
 <p><b>2</b> The LORD will send out the rod of your strength out of Zion. Rule among your enemies.</p>
 <p><b>3</b> Your people offer themselves willingly in the day of your power, in holy array. Out of the womb of the morning, you have the dew of your youth.</p>
@@ -85,19 +95,19 @@
 <p><b>19</b> in the courts of the LORD’s house, in the middle of you, Jerusalem. Praise the LORD!</p>
 <h3>Psalm 117</h3>
 <p><b>1</b> Praise the LORD, all you nations! Extol him, all you peoples!</p>
-<p><b>2</b> For his loving kindness is great toward us. The LORD’s faithfulness endures forever. Praise the LORD!</p>
+<p><b>2</b> For his loving kindness is great toward us. The LORD’s faithfulness endures forever. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Job 9:1; 10:1-9, 16-22</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Then Job answered,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Job 9:1; 10:1-9, 16-22</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Job 9:1; 10:1-9, 16-22</h3><p><b>1</b> Then Job answered,</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 11:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now the apostles and the brothers who were in Judea heard that the Gentiles had also received the word of God.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 11:1-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 11:1-18</h3><p><b>1</b> Now the apostles and the brothers who were in Judea heard that the Gentiles had also received the word of God.</p>
 <p><b>2</b> When Peter had come up to Jerusalem, those who were of the circumcision contended with him,</p>
 <p><b>3</b> saying, “You went in to uncircumcised men and ate with them!”</p>
 <p><b>4</b> But Peter began, and explained to them in order, saying,</p>
@@ -114,13 +124,13 @@
 <p><b>15</b> As I began to speak, the Holy Spirit fell on them, even as on us at the beginning.</p>
 <p><b>16</b> I remembered the word of the Lord, how he said, ‘John indeed baptized in water, but you will be baptized in the Holy Spirit.’</p>
 <p><b>17</b> If then God gave to them the same gift as us when we believed in the Lord Jesus Christ, who was I, that I could withstand God?”</p>
-<p><b>18</b> When they heard these things, they held their peace and glorified God, saying, “Then God has also granted to the Gentiles repentance to life!”</p>
+<p><b>18</b> When they heard these things, they held their peace and glorified God, saying, “Then God has also granted to the Gentiles repentance to life!”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 8:12-20</h3>
-<p class="edition">World English Bible</p><p><b>12</b> Again, therefore, Jesus spoke to them, saying, “I am the light of the world. He who follows me will not walk in the darkness, but will have the light of life.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 8:12-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 8:12-20</h3><p><b>12</b> Again, therefore, Jesus spoke to them, saying, “I am the light of the world. He who follows me will not walk in the darkness, but will have the light of life.”</p>
 <p><b>13</b> The Pharisees therefore said to him, “You testify about yourself. Your testimony is not valid.”</p>
 <p><b>14</b> Jesus answered them, “Even if I testify about myself, my testimony is true, for I know where I came from, and where I am going; but you don’t know where I came from, or where I am going.</p>
 <p><b>15</b> You judge according to the flesh. I judge no one.</p>
@@ -128,13 +138,49 @@
 <p><b>17</b> It’s also written in your law that the testimony of two people is valid.</p>
 <p><b>18</b> I am one who testifies about myself, and the Father who sent me testifies about me.”</p>
 <p><b>19</b> They said therefore to him, “Where is your Father?” Jesus answered, “You know neither me nor my Father. If you knew me, you would know my Father also.”</p>
-<p><b>20</b> Jesus spoke these words in the treasury, as he taught in the temple. Yet no one arrested him, because his hour had not yet come.</p>
+<p><b>20</b> Jesus spoke these words in the treasury, as he taught in the temple. Yet no one arrested him, because his hour had not yet come.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

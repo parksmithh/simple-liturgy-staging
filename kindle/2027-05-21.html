@@ -7,26 +7,36 @@
   <title>Friday, May 21, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-05-21">Friday, May 21, 2027</time></h1>
-<p class="occasion">Week of Proper 2 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and merciful God, in your goodness keep us, we pray, from all things that may hurt us, that we, being ready both in mind and body, may accomplish with free hearts those things which belong to your purpose; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>16, 17</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>22</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ruth 4:1-17</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Timothy 5:17-22(23-25)</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 14:1-11</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2027-05-21">May 21, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 2 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 16, 17"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>16, 17</strong></a>
+<a href="#evening" aria-label="Evening Psalms 22"><span class="single">Evening Psalms</span><strong><i>☾</i>22</strong></a>
+<a href="#first" aria-label="Old Testament Ruth 4:1-17">Old Testament<strong>Ruth 4:1-17</strong></a>
+<a href="#second" aria-label="New Testament 1 Timothy 5:17-22(23-25)">New Testament<strong>1 Timothy 5:17-22(23-25)</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 14:1-11">Gospel<strong>Luke 14:1-11</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 2</span></h2>
+
+<div class="text prayer"><p>Almighty and merciful God, in your goodness keep us, we pray, from all things that may hurt us, that we, being ready both in mind and body, may accomplish with free hearts those things which belong to your purpose; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>16, 17</h3>
-<p class="edition">World English Bible</p><h3>Psalm 16</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>16, 17</span><span><i>☾</i>22</span></span><span class="one">16, 17</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 16</h3>
 <p><b>1</b> Preserve me, God, for I take refuge in you.</p>
 <p><b>2</b> My soul, you have said to the LORD, “You are my Lord. Apart from you I have no good thing.”</p>
 <p><b>3</b> As for the saints who are on the earth, they are the excellent ones in whom is all my delight.</p>
@@ -53,13 +63,13 @@
 <p><b>12</b> He is like a lion that is greedy of his prey, as it were a young lion lurking in secret places.</p>
 <p><b>13</b> Arise, LORD, confront him. Cast him down. Deliver my soul from the wicked by your sword,</p>
 <p><b>14</b> from men by your hand, LORD, from men of the world, whose portion is in this life. You fill the belly of your cherished ones. Your sons have plenty, and they store up wealth for their children.</p>
-<p><b>15</b> As for me, I shall see your face in righteousness. I shall be satisfied, when I awake, with seeing your form.</p>
+<p><b>15</b> As for me, I shall see your face in righteousness. I shall be satisfied, when I awake, with seeing your form.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>22</h3>
-<p class="edition">World English Bible</p><p><b>1</b> My God, my God, why have you forsaken me? Why are you so far from helping me, and from the words of my groaning?</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>16, 17</span><span><i>☾</i>22</span></span><span class="one">22</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 22</h3><p><b>1</b> My God, my God, why have you forsaken me? Why are you so far from helping me, and from the words of my groaning?</p>
 <p><b>2</b> My God, I cry in the daytime, but you don’t answer; in the night season, and am not silent.</p>
 <p><b>3</b> But you are holy, you who inhabit the praises of Israel.</p>
 <p><b>4</b> Our fathers trusted in you. They trusted, and you delivered them.</p>
@@ -89,13 +99,13 @@
 <p><b>28</b> For the kingdom is the LORD’s. He is the ruler over the nations.</p>
 <p><b>29</b> All the rich ones of the earth shall eat and worship. All those who go down to the dust shall bow before him, even he who can’t keep his soul alive.</p>
 <p><b>30</b> Posterity shall serve him. Future generations shall be told about the Lord.</p>
-<p><b>31</b> They shall come and shall declare his righteousness to a people that shall be born, for he has done it.</p>
+<p><b>31</b> They shall come and shall declare his righteousness to a people that shall be born, for he has done it.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ruth 4:1-17</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now Boaz went up to the gate and sat down there. Behold, the near kinsman of whom Boaz spoke came by. Boaz said to him, “Come over here, friend, and sit down!” He came over, and sat down.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ruth 4:1-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ruth 4:1-17</h3><p><b>1</b> Now Boaz went up to the gate and sat down there. Behold, the near kinsman of whom Boaz spoke came by. Boaz said to him, “Come over here, friend, and sit down!” He came over, and sat down.</p>
 <p><b>2</b> Boaz took ten men of the elders of the city, and said, “Sit down here,” and they sat down.</p>
 <p><b>3</b> He said to the near kinsman, “Naomi, who has come back out of the country of Moab, is selling the parcel of land, which was our brother Elimelech’s.</p>
 <p><b>4</b> I thought I should tell you, saying, ‘Buy it before those who sit here, and before the elders of my people.’ If you will redeem it, redeem it; but if you will not redeem it, then tell me, that I may know. For there is no one to redeem it besides you; and I am after you.” He said, “I will redeem it.”</p>
@@ -111,13 +121,13 @@
 <p><b>14</b> The women said to Naomi, “Blessed be the LORD, who has not left you today without a near kinsman. Let his name be famous in Israel.</p>
 <p><b>15</b> He shall be to you a restorer of life and sustain you in your old age; for your daughter-in-law, who loves you, who is better to you than seven sons, has given birth to him.”</p>
 <p><b>16</b> Naomi took the child, laid him in her bosom, and became nurse to him.</p>
-<p><b>17</b> The women, her neighbors, gave him a name, saying, “A son is born to Naomi”. They named him Obed. He is the father of Jesse, the father of David.</p>
+<p><b>17</b> The women, her neighbors, gave him a name, saying, “A son is born to Naomi”. They named him Obed. He is the father of Jesse, the father of David.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Timothy 5:17-22(23-25)</h3>
-<p class="edition">World English Bible</p><p><b>17</b> Let the elders who rule well be counted worthy of double honor, especially those who labor in the word and in teaching.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Timothy 5:17-22(23-25)</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Timothy 5:17-22(23-25)</h3><p><b>17</b> Let the elders who rule well be counted worthy of double honor, especially those who labor in the word and in teaching.</p>
 <p><b>18</b> For the Scripture says, “You shall not muzzle the ox when it treads out the grain.” And, “The laborer is worthy of his wages.”</p>
 <p><b>19</b> Don’t receive an accusation against an elder except at the word of two or three witnesses.</p>
 <p><b>20</b> Those who sin, reprove in the sight of all, that the rest also may be in fear.</p>
@@ -125,13 +135,13 @@
 <p><b>22</b> Lay hands hastily on no one. Don’t be a participant in other people’s sins. Keep yourself pure.</p>
 <p><b>23</b> Be no longer a drinker of water only, but use a little wine for your stomach’s sake and your frequent infirmities.</p>
 <p><b>24</b> Some men’s sins are evident, preceding them to judgment, and some also follow later.</p>
-<p><b>25</b> In the same way also there are good works that are obvious, and those that are otherwise can’t be hidden.</p>
+<p><b>25</b> In the same way also there are good works that are obvious, and those that are otherwise can’t be hidden.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 14:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When he went into the house of one of the rulers of the Pharisees on a Sabbath to eat bread, they were watching him.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 14:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 14:1-11</h3><p><b>1</b> When he went into the house of one of the rulers of the Pharisees on a Sabbath to eat bread, they were watching him.</p>
 <p><b>2</b> Behold, a certain man who had dropsy was in front of him.</p>
 <p><b>3</b> Jesus, answering, spoke to the lawyers and Pharisees, saying, “Is it lawful to heal on the Sabbath?”</p>
 <p><b>4</b> But they were silent. He took him, and healed him, and let him go.</p>
@@ -141,13 +151,49 @@
 <p><b>8</b> “When you are invited by anyone to a wedding feast, don’t sit in the best seat, since perhaps someone more honorable than you might be invited by him,</p>
 <p><b>9</b> and he who invited both of you would come and tell you, ‘Make room for this person.’ Then you would begin, with shame, to take the lowest place.</p>
 <p><b>10</b> But when you are invited, go and sit in the lowest place, so that when he who invited you comes, he may tell you, ‘Friend, move up higher.’ Then you will be honored in the presence of all who sit at the table with you.</p>
-<p><b>11</b> For everyone who exalts himself will be humbled, and whoever humbles himself will be exalted.”</p>
+<p><b>11</b> For everyone who exalts himself will be humbled, and whoever humbles himself will be exalted.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

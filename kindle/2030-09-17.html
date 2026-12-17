@@ -7,26 +7,36 @@
   <title>Tuesday, September 17, 2030 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2030-09-17">Tuesday, September 17, 2030</time></h1>
-<p class="occasion">Week of Proper 19 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, because without you we are not able to please you, mercifully grant that your Holy Spirit may in all things direct and rule our hearts; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>61, 62</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>68:1-20(21-23)24-36</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Job 40:1; 41:1-11</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 16:6-15</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 12:9-19</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2030-09-17">Sep 17, 2030</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 19 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 61, 62"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>61, 62</strong></a>
+<a href="#evening" aria-label="Evening Psalms 68:1-20(21-23)24-36"><span class="single">Evening Psalms</span><strong><i>☾</i>68:1-20(21-23)24-36</strong></a>
+<a href="#first" aria-label="Old Testament Job 40:1; 41:1-11">Old Testament<strong>Job 40:1; 41:1-11</strong></a>
+<a href="#second" aria-label="New Testament Acts 16:6-15">New Testament<strong>Acts 16:6-15</strong></a>
+<a href="#gospel" aria-label="Gospel John 12:9-19">Gospel<strong>John 12:9-19</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 19</span></h2>
+
+<div class="text prayer"><p>O God, because without you we are not able to please you, mercifully grant that your Holy Spirit may in all things direct and rule our hearts; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>61, 62</h3>
-<p class="edition">World English Bible</p><h3>Psalm 61</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>61, 62</span><span><i>☾</i>68:1-20(21-23)24-36</span></span><span class="one">61, 62</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 61</h3>
 <p><b>1</b> Hear my cry, God. Listen to my prayer.</p>
 <p><b>2</b> From the end of the earth, I will call to you when my heart is overwhelmed. Lead me to the rock that is higher than I.</p>
 <p><b>3</b> For you have been a refuge for me, a strong tower from the enemy.</p>
@@ -47,13 +57,13 @@
 <p><b>9</b> Surely men of low degree are just a breath, and men of high degree are a lie. In the balances they will go up. They are together lighter than a breath.</p>
 <p><b>10</b> Don’t trust in oppression. Don’t become vain in robbery. If riches increase, don’t set your heart on them.</p>
 <p><b>11</b> God has spoken once; twice I have heard this, that power belongs to God.</p>
-<p><b>12</b> Also to you, Lord, belongs loving kindness, for you reward every man according to his work.</p>
+<p><b>12</b> Also to you, Lord, belongs loving kindness, for you reward every man according to his work.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>68:1-20(21-23)24-36</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Let God arise! Let his enemies be scattered! Let them who hate him also flee before him.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>61, 62</span><span><i>☾</i>68:1-20(21-23)24-36</span></span><span class="one">68:1-20(21-23)24-36</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 68:1-20(21-23)24-36</h3><p><b>1</b> Let God arise! Let his enemies be scattered! Let them who hate him also flee before him.</p>
 <p><b>2</b> As smoke is driven away, so drive them away. As wax melts before the fire, so let the wicked perish at the presence of God.</p>
 <p><b>3</b> But let the righteous be glad. Let them rejoice before God. Yes, let them rejoice with gladness.</p>
 <p><b>4</b> Sing to God! Sing praises to his name! Extol him who rides on the clouds: to the LORD, his name! Rejoice before him!</p>
@@ -87,13 +97,13 @@
 <p><b>32</b> Sing to God, you kingdoms of the earth! Sing praises to the Lord—Selah—</p>
 <p><b>33</b> to him who rides on the heaven of heavens, which are of old; behold, he utters his voice, a mighty voice.</p>
 <p><b>34</b> Ascribe strength to God! His excellency is over Israel, his strength is in the skies.</p>
-<p><b>35</b> You are awesome, God, in your sanctuaries. The God of Israel gives strength and power to his people. Praise be to God!</p>
+<p><b>35</b> You are awesome, God, in your sanctuaries. The God of Israel gives strength and power to his people. Praise be to God!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Job 40:1; 41:1-11</h3>
-<p class="edition">World English Bible</p><h3>Job 40</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Job 40:1; 41:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Job 40:1; 41:1-11</h3><h3>Job 40</h3>
 <p><b>1</b> Moreover the LORD answered Job,</p>
 <h3>Job 41</h3>
 <p><b>1</b> “Can you draw out Leviathan with a fish hook, or press down his tongue with a cord?</p>
@@ -106,13 +116,13 @@
 <p><b>8</b> Lay your hand on him. Remember the battle, and do so no more.</p>
 <p><b>9</b> Behold, the hope of him is in vain. Won’t one be cast down even at the sight of him?</p>
 <p><b>10</b> None is so fierce that he dare stir him up. Who then is he who can stand before me?</p>
-<p><b>11</b> Who has first given to me, that I should repay him? Everything under the heavens is mine.</p>
+<p><b>11</b> Who has first given to me, that I should repay him? Everything under the heavens is mine.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 16:6-15</h3>
-<p class="edition">World English Bible</p><p><b>6</b> When they had gone through the region of Phrygia and Galatia, they were forbidden by the Holy Spirit to speak the word in Asia.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 16:6-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 16:6-15</h3><p><b>6</b> When they had gone through the region of Phrygia and Galatia, they were forbidden by the Holy Spirit to speak the word in Asia.</p>
 <p><b>7</b> When they had come opposite Mysia, they tried to go into Bithynia, but the Spirit didn’t allow them.</p>
 <p><b>8</b> Passing by Mysia, they came down to Troas.</p>
 <p><b>9</b> A vision appeared to Paul in the night. There was a man of Macedonia standing, begging him and saying, “Come over into Macedonia and help us.”</p>
@@ -121,13 +131,13 @@
 <p><b>12</b> and from there to Philippi, which is a city of Macedonia, the foremost of the district, a Roman colony. We were staying some days in this city.</p>
 <p><b>13</b> On the Sabbath day we went outside of the city by a riverside, where we supposed there was a place of prayer, and we sat down and spoke to the women who had come together.</p>
 <p><b>14</b> A certain woman named Lydia, a seller of purple, of the city of Thyatira, one who worshiped God, heard us. The Lord opened her heart to listen to the things which were spoken by Paul.</p>
-<p><b>15</b> When she and her household were baptized, she begged us, saying, “If you have judged me to be faithful to the Lord, come into my house and stay.” So she persuaded us.</p>
+<p><b>15</b> When she and her household were baptized, she begged us, saying, “If you have judged me to be faithful to the Lord, come into my house and stay.” So she persuaded us.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 12:9-19</h3>
-<p class="edition">World English Bible</p><p><b>9</b> A large crowd therefore of the Jews learned that he was there; and they came, not for Jesus’ sake only, but that they might see Lazarus also, whom he had raised from the dead.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 12:9-19</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 12:9-19</h3><p><b>9</b> A large crowd therefore of the Jews learned that he was there; and they came, not for Jesus’ sake only, but that they might see Lazarus also, whom he had raised from the dead.</p>
 <p><b>10</b> But the chief priests conspired to put Lazarus to death also,</p>
 <p><b>11</b> because on account of him many of the Jews went away and believed in Jesus.</p>
 <p><b>12</b> On the next day a great multitude had come to the feast. When they heard that Jesus was coming to Jerusalem,</p>
@@ -137,13 +147,49 @@
 <p><b>16</b> His disciples didn’t understand these things at first, but when Jesus was glorified, then they remembered that these things were written about him, and that they had done these things to him.</p>
 <p><b>17</b> The multitude therefore that was with him when he called Lazarus out of the tomb and raised him from the dead was testifying about it.</p>
 <p><b>18</b> For this cause also the multitude went and met him, because they heard that he had done this sign.</p>
-<p><b>19</b> The Pharisees therefore said among themselves, “See how you accomplish nothing. Behold, the world has gone after him.”</p>
+<p><b>19</b> The Pharisees therefore said among themselves, “See how you accomplish nothing. Behold, the world has gone after him.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

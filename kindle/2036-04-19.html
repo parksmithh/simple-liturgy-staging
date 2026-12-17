@@ -7,26 +7,36 @@
   <title>Saturday, April 19, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-04-19">Saturday, April 19, 2036</time></h1>
-<p class="occasion">Easter Week · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>We thank you, heavenly Father, that you have delivered us from the dominion of sin and death and brought us into the kingdom of your Son; and we pray that, as by his death he has recalled us to life, so by his love he may raise us to eternal joys; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and forever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>145</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>104</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Exodus 13:17-14:4</strong></a>
-<a href="#second"><span>New Testament</span> <strong>2 Corinthians 4:16-5:10</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 12:18-27</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2036-04-19">Apr 19, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Easter Week · Y2</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 145"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>145</strong></a>
+<a href="#evening" aria-label="Evening Psalms 104"><span class="single">Evening Psalms</span><strong><i>☾</i>104</strong></a>
+<a href="#first" aria-label="Old Testament Exodus 13:17-14:4">Old Testament<strong>Exodus 13:17-14:4</strong></a>
+<a href="#second" aria-label="New Testament 2 Corinthians 4:16-5:10">New Testament<strong>2 Corinthians 4:16-5:10</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 12:18-27">Gospel<strong>Mark 12:18-27</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Saturday in Easter Week</span></h2>
+
+<div class="text prayer"><p>We thank you, heavenly Father, that you have delivered us from the dominion of sin and death and brought us into the kingdom of your Son; and we pray that, as by his death he has recalled us to life, so by his love he may raise us to eternal joys; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and forever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>145</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I will exalt you, my God, the King. I will praise your name forever and ever.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>145</span><span><i>☾</i>104</span></span><span class="one">145</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 145</h3><p><b>1</b> I will exalt you, my God, the King. I will praise your name forever and ever.</p>
 <p><b>2</b> Every day I will praise you. I will extol your name forever and ever.</p>
 <p><b>3</b> Great is the LORD, and greatly to be praised! His greatness is unsearchable.</p>
 <p><b>4</b> One generation will commend your works to another, and will declare your mighty acts.</p>
@@ -46,13 +56,13 @@
 <p><b>18</b> The LORD is near to all those who call on him, to all who call on him in truth.</p>
 <p><b>19</b> He will fulfill the desire of those who fear him. He also will hear their cry, and will save them.</p>
 <p><b>20</b> The LORD preserves all those who love him, but he will destroy all the wicked.</p>
-<p><b>21</b> My mouth will speak the praise of the LORD. Let all flesh bless his holy name forever and ever.</p>
+<p><b>21</b> My mouth will speak the praise of the LORD. Let all flesh bless his holy name forever and ever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>104</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Bless the LORD, my soul. The LORD, my God, you are very great. You are clothed with honor and majesty.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>145</span><span><i>☾</i>104</span></span><span class="one">104</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 104</h3><p><b>1</b> Bless the LORD, my soul. The LORD, my God, you are very great. You are clothed with honor and majesty.</p>
 <p><b>2</b> He covers himself with light as with a garment. He stretches out the heavens like a curtain.</p>
 <p><b>3</b> He lays the beams of his rooms in the waters. He makes the clouds his chariot. He walks on the wings of the wind.</p>
 <p><b>4</b> He makes his messengers winds, and his servants flames of fire.</p>
@@ -86,13 +96,13 @@
 <p><b>32</b> He looks at the earth, and it trembles. He touches the mountains, and they smoke.</p>
 <p><b>33</b> I will sing to the LORD as long as I live. I will sing praise to my God while I have any being.</p>
 <p><b>34</b> Let my meditation be sweet to him. I will rejoice in the LORD.</p>
-<p><b>35</b> Let sinners be consumed out of the earth. Let the wicked be no more. Bless the LORD, my soul. Praise the LORD!</p>
+<p><b>35</b> Let sinners be consumed out of the earth. Let the wicked be no more. Bless the LORD, my soul. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Exodus 13:17-14:4</h3>
-<p class="edition">World English Bible</p><h3>Exodus 13</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Exodus 13:17-14:4</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Exodus 13:17-14:4</h3><h3>Exodus 13</h3>
 <p><b>17</b> When Pharaoh had let the people go, God didn’t lead them by the way of the land of the Philistines, although that was near; for God said, “Lest perhaps the people change their minds when they see war, and they return to Egypt”;</p>
 <p><b>18</b> but God led the people around by the way of the wilderness by the Red Sea; and the children of Israel went up armed out of the land of Egypt.</p>
 <p><b>19</b> Moses took the bones of Joseph with him, for he had made the children of Israel swear, saying, “God will surely visit you, and you shall carry up my bones away from here with you.”</p>
@@ -103,13 +113,13 @@
 <p><b>1</b> The LORD spoke to Moses, saying,</p>
 <p><b>2</b> “Speak to the children of Israel, that they turn back and encamp before Pihahiroth, between Migdol and the sea, before Baal Zephon. You shall encamp opposite it by the sea.</p>
 <p><b>3</b> Pharaoh will say of the children of Israel, ‘They are entangled in the land. The wilderness has shut them in.’</p>
-<p><b>4</b> I will harden Pharaoh’s heart, and he will follow after them; and I will get honor over Pharaoh, and over all his armies; and the Egyptians shall know that I am the LORD.” They did so.</p>
+<p><b>4</b> I will harden Pharaoh’s heart, and he will follow after them; and I will get honor over Pharaoh, and over all his armies; and the Egyptians shall know that I am the LORD.” They did so.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>2 Corinthians 4:16-5:10</h3>
-<p class="edition">World English Bible</p><h3>2 Corinthians 4</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">2 Corinthians 4:16-5:10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Corinthians 4:16-5:10</h3><h3>2 Corinthians 4</h3>
 <p><b>16</b> Therefore we don’t faint, but though our outward person is decaying, yet our inward person is renewed day by day.</p>
 <p><b>17</b> For our light affliction, which is for the moment, works for us more and more exceedingly an eternal weight of glory,</p>
 <p><b>18</b> while we don’t look at the things which are seen, but at the things which are not seen. For the things which are seen are temporal, but the things which are not seen are eternal.</p>
@@ -123,13 +133,13 @@
 <p><b>7</b> for we walk by faith, not by sight.</p>
 <p><b>8</b> We are courageous, I say, and are willing rather to be absent from the body and to be at home with the Lord.</p>
 <p><b>9</b> Therefore also we make it our aim, whether at home or absent, to be well pleasing to him.</p>
-<p><b>10</b> For we must all be revealed before the judgment seat of Christ that each one may receive the things in the body according to what he has done, whether good or bad.</p>
+<p><b>10</b> For we must all be revealed before the judgment seat of Christ that each one may receive the things in the body according to what he has done, whether good or bad.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 12:18-27</h3>
-<p class="edition">World English Bible</p><p><b>18</b> Some Sadducees, who say that there is no resurrection, came to him. They asked him, saying,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 12:18-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 12:18-27</h3><p><b>18</b> Some Sadducees, who say that there is no resurrection, came to him. They asked him, saying,</p>
 <p><b>19</b> “Teacher, Moses wrote to us, ‘If a man’s brother dies and leaves a wife behind him, and leaves no children, that his brother should take his wife and raise up offspring for his brother.’</p>
 <p><b>20</b> There were seven brothers. The first took a wife, and dying left no offspring.</p>
 <p><b>21</b> The second took her, and died, leaving no children behind him. The third likewise;</p>
@@ -138,13 +148,49 @@
 <p><b>24</b> Jesus answered them, “Isn’t this because you are mistaken, not knowing the Scriptures nor the power of God?</p>
 <p><b>25</b> For when they will rise from the dead, they neither marry nor are given in marriage, but are like angels in heaven.</p>
 <p><b>26</b> But about the dead, that they are raised, haven’t you read in the book of Moses about the Bush, how God spoke to him, saying, ‘I am the God of Abraham, the God of Isaac, and the God of Jacob’?</p>
-<p><b>27</b> He is not the God of the dead, but of the living. You are therefore badly mistaken.”</p>
+<p><b>27</b> He is not the God of the dead, but of the living. You are therefore badly mistaken.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Wednesday, August 8, 2035 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2035-08-08">Wednesday, August 8, 2035</time></h1>
-<p class="occasion">Week of Proper 13 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Let your continual mercy, O Lord, cleanse and defend your Church; and, because it cannot continue in safety without your help, protect and govern it always by your goodness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:97-120</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>81, 82</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>2 Samuel 9:1-13</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 19:1-10</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 8:34-9:1</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2035-08-08">Aug 8, 2035</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 13 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:97-120"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:97-120</strong></a>
+<a href="#evening" aria-label="Evening Psalms 81, 82"><span class="single">Evening Psalms</span><strong><i>☾</i>81, 82</strong></a>
+<a href="#first" aria-label="Old Testament 2 Samuel 9:1-13">Old Testament<strong>2 Samuel 9:1-13</strong></a>
+<a href="#second" aria-label="New Testament Acts 19:1-10">New Testament<strong>Acts 19:1-10</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 8:34-9:1">Gospel<strong>Mark 8:34-9:1</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 13</span></h2>
+
+<div class="text prayer"><p>Let your continual mercy, O Lord, cleanse and defend your Church; and, because it cannot continue in safety without your help, protect and govern it always by your goodness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:97-120</h3>
-<p class="edition">World English Bible</p><p><b>97</b> How I love your law! It is my meditation all day.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:97-120</span><span><i>☾</i>81, 82</span></span><span class="one">119:97-120</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:97-120</h3><p><b>97</b> How I love your law! It is my meditation all day.</p>
 <p><b>98</b> Your commandments make me wiser than my enemies, for your commandments are always with me.</p>
 <p><b>99</b> I have more understanding than all my teachers, for your testimonies are my meditation.</p>
 <p><b>100</b> I understand more than the aged, because I have kept your precepts.</p>
@@ -49,13 +59,13 @@
 <p><b>117</b> Hold me up, and I will be safe, and will have respect for your statutes continually.</p>
 <p><b>118</b> You reject all those who stray from your statutes, for their deceit is in vain.</p>
 <p><b>119</b> You put away all the wicked of the earth like dross. Therefore I love your testimonies.</p>
-<p><b>120</b> My flesh trembles for fear of you. I am afraid of your judgments.</p>
+<p><b>120</b> My flesh trembles for fear of you. I am afraid of your judgments.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>81, 82</h3>
-<p class="edition">World English Bible</p><h3>Psalm 81</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:97-120</span><span><i>☾</i>81, 82</span></span><span class="one">81, 82</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 81</h3>
 <p><b>1</b> Sing aloud to God, our strength! Make a joyful shout to the God of Jacob!</p>
 <p><b>2</b> Raise a song, and bring here the tambourine, the pleasant lyre with the harp.</p>
 <p><b>3</b> Blow the trumpet at the New Moon, at the full moon, on our feast day.</p>
@@ -80,13 +90,13 @@
 <p><b>5</b> They don’t know, neither do they understand. They walk back and forth in darkness. All the foundations of the earth are shaken.</p>
 <p><b>6</b> I said, “You are gods, all of you are sons of the Most High.</p>
 <p><b>7</b> Nevertheless you shall die like men, and fall like one of the rulers.”</p>
-<p><b>8</b> Arise, God, judge the earth, for you inherit all of the nations.</p>
+<p><b>8</b> Arise, God, judge the earth, for you inherit all of the nations.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>2 Samuel 9:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> David said, “Is there yet any who is left of Saul’s house, that I may show him kindness for Jonathan’s sake?”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">2 Samuel 9:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Samuel 9:1-13</h3><p><b>1</b> David said, “Is there yet any who is left of Saul’s house, that I may show him kindness for Jonathan’s sake?”</p>
 <p><b>2</b> There was of Saul’s house a servant whose name was Ziba, and they called him to David; and the king said to him, “Are you Ziba?” He said, “I am your servant.”</p>
 <p><b>3</b> The king said, “Is there not yet any of Saul’s house, that I may show the kindness of God to him?” Ziba said to the king, “Jonathan still has a son, who is lame in his feet.”</p>
 <p><b>4</b> The king said to him, “Where is he?” Ziba said to the king, “Behold, he is in the house of Machir the son of Ammiel, in Lo Debar.”</p>
@@ -98,13 +108,13 @@
 <p><b>10</b> Till the land for him—you, your sons, and your servants. Bring in the harvest, that your master’s son may have bread to eat; but Mephibosheth your master’s son will always eat bread at my table.” Now Ziba had fifteen sons and twenty servants.</p>
 <p><b>11</b> Then Ziba said to the king, “According to all that my lord the king commands his servant, so your servant will do.” So Mephibosheth ate at the king’s table like one of the king’s sons.</p>
 <p><b>12</b> Mephibosheth had a young son, whose name was Mica. All who lived in Ziba’s house were servants to Mephibosheth.</p>
-<p><b>13</b> So Mephibosheth lived in Jerusalem, for he ate continually at the king’s table. He was lame in both his feet.</p>
+<p><b>13</b> So Mephibosheth lived in Jerusalem, for he ate continually at the king’s table. He was lame in both his feet.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 19:1-10</h3>
-<p class="edition">World English Bible</p><p><b>1</b> While Apollos was at Corinth, Paul, having passed through the upper country, came to Ephesus and found certain disciples.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 19:1-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 19:1-10</h3><p><b>1</b> While Apollos was at Corinth, Paul, having passed through the upper country, came to Ephesus and found certain disciples.</p>
 <p><b>2</b> He said to them, “Did you receive the Holy Spirit when you believed?” They said to him, “No, we haven’t even heard that there is a Holy Spirit.”</p>
 <p><b>3</b> He said, “Into what then were you baptized?” They said, “Into John’s baptism.”</p>
 <p><b>4</b> Paul said, “John indeed baptized with the baptism of repentance, saying to the people that they should believe in the one who would come after him, that is, in Christ Jesus.”</p>
@@ -113,26 +123,62 @@
 <p><b>7</b> They were about twelve men in all.</p>
 <p><b>8</b> He entered into the synagogue and spoke boldly for a period of three months, reasoning and persuading about the things concerning God’s Kingdom.</p>
 <p><b>9</b> But when some were hardened and disobedient, speaking evil of the Way before the multitude, he departed from them and separated the disciples, reasoning daily in the school of Tyrannus.</p>
-<p><b>10</b> This continued for two years, so that all those who lived in Asia heard the word of the Lord Jesus, both Jews and Greeks.</p>
+<p><b>10</b> This continued for two years, so that all those who lived in Asia heard the word of the Lord Jesus, both Jews and Greeks.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 8:34-9:1</h3>
-<p class="edition">World English Bible</p><h3>Mark 8</h3>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 8:34-9:1</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 8:34-9:1</h3><h3>Mark 8</h3>
 <p><b>34</b> He called the multitude to himself with his disciples and said to them, “Whoever wants to come after me, let him deny himself, and take up his cross, and follow me.</p>
 <p><b>35</b> For whoever wants to save his life will lose it; and whoever will lose his life for my sake and the sake of the Good News will save it.</p>
 <p><b>36</b> For what does it profit a man to gain the whole world and forfeit his life?</p>
 <p><b>37</b> For what will a man give in exchange for his life?</p>
 <p><b>38</b> For whoever will be ashamed of me and of my words in this adulterous and sinful generation, the Son of Man also will be ashamed of him when he comes in his Father’s glory with the holy angels.”</p>
 <h3>Mark 9</h3>
-<p><b>1</b> He said to them, “Most certainly I tell you, there are some standing here who will in no way taste death until they see God’s Kingdom come with power.”</p>
+<p><b>1</b> He said to them, “Most certainly I tell you, there are some standing here who will in no way taste death until they see God’s Kingdom come with power.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

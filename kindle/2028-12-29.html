@@ -7,26 +7,36 @@
   <title>Friday, December 29, 2028 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2028-12-29">Friday, December 29, 2028</time></h1>
-<p class="occasion">Christmas and Following · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, you make us glad by the yearly festival of the birth of your only Son Jesus Christ: Grant that we, who joyfully receive him as our Redeemer, may with sure confidence behold him when he comes to be our Judge; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>18:1-20</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>18:21-50*</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 12:1-6</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 1:1-8</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 7:37-52</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2028-12-29">Dec 29, 2028</time><span id="office"></span></a></h1>
+<p class="occasion">Christmas and Following · Y1</p>
+<img class="icon" src="lit-23-christmas-day.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 18:1-20"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>18:1-20</strong></a>
+<a href="#evening" aria-label="Evening Psalms 18:21-50*"><span class="single">Evening Psalms</span><strong><i>☾</i>18:21-50*</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 12:1-6">Old Testament<strong>Isaiah 12:1-6</strong></a>
+<a href="#second" aria-label="New Testament Revelation 1:1-8">New Testament<strong>Revelation 1:1-8</strong></a>
+<a href="#gospel" aria-label="Gospel John 7:37-52">Gospel<strong>John 7:37-52</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for The Nativity of Our Lord: Christmas Day</span></h2>
+
+<div class="text prayer"><p>O God, you make us glad by the yearly festival of the birth of your only Son Jesus Christ: Grant that we, who joyfully receive him as our Redeemer, may with sure confidence behold him when he comes to be our Judge; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>18:1-20</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I love you, LORD, my strength.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>18:1-20</span><span><i>☾</i>18:21-50*</span></span><span class="one">18:1-20</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 18:1-20</h3><p><b>1</b> I love you, LORD, my strength.</p>
 <p><b>2</b> The LORD is my rock, my fortress, and my deliverer; my God, my rock, in whom I take refuge; my shield, and the horn of my salvation, my high tower.</p>
 <p><b>3</b> I call on the LORD, who is worthy to be praised; and I am saved from my enemies.</p>
 <p><b>4</b> The cords of death surrounded me. The floods of ungodliness made me afraid.</p>
@@ -45,13 +55,13 @@
 <p><b>17</b> He delivered me from my strong enemy, from those who hated me; for they were too mighty for me.</p>
 <p><b>18</b> They came on me in the day of my calamity, but the LORD was my support.</p>
 <p><b>19</b> He brought me out also into a large place. He delivered me, because he delighted in me.</p>
-<p><b>20</b> The LORD has rewarded me according to my righteousness. According to the cleanness of my hands, he has recompensed me.</p>
+<p><b>20</b> The LORD has rewarded me according to my righteousness. According to the cleanness of my hands, he has recompensed me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>18:21-50*</h3>
-<p class="edition">World English Bible</p><p><b>21</b> For I have kept the ways of the LORD, and have not wickedly departed from my God.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>18:1-20</span><span><i>☾</i>18:21-50*</span></span><span class="one">18:21-50*</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 18:21-50*</h3><p><b>21</b> For I have kept the ways of the LORD, and have not wickedly departed from my God.</p>
 <p><b>22</b> For all his ordinances were before me. I didn’t put away his statutes from me.</p>
 <p><b>23</b> I was also blameless with him. I kept myself from my iniquity.</p>
 <p><b>24</b> Therefore the LORD has rewarded me according to my righteousness, according to the cleanness of my hands in his eyesight.</p>
@@ -80,37 +90,37 @@
 <p><b>47</b> even the God who executes vengeance for me, and subdues peoples under me.</p>
 <p><b>48</b> He rescues me from my enemies. Yes, you lift me up above those who rise up against me. You deliver me from the violent man.</p>
 <p><b>49</b> Therefore I will give thanks to you, LORD, among the nations, and will sing praises to your name.</p>
-<p><b>50</b> He gives great deliverance to his king, and shows loving kindness to his anointed, to David and to his offspring, forever more.</p>
+<p><b>50</b> He gives great deliverance to his king, and shows loving kindness to his anointed, to David and to his offspring, forever more.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 12:1-6</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In that day you will say, “I will give thanks to you, the LORD; for though you were angry with me, your anger has turned away and you comfort me.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 12:1-6</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 12:1-6</h3><p><b>1</b> In that day you will say, “I will give thanks to you, the LORD; for though you were angry with me, your anger has turned away and you comfort me.</p>
 <p><b>2</b> Behold, God is my salvation. I will trust, and will not be afraid; for the LORD, the LORD, is my strength and song; and he has become my salvation.”</p>
 <p><b>3</b> Therefore with joy you will draw water out of the wells of salvation.</p>
 <p><b>4</b> In that day you will say, “Give thanks to the LORD! Call on his name! Declare his doings among the peoples! Proclaim that his name is exalted!</p>
 <p><b>5</b> Sing to the LORD, for he has done excellent things! Let this be known in all the earth!</p>
-<p><b>6</b> Cry aloud and shout, you inhabitant of Zion, for the Holy One of Israel is great among you!”</p>
+<p><b>6</b> Cry aloud and shout, you inhabitant of Zion, for the Holy One of Israel is great among you!”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 1:1-8</h3>
-<p class="edition">World English Bible</p><p><b>1</b> This is the Revelation of Jesus Christ, which God gave him to show to his servants the things which must happen soon, which he sent and made known by his angel to his servant, John,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 1:1-8</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 1:1-8</h3><p><b>1</b> This is the Revelation of Jesus Christ, which God gave him to show to his servants the things which must happen soon, which he sent and made known by his angel to his servant, John,</p>
 <p><b>2</b> who testified to God’s word and of the testimony of Jesus Christ, about everything that he saw.</p>
 <p><b>3</b> Blessed is he who reads and those who hear the words of the prophecy, and keep the things that are written in it, for the time is near.</p>
 <p><b>4</b> John, to the seven assemblies that are in Asia: Grace to you and peace from God, who is and who was and who is to come; and from the seven Spirits who are before his throne;</p>
 <p><b>5</b> and from Jesus Christ, the faithful witness, the firstborn of the dead, and the ruler of the kings of the earth. To him who loves us, and washed us from our sins by his blood—</p>
 <p><b>6</b> and he made us to be a Kingdom, priests to his God and Father—to him be the glory and the dominion forever and ever. Amen.</p>
 <p><b>7</b> Behold, he is coming with the clouds, and every eye will see him, including those who pierced him. All the tribes of the earth will mourn over him. Even so, Amen.</p>
-<p><b>8</b> “I am the Alpha and the Omega,” says the Lord God, “who is and who was and who is to come, the Almighty.”</p>
+<p><b>8</b> “I am the Alpha and the Omega,” says the Lord God, “who is and who was and who is to come, the Almighty.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 7:37-52</h3>
-<p class="edition">World English Bible</p><p><b>37</b> Now on the last and greatest day of the feast, Jesus stood and cried out, “If anyone is thirsty, let him come to me and drink!</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 7:37-52</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 7:37-52</h3><p><b>37</b> Now on the last and greatest day of the feast, Jesus stood and cried out, “If anyone is thirsty, let him come to me and drink!</p>
 <p><b>38</b> He who believes in me, as the Scripture has said, from within him will flow rivers of living water.”</p>
 <p><b>39</b> But he said this about the Spirit, which those believing in him were to receive. For the Holy Spirit was not yet given, because Jesus wasn’t yet glorified.</p>
 <p><b>40</b> Many of the multitude therefore, when they heard these words, said, “This is truly the prophet.”</p>
@@ -125,13 +135,49 @@
 <p><b>49</b> But this multitude that doesn’t know the law is cursed.”</p>
 <p><b>50</b> Nicodemus (he who came to him by night, being one of them) said to them,</p>
 <p><b>51</b> “Does our law judge a man unless it first hears from him personally and knows what he does?”</p>
-<p><b>52</b> They answered him, “Are you also from Galilee? Search and see that no prophet has arisen out of Galilee.”</p>
+<p><b>52</b> They answered him, “Are you also from Galilee? Search and see that no prophet has arisen out of Galilee.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

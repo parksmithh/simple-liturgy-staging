@@ -7,26 +7,36 @@
   <title>Wednesday, February 26, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-02-26">Wednesday, February 26, 2025</time></h1>
-<p class="occasion">Week of 7 Epiphany · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O Lord, you have taught us that without love whatever we do is worth nothing; Send your Holy Spirit and pour into our hearts your greatest gift, which is love, the true bond of peace and of all virtue, without which whoever lives is accounted dead before you. Grant this for the sake of your only Son Jesus Christ, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:145-176</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>128, 129, 130</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ruth 2:1-13</strong></a>
-<a href="#second"><span>New Testament</span> <strong>2 Corinthians 1:23-2:17</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 5:21-26</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2025-02-26">Feb 26, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 7 Epiphany · Y1</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:145-176"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:145-176</strong></a>
+<a href="#evening" aria-label="Evening Psalms 128, 129, 130"><span class="single">Evening Psalms</span><strong><i>☾</i>128, 129, 130</strong></a>
+<a href="#first" aria-label="Old Testament Ruth 2:1-13">Old Testament<strong>Ruth 2:1-13</strong></a>
+<a href="#second" aria-label="New Testament 2 Corinthians 1:23-2:17">New Testament<strong>2 Corinthians 1:23-2:17</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 5:21-26">Gospel<strong>Matthew 5:21-26</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Seventh Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>O Lord, you have taught us that without love whatever we do is worth nothing; Send your Holy Spirit and pour into our hearts your greatest gift, which is love, the true bond of peace and of all virtue, without which whoever lives is accounted dead before you. Grant this for the sake of your only Son Jesus Christ, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:145-176</h3>
-<p class="edition">World English Bible</p><p><b>145</b> I have called with my whole heart. Answer me, LORD! I will keep your statutes.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:145-176</span><span><i>☾</i>128, 129, 130</span></span><span class="one">119:145-176</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:145-176</h3><p><b>145</b> I have called with my whole heart. Answer me, LORD! I will keep your statutes.</p>
 <p><b>146</b> I have called to you. Save me! I will obey your statutes.</p>
 <p><b>147</b> I rise before dawn and cry for help. I put my hope in your words.</p>
 <p><b>148</b> My eyes stay open through the night watches, that I might meditate on your word.</p>
@@ -57,13 +67,13 @@
 <p><b>173</b> Let your hand be ready to help me, for I have chosen your precepts.</p>
 <p><b>174</b> I have longed for your salvation, LORD. Your law is my delight.</p>
 <p><b>175</b> Let my soul live, that I may praise you. Let your ordinances help me.</p>
-<p><b>176</b> I have gone astray like a lost sheep. Seek your servant, for I don’t forget your commandments.</p>
+<p><b>176</b> I have gone astray like a lost sheep. Seek your servant, for I don’t forget your commandments.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>128, 129, 130</h3>
-<p class="edition">World English Bible</p><h3>Psalm 128</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:145-176</span><span><i>☾</i>128, 129, 130</span></span><span class="one">128, 129, 130</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 128</h3>
 <p><b>1</b> Blessed is everyone who fears the LORD, who walks in his ways.</p>
 <p><b>2</b> For you will eat the labor of your hands. You will be happy, and it will be well with you.</p>
 <p><b>3</b> Your wife will be as a fruitful vine in the innermost parts of your house, your children like olive shoots around your table.</p>
@@ -87,13 +97,13 @@
 <p><b>5</b> I wait for the LORD. My soul waits. I hope in his word.</p>
 <p><b>6</b> My soul longs for the Lord more than watchmen long for the morning, more than watchmen for the morning.</p>
 <p><b>7</b> Israel, hope in the LORD, for there is loving kindness with the LORD. Abundant redemption is with him.</p>
-<p><b>8</b> He will redeem Israel from all their sins.</p>
+<p><b>8</b> He will redeem Israel from all their sins.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ruth 2:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Naomi had a relative of her husband’s, a mighty man of wealth, of the family of Elimelech, and his name was Boaz.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ruth 2:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ruth 2:1-13</h3><p><b>1</b> Naomi had a relative of her husband’s, a mighty man of wealth, of the family of Elimelech, and his name was Boaz.</p>
 <p><b>2</b> Ruth the Moabitess said to Naomi, “Let me now go to the field, and glean among the ears of grain after him in whose sight I find favor.” She said to her, “Go, my daughter.”</p>
 <p><b>3</b> She went, and came and gleaned in the field after the reapers; and she happened to come to the portion of the field belonging to Boaz, who was of the family of Elimelech.</p>
 <p><b>4</b> Behold, Boaz came from Bethlehem, and said to the reapers, “May the LORD be with you.” They answered him, “May the LORD bless you.”</p>
@@ -105,13 +115,13 @@
 <p><b>10</b> Then she fell on her face and bowed herself to the ground, and said to him, “Why have I found favor in your sight, that you should take knowledge of me, since I am a foreigner?”</p>
 <p><b>11</b> Boaz answered her, “I have been told all about what you have done for your mother-in-law since the death of your husband, and how you have left your father, your mother, and the land of your birth, and have come to a people that you didn’t know before.</p>
 <p><b>12</b> May the LORD repay your work, and a full reward be given to you from the LORD, the God of Israel, under whose wings you have come to take refuge.”</p>
-<p><b>13</b> Then she said, “Let me find favor in your sight, my lord, because you have comforted me, and because you have spoken kindly to your servant, though I am not as one of your servants.”</p>
+<p><b>13</b> Then she said, “Let me find favor in your sight, my lord, because you have comforted me, and because you have spoken kindly to your servant, though I am not as one of your servants.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>2 Corinthians 1:23-2:17</h3>
-<p class="edition">World English Bible</p><h3>2 Corinthians 1</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">2 Corinthians 1:23-2:17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Corinthians 1:23-2:17</h3><h3>2 Corinthians 1</h3>
 <p><b>23</b> But I call God for a witness to my soul, that to spare you, I didn’t come to Corinth.</p>
 <p><b>24</b> We don’t control your faith, but are fellow workers with you for your joy. For you stand firm in faith.</p>
 <h3>2 Corinthians 2</h3>
@@ -131,24 +141,60 @@
 <p><b>14</b> Now thanks be to God who always leads us in triumph in Christ, and reveals through us the sweet aroma of his knowledge in every place.</p>
 <p><b>15</b> For we are a sweet aroma of Christ to God in those who are being saved and in those who perish:</p>
 <p><b>16</b> to the one a stench from death to death, to the other a sweet aroma from life to life. Who is sufficient for these things?</p>
-<p><b>17</b> For we are not as so many, peddling the word of God. But as of sincerity, but as of God, in the sight of God, we speak in Christ.</p>
+<p><b>17</b> For we are not as so many, peddling the word of God. But as of sincerity, but as of God, in the sight of God, we speak in Christ.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 5:21-26</h3>
-<p class="edition">World English Bible</p><p><b>21</b> “You have heard that it was said to the ancient ones, ‘You shall not murder;’ and ‘Whoever murders will be in danger of the judgment.’</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 5:21-26</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 5:21-26</h3><p><b>21</b> “You have heard that it was said to the ancient ones, ‘You shall not murder;’ and ‘Whoever murders will be in danger of the judgment.’</p>
 <p><b>22</b> But I tell you that everyone who is angry with his brother without a cause will be in danger of the judgment. Whoever says to his brother, ‘Raca!’ will be in danger of the council. Whoever says, ‘You fool!’ will be in danger of the fire of Gehenna.</p>
 <p><b>23</b> “If therefore you are offering your gift at the altar, and there remember that your brother has anything against you,</p>
 <p><b>24</b> leave your gift there before the altar, and go your way. First be reconciled to your brother, and then come and offer your gift.</p>
 <p><b>25</b> Agree with your adversary quickly while you are with him on the way; lest perhaps the prosecutor deliver you to the judge, and the judge deliver you to the officer, and you be cast into prison.</p>
-<p><b>26</b> Most certainly I tell you, you shall by no means get out of there until you have paid the last penny.</p>
+<p><b>26</b> Most certainly I tell you, you shall by no means get out of there until you have paid the last penny.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

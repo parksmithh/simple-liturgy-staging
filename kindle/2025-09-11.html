@@ -7,26 +7,36 @@
   <title>Thursday, September 11, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-09-11">Thursday, September 11, 2025</time></h1>
-<p class="occasion">Week of Proper 18 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Grant us, O Lord, to trust in you with all our hearts; for, as you always resist the proud who confide in their own strength, so you never forsake those who make their boast of your mercy; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>50</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>[59, 60] or 93, 96</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Kings 18:1-19</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Philippians 2:12-30</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 2:13-23</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2025-09-11">Sep 11, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 18 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 50"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>50</strong></a>
+<a href="#evening" aria-label="Evening Psalms [59, 60] or 93, 96"><span class="single">Evening Psalms</span><strong><i>☾</i>[59, 60] or 93, 96</strong></a>
+<a href="#first" aria-label="Old Testament 1 Kings 18:1-19">Old Testament<strong>1 Kings 18:1-19</strong></a>
+<a href="#second" aria-label="New Testament Philippians 2:12-30">New Testament<strong>Philippians 2:12-30</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 2:13-23">Gospel<strong>Matthew 2:13-23</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 18</span></h2>
+
+<div class="text prayer"><p>Grant us, O Lord, to trust in you with all our hearts; for, as you always resist the proud who confide in their own strength, so you never forsake those who make their boast of your mercy; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>50</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The Mighty One, God, the LORD, speaks, and calls the earth from sunrise to sunset.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>50</span><span><i>☾</i>[59, 60] or 93, 96</span></span><span class="one">50</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 50</h3><p><b>1</b> The Mighty One, God, the LORD, speaks, and calls the earth from sunrise to sunset.</p>
 <p><b>2</b> Out of Zion, the perfection of beauty, God shines out.</p>
 <p><b>3</b> Our God comes, and does not keep silent. A fire devours before him. It is very stormy around him.</p>
 <p><b>4</b> He calls to the heavens above, to the earth, that he may judge his people:</p>
@@ -48,13 +58,13 @@
 <p><b>20</b> You sit and speak against your brother. You slander your own mother’s son.</p>
 <p><b>21</b> You have done these things, and I kept silent. You thought that I was just like you. I will rebuke you, and accuse you in front of your eyes.</p>
 <p><b>22</b> “Now consider this, you who forget God, lest I tear you into pieces, and there be no one to deliver.</p>
-<p><b>23</b> Whoever offers the sacrifice of thanksgiving glorifies me, and prepares his way so that I will show God’s salvation to him.”</p>
+<p><b>23</b> Whoever offers the sacrifice of thanksgiving glorifies me, and prepares his way so that I will show God’s salvation to him.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>[59, 60] or 93, 96</h3>
-<p class="edition">World English Bible</p><h3>Psalm 59</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>50</span><span><i>☾</i>[59, 60] or 93, 96</span></span><span class="one">[59, 60] or 93, 96</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 59</h3>
 <p><b>1</b> Deliver me from my enemies, my God. Set me on high from those who rise up against me.</p>
 <p><b>2</b> Deliver me from the workers of iniquity. Save me from the bloodthirsty men.</p>
 <p><b>3</b> For, behold, they lie in wait for my soul. The mighty gather themselves together against me, not for my disobedience, nor for my sin, LORD.</p>
@@ -98,13 +108,13 @@
 <p><b>10</b> Say among the nations, “The LORD reigns.” The world is also established. It can’t be moved. He will judge the peoples with equity.</p>
 <p><b>11</b> Let the heavens be glad, and let the earth rejoice. Let the sea roar, and its fullness!</p>
 <p><b>12</b> Let the field and all that is in it exult! Then all the trees of the woods shall sing for joy</p>
-<p><b>13</b> before the LORD; for he comes, for he comes to judge the earth. He will judge the world with righteousness, the peoples with his truth.</p>
+<p><b>13</b> before the LORD; for he comes, for he comes to judge the earth. He will judge the world with righteousness, the peoples with his truth.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Kings 18:1-19</h3>
-<p class="edition">World English Bible</p><p><b>1</b> After many days, the LORD’s word came to Elijah, in the third year, saying, “Go, show yourself to Ahab; and I will send rain on the earth.”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Kings 18:1-19</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Kings 18:1-19</h3><p><b>1</b> After many days, the LORD’s word came to Elijah, in the third year, saying, “Go, show yourself to Ahab; and I will send rain on the earth.”</p>
 <p><b>2</b> Elijah went to show himself to Ahab. The famine was severe in Samaria.</p>
 <p><b>3</b> Ahab called Obadiah, who was over the household. (Now Obadiah feared the LORD greatly;</p>
 <p><b>4</b> for when Jezebel cut off the LORD’s prophets, Obadiah took one hundred prophets, and hid them fifty to a cave, and fed them with bread and water.)</p>
@@ -122,13 +132,13 @@
 <p><b>16</b> So Obadiah went to meet Ahab, and told him; and Ahab went to meet Elijah.</p>
 <p><b>17</b> When Ahab saw Elijah, Ahab said to him, “Is that you, you troubler of Israel?”</p>
 <p><b>18</b> He answered, “I have not troubled Israel, but you and your father’s house, in that you have forsaken the LORD’s commandments and you have followed the Baals.</p>
-<p><b>19</b> Now therefore send, and gather to me all Israel to Mount Carmel, and four hundred fifty of the prophets of Baal, and four hundred of the prophets of the Asherah, who eat at Jezebel’s table.”</p>
+<p><b>19</b> Now therefore send, and gather to me all Israel to Mount Carmel, and four hundred fifty of the prophets of Baal, and four hundred of the prophets of the Asherah, who eat at Jezebel’s table.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Philippians 2:12-30</h3>
-<p class="edition">World English Bible</p><p><b>12</b> So then, my beloved, even as you have always obeyed, not only in my presence, but now much more in my absence, work out your own salvation with fear and trembling.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Philippians 2:12-30</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Philippians 2:12-30</h3><p><b>12</b> So then, my beloved, even as you have always obeyed, not only in my presence, but now much more in my absence, work out your own salvation with fear and trembling.</p>
 <p><b>13</b> For it is God who works in you both to will and to work for his good pleasure.</p>
 <p><b>14</b> Do all things without complaining and arguing,</p>
 <p><b>15</b> that you may become blameless and harmless, children of God without defect in the middle of a crooked and perverse generation, among whom you are seen as lights in the world,</p>
@@ -146,13 +156,13 @@
 <p><b>27</b> For indeed he was sick nearly to death, but God had mercy on him, and not on him only, but on me also, that I might not have sorrow on sorrow.</p>
 <p><b>28</b> I have sent him therefore the more diligently, that when you see him again, you may rejoice, and that I may be the less sorrowful.</p>
 <p><b>29</b> Receive him therefore in the Lord with all joy, and hold such people in honor,</p>
-<p><b>30</b> because for the work of Christ he came near to death, risking his life to supply that which was lacking in your service toward me.</p>
+<p><b>30</b> because for the work of Christ he came near to death, risking his life to supply that which was lacking in your service toward me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 2:13-23</h3>
-<p class="edition">World English Bible</p><p><b>13</b> Now when they had departed, behold, an angel of the Lord appeared to Joseph in a dream, saying, “Arise and take the young child and his mother, and flee into Egypt, and stay there until I tell you, for Herod will seek the young child to destroy him.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 2:13-23</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 2:13-23</h3><p><b>13</b> Now when they had departed, behold, an angel of the Lord appeared to Joseph in a dream, saying, “Arise and take the young child and his mother, and flee into Egypt, and stay there until I tell you, for Herod will seek the young child to destroy him.”</p>
 <p><b>14</b> He arose and took the young child and his mother by night and departed into Egypt,</p>
 <p><b>15</b> and was there until the death of Herod, that it might be fulfilled which was spoken by the Lord through the prophet, saying, “Out of Egypt I called my son.”</p>
 <p><b>16</b> Then Herod, when he saw that he was mocked by the wise men, was exceedingly angry, and sent out and killed all the male children who were in Bethlehem and in all the surrounding countryside, from two years old and under, according to the exact time which he had learned from the wise men.</p>
@@ -162,13 +172,49 @@
 <p><b>20</b> “Arise and take the young child and his mother, and go into the land of Israel, for those who sought the young child’s life are dead.”</p>
 <p><b>21</b> He arose and took the young child and his mother, and came into the land of Israel.</p>
 <p><b>22</b> But when he heard that Archelaus was reigning over Judea in the place of his father, Herod, he was afraid to go there. Being warned in a dream, he withdrew into the region of Galilee,</p>
-<p><b>23</b> and came and lived in a city called Nazareth; that it might be fulfilled which was spoken through the prophets that he will be called a Nazarene.</p>
+<p><b>23</b> and came and lived in a city called Nazareth; that it might be fulfilled which was spoken through the prophets that he will be called a Nazarene.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

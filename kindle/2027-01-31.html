@@ -7,26 +7,36 @@
   <title>Sunday, January 31, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-01-31">Sunday, January 31, 2027</time></h1>
-<p class="occasion">Week of 4 Epiphany · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, you govern all things both in heaven and on earth: Mercifully hear the supplications of your people, and in our time grant us your peace; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>24, 29</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>8, 84</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 51:9-16</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 11:8-16</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 7:14-31</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2027-01-31">Jan 31, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 4 Epiphany · Y1</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 24, 29"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>24, 29</strong></a>
+<a href="#evening" aria-label="Evening Psalms 8, 84"><span class="single">Evening Psalms</span><strong><i>☾</i>8, 84</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 51:9-16">Old Testament<strong>Isaiah 51:9-16</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 11:8-16">New Testament<strong>Hebrews 11:8-16</strong></a>
+<a href="#gospel" aria-label="Gospel John 7:14-31">Gospel<strong>John 7:14-31</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fourth Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, you govern all things both in heaven and on earth: Mercifully hear the supplications of your people, and in our time grant us your peace; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>24, 29</h3>
-<p class="edition">World English Bible</p><h3>Psalm 24</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>24, 29</span><span><i>☾</i>8, 84</span></span><span class="one">24, 29</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 24</h3>
 <p><b>1</b> The earth is the LORD’s, with its fullness; the world, and those who dwell in it.</p>
 <p><b>2</b> For he has founded it on the seas, and established it on the floods.</p>
 <p><b>3</b> Who may ascend to the LORD’s hill? Who may stand in his holy place?</p>
@@ -48,13 +58,13 @@
 <p><b>8</b> The LORD’s voice shakes the wilderness. The LORD shakes the wilderness of Kadesh.</p>
 <p><b>9</b> The LORD’s voice makes the deer calve, and strips the forests bare. In his temple everything says, “Glory!”</p>
 <p><b>10</b> The LORD sat enthroned at the Flood. Yes, the LORD sits as King forever.</p>
-<p><b>11</b> The LORD will give strength to his people. The LORD will bless his people with peace.</p>
+<p><b>11</b> The LORD will give strength to his people. The LORD will bless his people with peace.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>8, 84</h3>
-<p class="edition">World English Bible</p><h3>Psalm 8</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>24, 29</span><span><i>☾</i>8, 84</span></span><span class="one">8, 84</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 8</h3>
 <p><b>1</b> LORD, our Lord, how majestic is your name in all the earth! You have set your glory above the heavens!</p>
 <p><b>2</b> From the lips of babes and infants you have established strength, because of your adversaries, that you might silence the enemy and the avenger.</p>
 <p><b>3</b> When I consider your heavens, the work of your fingers, the moon and the stars, which you have ordained,</p>
@@ -76,26 +86,26 @@
 <p><b>9</b> Behold, God our shield, look at the face of your anointed.</p>
 <p><b>10</b> For a day in your courts is better than a thousand. I would rather be a doorkeeper in the house of my God, than to dwell in the tents of wickedness.</p>
 <p><b>11</b> For the LORD God is a sun and a shield. The LORD will give grace and glory. He withholds no good thing from those who walk blamelessly.</p>
-<p><b>12</b> LORD of Armies, blessed is the man who trusts in you.</p>
+<p><b>12</b> LORD of Armies, blessed is the man who trusts in you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 51:9-16</h3>
-<p class="edition">World English Bible</p><p><b>9</b> Awake, awake, put on strength, arm of the LORD! Awake, as in the days of old, the generations of ancient times. Isn’t it you who cut Rahab in pieces, who pierced the monster?</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 51:9-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 51:9-16</h3><p><b>9</b> Awake, awake, put on strength, arm of the LORD! Awake, as in the days of old, the generations of ancient times. Isn’t it you who cut Rahab in pieces, who pierced the monster?</p>
 <p><b>10</b> Isn’t it you who dried up the sea, the waters of the great deep; who made the depths of the sea a way for the redeemed to pass over?</p>
 <p><b>11</b> Those ransomed by the LORD will return, and come with singing to Zion. Everlasting joy shall be on their heads. They will obtain gladness and joy. Sorrow and sighing shall flee away.</p>
 <p><b>12</b> “I, even I, am he who comforts you. Who are you, that you are afraid of man who shall die, and of the son of man who will be made as grass?</p>
 <p><b>13</b> Have you forgotten the LORD your Maker, who stretched out the heavens, and laid the foundations of the earth? Do you live in fear continually all day because of the fury of the oppressor, when he prepares to destroy? Where is the fury of the oppressor?</p>
 <p><b>14</b> The captive exile will speedily be freed. He will not die and go down into the pit. His bread won’t fail.</p>
 <p><b>15</b> For I am the LORD your God, who stirs up the sea so that its waves roar. the LORD of Armies is his name.</p>
-<p><b>16</b> I have put my words in your mouth and have covered you in the shadow of my hand, that I may plant the heavens, and lay the foundations of the earth, and tell Zion, ‘You are my people.’”</p>
+<p><b>16</b> I have put my words in your mouth and have covered you in the shadow of my hand, that I may plant the heavens, and lay the foundations of the earth, and tell Zion, ‘You are my people.’”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 11:8-16</h3>
-<p class="edition">World English Bible</p><p><b>8</b> By faith Abraham, when he was called, obeyed to go out to the place which he was to receive for an inheritance. He went out, not knowing where he went.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 11:8-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 11:8-16</h3><p><b>8</b> By faith Abraham, when he was called, obeyed to go out to the place which he was to receive for an inheritance. He went out, not knowing where he went.</p>
 <p><b>9</b> By faith he lived as an alien in the land of promise, as in a land not his own, dwelling in tents with Isaac and Jacob, the heirs with him of the same promise.</p>
 <p><b>10</b> For he was looking for the city which has foundations, whose builder and maker is God.</p>
 <p><b>11</b> By faith even Sarah herself received power to conceive, and she bore a child when she was past age, since she counted him faithful who had promised.</p>
@@ -103,13 +113,13 @@
 <p><b>13</b> These all died in faith, not having received the promises, but having seen them and embraced them from afar, and having confessed that they were strangers and pilgrims on the earth.</p>
 <p><b>14</b> For those who say such things make it clear that they are seeking a country of their own.</p>
 <p><b>15</b> If indeed they had been thinking of that country from which they went out, they would have had enough time to return.</p>
-<p><b>16</b> But now they desire a better country, that is, a heavenly one. Therefore God is not ashamed of them, to be called their God, for he has prepared a city for them.</p>
+<p><b>16</b> But now they desire a better country, that is, a heavenly one. Therefore God is not ashamed of them, to be called their God, for he has prepared a city for them.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 7:14-31</h3>
-<p class="edition">World English Bible</p><p><b>14</b> But when it was now the middle of the feast, Jesus went up into the temple and taught.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 7:14-31</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 7:14-31</h3><p><b>14</b> But when it was now the middle of the feast, Jesus went up into the temple and taught.</p>
 <p><b>15</b> The Jews therefore marveled, saying, “How does this man know letters, having never been educated?”</p>
 <p><b>16</b> Jesus therefore answered them, “My teaching is not mine, but his who sent me.</p>
 <p><b>17</b> If anyone desires to do his will, he will know about the teaching, whether it is from God or if I am speaking from myself.</p>
@@ -126,13 +136,49 @@
 <p><b>28</b> Jesus therefore cried out in the temple, teaching and saying, “You both know me, and know where I am from. I have not come of myself, but he who sent me is true, whom you don’t know.</p>
 <p><b>29</b> I know him, because I am from him, and he sent me.”</p>
 <p><b>30</b> They sought therefore to take him; but no one laid a hand on him, because his hour had not yet come.</p>
-<p><b>31</b> But of the multitude, many believed in him. They said, “When the Christ comes, he won’t do more signs than those which this man has done, will he?”</p>
+<p><b>31</b> But of the multitude, many believed in him. They said, “When the Christ comes, he won’t do more signs than those which this man has done, will he?”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

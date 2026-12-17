@@ -7,26 +7,36 @@
   <title>Wednesday, April 19, 2034 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2034-04-19">Wednesday, April 19, 2034</time></h1>
-<p class="occasion">Week of 2 Easter · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, who in the Paschal mystery established the new covenant of reconciliation: Grant that all who have been reborn into the fellowship of Christ's Body may show forth in their lives what they profess by their faith; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:1-24</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>12, 13, 14</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Exodus 15:22-16:10</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Peter 2:1-10</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 15:1-11</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2034-04-19">Apr 19, 2034</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 2 Easter · Y2</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:1-24"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:1-24</strong></a>
+<a href="#evening" aria-label="Evening Psalms 12, 13, 14"><span class="single">Evening Psalms</span><strong><i>☾</i>12, 13, 14</strong></a>
+<a href="#first" aria-label="Old Testament Exodus 15:22-16:10">Old Testament<strong>Exodus 15:22-16:10</strong></a>
+<a href="#second" aria-label="New Testament 1 Peter 2:1-10">New Testament<strong>1 Peter 2:1-10</strong></a>
+<a href="#gospel" aria-label="Gospel John 15:1-11">Gospel<strong>John 15:1-11</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Second Sunday of Easter</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, who in the Paschal mystery established the new covenant of reconciliation: Grant that all who have been reborn into the fellowship of Christ's Body may show forth in their lives what they profess by their faith; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:1-24</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Blessed are those whose ways are blameless, who walk according to the LORD’s law.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:1-24</span><span><i>☾</i>12, 13, 14</span></span><span class="one">119:1-24</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:1-24</h3><p><b>1</b> Blessed are those whose ways are blameless, who walk according to the LORD’s law.</p>
 <p><b>2</b> Blessed are those who keep his statutes, who seek him with their whole heart.</p>
 <p><b>3</b> Yes, they do nothing wrong. They walk in his ways.</p>
 <p><b>4</b> You have commanded your precepts, that we should fully obey them.</p>
@@ -49,13 +59,13 @@
 <p><b>21</b> You have rebuked the proud who are cursed, who wander from your commandments.</p>
 <p><b>22</b> Take reproach and contempt away from me, for I have kept your statutes.</p>
 <p><b>23</b> Though princes sit and slander me, your servant will meditate on your statutes.</p>
-<p><b>24</b> Indeed your statutes are my delight, and my counselors.</p>
+<p><b>24</b> Indeed your statutes are my delight, and my counselors.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>12, 13, 14</h3>
-<p class="edition">World English Bible</p><h3>Psalm 12</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:1-24</span><span><i>☾</i>12, 13, 14</span></span><span class="one">12, 13, 14</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 12</h3>
 <p><b>1</b> Help, LORD; for the godly man ceases. For the faithful fail from among the children of men.</p>
 <p><b>2</b> Everyone lies to his neighbor. They speak with flattering lips, and with a double heart.</p>
 <p><b>3</b> May the LORD cut off all flattering lips, and the tongue that boasts,</p>
@@ -78,13 +88,13 @@
 <p><b>4</b> Have all the workers of iniquity no knowledge, who eat up my people as they eat bread, and don’t call on the LORD?</p>
 <p><b>5</b> There they were in great fear, for God is in the generation of the righteous.</p>
 <p><b>6</b> You frustrate the plan of the poor, because the LORD is his refuge.</p>
-<p><b>7</b> Oh that the salvation of Israel would come out of Zion! When the LORD restores the fortunes of his people, then Jacob shall rejoice, and Israel shall be glad.</p>
+<p><b>7</b> Oh that the salvation of Israel would come out of Zion! When the LORD restores the fortunes of his people, then Jacob shall rejoice, and Israel shall be glad.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Exodus 15:22-16:10</h3>
-<p class="edition">World English Bible</p><h3>Exodus 15</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Exodus 15:22-16:10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Exodus 15:22-16:10</h3><h3>Exodus 15</h3>
 <p><b>22</b> Moses led Israel onward from the Red Sea, and they went out into the wilderness of Shur; and they went three days in the wilderness, and found no water.</p>
 <p><b>23</b> When they came to Marah, they couldn’t drink from the waters of Marah, for they were bitter. Therefore its name was called Marah.</p>
 <p><b>24</b> The people murmured against Moses, saying, “What shall we drink?”</p>
@@ -101,13 +111,13 @@
 <p><b>7</b> In the morning, you shall see the LORD’s glory; because he hears your murmurings against the LORD. Who are we, that you murmur against us?”</p>
 <p><b>8</b> Moses said, “Now the LORD will give you meat to eat in the evening, and in the morning bread to satisfy you, because the LORD hears your murmurings which you murmur against him. And who are we? Your murmurings are not against us, but against the LORD.”</p>
 <p><b>9</b> Moses said to Aaron, “Tell all the congregation of the children of Israel, ‘Come close to the LORD, for he has heard your murmurings.’”</p>
-<p><b>10</b> As Aaron spoke to the whole congregation of the children of Israel, they looked toward the wilderness, and behold, the LORD’s glory appeared in the cloud.</p>
+<p><b>10</b> As Aaron spoke to the whole congregation of the children of Israel, they looked toward the wilderness, and behold, the LORD’s glory appeared in the cloud.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Peter 2:1-10</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Putting away therefore all wickedness, all deceit, hypocrisies, envies, and all evil speaking,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Peter 2:1-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Peter 2:1-10</h3><p><b>1</b> Putting away therefore all wickedness, all deceit, hypocrisies, envies, and all evil speaking,</p>
 <p><b>2</b> as newborn babies, long for the pure spiritual milk, that with it you may grow,</p>
 <p><b>3</b> if indeed you have tasted that the Lord is gracious.</p>
 <p><b>4</b> Come to him, a living stone, rejected indeed by men, but chosen by God, precious.</p>
@@ -116,13 +126,13 @@
 <p><b>7</b> For you who believe therefore is the honor, but for those who are disobedient, “The stone which the builders rejected has become the chief cornerstone,”</p>
 <p><b>8</b> and, “a stumbling stone and a rock of offense.” For they stumble at the word, being disobedient, to which also they were appointed.</p>
 <p><b>9</b> But you are a chosen race, a royal priesthood, a holy nation, a people for God’s own possession, that you may proclaim the excellence of him who called you out of darkness into his marvelous light.</p>
-<p><b>10</b> In the past, you were not a people, but now are God’s people, who had not obtained mercy, but now have obtained mercy.</p>
+<p><b>10</b> In the past, you were not a people, but now are God’s people, who had not obtained mercy, but now have obtained mercy.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 15:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> “I am the true vine, and my Father is the farmer.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 15:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 15:1-11</h3><p><b>1</b> “I am the true vine, and my Father is the farmer.</p>
 <p><b>2</b> Every branch in me that doesn’t bear fruit, he takes away. Every branch that bears fruit, he prunes, that it may bear more fruit.</p>
 <p><b>3</b> You are already pruned clean because of the word which I have spoken to you.</p>
 <p><b>4</b> Remain in me, and I in you. As the branch can’t bear fruit by itself unless it remains in the vine, so neither can you, unless you remain in me.</p>
@@ -132,13 +142,49 @@
 <p><b>8</b> “In this my Father is glorified, that you bear much fruit; and so you will be my disciples.</p>
 <p><b>9</b> Even as the Father has loved me, I also have loved you. Remain in my love.</p>
 <p><b>10</b> If you keep my commandments, you will remain in my love, even as I have kept my Father’s commandments and remain in his love.</p>
-<p><b>11</b> I have spoken these things to you, that my joy may remain in you, and that your joy may be made full.</p>
+<p><b>11</b> I have spoken these things to you, that my joy may remain in you, and that your joy may be made full.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

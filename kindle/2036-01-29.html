@@ -7,26 +7,36 @@
   <title>Tuesday, January 29, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-01-29">Tuesday, January 29, 2036</time></h1>
-<p class="occasion">Week of 3 Epiphany · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Give us grace, O Lord, to answer readily the call of our Savior Jesus Christ and proclaim to all people the Good News of his salvation, that we and the whole world may perceive the glory of his marvelous works; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>45</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>47, 48</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 15:1-11, 17-21</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 9:1-14</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 5:1-18</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2036-01-29">Jan 29, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 3 Epiphany · Y2</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 45"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>45</strong></a>
+<a href="#evening" aria-label="Evening Psalms 47, 48"><span class="single">Evening Psalms</span><strong><i>☾</i>47, 48</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 15:1-11, 17-21">Old Testament<strong>Genesis 15:1-11, 17-21</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 9:1-14">New Testament<strong>Hebrews 9:1-14</strong></a>
+<a href="#gospel" aria-label="Gospel John 5:1-18">Gospel<strong>John 5:1-18</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Third Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>Give us grace, O Lord, to answer readily the call of our Savior Jesus Christ and proclaim to all people the Good News of his salvation, that we and the whole world may perceive the glory of his marvelous works; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>45</h3>
-<p class="edition">World English Bible</p><p><b>1</b> My heart overflows with a noble theme. I recite my verses for the king. My tongue is like the pen of a skillful writer.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>45</span><span><i>☾</i>47, 48</span></span><span class="one">45</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 45</h3><p><b>1</b> My heart overflows with a noble theme. I recite my verses for the king. My tongue is like the pen of a skillful writer.</p>
 <p><b>2</b> You are the most excellent of the sons of men. Grace has anointed your lips, therefore God has blessed you forever.</p>
 <p><b>3</b> Strap your sword on your thigh, O mighty one, in your splendor and your majesty.</p>
 <p><b>4</b> In your majesty ride on victoriously on behalf of truth, humility, and righteousness. Let your right hand display awesome deeds.</p>
@@ -42,13 +52,13 @@
 <p><b>14</b> She shall be led to the king in embroidered work. The virgins, her companions who follow her, shall be brought to you.</p>
 <p><b>15</b> With gladness and rejoicing they shall be led. They shall enter into the king’s palace.</p>
 <p><b>16</b> Your sons will take the place of your fathers. You shall make them princes in all the earth.</p>
-<p><b>17</b> I will make your name to be remembered in all generations. Therefore the peoples shall give you thanks forever and ever.</p>
+<p><b>17</b> I will make your name to be remembered in all generations. Therefore the peoples shall give you thanks forever and ever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>47, 48</h3>
-<p class="edition">World English Bible</p><h3>Psalm 47</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>45</span><span><i>☾</i>47, 48</span></span><span class="one">47, 48</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 47</h3>
 <p><b>1</b> Oh clap your hands, all you nations. Shout to God with the voice of triumph!</p>
 <p><b>2</b> For the LORD Most High is awesome. He is a great King over all the earth.</p>
 <p><b>3</b> He subdues nations under us, and peoples under our feet.</p>
@@ -72,13 +82,13 @@
 <p><b>11</b> Let Mount Zion be glad! Let the daughters of Judah rejoice because of your judgments.</p>
 <p><b>12</b> Walk about Zion, and go around her. Number its towers.</p>
 <p><b>13</b> Notice her bulwarks. Consider her palaces, that you may tell it to the next generation.</p>
-<p><b>14</b> For this God is our God forever and ever. He will be our guide even to death.</p>
+<p><b>14</b> For this God is our God forever and ever. He will be our guide even to death.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 15:1-11, 17-21</h3>
-<p class="edition">World English Bible</p><p><b>1</b> After these things the LORD’s word came to Abram in a vision, saying, “Don’t be afraid, Abram. I am your shield, your exceedingly great reward.”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 15:1-11, 17-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 15:1-11, 17-21</h3><p><b>1</b> After these things the LORD’s word came to Abram in a vision, saying, “Don’t be afraid, Abram. I am your shield, your exceedingly great reward.”</p>
 <p><b>2</b> Abram said, “Lord GOD, what will you give me, since I go childless, and he who will inherit my estate is Eliezer of Damascus?”</p>
 <p><b>3</b> Abram said, “Behold, you have given no children to me: and, behold, one born in my house is my heir.”</p>
 <p><b>4</b> Behold, the LORD’s word came to him, saying, “This man will not be your heir, but he who will come out of your own body will be your heir.”</p>
@@ -93,13 +103,13 @@
 <p><b>18</b> In that day the LORD made a covenant with Abram, saying, “I have given this land to your offspring, from the river of Egypt to the great river, the river Euphrates:</p>
 <p><b>19</b> the land of the Kenites, the Kenizzites, the Kadmonites,</p>
 <p><b>20</b> the Hittites, the Perizzites, the Rephaim,</p>
-<p><b>21</b> the Amorites, the Canaanites, the Girgashites, and the Jebusites.”</p>
+<p><b>21</b> the Amorites, the Canaanites, the Girgashites, and the Jebusites.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 9:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now indeed even the first covenant had ordinances of divine service and an earthly sanctuary.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 9:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 9:1-14</h3><p><b>1</b> Now indeed even the first covenant had ordinances of divine service and an earthly sanctuary.</p>
 <p><b>2</b> For a tabernacle was prepared. In the first part were the lamp stand, the table, and the show bread, which is called the Holy Place.</p>
 <p><b>3</b> After the second veil was the tabernacle which is called the Holy of Holies,</p>
 <p><b>4</b> having a golden altar of incense and the ark of the covenant overlaid on all sides with gold, in which was a golden pot holding the manna, Aaron’s rod that budded, and the tablets of the covenant;</p>
@@ -112,13 +122,13 @@
 <p><b>11</b> But Christ having come as a high priest of the coming good things, through the greater and more perfect tabernacle, not made with hands, that is to say, not of this creation,</p>
 <p><b>12</b> nor yet through the blood of goats and calves, but through his own blood, entered in once for all into the Holy Place, having obtained eternal redemption.</p>
 <p><b>13</b> For if the blood of goats and bulls, and the ashes of a heifer sprinkling those who have been defiled, sanctify to the cleanness of the flesh,</p>
-<p><b>14</b> how much more will the blood of Christ, who through the eternal Spirit offered himself without defect to God, cleanse your conscience from dead works to serve the living God?</p>
+<p><b>14</b> how much more will the blood of Christ, who through the eternal Spirit offered himself without defect to God, cleanse your conscience from dead works to serve the living God?</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 5:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> After these things, there was a feast of the Jews, and Jesus went up to Jerusalem.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 5:1-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 5:1-18</h3><p><b>1</b> After these things, there was a feast of the Jews, and Jesus went up to Jerusalem.</p>
 <p><b>2</b> Now in Jerusalem by the sheep gate, there is a pool, which is called in Hebrew, “Bethesda”, having five porches.</p>
 <p><b>3</b> In these lay a great multitude of those who were sick, blind, lame, or paralyzed, waiting for the moving of the water;</p>
 <p><b>4</b> for an angel went down at certain times into the pool and stirred up the water. Whoever stepped in first after the stirring of the water was healed of whatever disease he had.</p>
@@ -135,13 +145,49 @@
 <p><b>15</b> The man went away, and told the Jews that it was Jesus who had made him well.</p>
 <p><b>16</b> For this cause the Jews persecuted Jesus and sought to kill him, because he did these things on the Sabbath.</p>
 <p><b>17</b> But Jesus answered them, “My Father is still working, so I am working, too.”</p>
-<p><b>18</b> For this cause therefore the Jews sought all the more to kill him, because he not only broke the Sabbath, but also called God his own Father, making himself equal with God.</p>
+<p><b>18</b> For this cause therefore the Jews sought all the more to kill him, because he not only broke the Sabbath, but also called God his own Father, making himself equal with God.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

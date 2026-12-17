@@ -7,26 +7,36 @@
   <title>Tuesday, October 30, 2035 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2035-10-30">Tuesday, October 30, 2035</time></h1>
-<p class="occasion">Week of Proper 25 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, increase in us the gifts of faith, hope, and charity; and, that we may obtain what you promise, make us love what you command; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>45</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>47, 48</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ezra 5:1-17</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 4:1-11</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 13:1-9</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2035-10-30">Oct 30, 2035</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 25 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 45"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>45</strong></a>
+<a href="#evening" aria-label="Evening Psalms 47, 48"><span class="single">Evening Psalms</span><strong><i>☾</i>47, 48</strong></a>
+<a href="#first" aria-label="Old Testament Ezra 5:1-17">Old Testament<strong>Ezra 5:1-17</strong></a>
+<a href="#second" aria-label="New Testament Revelation 4:1-11">New Testament<strong>Revelation 4:1-11</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 13:1-9">Gospel<strong>Matthew 13:1-9</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 25</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, increase in us the gifts of faith, hope, and charity; and, that we may obtain what you promise, make us love what you command; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>45</h3>
-<p class="edition">World English Bible</p><p><b>1</b> My heart overflows with a noble theme. I recite my verses for the king. My tongue is like the pen of a skillful writer.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>45</span><span><i>☾</i>47, 48</span></span><span class="one">45</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 45</h3><p><b>1</b> My heart overflows with a noble theme. I recite my verses for the king. My tongue is like the pen of a skillful writer.</p>
 <p><b>2</b> You are the most excellent of the sons of men. Grace has anointed your lips, therefore God has blessed you forever.</p>
 <p><b>3</b> Strap your sword on your thigh, O mighty one, in your splendor and your majesty.</p>
 <p><b>4</b> In your majesty ride on victoriously on behalf of truth, humility, and righteousness. Let your right hand display awesome deeds.</p>
@@ -42,13 +52,13 @@
 <p><b>14</b> She shall be led to the king in embroidered work. The virgins, her companions who follow her, shall be brought to you.</p>
 <p><b>15</b> With gladness and rejoicing they shall be led. They shall enter into the king’s palace.</p>
 <p><b>16</b> Your sons will take the place of your fathers. You shall make them princes in all the earth.</p>
-<p><b>17</b> I will make your name to be remembered in all generations. Therefore the peoples shall give you thanks forever and ever.</p>
+<p><b>17</b> I will make your name to be remembered in all generations. Therefore the peoples shall give you thanks forever and ever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>47, 48</h3>
-<p class="edition">World English Bible</p><h3>Psalm 47</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>45</span><span><i>☾</i>47, 48</span></span><span class="one">47, 48</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 47</h3>
 <p><b>1</b> Oh clap your hands, all you nations. Shout to God with the voice of triumph!</p>
 <p><b>2</b> For the LORD Most High is awesome. He is a great King over all the earth.</p>
 <p><b>3</b> He subdues nations under us, and peoples under our feet.</p>
@@ -72,13 +82,13 @@
 <p><b>11</b> Let Mount Zion be glad! Let the daughters of Judah rejoice because of your judgments.</p>
 <p><b>12</b> Walk about Zion, and go around her. Number its towers.</p>
 <p><b>13</b> Notice her bulwarks. Consider her palaces, that you may tell it to the next generation.</p>
-<p><b>14</b> For this God is our God forever and ever. He will be our guide even to death.</p>
+<p><b>14</b> For this God is our God forever and ever. He will be our guide even to death.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ezra 5:1-17</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now the prophets, Haggai the prophet and Zechariah the son of Iddo, prophesied to the Jews who were in Judah and Jerusalem. They prophesied to them in the name of the God of Israel.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ezra 5:1-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ezra 5:1-17</h3><p><b>1</b> Now the prophets, Haggai the prophet and Zechariah the son of Iddo, prophesied to the Jews who were in Judah and Jerusalem. They prophesied to them in the name of the God of Israel.</p>
 <p><b>2</b> Then Zerubbabel the son of Shealtiel, and Jeshua the son of Jozadak rose up and began to build God’s house which is at Jerusalem; and with them were the prophets of God, helping them.</p>
 <p><b>3</b> At the same time Tattenai, the governor beyond the River, came to them, with Shetharbozenai and their companions, and asked them, “Who gave you a decree to build this house and to finish this wall?”</p>
 <p><b>4</b> They also asked for the names of the men who were making this building.</p>
@@ -94,13 +104,13 @@
 <p><b>14</b> The gold and silver vessels of God’s house, which Nebuchadnezzar took out of the temple that was in Jerusalem and brought into the temple of Babylon, those Cyrus the king also took out of the temple of Babylon, and they were delivered to one whose name was Sheshbazzar, whom he had made governor.</p>
 <p><b>15</b> He said to him, ‘Take these vessels, go, put them in the temple that is in Jerusalem, and let God’s house be built in its place.’</p>
 <p><b>16</b> Then the same Sheshbazzar came and laid the foundations of God’s house which is in Jerusalem. Since that time even until now it has been being built, and yet it is not completed.</p>
-<p><b>17</b> Now therefore, if it seems good to the king, let a search be made in the king’s treasure house, which is there at Babylon, whether it is so that a decree was made by Cyrus the king to build this house of God at Jerusalem; and let the king send his pleasure to us concerning this matter.”</p>
+<p><b>17</b> Now therefore, if it seems good to the king, let a search be made in the king’s treasure house, which is there at Babylon, whether it is so that a decree was made by Cyrus the king to build this house of God at Jerusalem; and let the king send his pleasure to us concerning this matter.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 4:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> After these things I looked and saw a door opened in heaven; and the first voice that I heard, like a trumpet speaking with me, was one saying, “Come up here, and I will show you the things which must happen after this.”</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 4:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 4:1-11</h3><p><b>1</b> After these things I looked and saw a door opened in heaven; and the first voice that I heard, like a trumpet speaking with me, was one saying, “Come up here, and I will show you the things which must happen after this.”</p>
 <p><b>2</b> Immediately I was in the Spirit. Behold, there was a throne set in heaven, and one sitting on the throne</p>
 <p><b>3</b> that looked like a jasper stone and a sardius. There was a rainbow around the throne, like an emerald to look at.</p>
 <p><b>4</b> Around the throne were twenty-four thrones. On the thrones were twenty-four elders sitting, dressed in white garments, with crowns of gold on their heads.</p>
@@ -110,13 +120,13 @@
 <p><b>8</b> The four living creatures, each one of them having six wings, are full of eyes around and within. They have no rest day and night, saying, “Holy, holy, holy is the Lord God, the Almighty, who was and who is and who is to come!”</p>
 <p><b>9</b> When the living creatures give glory, honor, and thanks to him who sits on the throne, to him who lives forever and ever,</p>
 <p><b>10</b> the twenty-four elders fall down before him who sits on the throne and worship him who lives forever and ever, and throw their crowns before the throne, saying,</p>
-<p><b>11</b> “Worthy are you, our Lord and God, the Holy One, to receive the glory, the honor, and the power, for you created all things, and because of your desire they existed and were created!”</p>
+<p><b>11</b> “Worthy are you, our Lord and God, the Holy One, to receive the glory, the honor, and the power, for you created all things, and because of your desire they existed and were created!”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 13:1-9</h3>
-<p class="edition">World English Bible</p><p><b>1</b> On that day Jesus went out of the house and sat by the seaside.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 13:1-9</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 13:1-9</h3><p><b>1</b> On that day Jesus went out of the house and sat by the seaside.</p>
 <p><b>2</b> Great multitudes gathered to him, so that he entered into a boat and sat; and all the multitude stood on the beach.</p>
 <p><b>3</b> He spoke to them many things in parables, saying, “Behold, a farmer went out to sow.</p>
 <p><b>4</b> As he sowed, some seeds fell by the roadside, and the birds came and devoured them.</p>
@@ -124,13 +134,49 @@
 <p><b>6</b> When the sun had risen, they were scorched. Because they had no root, they withered away.</p>
 <p><b>7</b> Others fell among thorns. The thorns grew up and choked them.</p>
 <p><b>8</b> Others fell on good soil and yielded fruit: some one hundred times as much, some sixty, and some thirty.</p>
-<p><b>9</b> He who has ears to hear, let him hear.”</p>
+<p><b>9</b> He who has ears to hear, let him hear.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

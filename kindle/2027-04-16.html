@@ -7,26 +7,36 @@
   <title>Friday, April 16, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-04-16">Friday, April 16, 2027</time></h1>
-<p class="occasion">Week of 3 Easter · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, whose blessed Son made himself known to his disciples in the breaking of bread: Open the eyes of our faith, that we may behold him in all his redeeming work; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>105:1-22</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>105:23-45</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Daniel 6:1-15</strong></a>
-<a href="#second"><span>New Testament</span> <strong>2 John 1-13</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 5:12-26</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2027-04-16">Apr 16, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 3 Easter · Y1</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 105:1-22"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>105:1-22</strong></a>
+<a href="#evening" aria-label="Evening Psalms 105:23-45"><span class="single">Evening Psalms</span><strong><i>☾</i>105:23-45</strong></a>
+<a href="#first" aria-label="Old Testament Daniel 6:1-15">Old Testament<strong>Daniel 6:1-15</strong></a>
+<a href="#second" aria-label="New Testament 2 John 1-13">New Testament<strong>2 John 1-13</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 5:12-26">Gospel<strong>Luke 5:12-26</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Third Sunday of Easter</span></h2>
+
+<div class="text prayer"><p>O God, whose blessed Son made himself known to his disciples in the breaking of bread: Open the eyes of our faith, that we may behold him in all his redeeming work; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>105:1-22</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Give thanks to the LORD! Call on his name! Make his doings known among the peoples.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>105:1-22</span><span><i>☾</i>105:23-45</span></span><span class="one">105:1-22</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 105:1-22</h3><p><b>1</b> Give thanks to the LORD! Call on his name! Make his doings known among the peoples.</p>
 <p><b>2</b> Sing to him, sing praises to him! Tell of all his marvelous works.</p>
 <p><b>3</b> Glory in his holy name. Let the heart of those who seek the LORD rejoice.</p>
 <p><b>4</b> Seek the LORD and his strength. Seek his face forever more.</p>
@@ -47,13 +57,13 @@
 <p><b>19</b> until the time that his word happened, and the LORD’s word proved him true.</p>
 <p><b>20</b> The king sent and freed him, even the ruler of peoples, and let him go free.</p>
 <p><b>21</b> He made him lord of his house, and ruler of all of his possessions,</p>
-<p><b>22</b> to discipline his princes at his pleasure, and to teach his elders wisdom.</p>
+<p><b>22</b> to discipline his princes at his pleasure, and to teach his elders wisdom.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>105:23-45</h3>
-<p class="edition">World English Bible</p><p><b>23</b> Israel also came into Egypt. Jacob lived in the land of Ham.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>105:1-22</span><span><i>☾</i>105:23-45</span></span><span class="one">105:23-45</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 105:23-45</h3><p><b>23</b> Israel also came into Egypt. Jacob lived in the land of Ham.</p>
 <p><b>24</b> He increased his people greatly, and made them stronger than their adversaries.</p>
 <p><b>25</b> He turned their heart to hate his people, to conspire against his servants.</p>
 <p><b>26</b> He sent Moses, his servant, and Aaron, whom he had chosen.</p>
@@ -75,13 +85,13 @@
 <p><b>42</b> For he remembered his holy word, and Abraham, his servant.</p>
 <p><b>43</b> He brought his people out with joy, his chosen with singing.</p>
 <p><b>44</b> He gave them the lands of the nations. They took the labor of the peoples in possession,</p>
-<p><b>45</b> that they might keep his statutes, and observe his laws. Praise the LORD!</p>
+<p><b>45</b> that they might keep his statutes, and observe his laws. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Daniel 6:1-15</h3>
-<p class="edition">World English Bible</p><p><b>1</b> It pleased Darius to set over the kingdom one hundred twenty local governors, who should be throughout the whole kingdom;</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Daniel 6:1-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Daniel 6:1-15</h3><p><b>1</b> It pleased Darius to set over the kingdom one hundred twenty local governors, who should be throughout the whole kingdom;</p>
 <p><b>2</b> and over them three presidents, of whom Daniel was one, that these local governors might give account to them, and that the king should suffer no loss.</p>
 <p><b>3</b> Then this Daniel was distinguished above the presidents and the local governors, because an excellent spirit was in him; and the king thought to set him over the whole realm.</p>
 <p><b>4</b> Then the presidents and the local governors sought to find occasion against Daniel as touching the kingdom; but they could find no occasion or fault, because he was faithful. There wasn’t any error or fault found in him.</p>
@@ -95,19 +105,19 @@
 <p><b>12</b> Then they came near, and spoke before the king concerning the king’s decree: “Haven’t you signed a decree that every man who makes a petition to any god or man within thirty days, except to you, O king, shall be cast into the den of lions?” The king answered, “This thing is true, according to the law of the Medes and Persians, which doesn’t alter.”</p>
 <p><b>13</b> Then they answered and said before the king, “That Daniel, who is of the children of the captivity of Judah, doesn’t respect you, O king, nor the decree that you have signed, but makes his petition three times a day.”</p>
 <p><b>14</b> Then the king, when he heard these words, was very displeased, and set his heart on Daniel to deliver him; and he labored until the going down of the sun to rescue him.</p>
-<p><b>15</b> Then these men assembled together to the king, and said to the king, “Know, O king, that it is a law of the Medes and Persians, that no decree nor statute which the king establishes may be changed.”</p>
+<p><b>15</b> Then these men assembled together to the king, and said to the king, “Know, O king, that it is a law of the Medes and Persians, that no decree nor statute which the king establishes may be changed.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>2 John 1-13</h3>
-<p>Only the citation is available for this reading.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">2 John 1-13</h3>
+<p class="edition"></p><div class="text" data-source="kjv"><h3 class="cite">2 John 1-13</h3>This passage is not in this translation.</div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 5:12-26</h3>
-<p class="edition">World English Bible</p><p><b>12</b> While he was in one of the cities, behold, there was a man full of leprosy. When he saw Jesus, he fell on his face and begged him, saying, “Lord, if you want to, you can make me clean.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 5:12-26</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 5:12-26</h3><p><b>12</b> While he was in one of the cities, behold, there was a man full of leprosy. When he saw Jesus, he fell on his face and begged him, saying, “Lord, if you want to, you can make me clean.”</p>
 <p><b>13</b> He stretched out his hand and touched him, saying, “I want to. Be made clean.” Immediately the leprosy left him.</p>
 <p><b>14</b> He commanded him to tell no one, “But go your way and show yourself to the priest, and offer for your cleansing according to what Moses commanded, for a testimony to them.”</p>
 <p><b>15</b> But the report concerning him spread much more, and great multitudes came together to hear and to be healed by him of their infirmities.</p>
@@ -121,13 +131,49 @@
 <p><b>23</b> Which is easier to say, ‘Your sins are forgiven you,’ or to say, ‘Arise and walk’?</p>
 <p><b>24</b> But that you may know that the Son of Man has authority on earth to forgive sins,” he said to the paralyzed man, “I tell you, arise, take up your cot, and go to your house.”</p>
 <p><b>25</b> Immediately he rose up before them, and took up that which he was laying on, and departed to his house, glorifying God.</p>
-<p><b>26</b> Amazement took hold on all, and they glorified God. They were filled with fear, saying, “We have seen strange things today.”</p>
+<p><b>26</b> Amazement took hold on all, and they glorified God. They were filled with fear, saying, “We have seen strange things today.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

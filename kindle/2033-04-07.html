@@ -7,26 +7,36 @@
   <title>Thursday, April 7, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-04-07">Thursday, April 7, 2033</time></h1>
-<p class="occasion">Week of 5 Lent · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, you alone can bring into order the unruly wills and affections of sinners: Grant your people grace to love what you command and desire what you promise; that, among the swift and varied changes of the world, our hearts may surely there be fixed where true joys are to be found; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>131, 132, [133]</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>140, 142</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Jeremiah 26:1-16</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Romans 11:1-12</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 10:19-42</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2033-04-07">Apr 7, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 5 Lent · Y1</p>
+<img class="icon" src="lit-37-prayer.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 131, 132, [133]"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>131, 132, [133]</strong></a>
+<a href="#evening" aria-label="Evening Psalms 140, 142"><span class="single">Evening Psalms</span><strong><i>☾</i>140, 142</strong></a>
+<a href="#first" aria-label="Old Testament Jeremiah 26:1-16">Old Testament<strong>Jeremiah 26:1-16</strong></a>
+<a href="#second" aria-label="New Testament Romans 11:1-12">New Testament<strong>Romans 11:1-12</strong></a>
+<a href="#gospel" aria-label="Gospel John 10:19-42">Gospel<strong>John 10:19-42</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fifth Sunday in Lent</span></h2>
+
+<div class="text prayer"><p>Almighty God, you alone can bring into order the unruly wills and affections of sinners: Grant your people grace to love what you command and desire what you promise; that, among the swift and varied changes of the world, our hearts may surely there be fixed where true joys are to be found; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>131, 132, [133]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 131</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>131, 132, [133]</span><span><i>☾</i>140, 142</span></span><span class="one">131, 132, [133]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 131</h3>
 <p><b>1</b> LORD, my heart isn’t arrogant, nor my eyes lofty; nor do I concern myself with great matters, or things too wonderful for me.</p>
 <p><b>2</b> Surely I have stilled and quieted my soul, like a weaned child with his mother, like a weaned child is my soul within me.</p>
 <p><b>3</b> Israel, hope in the LORD, from this time forward and forever more.</p>
@@ -52,13 +62,13 @@
 <h3>Psalm 133</h3>
 <p><b>1</b> See how good and how pleasant it is for brothers to live together in unity!</p>
 <p><b>2</b> It is like the precious oil on the head, that ran down on the beard, even Aaron’s beard, that came down on the edge of his robes,</p>
-<p><b>3</b> like the dew of Hermon, that comes down on the hills of Zion; for there the LORD gives the blessing, even life forever more.</p>
+<p><b>3</b> like the dew of Hermon, that comes down on the hills of Zion; for there the LORD gives the blessing, even life forever more.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>140, 142</h3>
-<p class="edition">World English Bible</p><h3>Psalm 140</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>131, 132, [133]</span><span><i>☾</i>140, 142</span></span><span class="one">140, 142</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 140</h3>
 <p><b>1</b> Deliver me, LORD, from evil men. Preserve me from violent men:</p>
 <p><b>2</b> those who devise mischief in their hearts. They continually gather themselves together for war.</p>
 <p><b>3</b> They have sharpened their tongues like a serpent. Viper’s poison is under their lips. Selah.</p>
@@ -79,13 +89,13 @@
 <p><b>4</b> Look on my right, and see; for there is no one who is concerned for me. Refuge has fled from me. No one cares for my soul.</p>
 <p><b>5</b> I cried to you, LORD. I said, “You are my refuge, my portion in the land of the living.”</p>
 <p><b>6</b> Listen to my cry, for I am in desperate need. Deliver me from my persecutors, for they are too strong for me.</p>
-<p><b>7</b> Bring my soul out of prison, that I may give thanks to your name. The righteous will surround me, for you will be good to me.</p>
+<p><b>7</b> Bring my soul out of prison, that I may give thanks to your name. The righteous will surround me, for you will be good to me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Jeremiah 26:1-16</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In the beginning of the reign of Jehoiakim the son of Josiah, king of Judah, this word came from the LORD:</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Jeremiah 26:1-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Jeremiah 26:1-16</h3><p><b>1</b> In the beginning of the reign of Jehoiakim the son of Josiah, king of Judah, this word came from the LORD:</p>
 <p><b>2</b> “The LORD says: ‘Stand in the court of the LORD’s house, and speak to all the cities of Judah which come to worship in the LORD’s house, all the words that I command you to speak to them. Don’t omit a word.</p>
 <p><b>3</b> It may be they will listen, and every man turn from his evil way, that I may relent from the evil which I intend to do to them because of the evil of their doings.’”</p>
 <p><b>4</b> You shall tell them, “The LORD says: ‘If you will not listen to me, to walk in my law which I have set before you,</p>
@@ -100,13 +110,13 @@
 <p><b>13</b> Now therefore amend your ways and your doings, and obey the LORD your God’s voice; then the LORD will relent from the evil that he has pronounced against you.</p>
 <p><b>14</b> But as for me, behold, I am in your hand. Do with me what is good and right in your eyes.</p>
 <p><b>15</b> Only know for certain that if you put me to death, you will bring innocent blood on yourselves, on this city, and on its inhabitants; for in truth the LORD has sent me to you to speak all these words in your ears.”</p>
-<p><b>16</b> Then the princes and all the people said to the priests and to the prophets: “This man is not worthy of death; for he has spoken to us in the name of the LORD our God.”</p>
+<p><b>16</b> Then the princes and all the people said to the priests and to the prophets: “This man is not worthy of death; for he has spoken to us in the name of the LORD our God.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Romans 11:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I ask then, did God reject his people? May it never be! For I also am an Israelite, a descendant of Abraham, of the tribe of Benjamin.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Romans 11:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Romans 11:1-12</h3><p><b>1</b> I ask then, did God reject his people? May it never be! For I also am an Israelite, a descendant of Abraham, of the tribe of Benjamin.</p>
 <p><b>2</b> God didn’t reject his people, whom he foreknew. Or don’t you know what the Scripture says about Elijah? How he pleads with God against Israel:</p>
 <p><b>3</b> “Lord, they have killed your prophets. They have broken down your altars. I am left alone, and they seek my life.”</p>
 <p><b>4</b> But how does God answer him? “I have reserved for myself seven thousand men who have not bowed the knee to Baal.”</p>
@@ -117,13 +127,13 @@
 <p><b>9</b> David says, “Let their table be made a snare, a trap, a stumbling block, and a retribution to them.</p>
 <p><b>10</b> Let their eyes be darkened, that they may not see. Always keep their backs bent.”</p>
 <p><b>11</b> I ask then, did they stumble that they might fall? May it never be! But by their fall salvation has come to the Gentiles, to provoke them to jealousy.</p>
-<p><b>12</b> Now if their fall is the riches of the world, and their loss the riches of the Gentiles, how much more their fullness!</p>
+<p><b>12</b> Now if their fall is the riches of the world, and their loss the riches of the Gentiles, how much more their fullness!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 10:19-42</h3>
-<p class="edition">World English Bible</p><p><b>19</b> Therefore a division arose again among the Jews because of these words.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 10:19-42</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 10:19-42</h3><p><b>19</b> Therefore a division arose again among the Jews because of these words.</p>
 <p><b>20</b> Many of them said, “He has a demon and is insane! Why do you listen to him?”</p>
 <p><b>21</b> Others said, “These are not the sayings of one possessed by a demon. It isn’t possible for a demon to open the eyes of the blind, is it?”</p>
 <p><b>22</b> It was the Feast of the Dedication at Jerusalem.</p>
@@ -146,13 +156,49 @@
 <p><b>39</b> They sought again to seize him, and he went out of their hand.</p>
 <p><b>40</b> He went away again beyond the Jordan into the place where John was baptizing at first, and he stayed there.</p>
 <p><b>41</b> Many came to him. They said, “John indeed did no sign, but everything that John said about this man is true.”</p>
-<p><b>42</b> Many believed in him there.</p>
+<p><b>42</b> Many believed in him there.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

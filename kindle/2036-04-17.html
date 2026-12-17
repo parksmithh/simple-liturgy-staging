@@ -7,26 +7,36 @@
   <title>Thursday, April 17, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-04-17">Thursday, April 17, 2036</time></h1>
-<p class="occasion">Easter Week · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, who in the Paschal mystery established the new covenant of reconciliation: Grant that all who have been reborn into the fellowship of Christ's Body may show forth in their lives what they profess by their faith; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>146, 147</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>148, 149</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Exodus 13:3-10</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 15:41-50</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 28:16-20</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2036-04-17">Apr 17, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Easter Week · Y2</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 146, 147"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>146, 147</strong></a>
+<a href="#evening" aria-label="Evening Psalms 148, 149"><span class="single">Evening Psalms</span><strong><i>☾</i>148, 149</strong></a>
+<a href="#first" aria-label="Old Testament Exodus 13:3-10">Old Testament<strong>Exodus 13:3-10</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 15:41-50">New Testament<strong>1 Corinthians 15:41-50</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 28:16-20">Gospel<strong>Matthew 28:16-20</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Thursday in Easter Week</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, who in the Paschal mystery established the new covenant of reconciliation: Grant that all who have been reborn into the fellowship of Christ's Body may show forth in their lives what they profess by their faith; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>146, 147</h3>
-<p class="edition">World English Bible</p><h3>Psalm 146</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>146, 147</span><span><i>☾</i>148, 149</span></span><span class="one">146, 147</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 146</h3>
 <p><b>1</b> Praise the LORD! Praise the LORD, my soul.</p>
 <p><b>2</b> While I live, I will praise the LORD. I will sing praises to my God as long as I exist.</p>
 <p><b>3</b> Don’t put your trust in princes, in a son of man in whom there is no help.</p>
@@ -57,13 +67,13 @@
 <p><b>17</b> He hurls down his hail like pebbles. Who can stand before his cold?</p>
 <p><b>18</b> He sends out his word, and melts them. He causes his wind to blow, and the waters flow.</p>
 <p><b>19</b> He shows his word to Jacob, his statutes and his ordinances to Israel.</p>
-<p><b>20</b> He has not done this for just any nation. They don’t know his ordinances. Praise the LORD!</p>
+<p><b>20</b> He has not done this for just any nation. They don’t know his ordinances. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>148, 149</h3>
-<p class="edition">World English Bible</p><h3>Psalm 148</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>146, 147</span><span><i>☾</i>148, 149</span></span><span class="one">148, 149</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 148</h3>
 <p><b>1</b> Praise the LORD! Praise the LORD from the heavens! Praise him in the heights!</p>
 <p><b>2</b> Praise him, all his angels! Praise him, all his army!</p>
 <p><b>3</b> Praise him, sun and moon! Praise him, all you shining stars!</p>
@@ -87,26 +97,26 @@
 <p><b>6</b> May the high praises of God be in their mouths, and a two-edged sword in their hand,</p>
 <p><b>7</b> to execute vengeance on the nations, and punishments on the peoples;</p>
 <p><b>8</b> to bind their kings with chains, and their nobles with fetters of iron;</p>
-<p><b>9</b> to execute on them the written judgment. All his saints have this honor. Praise the LORD!</p>
+<p><b>9</b> to execute on them the written judgment. All his saints have this honor. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Exodus 13:3-10</h3>
-<p class="edition">World English Bible</p><p><b>3</b> Moses said to the people, “Remember this day, in which you came out of Egypt, out of the house of bondage; for by strength of hand the LORD brought you out from this place. No leavened bread shall be eaten.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Exodus 13:3-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Exodus 13:3-10</h3><p><b>3</b> Moses said to the people, “Remember this day, in which you came out of Egypt, out of the house of bondage; for by strength of hand the LORD brought you out from this place. No leavened bread shall be eaten.</p>
 <p><b>4</b> Today you go out in the month Abib.</p>
 <p><b>5</b> It shall be, when the LORD brings you into the land of the Canaanite, and the Hittite, and the Amorite, and the Hivite, and the Jebusite, which he swore to your fathers to give you, a land flowing with milk and honey, that you shall keep this service in this month.</p>
 <p><b>6</b> Seven days you shall eat unleavened bread, and in the seventh day shall be a feast to the LORD.</p>
 <p><b>7</b> Unleavened bread shall be eaten throughout the seven days; and no leavened bread shall be seen with you. No yeast shall be seen with you, within all your borders.</p>
 <p><b>8</b> You shall tell your son in that day, saying, ‘It is because of that which the LORD did for me when I came out of Egypt.’</p>
 <p><b>9</b> It shall be for a sign to you on your hand, and for a memorial between your eyes, that the LORD’s law may be in your mouth; for with a strong hand the LORD has brought you out of Egypt.</p>
-<p><b>10</b> You shall therefore keep this ordinance in its season from year to year.</p>
+<p><b>10</b> You shall therefore keep this ordinance in its season from year to year.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 15:41-50</h3>
-<p class="edition">World English Bible</p><p><b>41</b> There is one glory of the sun, another glory of the moon, and another glory of the stars; for one star differs from another star in glory.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 15:41-50</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 15:41-50</h3><p><b>41</b> There is one glory of the sun, another glory of the moon, and another glory of the stars; for one star differs from another star in glory.</p>
 <p><b>42</b> So also is the resurrection of the dead. The body is sown perishable; it is raised imperishable.</p>
 <p><b>43</b> It is sown in dishonor; it is raised in glory. It is sown in weakness; it is raised in power.</p>
 <p><b>44</b> It is sown a natural body; it is raised a spiritual body. There is a natural body and there is also a spiritual body.</p>
@@ -115,23 +125,59 @@
 <p><b>47</b> The first man is of the earth, made of dust. The second man is the Lord from heaven.</p>
 <p><b>48</b> As is the one made of dust, such are those who are also made of dust; and as is the heavenly, such are they also that are heavenly.</p>
 <p><b>49</b> As we have borne the image of those made of dust, let’s also bear the image of the heavenly.</p>
-<p><b>50</b> Now I say this, brothers, that flesh and blood can’t inherit God’s Kingdom; neither does the perishable inherit imperishable.</p>
+<p><b>50</b> Now I say this, brothers, that flesh and blood can’t inherit God’s Kingdom; neither does the perishable inherit imperishable.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 28:16-20</h3>
-<p class="edition">World English Bible</p><p><b>16</b> But the eleven disciples went into Galilee, to the mountain where Jesus had sent them.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 28:16-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 28:16-20</h3><p><b>16</b> But the eleven disciples went into Galilee, to the mountain where Jesus had sent them.</p>
 <p><b>17</b> When they saw him, they bowed down to him; but some doubted.</p>
 <p><b>18</b> Jesus came to them and spoke to them, saying, “All authority has been given to me in heaven and on earth.</p>
 <p><b>19</b> Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit,</p>
-<p><b>20</b> teaching them to observe all things that I commanded you. Behold, I am with you always, even to the end of the age.” Amen.</p>
+<p><b>20</b> teaching them to observe all things that I commanded you. Behold, I am with you always, even to the end of the age.” Amen.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

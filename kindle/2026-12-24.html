@@ -7,25 +7,35 @@
   <title>Thursday, December 24, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-12-24">Thursday, December 24, 2026</time></h1>
-<p class="occasion">Christmas and Following · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, you make us glad by the yearly festival of the birth of your only Son Jesus Christ: Grant that we, who joyfully receive him as our Redeemer, may with sure confidence behold him when he comes to be our Judge; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>45, 46</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 35:1-10</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 22:12-17, 21</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 1:67-80</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2026-12-24">Dec 24, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Christmas and Following · Y1</p>
+<img class="icon" src="lit-22-christmas-eve.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 45, 46"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>45, 46</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 35:1-10">Old Testament<strong>Isaiah 35:1-10</strong></a>
+<a href="#second" aria-label="New Testament Revelation 22:12-17, 21">New Testament<strong>Revelation 22:12-17, 21</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 1:67-80">Gospel<strong>Luke 1:67-80</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for The Nativity of Our Lord: Christmas Day</span></h2>
+
+<div class="text prayer"><p>O God, you make us glad by the yearly festival of the birth of your only Son Jesus Christ: Grant that we, who joyfully receive him as our Redeemer, may with sure confidence behold him when he comes to be our Judge; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>45, 46</h3>
-<p class="edition">World English Bible</p><h3>Psalm 45</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>45, 46</span></span><span class="one">45, 46</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 45</h3>
 <p><b>1</b> My heart overflows with a noble theme. I recite my verses for the king. My tongue is like the pen of a skillful writer.</p>
 <p><b>2</b> You are the most excellent of the sons of men. Grace has anointed your lips, therefore God has blessed you forever.</p>
 <p><b>3</b> Strap your sword on your thigh, O mighty one, in your splendor and your majesty.</p>
@@ -54,13 +64,13 @@
 <p><b>8</b> Come, see the LORD’s works, what desolations he has made on the earth.</p>
 <p><b>9</b> He makes wars cease to the end of the earth. He breaks the bow, and shatters the spear. He burns the chariots in the fire.</p>
 <p><b>10</b> “Be still, and know that I am God. I will be exalted among the nations. I will be exalted on the earth.”</p>
-<p><b>11</b> The LORD of Armies is with us. The God of Jacob is our refuge. Selah.</p>
+<p><b>11</b> The LORD of Armies is with us. The God of Jacob is our refuge. Selah.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 35:1-10</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The wilderness and the dry land will be glad. The desert will rejoice and blossom like a rose.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 35:1-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 35:1-10</h3><p><b>1</b> The wilderness and the dry land will be glad. The desert will rejoice and blossom like a rose.</p>
 <p><b>2</b> It will blossom abundantly, and rejoice even with joy and singing. Lebanon’s glory will be given to it, the excellence of Carmel and Sharon. They will see the LORD’s glory, the excellence of our God.</p>
 <p><b>3</b> Strengthen the weak hands, and make the feeble knees firm.</p>
 <p><b>4</b> Tell those who have a fearful heart, “Be strong! Don’t be afraid! Behold, your God will come with vengeance, God’s retribution. He will come and save you.</p>
@@ -69,25 +79,25 @@
 <p><b>7</b> The burning sand will become a pool, and the thirsty ground springs of water. Grass with reeds and rushes will be in the habitation of jackals, where they lay.</p>
 <p><b>8</b> A highway will be there, a road, and it will be called “The Holy Way”. The unclean shall not pass over it, but it will be for those who walk in the Way. Wicked fools shall not go there.</p>
 <p><b>9</b> No lion will be there, nor will any ravenous animal go up on it. They will not be found there; but the redeemed will walk there.</p>
-<p><b>10</b> Then the LORD’s ransomed ones will return, and come with singing to Zion; and everlasting joy will be on their heads. They will obtain gladness and joy, and sorrow and sighing will flee away.”</p>
+<p><b>10</b> Then the LORD’s ransomed ones will return, and come with singing to Zion; and everlasting joy will be on their heads. They will obtain gladness and joy, and sorrow and sighing will flee away.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 22:12-17, 21</h3>
-<p class="edition">World English Bible</p><p><b>12</b> “Behold, I am coming soon! My reward is with me, to repay to each man according to his work.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 22:12-17, 21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 22:12-17, 21</h3><p><b>12</b> “Behold, I am coming soon! My reward is with me, to repay to each man according to his work.</p>
 <p><b>13</b> I am the Alpha and the Omega, the First and the Last, the Beginning and the End.</p>
 <p><b>14</b> Blessed are those who do his commandments, that they may have the right to the tree of life, and may enter in by the gates into the city.</p>
 <p><b>15</b> Outside are the dogs, the sorcerers, the sexually immoral, the murderers, the idolaters, and everyone who loves and practices falsehood.</p>
 <p><b>16</b> I, Jesus, have sent my angel to testify these things to you for the assemblies. I am the root and the offspring of David, the Bright and Morning Star.”</p>
 <p><b>17</b> The Spirit and the bride say, “Come!” He who hears, let him say, “Come!” He who is thirsty, let him come. He who desires, let him take the water of life freely.</p>
-<p><b>21</b> The grace of the Lord Jesus Christ be with all the saints. Amen.</p>
+<p><b>21</b> The grace of the Lord Jesus Christ be with all the saints. Amen.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 1:67-80</h3>
-<p class="edition">World English Bible</p><p><b>67</b> His father Zacharias was filled with the Holy Spirit, and prophesied, saying,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 1:67-80</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 1:67-80</h3><p><b>67</b> His father Zacharias was filled with the Holy Spirit, and prophesied, saying,</p>
 <p><b>68</b> “Blessed be the Lord, the God of Israel, for he has visited and redeemed his people;</p>
 <p><b>69</b> and has raised up a horn of salvation for us in the house of his servant David</p>
 <p><b>70</b> (as he spoke by the mouth of his holy prophets who have been from of old),</p>
@@ -100,13 +110,49 @@
 <p><b>77</b> to give knowledge of salvation to his people by the remission of their sins,</p>
 <p><b>78</b> because of the tender mercy of our God, by which the dawn from on high will visit us,</p>
 <p><b>79</b> to shine on those who sit in darkness and the shadow of death; to guide our feet into the way of peace.”</p>
-<p><b>80</b> The child was growing and becoming strong in spirit, and was in the desert until the day of his public appearance to Israel.</p>
+<p><b>80</b> The child was growing and becoming strong in spirit, and was in the desert until the day of his public appearance to Israel.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

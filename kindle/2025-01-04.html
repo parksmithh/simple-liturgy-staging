@@ -7,26 +7,36 @@
   <title>Saturday, January 4, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-01-04">Saturday, January 4, 2025</time></h1>
-<p class="occasion">Christmas and Following · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, you make us glad by the yearly festival of the birth of your only Son Jesus Christ: Grant that we, who joyfully receive him as our Redeemer, may with sure confidence behold him when he comes to be our Judge; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>85, 87</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>89:1-29**</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Exodus 3:1-12</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 11:23-31</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 14:6-14</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2025-01-04">Jan 4, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Christmas and Following · Y1</p>
+<img class="icon" src="lit-23-christmas-day.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 85, 87"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>85, 87</strong></a>
+<a href="#evening" aria-label="Evening Psalms 89:1-29**"><span class="single">Evening Psalms</span><strong><i>☾</i>89:1-29**</strong></a>
+<a href="#first" aria-label="Old Testament Exodus 3:1-12">Old Testament<strong>Exodus 3:1-12</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 11:23-31">New Testament<strong>Hebrews 11:23-31</strong></a>
+<a href="#gospel" aria-label="Gospel John 14:6-14">Gospel<strong>John 14:6-14</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for The Nativity of Our Lord: Christmas Day</span></h2>
+
+<div class="text prayer"><p>O God, you make us glad by the yearly festival of the birth of your only Son Jesus Christ: Grant that we, who joyfully receive him as our Redeemer, may with sure confidence behold him when he comes to be our Judge; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>85, 87</h3>
-<p class="edition">World English Bible</p><h3>Psalm 85</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>85, 87</span><span><i>☾</i>89:1-29**</span></span><span class="one">85, 87</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 85</h3>
 <p><b>1</b> LORD, you have been favorable to your land. You have restored the fortunes of Jacob.</p>
 <p><b>2</b> You have forgiven the iniquity of your people. You have covered all their sin. Selah.</p>
 <p><b>3</b> You have taken away all your wrath. You have turned from the fierceness of your anger.</p>
@@ -47,13 +57,13 @@
 <p><b>4</b> I will record Rahab and Babylon among those who acknowledge me. Behold, Philistia, Tyre, and also Ethiopia: “This one was born there.”</p>
 <p><b>5</b> Yes, of Zion it will be said, “This one and that one was born in her;” the Most High himself will establish her.</p>
 <p><b>6</b> The LORD will count, when he writes up the peoples, “This one was born there.” Selah.</p>
-<p><b>7</b> Those who sing as well as those who dance say, “All my springs are in you.”</p>
+<p><b>7</b> Those who sing as well as those who dance say, “All my springs are in you.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>89:1-29**</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I will sing of the loving kindness of the LORD forever. With my mouth, I will make known your faithfulness to all generations.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>85, 87</span><span><i>☾</i>89:1-29**</span></span><span class="one">89:1-29**</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 89:1-29**</h3><p><b>1</b> I will sing of the loving kindness of the LORD forever. With my mouth, I will make known your faithfulness to all generations.</p>
 <p><b>2</b> I indeed declare, “Love stands firm forever. You established the heavens. Your faithfulness is in them.”</p>
 <p><b>3</b> “I have made a covenant with my chosen one, I have sworn to David, my servant,</p>
 <p><b>4</b> ‘I will establish your offspring forever, and build up your throne to all generations.’” Selah.</p>
@@ -81,13 +91,13 @@
 <p><b>26</b> He will call to me, ‘You are my Father, my God, and the rock of my salvation!’</p>
 <p><b>27</b> I will also appoint him my firstborn, the highest of the kings of the earth.</p>
 <p><b>28</b> I will keep my loving kindness for him forever more. My covenant will stand firm with him.</p>
-<p><b>29</b> I will also make his offspring endure forever, and his throne as the days of heaven.</p>
+<p><b>29</b> I will also make his offspring endure forever, and his throne as the days of heaven.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Exodus 3:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now Moses was keeping the flock of Jethro, his father-in-law, the priest of Midian, and he led the flock to the back of the wilderness, and came to God’s mountain, to Horeb.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Exodus 3:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Exodus 3:1-12</h3><p><b>1</b> Now Moses was keeping the flock of Jethro, his father-in-law, the priest of Midian, and he led the flock to the back of the wilderness, and came to God’s mountain, to Horeb.</p>
 <p><b>2</b> The LORD’s angel appeared to him in a flame of fire out of the middle of a bush. He looked, and behold, the bush burned with fire, and the bush was not consumed.</p>
 <p><b>3</b> Moses said, “I will go now, and see this great sight, why the bush is not burned.”</p>
 <p><b>4</b> When the LORD saw that he came over to see, God called to him out of the middle of the bush, and said, “Moses! Moses!” He said, “Here I am.”</p>
@@ -98,13 +108,13 @@
 <p><b>9</b> Now, behold, the cry of the children of Israel has come to me. Moreover I have seen the oppression with which the Egyptians oppress them.</p>
 <p><b>10</b> Come now therefore, and I will send you to Pharaoh, that you may bring my people, the children of Israel, out of Egypt.”</p>
 <p><b>11</b> Moses said to God, “Who am I, that I should go to Pharaoh, and that I should bring the children of Israel out of Egypt?”</p>
-<p><b>12</b> He said, “Certainly I will be with you. This will be the token to you, that I have sent you: when you have brought the people out of Egypt, you shall serve God on this mountain.”</p>
+<p><b>12</b> He said, “Certainly I will be with you. This will be the token to you, that I have sent you: when you have brought the people out of Egypt, you shall serve God on this mountain.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 11:23-31</h3>
-<p class="edition">World English Bible</p><p><b>23</b> By faith Moses, when he was born, was hidden for three months by his parents, because they saw that he was a beautiful child; and they were not afraid of the king’s commandment.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 11:23-31</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 11:23-31</h3><p><b>23</b> By faith Moses, when he was born, was hidden for three months by his parents, because they saw that he was a beautiful child; and they were not afraid of the king’s commandment.</p>
 <p><b>24</b> By faith Moses, when he had grown up, refused to be called the son of Pharaoh’s daughter,</p>
 <p><b>25</b> choosing rather to share ill treatment with God’s people than to enjoy the pleasures of sin for a time,</p>
 <p><b>26</b> considering the reproach of Christ greater riches than the treasures of Egypt; for he looked to the reward.</p>
@@ -112,13 +122,13 @@
 <p><b>28</b> By faith he kept the Passover and the sprinkling of the blood, that the destroyer of the firstborn should not touch them.</p>
 <p><b>29</b> By faith they passed through the Red Sea as on dry land. When the Egyptians tried to do so, they were swallowed up.</p>
 <p><b>30</b> By faith the walls of Jericho fell down after they had been encircled for seven days.</p>
-<p><b>31</b> By faith Rahab the prostitute didn’t perish with those who were disobedient, having received the spies in peace.</p>
+<p><b>31</b> By faith Rahab the prostitute didn’t perish with those who were disobedient, having received the spies in peace.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 14:6-14</h3>
-<p class="edition">World English Bible</p><p><b>6</b> Jesus said to him, “I am the way, the truth, and the life. No one comes to the Father, except through me.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 14:6-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 14:6-14</h3><p><b>6</b> Jesus said to him, “I am the way, the truth, and the life. No one comes to the Father, except through me.</p>
 <p><b>7</b> If you had known me, you would have known my Father also. From now on, you know him and have seen him.”</p>
 <p><b>8</b> Philip said to him, “Lord, show us the Father, and that will be enough for us.”</p>
 <p><b>9</b> Jesus said to him, “Have I been with you such a long time, and do you not know me, Philip? He who has seen me has seen the Father. How do you say, ‘Show us the Father’?</p>
@@ -126,13 +136,49 @@
 <p><b>11</b> Believe me that I am in the Father, and the Father in me; or else believe me for the very works’ sake.</p>
 <p><b>12</b> Most certainly I tell you, he who believes in me, the works that I do, he will do also; and he will do greater works than these, because I am going to my Father.</p>
 <p><b>13</b> Whatever you will ask in my name, I will do it, that the Father may be glorified in the Son.</p>
-<p><b>14</b> If you will ask anything in my name, I will do it.</p>
+<p><b>14</b> If you will ask anything in my name, I will do it.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Saturday, February 10, 2035 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2035-02-10">Saturday, February 10, 2035</time></h1>
-<p class="occasion">Ash Wednesday and Following · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, you hate nothing you have made and forgive the sins of all who are penitent: Create and make in us new and contrite hearts, that we, worthily lamenting our sins and acknowledging our wretchedness, may obtain of you, the God of all mercy, perfect remission and forgiveness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>30, 32</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>42, 43</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Deuteronomy 7:17-26</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Titus 3:1-15</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 1:43-51</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2035-02-10">Feb 10, 2035</time><span id="office"></span></a></h1>
+<p class="occasion">Ash Wednesday and Following · Y1</p>
+<img class="icon" src="lit-37-prayer.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 30, 32"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>30, 32</strong></a>
+<a href="#evening" aria-label="Evening Psalms 42, 43"><span class="single">Evening Psalms</span><strong><i>☾</i>42, 43</strong></a>
+<a href="#first" aria-label="Old Testament Deuteronomy 7:17-26">Old Testament<strong>Deuteronomy 7:17-26</strong></a>
+<a href="#second" aria-label="New Testament Titus 3:1-15">New Testament<strong>Titus 3:1-15</strong></a>
+<a href="#gospel" aria-label="Gospel John 1:43-51">Gospel<strong>John 1:43-51</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Ash Wednesday</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, you hate nothing you have made and forgive the sins of all who are penitent: Create and make in us new and contrite hearts, that we, worthily lamenting our sins and acknowledging our wretchedness, may obtain of you, the God of all mercy, perfect remission and forgiveness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>30, 32</h3>
-<p class="edition">World English Bible</p><h3>Psalm 30</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>30, 32</span><span><i>☾</i>42, 43</span></span><span class="one">30, 32</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 30</h3>
 <p><b>1</b> I will extol you, LORD, for you have raised me up, and have not made my foes to rejoice over me.</p>
 <p><b>2</b> LORD my God, I cried to you, and you have healed me.</p>
 <p><b>3</b> LORD, you have brought up my soul from Sheol. You have kept me alive, that I should not go down to the pit.</p>
@@ -50,13 +60,13 @@
 <p><b>8</b> I will instruct you and teach you in the way which you shall go. I will counsel you with my eye on you.</p>
 <p><b>9</b> Don’t be like the horse, or like the mule, which have no understanding, who are controlled by bit and bridle, or else they will not come near to you.</p>
 <p><b>10</b> Many sorrows come to the wicked, but loving kindness shall surround him who trusts in the LORD.</p>
-<p><b>11</b> Be glad in the LORD, and rejoice, you righteous! Shout for joy, all you who are upright in heart!</p>
+<p><b>11</b> Be glad in the LORD, and rejoice, you righteous! Shout for joy, all you who are upright in heart!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>42, 43</h3>
-<p class="edition">World English Bible</p><h3>Psalm 42</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>30, 32</span><span><i>☾</i>42, 43</span></span><span class="one">42, 43</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 42</h3>
 <p><b>1</b> As the deer pants for the water brooks, so my soul pants after you, God.</p>
 <p><b>2</b> My soul thirsts for God, for the living God. When shall I come and appear before God?</p>
 <p><b>3</b> My tears have been my food day and night, while they continually ask me, “Where is your God?”</p>
@@ -73,13 +83,13 @@
 <p><b>2</b> For you are the God of my strength. Why have you rejected me? Why do I go mourning because of the oppression of the enemy?</p>
 <p><b>3</b> Oh, send out your light and your truth. Let them lead me. Let them bring me to your holy hill, to your tents.</p>
 <p><b>4</b> Then I will go to the altar of God, to God, my exceeding joy. I will praise you on the harp, God, my God.</p>
-<p><b>5</b> Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him: my Savior, my helper, and my God.</p>
+<p><b>5</b> Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him: my Savior, my helper, and my God.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Deuteronomy 7:17-26</h3>
-<p class="edition">World English Bible</p><p><b>17</b> If you shall say in your heart, “These nations are more than I; how can I dispossess them?”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Deuteronomy 7:17-26</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Deuteronomy 7:17-26</h3><p><b>17</b> If you shall say in your heart, “These nations are more than I; how can I dispossess them?”</p>
 <p><b>18</b> you shall not be afraid of them. You shall remember well what the LORD your God did to Pharaoh and to all Egypt:</p>
 <p><b>19</b> the great trials which your eyes saw, the signs, the wonders, the mighty hand, and the outstretched arm, by which the LORD your God brought you out. So shall the LORD your God do to all the peoples of whom you are afraid.</p>
 <p><b>20</b> Moreover the LORD your God will send the hornet among them, until those who are left, and hide themselves, perish from before you.</p>
@@ -88,13 +98,13 @@
 <p><b>23</b> But the LORD your God will deliver them up before you, and will confuse them with a great confusion, until they are destroyed.</p>
 <p><b>24</b> He will deliver their kings into your hand, and you shall make their name perish from under the sky. No one will be able to stand before you until you have destroyed them.</p>
 <p><b>25</b> You shall burn the engraved images of their gods with fire. You shall not covet the silver or the gold that is on them, nor take it for yourself, lest you be snared in it; for it is an abomination to the LORD your God.</p>
-<p><b>26</b> You shall not bring an abomination into your house and become a devoted thing like it. You shall utterly detest it. You shall utterly abhor it; for it is a devoted thing.</p>
+<p><b>26</b> You shall not bring an abomination into your house and become a devoted thing like it. You shall utterly detest it. You shall utterly abhor it; for it is a devoted thing.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Titus 3:1-15</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Remind them to be in subjection to rulers and to authorities, to be obedient, to be ready for every good work,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Titus 3:1-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Titus 3:1-15</h3><p><b>1</b> Remind them to be in subjection to rulers and to authorities, to be obedient, to be ready for every good work,</p>
 <p><b>2</b> to speak evil of no one, not to be contentious, to be gentle, showing all humility toward all men.</p>
 <p><b>3</b> For we were also once foolish, disobedient, deceived, serving various lusts and pleasures, living in malice and envy, hateful, and hating one another.</p>
 <p><b>4</b> But when the kindness of God our Savior and his love toward mankind appeared,</p>
@@ -108,13 +118,13 @@
 <p><b>12</b> When I send Artemas to you, or Tychicus, be diligent to come to me to Nicopolis, for I have determined to winter there.</p>
 <p><b>13</b> Send Zenas the lawyer and Apollos on their journey speedily, that nothing may be lacking for them.</p>
 <p><b>14</b> Let our people also learn to maintain good works to meet necessary needs, that they may not be unfruitful.</p>
-<p><b>15</b> All who are with me greet you. Greet those who love us in faith. Grace be with you all. Amen.</p>
+<p><b>15</b> All who are with me greet you. Greet those who love us in faith. Grace be with you all. Amen.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 1:43-51</h3>
-<p class="edition">World English Bible</p><p><b>43</b> On the next day, he was determined to go out into Galilee, and he found Philip. Jesus said to him, “Follow me.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 1:43-51</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 1:43-51</h3><p><b>43</b> On the next day, he was determined to go out into Galilee, and he found Philip. Jesus said to him, “Follow me.”</p>
 <p><b>44</b> Now Philip was from Bethsaida, the city of Andrew and Peter.</p>
 <p><b>45</b> Philip found Nathanael, and said to him, “We have found him of whom Moses in the law and also the prophets, wrote: Jesus of Nazareth, the son of Joseph.”</p>
 <p><b>46</b> Nathanael said to him, “Can any good thing come out of Nazareth?” Philip said to him, “Come and see.”</p>
@@ -122,13 +132,49 @@
 <p><b>48</b> Nathanael said to him, “How do you know me?” Jesus answered him, “Before Philip called you, when you were under the fig tree, I saw you.”</p>
 <p><b>49</b> Nathanael answered him, “Rabbi, you are the Son of God! You are King of Israel!”</p>
 <p><b>50</b> Jesus answered him, “Because I told you, ‘I saw you underneath the fig tree,’ do you believe? You will see greater things than these!”</p>
-<p><b>51</b> He said to him, “Most certainly, I tell you all, hereafter you will see heaven opened, and the angels of God ascending and descending on the Son of Man.”</p>
+<p><b>51</b> He said to him, “Most certainly, I tell you all, hereafter you will see heaven opened, and the angels of God ascending and descending on the Son of Man.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Friday, June 10, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-06-10">Friday, June 10, 2033</time></h1>
-<p class="occasion">Week of Proper 5 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, from whom all good proceeds: Grant that by your inspiration we may think those things that are right, and by your merciful guiding may do them; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>69:1-23(24-30)31-38</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>73</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ecclus. 45:6-16</strong></a>
-<a href="#second"><span>New Testament</span> <strong>2 Corinthians 12:11-21</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 19:41-48</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2033-06-10">Jun 10, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 5 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 69:1-23(24-30)31-38"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>69:1-23(24-30)31-38</strong></a>
+<a href="#evening" aria-label="Evening Psalms 73"><span class="single">Evening Psalms</span><strong><i>☾</i>73</strong></a>
+<a href="#first" aria-label="Old Testament Ecclus. 45:6-16">Old Testament<strong>Ecclus. 45:6-16</strong></a>
+<a href="#second" aria-label="New Testament 2 Corinthians 12:11-21">New Testament<strong>2 Corinthians 12:11-21</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 19:41-48">Gospel<strong>Luke 19:41-48</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 5</span></h2>
+
+<div class="text prayer"><p>O God, from whom all good proceeds: Grant that by your inspiration we may think those things that are right, and by your merciful guiding may do them; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>69:1-23(24-30)31-38</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Save me, God, for the waters have come up to my neck!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>69:1-23(24-30)31-38</span><span><i>☾</i>73</span></span><span class="one">69:1-23(24-30)31-38</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 69:1-23(24-30)31-38</h3><p><b>1</b> Save me, God, for the waters have come up to my neck!</p>
 <p><b>2</b> I sink in deep mire, where there is no foothold. I have come into deep waters, where the floods overflow me.</p>
 <p><b>3</b> I am weary with my crying. My throat is dry. My eyes fail looking for my God.</p>
 <p><b>4</b> Those who hate me without a cause are more than the hairs of my head. Those who want to cut me off, being my enemies wrongfully, are mighty. I have to restore what I didn’t take away.</p>
@@ -61,13 +71,13 @@
 <p><b>33</b> For the LORD hears the needy, and doesn’t despise his captive people.</p>
 <p><b>34</b> Let heaven and earth praise him; the seas, and everything that moves therein!</p>
 <p><b>35</b> For God will save Zion, and build the cities of Judah. They shall settle there, and own it.</p>
-<p><b>36</b> The children also of his servants shall inherit it. Those who love his name shall dwell therein.</p>
+<p><b>36</b> The children also of his servants shall inherit it. Those who love his name shall dwell therein.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>73</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Surely God is good to Israel, to those who are pure in heart.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>69:1-23(24-30)31-38</span><span><i>☾</i>73</span></span><span class="one">73</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 73</h3><p><b>1</b> Surely God is good to Israel, to those who are pure in heart.</p>
 <p><b>2</b> But as for me, my feet were almost gone. My steps had nearly slipped.</p>
 <p><b>3</b> For I was envious of the arrogant, when I saw the prosperity of the wicked.</p>
 <p><b>4</b> For there are no struggles in their death, but their strength is firm.</p>
@@ -94,13 +104,13 @@
 <p><b>25</b> Whom do I have in heaven? There is no one on earth whom I desire besides you.</p>
 <p><b>26</b> My flesh and my heart fails, but God is the strength of my heart and my portion forever.</p>
 <p><b>27</b> For, behold, those who are far from you shall perish. You have destroyed all those who are unfaithful to you.</p>
-<p><b>28</b> But it is good for me to come close to God. I have made the Lord GOD my refuge, that I may tell of all your works.</p>
+<p><b>28</b> But it is good for me to come close to God. I have made the Lord GOD my refuge, that I may tell of all your works.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ecclus. 45:6-16</h3>
-<p class="edition">King James Version</p><p><b>6</b> He exalted Aaron, an holy man like unto him, even his brother, of the tribe of Levi.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ecclus. 45:6-16</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">Ecclus. 45:6-16</h3><p><b>6</b> He exalted Aaron, an holy man like unto him, even his brother, of the tribe of Levi.</p>
 <p><b>7</b> An everlasting covenant he made with him and gave him the priesthood among the people; he beautified him with comely ornaments, and clothed him with a robe of glory.</p>
 <p><b>8</b> He put upon him perfect glory; and strengthened him with rich garments, with breeches, with a long robe, and the ephod.</p>
 <p><b>9</b> And he compassed him with pomegranates, and with many golden bells round about, that as he went there might be a sound, and a noise made that might be heard in the temple, for a memorial to the children of his people;</p>
@@ -110,13 +120,13 @@
 <p><b>13</b> Before him there were none such, neither did ever any stranger put them on, but only his children and his children’s children perpetually.</p>
 <p><b>14</b> Their sacrifices shall be wholly consumed every day twice continually.</p>
 <p><b>15</b> Moses consecrated him, and anointed him with holy oil: this was appointed unto him by an everlasting covenant, and to his seed, so long as the heavens should remain, that they should minister unto him, and execute the office of the priesthood, and bless the people in his name.</p>
-<p><b>16</b> He chose him out of all men living to offer sacrifices to the Lord, incense, and a sweet savour, for a memorial, to make reconciliation for his people.</p>
+<p><b>16</b> He chose him out of all men living to offer sacrifices to the Lord, incense, and a sweet savour, for a memorial, to make reconciliation for his people.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>2 Corinthians 12:11-21</h3>
-<p class="edition">World English Bible</p><p><b>11</b> I have become foolish in boasting. You compelled me, for I ought to have been commended by you, for I am in no way inferior to the very best apostles, though I am nothing.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">2 Corinthians 12:11-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Corinthians 12:11-21</h3><p><b>11</b> I have become foolish in boasting. You compelled me, for I ought to have been commended by you, for I am in no way inferior to the very best apostles, though I am nothing.</p>
 <p><b>12</b> Truly the signs of an apostle were worked among you in all perseverance, in signs and wonders and mighty works.</p>
 <p><b>13</b> For what is there in which you were made inferior to the rest of the assemblies, unless it is that I myself was not a burden to you? Forgive me this wrong!</p>
 <p><b>14</b> Behold, this is the third time I am ready to come to you, and I will not be a burden to you; for I seek not your possessions, but you. For the children ought not to save up for the parents, but the parents for the children.</p>
@@ -126,26 +136,62 @@
 <p><b>18</b> I exhorted Titus, and I sent the brother with him. Did Titus take any advantage of you? Didn’t we walk in the same spirit? Didn’t we walk in the same steps?</p>
 <p><b>19</b> Again, do you think that we are excusing ourselves to you? In the sight of God we speak in Christ. But all things, beloved, are for your edifying.</p>
 <p><b>20</b> For I am afraid that perhaps when I come, I might find you not the way I want to, and that I might be found by you as you don’t desire, that perhaps there would be strife, jealousy, outbursts of anger, factions, slander, whisperings, proud thoughts, or riots,</p>
-<p><b>21</b> that again when I come my God would humble me before you, and I would mourn for many of those who have sinned before now, and not repented of the uncleanness, sexual immorality, and lustfulness which they committed.</p>
+<p><b>21</b> that again when I come my God would humble me before you, and I would mourn for many of those who have sinned before now, and not repented of the uncleanness, sexual immorality, and lustfulness which they committed.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 19:41-48</h3>
-<p class="edition">World English Bible</p><p><b>41</b> When he came near, he saw the city and wept over it,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 19:41-48</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 19:41-48</h3><p><b>41</b> When he came near, he saw the city and wept over it,</p>
 <p><b>42</b> saying, “If you, even you, had known today the things which belong to your peace! But now, they are hidden from your eyes.</p>
 <p><b>43</b> For the days will come on you when your enemies will throw up a barricade against you, surround you, hem you in on every side,</p>
 <p><b>44</b> and will dash you and your children within you to the ground. They will not leave in you one stone on another, because you didn’t know the time of your visitation.”</p>
 <p><b>45</b> He entered into the temple and began to drive out those who bought and sold in it,</p>
 <p><b>46</b> saying to them, “It is written, ‘My house is a house of prayer,’ but you have made it a ‘den of robbers’!”</p>
 <p><b>47</b> He was teaching daily in the temple, but the chief priests, the scribes, and the leading men among the people sought to destroy him.</p>
-<p><b>48</b> They couldn’t find what they might do, for all the people hung on to every word that he said.</p>
+<p><b>48</b> They couldn’t find what they might do, for all the people hung on to every word that he said.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Sunday, November 2, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-11-02">Sunday, November 2, 2025</time></h1>
-<p class="occasion">Week of Proper 26 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and merciful God, it is only by your gift that your faithful people offer you true and laudable service: Grant that we may run without stumbling to obtain your heavenly promises; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>24, 29</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>8, 84</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Nehemiah 5:1-19</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 20:7-12</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 12:22-31</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2025-11-02">Nov 2, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 26 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 24, 29"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>24, 29</strong></a>
+<a href="#evening" aria-label="Evening Psalms 8, 84"><span class="single">Evening Psalms</span><strong><i>☾</i>8, 84</strong></a>
+<a href="#first" aria-label="Old Testament Nehemiah 5:1-19">Old Testament<strong>Nehemiah 5:1-19</strong></a>
+<a href="#second" aria-label="New Testament Acts 20:7-12">New Testament<strong>Acts 20:7-12</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 12:22-31">Gospel<strong>Luke 12:22-31</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 26</span></h2>
+
+<div class="text prayer"><p>Almighty and merciful God, it is only by your gift that your faithful people offer you true and laudable service: Grant that we may run without stumbling to obtain your heavenly promises; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>24, 29</h3>
-<p class="edition">World English Bible</p><h3>Psalm 24</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>24, 29</span><span><i>☾</i>8, 84</span></span><span class="one">24, 29</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 24</h3>
 <p><b>1</b> The earth is the LORD’s, with its fullness; the world, and those who dwell in it.</p>
 <p><b>2</b> For he has founded it on the seas, and established it on the floods.</p>
 <p><b>3</b> Who may ascend to the LORD’s hill? Who may stand in his holy place?</p>
@@ -48,13 +58,13 @@
 <p><b>8</b> The LORD’s voice shakes the wilderness. The LORD shakes the wilderness of Kadesh.</p>
 <p><b>9</b> The LORD’s voice makes the deer calve, and strips the forests bare. In his temple everything says, “Glory!”</p>
 <p><b>10</b> The LORD sat enthroned at the Flood. Yes, the LORD sits as King forever.</p>
-<p><b>11</b> The LORD will give strength to his people. The LORD will bless his people with peace.</p>
+<p><b>11</b> The LORD will give strength to his people. The LORD will bless his people with peace.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>8, 84</h3>
-<p class="edition">World English Bible</p><h3>Psalm 8</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>24, 29</span><span><i>☾</i>8, 84</span></span><span class="one">8, 84</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 8</h3>
 <p><b>1</b> LORD, our Lord, how majestic is your name in all the earth! You have set your glory above the heavens!</p>
 <p><b>2</b> From the lips of babes and infants you have established strength, because of your adversaries, that you might silence the enemy and the avenger.</p>
 <p><b>3</b> When I consider your heavens, the work of your fingers, the moon and the stars, which you have ordained,</p>
@@ -76,13 +86,13 @@
 <p><b>9</b> Behold, God our shield, look at the face of your anointed.</p>
 <p><b>10</b> For a day in your courts is better than a thousand. I would rather be a doorkeeper in the house of my God, than to dwell in the tents of wickedness.</p>
 <p><b>11</b> For the LORD God is a sun and a shield. The LORD will give grace and glory. He withholds no good thing from those who walk blamelessly.</p>
-<p><b>12</b> LORD of Armies, blessed is the man who trusts in you.</p>
+<p><b>12</b> LORD of Armies, blessed is the man who trusts in you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Nehemiah 5:1-19</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Then there arose a great cry of the people and of their wives against their brothers the Jews.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Nehemiah 5:1-19</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Nehemiah 5:1-19</h3><p><b>1</b> Then there arose a great cry of the people and of their wives against their brothers the Jews.</p>
 <p><b>2</b> For there were some who said, “We, our sons and our daughters, are many. Let us get grain, that we may eat and live.”</p>
 <p><b>3</b> There were also some who said, “We are mortgaging our fields, our vineyards, and our houses. Let us get grain, because of the famine.”</p>
 <p><b>4</b> There were also some who said, “We have borrowed money for the king’s tribute using our fields and our vineyards as collateral.</p>
@@ -100,24 +110,24 @@
 <p><b>16</b> Yes, I also continued in the work of this wall. We didn’t buy any land. All my servants were gathered there to the work.</p>
 <p><b>17</b> Moreover there were at my table, of the Jews and the rulers, one hundred fifty men, in addition to those who came to us from among the nations that were around us.</p>
 <p><b>18</b> Now that which was prepared for one day was one ox and six choice sheep. Also fowls were prepared for me, and once in ten days a store of all sorts of wine. Yet for all this, I didn’t demand the governor’s pay, because the bondage was heavy on this people.</p>
-<p><b>19</b> Remember me, my God, for all the good that I have done for this people.</p>
+<p><b>19</b> Remember me, my God, for all the good that I have done for this people.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 20:7-12</h3>
-<p class="edition">World English Bible</p><p><b>7</b> On the first day of the week, when the disciples were gathered together to break bread, Paul talked with them, intending to depart on the next day; and continued his speech until midnight.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 20:7-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 20:7-12</h3><p><b>7</b> On the first day of the week, when the disciples were gathered together to break bread, Paul talked with them, intending to depart on the next day; and continued his speech until midnight.</p>
 <p><b>8</b> There were many lights in the upper room where we were gathered together.</p>
 <p><b>9</b> A certain young man named Eutychus sat in the window, weighed down with deep sleep. As Paul spoke still longer, being weighed down by his sleep, he fell down from the third floor and was taken up dead.</p>
 <p><b>10</b> Paul went down and fell upon him, and embracing him said, “Don’t be troubled, for his life is in him.”</p>
 <p><b>11</b> When he had gone up, had broken bread and eaten, and had talked with them a long while, even until break of day, he departed.</p>
-<p><b>12</b> They brought the boy in alive, and were greatly comforted.</p>
+<p><b>12</b> They brought the boy in alive, and were greatly comforted.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 12:22-31</h3>
-<p class="edition">World English Bible</p><p><b>22</b> He said to his disciples, “Therefore I tell you, don’t be anxious for your life, what you will eat, nor yet for your body, what you will wear.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 12:22-31</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 12:22-31</h3><p><b>22</b> He said to his disciples, “Therefore I tell you, don’t be anxious for your life, what you will eat, nor yet for your body, what you will wear.</p>
 <p><b>23</b> Life is more than food, and the body is more than clothing.</p>
 <p><b>24</b> Consider the ravens: they don’t sow, they don’t reap, they have no warehouse or barn, and God feeds them. How much more valuable are you than birds!</p>
 <p><b>25</b> Which of you by being anxious can add a cubit to his height?</p>
@@ -126,13 +136,49 @@
 <p><b>28</b> But if this is how God clothes the grass in the field, which today exists and tomorrow is cast into the oven, how much more will he clothe you, O you of little faith?</p>
 <p><b>29</b> “Don’t seek what you will eat or what you will drink; neither be anxious.</p>
 <p><b>30</b> For the nations of the world seek after all of these things, but your Father knows that you need these things.</p>
-<p><b>31</b> But seek God’s Kingdom, and all these things will be added to you.</p>
+<p><b>31</b> But seek God’s Kingdom, and all these things will be added to you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

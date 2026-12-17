@@ -7,26 +7,36 @@
   <title>Monday, November 10, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-11-10">Monday, November 10, 2036</time></h1>
-<p class="occasion">Week of Proper 27 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, whose blessed Son came into the world that he might destroy the works of the devil and make us children of God and heirs of eternal life: Grant that, having this hope, we may purify ourselves as he is pure; that, when he comes again with power and great glory, we may be made like him in his eternal and glorious kingdom; where he lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>80</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>77, [79]</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Joel 1:1-13</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 18:15-24</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 14:12-24</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2036-11-10">Nov 10, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 27 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 80"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>80</strong></a>
+<a href="#evening" aria-label="Evening Psalms 77, [79]"><span class="single">Evening Psalms</span><strong><i>☾</i>77, [79]</strong></a>
+<a href="#first" aria-label="Old Testament Joel 1:1-13">Old Testament<strong>Joel 1:1-13</strong></a>
+<a href="#second" aria-label="New Testament Revelation 18:15-24">New Testament<strong>Revelation 18:15-24</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 14:12-24">Gospel<strong>Luke 14:12-24</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 27</span></h2>
+
+<div class="text prayer"><p>O God, whose blessed Son came into the world that he might destroy the works of the devil and make us children of God and heirs of eternal life: Grant that, having this hope, we may purify ourselves as he is pure; that, when he comes again with power and great glory, we may be made like him in his eternal and glorious kingdom; where he lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>80</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Hear us, Shepherd of Israel, you who lead Joseph like a flock, you who sit above the cherubim, shine out.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>80</span><span><i>☾</i>77, [79]</span></span><span class="one">80</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 80</h3><p><b>1</b> Hear us, Shepherd of Israel, you who lead Joseph like a flock, you who sit above the cherubim, shine out.</p>
 <p><b>2</b> Before Ephraim, Benjamin, and Manasseh, stir up your might! Come to save us!</p>
 <p><b>3</b> Turn us again, God. Cause your face to shine, and we will be saved.</p>
 <p><b>4</b> LORD God of Armies, how long will you be angry against the prayer of your people?</p>
@@ -44,13 +54,13 @@
 <p><b>16</b> It’s burned with fire. It’s cut down. They perish at your rebuke.</p>
 <p><b>17</b> Let your hand be on the man of your right hand, on the son of man whom you made strong for yourself.</p>
 <p><b>18</b> So we will not turn away from you. Revive us, and we will call on your name.</p>
-<p><b>19</b> Turn us again, LORD God of Armies. Cause your face to shine, and we will be saved.</p>
+<p><b>19</b> Turn us again, LORD God of Armies. Cause your face to shine, and we will be saved.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>77, [79]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 77</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>80</span><span><i>☾</i>77, [79]</span></span><span class="one">77, [79]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 77</h3>
 <p><b>1</b> My cry goes to God! Indeed, I cry to God for help, and for him to listen to me.</p>
 <p><b>2</b> In the day of my trouble I sought the Lord. My hand was stretched out in the night, and didn’t get tired. My soul refused to be comforted.</p>
 <p><b>3</b> I remember God, and I groan. I complain, and my spirit is overwhelmed. Selah.</p>
@@ -84,13 +94,13 @@
 <p><b>10</b> Why should the nations say, “Where is their God?” Let it be known among the nations, before our eyes, that vengeance for your servants’ blood is being poured out.</p>
 <p><b>11</b> Let the sighing of the prisoner come before you. According to the greatness of your power, preserve those who are sentenced to death.</p>
 <p><b>12</b> Pay back to our neighbors seven times into their bosom their reproach with which they have reproached you, Lord.</p>
-<p><b>13</b> So we, your people and sheep of your pasture, will give you thanks forever. We will praise you forever, to all generations.</p>
+<p><b>13</b> So we, your people and sheep of your pasture, will give you thanks forever. We will praise you forever, to all generations.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Joel 1:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The LORD’s word that came to Joel, the son of Pethuel.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Joel 1:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Joel 1:1-13</h3><p><b>1</b> The LORD’s word that came to Joel, the son of Pethuel.</p>
 <p><b>2</b> Hear this, you elders, and listen, all you inhabitants of the land! Has this ever happened in your days, or in the days of your fathers?</p>
 <p><b>3</b> Tell your children about it, and have your children tell their children, and their children, another generation.</p>
 <p><b>4</b> What the swarming locust has left, the great locust has eaten. What the great locust has left, the grasshopper has eaten. What the grasshopper has left, the caterpillar has eaten.</p>
@@ -102,13 +112,13 @@
 <p><b>10</b> The field is laid waste. The land mourns, for the grain is destroyed, The new wine has dried up, and the oil languishes.</p>
 <p><b>11</b> Be confounded, you farmers! Wail, you vineyard keepers, for the wheat and for the barley; for the harvest of the field has perished.</p>
 <p><b>12</b> The vine has dried up, and the fig tree withered— the pomegranate tree, the palm tree also, and the apple tree, even all of the trees of the field are withered; for joy has withered away from the sons of men.</p>
-<p><b>13</b> Put on sackcloth and mourn, you priests! Wail, you ministers of the altar. Come, lie all night in sackcloth, you ministers of my God, for the meal offering and the drink offering are withheld from your God’s house.</p>
+<p><b>13</b> Put on sackcloth and mourn, you priests! Wail, you ministers of the altar. Come, lie all night in sackcloth, you ministers of my God, for the meal offering and the drink offering are withheld from your God’s house.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 18:15-24</h3>
-<p class="edition">World English Bible</p><p><b>15</b> The merchants of these things, who were made rich by her, will stand far away for the fear of her torment, weeping and mourning,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 18:15-24</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 18:15-24</h3><p><b>15</b> The merchants of these things, who were made rich by her, will stand far away for the fear of her torment, weeping and mourning,</p>
 <p><b>16</b> saying, ‘Woe, woe, the great city, she who was dressed in fine linen, purple, and scarlet, and decked with gold and precious stones and pearls!</p>
 <p><b>17</b> For in an hour such great riches are made desolate.’ Every ship master, and everyone who sails anywhere, and mariners, and as many as gain their living by sea, stood far away,</p>
 <p><b>18</b> and cried out as they looked at the smoke of her burning, saying, ‘What is like the great city?’</p>
@@ -117,13 +127,13 @@
 <p><b>21</b> A mighty angel took up a stone like a great millstone and cast it into the sea, saying, “Thus with violence will Babylon, the great city, be thrown down, and will be found no more at all.</p>
 <p><b>22</b> The voice of harpists, minstrels, flute players, and trumpeters will be heard no more at all in you. No craftsman of whatever craft will be found any more at all in you. The sound of a mill will be heard no more at all in you.</p>
 <p><b>23</b> The light of a lamp will shine no more at all in you. The voice of the bridegroom and of the bride will be heard no more at all in you, for your merchants were the princes of the earth; for with your sorcery all the nations were deceived.</p>
-<p><b>24</b> In her was found the blood of prophets and of saints, and of all who have been slain on the earth.”</p>
+<p><b>24</b> In her was found the blood of prophets and of saints, and of all who have been slain on the earth.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 14:12-24</h3>
-<p class="edition">World English Bible</p><p><b>12</b> He also said to the one who had invited him, “When you make a dinner or a supper, don’t call your friends, nor your brothers, nor your kinsmen, nor rich neighbors, or perhaps they might also return the favor, and pay you back.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 14:12-24</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 14:12-24</h3><p><b>12</b> He also said to the one who had invited him, “When you make a dinner or a supper, don’t call your friends, nor your brothers, nor your kinsmen, nor rich neighbors, or perhaps they might also return the favor, and pay you back.</p>
 <p><b>13</b> But when you make a feast, ask the poor, the maimed, the lame, or the blind;</p>
 <p><b>14</b> and you will be blessed, because they don’t have the resources to repay you. For you will be repaid in the resurrection of the righteous.”</p>
 <p><b>15</b> When one of those who sat at the table with him heard these things, he said to him, “Blessed is he who will feast in God’s Kingdom!”</p>
@@ -135,13 +145,49 @@
 <p><b>21</b> “That servant came, and told his lord these things. Then the master of the house, being angry, said to his servant, ‘Go out quickly into the streets and lanes of the city, and bring in the poor, maimed, blind, and lame.’</p>
 <p><b>22</b> “The servant said, ‘Lord, it is done as you commanded, and there is still room.’</p>
 <p><b>23</b> “The lord said to the servant, ‘Go out into the highways and hedges, and compel them to come in, that my house may be filled.</p>
-<p><b>24</b> For I tell you that none of those men who were invited will taste of my supper. For many are called, but few are chosen.’”</p>
+<p><b>24</b> For I tell you that none of those men who were invited will taste of my supper. For many are called, but few are chosen.’”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

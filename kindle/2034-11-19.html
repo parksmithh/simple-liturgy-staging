@@ -7,26 +7,36 @@
   <title>Sunday, November 19, 2034 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2034-11-19">Sunday, November 19, 2034</time></h1>
-<p class="occasion">Week of Proper 28 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Blessed Lord, who caused all holy Scriptures to be written for our learning: Grant us so to hear them, read, mark, learn, and inwardly digest them, that we may embrace and ever hold fast the blessed hope of everlasting life, which you have given us in our Savior Jesus Christ; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>66, 67</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>19, 46</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Habakkuk 1:1-4(5-11)12-2:1</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Philippians 3:13-4:1</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 23:13-24</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2034-11-19">Nov 19, 2034</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 28 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 66, 67"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>66, 67</strong></a>
+<a href="#evening" aria-label="Evening Psalms 19, 46"><span class="single">Evening Psalms</span><strong><i>☾</i>19, 46</strong></a>
+<a href="#first" aria-label="Old Testament Habakkuk 1:1-4(5-11)12-2:1">Old Testament<strong>Habakkuk 1:1-4(5-11)12-2:1</strong></a>
+<a href="#second" aria-label="New Testament Philippians 3:13-4:1">New Testament<strong>Philippians 3:13-4:1</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 23:13-24">Gospel<strong>Matthew 23:13-24</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 28</span></h2>
+
+<div class="text prayer"><p>Blessed Lord, who caused all holy Scriptures to be written for our learning: Grant us so to hear them, read, mark, learn, and inwardly digest them, that we may embrace and ever hold fast the blessed hope of everlasting life, which you have given us in our Savior Jesus Christ; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>66, 67</h3>
-<p class="edition">World English Bible</p><h3>Psalm 66</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>66, 67</span><span><i>☾</i>19, 46</span></span><span class="one">66, 67</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 66</h3>
 <p><b>1</b> Make a joyful shout to God, all the earth!</p>
 <p><b>2</b> Sing to the glory of his name! Offer glory and praise!</p>
 <p><b>3</b> Tell God, “How awesome are your deeds! Through the greatness of your power, your enemies submit themselves to you.</p>
@@ -54,13 +64,13 @@
 <p><b>4</b> Oh let the nations be glad and sing for joy, for you will judge the peoples with equity, and govern the nations on earth. Selah.</p>
 <p><b>5</b> Let the peoples praise you, God. Let all the peoples praise you.</p>
 <p><b>6</b> The earth has yielded its increase. God, even our own God, will bless us.</p>
-<p><b>7</b> God will bless us. All the ends of the earth shall fear him.</p>
+<p><b>7</b> God will bless us. All the ends of the earth shall fear him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>19, 46</h3>
-<p class="edition">World English Bible</p><h3>Psalm 19</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>66, 67</span><span><i>☾</i>19, 46</span></span><span class="one">19, 46</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 19</h3>
 <p><b>1</b> The heavens declare the glory of God. The expanse shows his handiwork.</p>
 <p><b>2</b> Day after day they pour out speech, and night after night they display knowledge.</p>
 <p><b>3</b> There is no speech nor language where their voice is not heard.</p>
@@ -86,13 +96,13 @@
 <p><b>8</b> Come, see the LORD’s works, what desolations he has made on the earth.</p>
 <p><b>9</b> He makes wars cease to the end of the earth. He breaks the bow, and shatters the spear. He burns the chariots in the fire.</p>
 <p><b>10</b> “Be still, and know that I am God. I will be exalted among the nations. I will be exalted on the earth.”</p>
-<p><b>11</b> The LORD of Armies is with us. The God of Jacob is our refuge. Selah.</p>
+<p><b>11</b> The LORD of Armies is with us. The God of Jacob is our refuge. Selah.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Habakkuk 1:1-4(5-11)12-2:1</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The revelation which Habakkuk the prophet saw.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Habakkuk 1:1-4(5-11)12-2:1</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Habakkuk 1:1-4(5-11)12-2:1</h3><p><b>1</b> The revelation which Habakkuk the prophet saw.</p>
 <p><b>2</b> LORD, how long will I cry, and you will not hear? I cry out to you “Violence!” and will you not save?</p>
 <p><b>3</b> Why do you show me iniquity, and look at perversity? For destruction and violence are before me. There is strife, and contention rises up.</p>
 <p><b>4</b> Therefore the law is paralyzed, and justice never prevails; for the wicked surround the righteous; therefore justice comes out perverted.</p>
@@ -102,13 +112,13 @@
 <p><b>8</b> Their horses also are swifter than leopards, and are more fierce than the evening wolves. Their horsemen press proudly on. Yes, their horsemen come from afar. They fly as an eagle that hurries to devour.</p>
 <p><b>9</b> All of them come for violence. Their hordes face forward. They gather prisoners like sand.</p>
 <p><b>10</b> Yes, they scoff at kings, and princes are a derision to them. They laugh at every stronghold, for they build up an earthen ramp and take it.</p>
-<p><b>11</b> Then they sweep by like the wind and go on. They are indeed guilty, whose strength is their god.”</p>
+<p><b>11</b> Then they sweep by like the wind and go on. They are indeed guilty, whose strength is their god.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Philippians 3:13-4:1</h3>
-<p class="edition">World English Bible</p><h3>Philippians 3</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Philippians 3:13-4:1</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Philippians 3:13-4:1</h3><h3>Philippians 3</h3>
 <p><b>13</b> Brothers, I don’t regard myself as yet having taken hold, but one thing I do: forgetting the things which are behind and stretching forward to the things which are before,</p>
 <p><b>14</b> I press on toward the goal for the prize of the high calling of God in Christ Jesus.</p>
 <p><b>15</b> Let us therefore, as many as are perfect, think this way. If in anything you think otherwise, God will also reveal that to you.</p>
@@ -119,13 +129,13 @@
 <p><b>20</b> For our citizenship is in heaven, from where we also wait for a Savior, the Lord Jesus Christ,</p>
 <p><b>21</b> who will change the body of our humiliation to be conformed to the body of his glory, according to the working by which he is able even to subject all things to himself.</p>
 <h3>Philippians 4</h3>
-<p><b>1</b> Therefore, my brothers, beloved and longed for, my joy and crown, stand firm in the Lord in this way, my beloved.</p>
+<p><b>1</b> Therefore, my brothers, beloved and longed for, my joy and crown, stand firm in the Lord in this way, my beloved.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 23:13-24</h3>
-<p class="edition">World English Bible</p><p><b>13</b> “Woe to you, scribes and Pharisees, hypocrites! For you devour widows’ houses, and as a pretense you make long prayers. Therefore you will receive greater condemnation.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 23:13-24</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 23:13-24</h3><p><b>13</b> “Woe to you, scribes and Pharisees, hypocrites! For you devour widows’ houses, and as a pretense you make long prayers. Therefore you will receive greater condemnation.</p>
 <p><b>14</b> “But woe to you, scribes and Pharisees, hypocrites! Because you shut up the Kingdom of Heaven against men; for you don’t enter in yourselves, neither do you allow those who are entering in to enter.</p>
 <p><b>15</b> Woe to you, scribes and Pharisees, hypocrites! For you travel around by sea and land to make one proselyte; and when he becomes one, you make him twice as much a son of Gehenna as yourselves.</p>
 <p><b>16</b> “Woe to you, you blind guides, who say, ‘Whoever swears by the temple, it is nothing; but whoever swears by the gold of the temple, he is obligated.’</p>
@@ -136,13 +146,49 @@
 <p><b>21</b> He who swears by the temple, swears by it and by him who has been living in it.</p>
 <p><b>22</b> He who swears by heaven, swears by the throne of God and by him who sits on it.</p>
 <p><b>23</b> “Woe to you, scribes and Pharisees, hypocrites! For you tithe mint, dill, and cumin, and have left undone the weightier matters of the law: justice, mercy, and faith. But you ought to have done these, and not to have left the other undone.</p>
-<p><b>24</b> You blind guides, who strain out a gnat, and swallow a camel!</p>
+<p><b>24</b> You blind guides, who strain out a gnat, and swallow a camel!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

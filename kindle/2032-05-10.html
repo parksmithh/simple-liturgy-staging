@@ -7,26 +7,36 @@
   <title>Monday, May 10, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-05-10">Monday, May 10, 2032</time></h1>
-<p class="occasion">Week of 7 Easter · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, the King of glory, you have exalted your only Son Jesus Christ with great triumph to your kingdom in heaven: Do not leave us comfortless, but send us your Holy Spirit to strengthen us, and exalt us to that place where our Savior Christ has gone before; who lives and reigns with you and the Holy Spirit, one God, in glory everlasting. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>89:1-18</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>89:19-52</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Joshua 1:1-9</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Ephesians 3:1-13</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 8:5-17</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2032-05-10">May 10, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 7 Easter · Y2</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 89:1-18"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>89:1-18</strong></a>
+<a href="#evening" aria-label="Evening Psalms 89:19-52"><span class="single">Evening Psalms</span><strong><i>☾</i>89:19-52</strong></a>
+<a href="#first" aria-label="Old Testament Joshua 1:1-9">Old Testament<strong>Joshua 1:1-9</strong></a>
+<a href="#second" aria-label="New Testament Ephesians 3:1-13">New Testament<strong>Ephesians 3:1-13</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 8:5-17">Gospel<strong>Matthew 8:5-17</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Seventh Sunday of Easter: The Sunday after Ascension Day</span></h2>
+
+<div class="text prayer"><p>O God, the King of glory, you have exalted your only Son Jesus Christ with great triumph to your kingdom in heaven: Do not leave us comfortless, but send us your Holy Spirit to strengthen us, and exalt us to that place where our Savior Christ has gone before; who lives and reigns with you and the Holy Spirit, one God, in glory everlasting. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>89:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I will sing of the loving kindness of the LORD forever. With my mouth, I will make known your faithfulness to all generations.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>89:1-18</span><span><i>☾</i>89:19-52</span></span><span class="one">89:1-18</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 89:1-18</h3><p><b>1</b> I will sing of the loving kindness of the LORD forever. With my mouth, I will make known your faithfulness to all generations.</p>
 <p><b>2</b> I indeed declare, “Love stands firm forever. You established the heavens. Your faithfulness is in them.”</p>
 <p><b>3</b> “I have made a covenant with my chosen one, I have sworn to David, my servant,</p>
 <p><b>4</b> ‘I will establish your offspring forever, and build up your throne to all generations.’” Selah.</p>
@@ -43,13 +53,13 @@
 <p><b>15</b> Blessed are the people who learn to acclaim you. They walk in the light of your presence, LORD.</p>
 <p><b>16</b> In your name they rejoice all day. In your righteousness, they are exalted.</p>
 <p><b>17</b> For you are the glory of their strength. In your favor, our horn will be exalted.</p>
-<p><b>18</b> For our shield belongs to the LORD, our king to the Holy One of Israel.</p>
+<p><b>18</b> For our shield belongs to the LORD, our king to the Holy One of Israel.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>89:19-52</h3>
-<p class="edition">World English Bible</p><p><b>19</b> Then you spoke in vision to your saints, and said, “I have given strength to the warrior. I have exalted a young man from the people.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>89:1-18</span><span><i>☾</i>89:19-52</span></span><span class="one">89:19-52</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 89:19-52</h3><p><b>19</b> Then you spoke in vision to your saints, and said, “I have given strength to the warrior. I have exalted a young man from the people.</p>
 <p><b>20</b> I have found David, my servant. I have anointed him with my holy oil,</p>
 <p><b>21</b> with whom my hand shall be established. My arm will also strengthen him.</p>
 <p><b>22</b> No enemy will tax him. No wicked man will oppress him.</p>
@@ -82,13 +92,13 @@
 <p><b>49</b> Lord, where are your former loving kindnesses, which you swore to David in your faithfulness?</p>
 <p><b>50</b> Remember, Lord, the reproach of your servants, how I bear in my heart the taunts of all the mighty peoples,</p>
 <p><b>51</b> With which your enemies have mocked, LORD, with which they have mocked the footsteps of your anointed one.</p>
-<p><b>52</b> Blessed be the LORD forever more. Amen, and Amen.</p>
+<p><b>52</b> Blessed be the LORD forever more. Amen, and Amen.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Joshua 1:1-9</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now after the death of Moses the servant of the LORD, the LORD spoke to Joshua the son of Nun, Moses’ servant, saying,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Joshua 1:1-9</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Joshua 1:1-9</h3><p><b>1</b> Now after the death of Moses the servant of the LORD, the LORD spoke to Joshua the son of Nun, Moses’ servant, saying,</p>
 <p><b>2</b> “Moses my servant is dead. Now therefore arise, go across this Jordan, you and all these people, to the land which I am giving to them, even to the children of Israel.</p>
 <p><b>3</b> I have given you every place that the sole of your foot will tread on, as I told Moses.</p>
 <p><b>4</b> From the wilderness and this Lebanon even to the great river, the river Euphrates, all the land of the Hittites, and to the great sea toward the going down of the sun, shall be your border.</p>
@@ -96,13 +106,13 @@
 <p><b>6</b> “Be strong and courageous; for you shall cause this people to inherit the land which I swore to their fathers to give them.</p>
 <p><b>7</b> Only be strong and very courageous. Be careful to observe to do according to all the law which Moses my servant commanded you. Don’t turn from it to the right hand or to the left, that you may have good success wherever you go.</p>
 <p><b>8</b> This book of the law shall not depart from your mouth, but you shall meditate on it day and night, that you may observe to do according to all that is written in it; for then you shall make your way prosperous, and then you shall have good success.</p>
-<p><b>9</b> Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.”</p>
+<p><b>9</b> Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Ephesians 3:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> For this cause I, Paul, am the prisoner of Christ Jesus on behalf of you Gentiles,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Ephesians 3:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ephesians 3:1-13</h3><p><b>1</b> For this cause I, Paul, am the prisoner of Christ Jesus on behalf of you Gentiles,</p>
 <p><b>2</b> if it is so that you have heard of the administration of that grace of God which was given me toward you,</p>
 <p><b>3</b> how that by revelation the mystery was made known to me, as I wrote before in few words,</p>
 <p><b>4</b> by which, when you read, you can perceive my understanding in the mystery of Christ,</p>
@@ -114,13 +124,13 @@
 <p><b>10</b> to the intent that now through the assembly the manifold wisdom of God might be made known to the principalities and the powers in the heavenly places,</p>
 <p><b>11</b> according to the eternal purpose which he accomplished in Christ Jesus our Lord.</p>
 <p><b>12</b> In him we have boldness and access in confidence through our faith in him.</p>
-<p><b>13</b> Therefore I ask that you may not lose heart at my troubles for you, which are your glory.</p>
+<p><b>13</b> Therefore I ask that you may not lose heart at my troubles for you, which are your glory.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 8:5-17</h3>
-<p class="edition">World English Bible</p><p><b>5</b> When he came into Capernaum, a centurion came to him, asking him for help,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 8:5-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 8:5-17</h3><p><b>5</b> When he came into Capernaum, a centurion came to him, asking him for help,</p>
 <p><b>6</b> saying, “Lord, my servant lies in the house paralyzed, grievously tormented.”</p>
 <p><b>7</b> Jesus said to him, “I will come and heal him.”</p>
 <p><b>8</b> The centurion answered, “Lord, I’m not worthy for you to come under my roof. Just say the word, and my servant will be healed.</p>
@@ -132,13 +142,49 @@
 <p><b>14</b> When Jesus came into Peter’s house, he saw his wife’s mother lying sick with a fever.</p>
 <p><b>15</b> He touched her hand, and the fever left her. So she got up and served him.</p>
 <p><b>16</b> When evening came, they brought to him many possessed with demons. He cast out the spirits with a word, and healed all who were sick,</p>
-<p><b>17</b> that it might be fulfilled which was spoken through Isaiah the prophet, saying, “He took our infirmities and bore our diseases.”</p>
+<p><b>17</b> that it might be fulfilled which was spoken through Isaiah the prophet, saying, “He took our infirmities and bore our diseases.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

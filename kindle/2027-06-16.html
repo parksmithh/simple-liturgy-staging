@@ -7,26 +7,36 @@
   <title>Wednesday, June 16, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-06-16">Wednesday, June 16, 2027</time></h1>
-<p class="occasion">Week of Proper 6 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Keep, O Lord, your household the Church in your steadfast faith and love, that through your grace we may proclaim your truth with boldness, and minister your justice with compassion; for the sake of our Savior Jesus Christ, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:97-120</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>81, 82</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Samuel 2:12-26</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 2:1-21</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 20:27-40</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2027-06-16">Jun 16, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 6 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:97-120"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:97-120</strong></a>
+<a href="#evening" aria-label="Evening Psalms 81, 82"><span class="single">Evening Psalms</span><strong><i>☾</i>81, 82</strong></a>
+<a href="#first" aria-label="Old Testament 1 Samuel 2:12-26">Old Testament<strong>1 Samuel 2:12-26</strong></a>
+<a href="#second" aria-label="New Testament Acts 2:1-21">New Testament<strong>Acts 2:1-21</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 20:27-40">Gospel<strong>Luke 20:27-40</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 6</span></h2>
+
+<div class="text prayer"><p>Keep, O Lord, your household the Church in your steadfast faith and love, that through your grace we may proclaim your truth with boldness, and minister your justice with compassion; for the sake of our Savior Jesus Christ, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:97-120</h3>
-<p class="edition">World English Bible</p><p><b>97</b> How I love your law! It is my meditation all day.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:97-120</span><span><i>☾</i>81, 82</span></span><span class="one">119:97-120</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:97-120</h3><p><b>97</b> How I love your law! It is my meditation all day.</p>
 <p><b>98</b> Your commandments make me wiser than my enemies, for your commandments are always with me.</p>
 <p><b>99</b> I have more understanding than all my teachers, for your testimonies are my meditation.</p>
 <p><b>100</b> I understand more than the aged, because I have kept your precepts.</p>
@@ -49,13 +59,13 @@
 <p><b>117</b> Hold me up, and I will be safe, and will have respect for your statutes continually.</p>
 <p><b>118</b> You reject all those who stray from your statutes, for their deceit is in vain.</p>
 <p><b>119</b> You put away all the wicked of the earth like dross. Therefore I love your testimonies.</p>
-<p><b>120</b> My flesh trembles for fear of you. I am afraid of your judgments.</p>
+<p><b>120</b> My flesh trembles for fear of you. I am afraid of your judgments.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>81, 82</h3>
-<p class="edition">World English Bible</p><h3>Psalm 81</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:97-120</span><span><i>☾</i>81, 82</span></span><span class="one">81, 82</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 81</h3>
 <p><b>1</b> Sing aloud to God, our strength! Make a joyful shout to the God of Jacob!</p>
 <p><b>2</b> Raise a song, and bring here the tambourine, the pleasant lyre with the harp.</p>
 <p><b>3</b> Blow the trumpet at the New Moon, at the full moon, on our feast day.</p>
@@ -80,13 +90,13 @@
 <p><b>5</b> They don’t know, neither do they understand. They walk back and forth in darkness. All the foundations of the earth are shaken.</p>
 <p><b>6</b> I said, “You are gods, all of you are sons of the Most High.</p>
 <p><b>7</b> Nevertheless you shall die like men, and fall like one of the rulers.”</p>
-<p><b>8</b> Arise, God, judge the earth, for you inherit all of the nations.</p>
+<p><b>8</b> Arise, God, judge the earth, for you inherit all of the nations.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Samuel 2:12-26</h3>
-<p class="edition">World English Bible</p><p><b>12</b> Now the sons of Eli were wicked men. They didn’t know the LORD.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Samuel 2:12-26</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Samuel 2:12-26</h3><p><b>12</b> Now the sons of Eli were wicked men. They didn’t know the LORD.</p>
 <p><b>13</b> The custom of the priests with the people was that when anyone offered a sacrifice, the priest’s servant came while the meat was boiling, with a fork of three teeth in his hand;</p>
 <p><b>14</b> and he stabbed it into the pan, or kettle, or cauldron, or pot. The priest took all that the fork brought up for himself. They did this to all the Israelites who came there to Shiloh.</p>
 <p><b>15</b> Yes, before they burned the fat, the priest’s servant came, and said to the man who sacrificed, “Give meat to roast for the priest; for he will not accept boiled meat from you, but raw.”</p>
@@ -100,13 +110,13 @@
 <p><b>23</b> He said to them, “Why do you do such things? For I hear of your evil dealings from all these people.</p>
 <p><b>24</b> No, my sons; for it is not a good report that I hear! You make the LORD’s people disobey.</p>
 <p><b>25</b> If one man sins against another, God will judge him; but if a man sins against the LORD, who will intercede for him?” Notwithstanding, they didn’t listen to the voice of their father, because the LORD intended to kill them.</p>
-<p><b>26</b> The child Samuel grew on, and increased in favor both with the LORD and also with men.</p>
+<p><b>26</b> The child Samuel grew on, and increased in favor both with the LORD and also with men.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 2:1-21</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now when the day of Pentecost had come, they were all with one accord in one place.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 2:1-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 2:1-21</h3><p><b>1</b> Now when the day of Pentecost had come, they were all with one accord in one place.</p>
 <p><b>2</b> Suddenly there came from the sky a sound like the rushing of a mighty wind, and it filled all the house where they were sitting.</p>
 <p><b>3</b> Tongues like fire appeared and were distributed to them, and one sat on each of them.</p>
 <p><b>4</b> They were all filled with the Holy Spirit and began to speak with other languages, as the Spirit gave them the ability to speak.</p>
@@ -126,13 +136,13 @@
 <p><b>18</b> Yes, and on my servants and on my handmaidens in those days, I will pour out my Spirit, and they will prophesy.</p>
 <p><b>19</b> I will show wonders in the sky above, and signs on the earth beneath: blood, and fire, and billows of smoke.</p>
 <p><b>20</b> The sun will be turned into darkness, and the moon into blood, before the great and glorious day of the Lord comes.</p>
-<p><b>21</b> It will be that whoever will call on the name of the Lord will be saved.’</p>
+<p><b>21</b> It will be that whoever will call on the name of the Lord will be saved.’</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 20:27-40</h3>
-<p class="edition">World English Bible</p><p><b>27</b> Some of the Sadducees came to him, those who deny that there is a resurrection.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 20:27-40</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 20:27-40</h3><p><b>27</b> Some of the Sadducees came to him, those who deny that there is a resurrection.</p>
 <p><b>28</b> They asked him, “Teacher, Moses wrote to us that if a man’s brother dies having a wife, and he is childless, his brother should take the wife and raise up children for his brother.</p>
 <p><b>29</b> There were therefore seven brothers. The first took a wife, and died childless.</p>
 <p><b>30</b> The second took her as wife, and he died childless.</p>
@@ -145,13 +155,49 @@
 <p><b>37</b> But that the dead are raised, even Moses showed at the bush, when he called the Lord ‘The God of Abraham, the God of Isaac, and the God of Jacob.’</p>
 <p><b>38</b> Now he is not the God of the dead, but of the living, for all are alive to him.”</p>
 <p><b>39</b> Some of the scribes answered, “Teacher, you speak well.”</p>
-<p><b>40</b> They didn’t dare to ask him any more questions.</p>
+<p><b>40</b> They didn’t dare to ask him any more questions.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

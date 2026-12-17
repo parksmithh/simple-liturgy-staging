@@ -7,26 +7,36 @@
   <title>Tuesday, August 26, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-08-26">Tuesday, August 26, 2025</time></h1>
-<p class="occasion">Week of Proper 16 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Grant, O merciful God, that your Church, being gathered together in unity by your Holy Spirit, may show forth your power among all peoples, to the glory of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>5, 6</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>10, 11</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Kings 1:38-2:4</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 26:24-27:8</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 13:28-37</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2025-08-26">Aug 26, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 16 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 5, 6"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>5, 6</strong></a>
+<a href="#evening" aria-label="Evening Psalms 10, 11"><span class="single">Evening Psalms</span><strong><i>☾</i>10, 11</strong></a>
+<a href="#first" aria-label="Old Testament 1 Kings 1:38-2:4">Old Testament<strong>1 Kings 1:38-2:4</strong></a>
+<a href="#second" aria-label="New Testament Acts 26:24-27:8">New Testament<strong>Acts 26:24-27:8</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 13:28-37">Gospel<strong>Mark 13:28-37</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 16</span></h2>
+
+<div class="text prayer"><p>Grant, O merciful God, that your Church, being gathered together in unity by your Holy Spirit, may show forth your power among all peoples, to the glory of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>5, 6</h3>
-<p class="edition">World English Bible</p><h3>Psalm 5</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>5, 6</span><span><i>☾</i>10, 11</span></span><span class="one">5, 6</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 5</h3>
 <p><b>1</b> Give ear to my words, LORD. Consider my meditation.</p>
 <p><b>2</b> Listen to the voice of my cry, my King and my God, for I pray to you.</p>
 <p><b>3</b> LORD, in the morning you will hear my voice. In the morning I will lay my requests before you, and will watch expectantly.</p>
@@ -49,13 +59,13 @@
 <p><b>7</b> My eye wastes away because of grief. It grows old because of all my adversaries.</p>
 <p><b>8</b> Depart from me, all you workers of iniquity, for the LORD has heard the voice of my weeping.</p>
 <p><b>9</b> The LORD has heard my supplication. The LORD accepts my prayer.</p>
-<p><b>10</b> May all my enemies be ashamed and dismayed. They shall turn back, they shall be disgraced suddenly.</p>
+<p><b>10</b> May all my enemies be ashamed and dismayed. They shall turn back, they shall be disgraced suddenly.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>10, 11</h3>
-<p class="edition">World English Bible</p><h3>Psalm 10</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>5, 6</span><span><i>☾</i>10, 11</span></span><span class="one">10, 11</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 10</h3>
 <p><b>1</b> Why do you stand far off, LORD? Why do you hide yourself in times of trouble?</p>
 <p><b>2</b> In arrogance, the wicked hunt down the weak. They are caught in the schemes that they devise.</p>
 <p><b>3</b> For the wicked boasts of his heart’s cravings. He blesses the greedy and condemns the LORD.</p>
@@ -81,13 +91,13 @@
 <p><b>4</b> The LORD is in his holy temple. The LORD is on his throne in heaven. His eyes observe. His eyes examine the children of men.</p>
 <p><b>5</b> The LORD examines the righteous, but his soul hates the wicked and him who loves violence.</p>
 <p><b>6</b> On the wicked he will rain blazing coals; fire, sulfur, and scorching wind shall be the portion of their cup.</p>
-<p><b>7</b> For the LORD is righteous. He loves righteousness. The upright shall see his face.</p>
+<p><b>7</b> For the LORD is righteous. He loves righteousness. The upright shall see his face.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Kings 1:38-2:4</h3>
-<p class="edition">World English Bible</p><h3>1 Kings 1</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Kings 1:38-2:4</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Kings 1:38-2:4</h3><h3>1 Kings 1</h3>
 <p><b>38</b> So Zadok the priest, Nathan the prophet, Benaiah the son of Jehoiada, and the Cherethites and the Pelethites went down and had Solomon ride on King David’s mule, and brought him to Gihon.</p>
 <p><b>39</b> Zadok the priest took the horn of oil from the Tent, and anointed Solomon. They blew the trumpet; and all the people said, “Long live King Solomon!”</p>
 <p><b>40</b> All the people came up after him, and the people piped with pipes, and rejoiced with great joy, so that the earth shook with their sound.</p>
@@ -108,13 +118,13 @@
 <p><b>1</b> Now the days of David came near that he should die; and he commanded Solomon his son, saying,</p>
 <p><b>2</b> “I am going the way of all the earth. You be strong therefore, and show yourself a man;</p>
 <p><b>3</b> and keep the instruction of the LORD your God, to walk in his ways, to keep his statutes, his commandments, his ordinances, and his testimonies, according to that which is written in the law of Moses, that you may prosper in all that you do and wherever you turn yourself.</p>
-<p><b>4</b> Then the LORD may establish his word which he spoke concerning me, saying, ‘If your children are careful of their way, to walk before me in truth with all their heart and with all their soul, there shall not fail you,’ he said, ‘a man on the throne of Israel.’</p>
+<p><b>4</b> Then the LORD may establish his word which he spoke concerning me, saying, ‘If your children are careful of their way, to walk before me in truth with all their heart and with all their soul, there shall not fail you,’ he said, ‘a man on the throne of Israel.’</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 26:24-27:8</h3>
-<p class="edition">World English Bible</p><h3>Acts 26</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 26:24-27:8</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 26:24-27:8</h3><h3>Acts 26</h3>
 <p><b>24</b> As he thus made his defense, Festus said with a loud voice, “Paul, you are crazy! Your great learning is driving you insane!”</p>
 <p><b>25</b> But he said, “I am not crazy, most excellent Festus, but boldly declare words of truth and reasonableness.</p>
 <p><b>26</b> For the king knows of these things, to whom also I speak freely. For I am persuaded that none of these things is hidden from him, for this has not been done in a corner.</p>
@@ -132,13 +142,13 @@
 <p><b>5</b> When we had sailed across the sea which is off Cilicia and Pamphylia, we came to Myra, a city of Lycia.</p>
 <p><b>6</b> There the centurion found a ship of Alexandria sailing for Italy, and he put us on board.</p>
 <p><b>7</b> When we had sailed slowly many days, and had come with difficulty opposite Cnidus, the wind not allowing us further, we sailed under the lee of Crete, opposite Salmone.</p>
-<p><b>8</b> With difficulty sailing along it we came to a certain place called Fair Havens, near the city of Lasea.</p>
+<p><b>8</b> With difficulty sailing along it we came to a certain place called Fair Havens, near the city of Lasea.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 13:28-37</h3>
-<p class="edition">World English Bible</p><p><b>28</b> “Now from the fig tree, learn this parable. When the branch has now become tender and produces its leaves, you know that the summer is near;</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 13:28-37</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 13:28-37</h3><p><b>28</b> “Now from the fig tree, learn this parable. When the branch has now become tender and produces its leaves, you know that the summer is near;</p>
 <p><b>29</b> even so you also, when you see these things coming to pass, know that it is near, at the doors.</p>
 <p><b>30</b> Most certainly I say to you, this generation will not pass away until all these things happen.</p>
 <p><b>31</b> Heaven and earth will pass away, but my words will not pass away.</p>
@@ -147,13 +157,49 @@
 <p><b>34</b> “It is like a man traveling to another country, having left his house and given authority to his servants, and to each one his work, and also commanded the doorkeeper to keep watch.</p>
 <p><b>35</b> Watch therefore, for you don’t know when the lord of the house is coming—whether at evening, or at midnight, or when the rooster crows, or in the morning;</p>
 <p><b>36</b> lest, coming suddenly, he might find you sleeping.</p>
-<p><b>37</b> What I tell you, I tell all: Watch!”</p>
+<p><b>37</b> What I tell you, I tell all: Watch!”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

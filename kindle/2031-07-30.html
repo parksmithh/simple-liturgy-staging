@@ -7,26 +7,36 @@
   <title>Wednesday, July 30, 2031 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2031-07-30">Wednesday, July 30, 2031</time></h1>
-<p class="occasion">Week of Proper 12 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, the protector of all who trust in you, without whom nothing is strong, nothing is holy: Increase and multiply upon us your mercy; that, with you as our ruler and guide, we may so pass through things temporal, that we lose not the things eternal; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>72</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>119:73-96</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>2 Samuel 3:22-39</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 16:16-24</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 6:47-56</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2031-07-30">Jul 30, 2031</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 12 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 72"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>72</strong></a>
+<a href="#evening" aria-label="Evening Psalms 119:73-96"><span class="single">Evening Psalms</span><strong><i>☾</i>119:73-96</strong></a>
+<a href="#first" aria-label="Old Testament 2 Samuel 3:22-39">Old Testament<strong>2 Samuel 3:22-39</strong></a>
+<a href="#second" aria-label="New Testament Acts 16:16-24">New Testament<strong>Acts 16:16-24</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 6:47-56">Gospel<strong>Mark 6:47-56</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 12</span></h2>
+
+<div class="text prayer"><p>O God, the protector of all who trust in you, without whom nothing is strong, nothing is holy: Increase and multiply upon us your mercy; that, with you as our ruler and guide, we may so pass through things temporal, that we lose not the things eternal; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>72</h3>
-<p class="edition">World English Bible</p><p><b>1</b> God, give the king your justice; your righteousness to the royal son.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>72</span><span><i>☾</i>119:73-96</span></span><span class="one">72</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 72</h3><p><b>1</b> God, give the king your justice; your righteousness to the royal son.</p>
 <p><b>2</b> He will judge your people with righteousness, and your poor with justice.</p>
 <p><b>3</b> The mountains shall bring prosperity to the people. The hills bring the fruit of righteousness.</p>
 <p><b>4</b> He will judge the poor of the people. He will save the children of the needy, and will break the oppressor in pieces.</p>
@@ -45,13 +55,13 @@
 <p><b>17</b> His name endures forever. His name continues as long as the sun. Men shall be blessed by him. All nations will call him blessed.</p>
 <p><b>18</b> Praise be to the LORD God, the God of Israel, who alone does marvelous deeds.</p>
 <p><b>19</b> Blessed be his glorious name forever! Let the whole earth be filled with his glory! Amen and amen.</p>
-<p><b>20</b> This ends the prayers by David, the son of Jesse.</p>
+<p><b>20</b> This ends the prayers by David, the son of Jesse.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>119:73-96</h3>
-<p class="edition">World English Bible</p><p><b>73</b> Your hands have made me and formed me. Give me understanding, that I may learn your commandments.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>72</span><span><i>☾</i>119:73-96</span></span><span class="one">119:73-96</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:73-96</h3><p><b>73</b> Your hands have made me and formed me. Give me understanding, that I may learn your commandments.</p>
 <p><b>74</b> Those who fear you will see me and be glad, because I have put my hope in your word.</p>
 <p><b>75</b> LORD, I know that your judgments are righteous, that in faithfulness you have afflicted me.</p>
 <p><b>76</b> Please let your loving kindness be for my comfort, according to your word to your servant.</p>
@@ -74,13 +84,13 @@
 <p><b>93</b> I will never forget your precepts, for with them, you have revived me.</p>
 <p><b>94</b> I am yours. Save me, for I have sought your precepts.</p>
 <p><b>95</b> The wicked have waited for me, to destroy me. I will consider your statutes.</p>
-<p><b>96</b> I have seen a limit to all perfection, but your commands are boundless.</p>
+<p><b>96</b> I have seen a limit to all perfection, but your commands are boundless.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>2 Samuel 3:22-39</h3>
-<p class="edition">World English Bible</p><p><b>22</b> Behold, David’s servants and Joab came from a raid and brought in a great plunder with them; but Abner was not with David in Hebron, for he had sent him away, and he had gone in peace.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">2 Samuel 3:22-39</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Samuel 3:22-39</h3><p><b>22</b> Behold, David’s servants and Joab came from a raid and brought in a great plunder with them; but Abner was not with David in Hebron, for he had sent him away, and he had gone in peace.</p>
 <p><b>23</b> When Joab and all the army who was with him had come, they told Joab, “Abner the son of Ner came to the king, and he has sent him away, and he has gone in peace.”</p>
 <p><b>24</b> Then Joab came to the king and said, “What have you done? Behold, Abner came to you. Why is it that you have sent him away, and he is already gone?</p>
 <p><b>25</b> You know Abner the son of Ner. He came to deceive you, and to know your going out and your coming in, and to know all that you do.”</p>
@@ -97,13 +107,13 @@
 <p><b>36</b> All the people took notice of it, and it pleased them, as whatever the king did pleased all the people.</p>
 <p><b>37</b> So all the people and all Israel understood that day that it was not of the king to kill Abner the son of Ner.</p>
 <p><b>38</b> The king said to his servants, “Don’t you know that a prince and a great man has fallen today in Israel?</p>
-<p><b>39</b> I am weak today, though anointed king. These men, the sons of Zeruiah are too hard for me. May the LORD reward the evildoer according to his wickedness.”</p>
+<p><b>39</b> I am weak today, though anointed king. These men, the sons of Zeruiah are too hard for me. May the LORD reward the evildoer according to his wickedness.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 16:16-24</h3>
-<p class="edition">World English Bible</p><p><b>16</b> As we were going to prayer, a certain girl having a spirit of divination met us, who brought her masters much gain by fortune telling.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 16:16-24</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 16:16-24</h3><p><b>16</b> As we were going to prayer, a certain girl having a spirit of divination met us, who brought her masters much gain by fortune telling.</p>
 <p><b>17</b> Following Paul and us, she cried out, “These men are servants of the Most High God, who proclaim to us a way of salvation!”</p>
 <p><b>18</b> She was doing this for many days. But Paul, becoming greatly annoyed, turned and said to the spirit, “I command you in the name of Jesus Christ to come out of her!” It came out that very hour.</p>
 <p><b>19</b> But when her masters saw that the hope of their gain was gone, they seized Paul and Silas and dragged them into the marketplace before the rulers.</p>
@@ -111,13 +121,13 @@
 <p><b>21</b> and advocate customs which it is not lawful for us to accept or to observe, being Romans.”</p>
 <p><b>22</b> The multitude rose up together against them and the magistrates tore their clothes from them, then commanded them to be beaten with rods.</p>
 <p><b>23</b> When they had laid many stripes on them, they threw them into prison, charging the jailer to keep them safely.</p>
-<p><b>24</b> Having received such a command, he threw them into the inner prison and secured their feet in the stocks.</p>
+<p><b>24</b> Having received such a command, he threw them into the inner prison and secured their feet in the stocks.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 6:47-56</h3>
-<p class="edition">World English Bible</p><p><b>47</b> When evening had come, the boat was in the middle of the sea, and he was alone on the land.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 6:47-56</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 6:47-56</h3><p><b>47</b> When evening had come, the boat was in the middle of the sea, and he was alone on the land.</p>
 <p><b>48</b> Seeing them distressed in rowing, for the wind was contrary to them, about the fourth watch of the night he came to them, walking on the sea; and he would have passed by them,</p>
 <p><b>49</b> but they, when they saw him walking on the sea, supposed that it was a ghost, and cried out;</p>
 <p><b>50</b> for they all saw him and were troubled. But he immediately spoke with them and said to them, “Cheer up! It is I! Don’t be afraid.”</p>
@@ -126,13 +136,49 @@
 <p><b>53</b> When they had crossed over, they came to land at Gennesaret and moored to the shore.</p>
 <p><b>54</b> When they had come out of the boat, immediately the people recognized him,</p>
 <p><b>55</b> and ran around that whole region, and began to bring those who were sick on their mats to where they heard he was.</p>
-<p><b>56</b> Wherever he entered—into villages, or into cities, or into the country—they laid the sick in the marketplaces and begged him that they might just touch the fringe of his garment; and as many as touched him were made well.</p>
+<p><b>56</b> Wherever he entered—into villages, or into cities, or into the country—they laid the sick in the marketplaces and begged him that they might just touch the fringe of his garment; and as many as touched him were made well.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

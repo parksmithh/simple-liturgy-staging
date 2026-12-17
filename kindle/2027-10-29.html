@@ -7,26 +7,36 @@
   <title>Friday, October 29, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-10-29">Friday, October 29, 2027</time></h1>
-<p class="occasion">Week of Proper 25 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, increase in us the gifts of faith, hope, and charity; and, that we may obtain what you promise, make us love what you command; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>40, 54</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>51</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Nehemiah 2:1-20</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 6:12-7:4</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 13:24-30</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2027-10-29">Oct 29, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 25 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 40, 54"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>40, 54</strong></a>
+<a href="#evening" aria-label="Evening Psalms 51"><span class="single">Evening Psalms</span><strong><i>☾</i>51</strong></a>
+<a href="#first" aria-label="Old Testament Nehemiah 2:1-20">Old Testament<strong>Nehemiah 2:1-20</strong></a>
+<a href="#second" aria-label="New Testament Revelation 6:12-7:4">New Testament<strong>Revelation 6:12-7:4</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 13:24-30">Gospel<strong>Matthew 13:24-30</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 25</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, increase in us the gifts of faith, hope, and charity; and, that we may obtain what you promise, make us love what you command; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>40, 54</h3>
-<p class="edition">World English Bible</p><h3>Psalm 40</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>40, 54</span><span><i>☾</i>51</span></span><span class="one">40, 54</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 40</h3>
 <p><b>1</b> I waited patiently for the LORD. He turned to me, and heard my cry.</p>
 <p><b>2</b> He brought me up also out of a horrible pit, out of the miry clay. He set my feet on a rock, and gave me a firm place to stand.</p>
 <p><b>3</b> He has put a new song in my mouth, even praise to our God. Many shall see it, and fear, and shall trust in the LORD.</p>
@@ -51,13 +61,13 @@
 <p><b>4</b> Behold, God is my helper. The Lord is the one who sustains my soul.</p>
 <p><b>5</b> He will repay the evil to my enemies. Destroy them in your truth.</p>
 <p><b>6</b> With a free will offering, I will sacrifice to you. I will give thanks to your name, LORD, for it is good.</p>
-<p><b>7</b> For he has delivered me out of all trouble. My eye has seen triumph over my enemies.</p>
+<p><b>7</b> For he has delivered me out of all trouble. My eye has seen triumph over my enemies.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>51</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>40, 54</span><span><i>☾</i>51</span></span><span class="one">51</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 51</h3><p><b>1</b> Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions.</p>
 <p><b>2</b> Wash me thoroughly from my iniquity. Cleanse me from my sin.</p>
 <p><b>3</b> For I know my transgressions. My sin is constantly before me.</p>
 <p><b>4</b> Against you, and you only, I have sinned, and done that which is evil in your sight, so you may be proved right when you speak, and justified when you judge.</p>
@@ -75,13 +85,13 @@
 <p><b>16</b> For you don’t delight in sacrifice, or else I would give it. You have no pleasure in burnt offering.</p>
 <p><b>17</b> The sacrifices of God are a broken spirit. O God, you will not despise a broken and contrite heart.</p>
 <p><b>18</b> Do well in your good pleasure to Zion. Build the walls of Jerusalem.</p>
-<p><b>19</b> Then you will delight in the sacrifices of righteousness, in burnt offerings and in whole burnt offerings. Then they will offer bulls on your altar.</p>
+<p><b>19</b> Then you will delight in the sacrifices of righteousness, in burnt offerings and in whole burnt offerings. Then they will offer bulls on your altar.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Nehemiah 2:1-20</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In the month Nisan, in the twentieth year of Artaxerxes the king, when wine was before him, I picked up the wine, and gave it to the king. Now I had not been sad before in his presence.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Nehemiah 2:1-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Nehemiah 2:1-20</h3><p><b>1</b> In the month Nisan, in the twentieth year of Artaxerxes the king, when wine was before him, I picked up the wine, and gave it to the king. Now I had not been sad before in his presence.</p>
 <p><b>2</b> The king said to me, “Why is your face sad, since you are not sick? This is nothing else but sorrow of heart.” Then I was very much afraid.</p>
 <p><b>3</b> I said to the king, “Let the king live forever! Why shouldn’t my face be sad, when the city, the place of my fathers’ tombs, lies waste, and its gates have been consumed with fire?”</p>
 <p><b>4</b> Then the king said to me, “What is your request?” So I prayed to the God of heaven.</p>
@@ -100,13 +110,13 @@
 <p><b>17</b> Then I said to them, “You see the bad situation that we are in, how Jerusalem lies waste, and its gates are burned with fire. Come, let’s build up the wall of Jerusalem, that we won’t be disgraced.”</p>
 <p><b>18</b> I told them about the hand of my God which was good on me, and also about the king’s words that he had spoken to me. They said, “Let’s rise up and build.” So they strengthened their hands for the good work.</p>
 <p><b>19</b> But when Sanballat the Horonite, Tobiah the Ammonite servant, and Geshem the Arabian, heard it, they ridiculed us and despised us, and said, “What is this thing that you are doing? Will you rebel against the king?”</p>
-<p><b>20</b> Then I answered them, and said to them, “The God of heaven will prosper us. Therefore we, his servants, will arise and build; but you have no portion, nor right, nor memorial in Jerusalem.”</p>
+<p><b>20</b> Then I answered them, and said to them, “The God of heaven will prosper us. Therefore we, his servants, will arise and build; but you have no portion, nor right, nor memorial in Jerusalem.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 6:12-7:4</h3>
-<p class="edition">World English Bible</p><h3>Revelation 6</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 6:12-7:4</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 6:12-7:4</h3><h3>Revelation 6</h3>
 <p><b>12</b> I saw when he opened the sixth seal, and there was a great earthquake. The sun became black as sackcloth made of hair, and the whole moon became as blood.</p>
 <p><b>13</b> The stars of the sky fell to the earth, like a fig tree dropping its unripe figs when it is shaken by a great wind.</p>
 <p><b>14</b> The sky was removed like a scroll when it is rolled up. Every mountain and island was moved out of its place.</p>
@@ -117,25 +127,61 @@
 <p><b>1</b> After this, I saw four angels standing at the four corners of the earth, holding the four winds of the earth, so that no wind would blow on the earth, or on the sea, or on any tree.</p>
 <p><b>2</b> I saw another angel ascend from the sunrise, having the seal of the living God. He cried with a loud voice to the four angels to whom it was given to harm the earth and the sea,</p>
 <p><b>3</b> saying, “Don’t harm the earth, the sea, or the trees, until we have sealed the bondservants of our God on their foreheads!”</p>
-<p><b>4</b> I heard the number of those who were sealed, one hundred forty-four thousand, sealed out of every tribe of the children of Israel:</p>
+<p><b>4</b> I heard the number of those who were sealed, one hundred forty-four thousand, sealed out of every tribe of the children of Israel:</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 13:24-30</h3>
-<p class="edition">World English Bible</p><p><b>24</b> He set another parable before them, saying, “The Kingdom of Heaven is like a man who sowed good seed in his field,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 13:24-30</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 13:24-30</h3><p><b>24</b> He set another parable before them, saying, “The Kingdom of Heaven is like a man who sowed good seed in his field,</p>
 <p><b>25</b> but while people slept, his enemy came and sowed darnel weeds also among the wheat, and went away.</p>
 <p><b>26</b> But when the blade sprang up and produced grain, then the darnel weeds appeared also.</p>
 <p><b>27</b> The servants of the householder came and said to him, ‘Sir, didn’t you sow good seed in your field? Where did these darnel weeds come from?’</p>
 <p><b>28</b> “He said to them, ‘An enemy has done this.’ “The servants asked him, ‘Do you want us to go and gather them up?’</p>
 <p><b>29</b> “But he said, ‘No, lest perhaps while you gather up the darnel weeds, you root up the wheat with them.</p>
-<p><b>30</b> Let both grow together until the harvest, and in the harvest time I will tell the reapers, “First, gather up the darnel weeds, and bind them in bundles to burn them; but gather the wheat into my barn.”’”</p>
+<p><b>30</b> Let both grow together until the harvest, and in the harvest time I will tell the reapers, “First, gather up the darnel weeds, and bind them in bundles to burn them; but gather the wheat into my barn.”’”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

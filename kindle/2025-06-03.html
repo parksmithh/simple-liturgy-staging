@@ -7,26 +7,36 @@
   <title>Tuesday, June 3, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-06-03">Tuesday, June 3, 2025</time></h1>
-<p class="occasion">Week of 7 Easter · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, the King of glory, you have exalted your only Son Jesus Christ with great triumph to your kingdom in heaven: Do not leave us comfortless, but send us your Holy Spirit to strengthen us, and exalt us to that place where our Savior Christ has gone before; who lives and reigns with you and the Holy Spirit, one God, in glory everlasting. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>97, 99, [100]</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>94, [95]</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ezekiel 7:10-15, 23b-27</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 6:13-20</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 10:1-17</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2025-06-03">Jun 3, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 7 Easter · Y1</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 97, 99, [100]"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>97, 99, [100]</strong></a>
+<a href="#evening" aria-label="Evening Psalms 94, [95]"><span class="single">Evening Psalms</span><strong><i>☾</i>94, [95]</strong></a>
+<a href="#first" aria-label="Old Testament Ezekiel 7:10-15, 23b-27">Old Testament<strong>Ezekiel 7:10-15, 23b-27</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 6:13-20">New Testament<strong>Hebrews 6:13-20</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 10:1-17">Gospel<strong>Luke 10:1-17</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Seventh Sunday of Easter: The Sunday after Ascension Day</span></h2>
+
+<div class="text prayer"><p>O God, the King of glory, you have exalted your only Son Jesus Christ with great triumph to your kingdom in heaven: Do not leave us comfortless, but send us your Holy Spirit to strengthen us, and exalt us to that place where our Savior Christ has gone before; who lives and reigns with you and the Holy Spirit, one God, in glory everlasting. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>97, 99, [100]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 97</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>97, 99, [100]</span><span><i>☾</i>94, [95]</span></span><span class="one">97, 99, [100]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 97</h3>
 <p><b>1</b> The LORD reigns! Let the earth rejoice! Let the multitude of islands be glad!</p>
 <p><b>2</b> Clouds and darkness are around him. Righteousness and justice are the foundation of his throne.</p>
 <p><b>3</b> A fire goes before him, and burns up his adversaries on every side.</p>
@@ -54,13 +64,13 @@
 <p><b>2</b> Serve the LORD with gladness. Come before his presence with singing.</p>
 <p><b>3</b> Know that the LORD, he is God. It is he who has made us, and we are his. We are his people, and the sheep of his pasture.</p>
 <p><b>4</b> Enter into his gates with thanksgiving, and into his courts with praise. Give thanks to him, and bless his name.</p>
-<p><b>5</b> For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.</p>
+<p><b>5</b> For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>94, [95]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 94</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>97, 99, [100]</span><span><i>☾</i>94, [95]</span></span><span class="one">94, [95]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 94</h3>
 <p><b>1</b> LORD, you God to whom vengeance belongs, you God to whom vengeance belongs, shine out.</p>
 <p><b>2</b> Rise up, you judge of the earth. Pay back the proud what they deserve.</p>
 <p><b>3</b> LORD, how long will the wicked, how long will the wicked triumph?</p>
@@ -95,13 +105,13 @@
 <p><b>8</b> Don’t harden your heart, as at Meribah, as in the day of Massah in the wilderness,</p>
 <p><b>9</b> when your fathers tempted me, tested me, and saw my work.</p>
 <p><b>10</b> Forty long years I was grieved with that generation, and said, “They are a people who err in their heart. They have not known my ways.”</p>
-<p><b>11</b> Therefore I swore in my wrath, “They won’t enter into my rest.”</p>
+<p><b>11</b> Therefore I swore in my wrath, “They won’t enter into my rest.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ezekiel 7:10-15, 23b-27</h3>
-<p class="edition">World English Bible</p><p><b>10</b> “‘Behold, the day! Behold, it comes! Your doom has gone out. The rod has blossomed. Pride has budded.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ezekiel 7:10-15, 23b-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ezekiel 7:10-15, 23b-27</h3><p><b>10</b> “‘Behold, the day! Behold, it comes! Your doom has gone out. The rod has blossomed. Pride has budded.</p>
 <p><b>11</b> Violence has risen up into a rod of wickedness. None of them will remain, nor of their multitude, nor of their wealth. There will be nothing of value among them.</p>
 <p><b>12</b> The time has come! The day draws near. Don’t let the buyer rejoice, nor the seller mourn; for wrath is on all its multitude.</p>
 <p><b>13</b> For the seller won’t return to that which is sold, although they are still alive; for the vision concerns the whole multitude of it. None will return. None will strengthen himself in the iniquity of his life.</p>
@@ -111,26 +121,26 @@
 <p><b>24</b> Therefore I will bring the worst of the nations, and they will possess their houses. I will also make the pride of the strong to cease. Their holy places will be profaned.</p>
 <p><b>25</b> Destruction comes! They will seek peace, and there will be none.</p>
 <p><b>26</b> Mischief will come on mischief, and rumor will be on rumor. They will seek a vision of the prophet; but the law will perish from the priest, and counsel from the elders.</p>
-<p><b>27</b> The king will mourn, and the prince will be clothed with desolation. The hands of the people of the land will be troubled. I will do to them after their way, and according to their own judgments I will judge them. Then they will know that I am the LORD.’”</p>
+<p><b>27</b> The king will mourn, and the prince will be clothed with desolation. The hands of the people of the land will be troubled. I will do to them after their way, and according to their own judgments I will judge them. Then they will know that I am the LORD.’”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 6:13-20</h3>
-<p class="edition">World English Bible</p><p><b>13</b> For when God made a promise to Abraham, since he could swear by no one greater, he swore by himself,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 6:13-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 6:13-20</h3><p><b>13</b> For when God made a promise to Abraham, since he could swear by no one greater, he swore by himself,</p>
 <p><b>14</b> saying, “Surely blessing I will bless you, and multiplying I will multiply you.”</p>
 <p><b>15</b> Thus, having patiently endured, he obtained the promise.</p>
 <p><b>16</b> For men indeed swear by a greater one, and in every dispute of theirs the oath is final for confirmation.</p>
 <p><b>17</b> In this way God, being determined to show more abundantly to the heirs of the promise the immutability of his counsel, interposed with an oath,</p>
 <p><b>18</b> that by two immutable things, in which it is impossible for God to lie, we may have a strong encouragement, who have fled for refuge to take hold of the hope set before us.</p>
 <p><b>19</b> This hope we have as an anchor of the soul, a hope both sure and steadfast and entering into that which is within the veil,</p>
-<p><b>20</b> where as a forerunner Jesus entered for us, having become a high priest forever after the order of Melchizedek.</p>
+<p><b>20</b> where as a forerunner Jesus entered for us, having become a high priest forever after the order of Melchizedek.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 10:1-17</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now after these things, the Lord also appointed seventy others, and sent them two by two ahead of him into every city and place where he was about to come.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 10:1-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 10:1-17</h3><p><b>1</b> Now after these things, the Lord also appointed seventy others, and sent them two by two ahead of him into every city and place where he was about to come.</p>
 <p><b>2</b> Then he said to them, “The harvest is indeed plentiful, but the laborers are few. Pray therefore to the Lord of the harvest, that he may send out laborers into his harvest.</p>
 <p><b>3</b> Go your ways. Behold, I send you out as lambs among wolves.</p>
 <p><b>4</b> Carry no purse, nor wallet, nor sandals. Greet no one on the way.</p>
@@ -146,13 +156,49 @@
 <p><b>14</b> But it will be more tolerable for Tyre and Sidon in the judgment than for you.</p>
 <p><b>15</b> You, Capernaum, who are exalted to heaven, will be brought down to Hades.</p>
 <p><b>16</b> Whoever listens to you listens to me, and whoever rejects you rejects me. Whoever rejects me rejects him who sent me.”</p>
-<p><b>17</b> The seventy returned with joy, saying, “Lord, even the demons are subject to us in your name!”</p>
+<p><b>17</b> The seventy returned with joy, saying, “Lord, even the demons are subject to us in your name!”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

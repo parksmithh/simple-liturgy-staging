@@ -7,26 +7,36 @@
   <title>Saturday, February 4, 2034 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2034-02-04">Saturday, February 4, 2034</time></h1>
-<p class="occasion">Week of 4 Epiphany · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, you govern all things both in heaven and on earth: Mercifully hear the supplications of your people, and in our time grant us your peace; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>75, 76</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>23, 27</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 24:28-38, 49-51</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 12:12-29</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 7:14-36</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2034-02-04">Feb 4, 2034</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 4 Epiphany · Y2</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 75, 76"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>75, 76</strong></a>
+<a href="#evening" aria-label="Evening Psalms 23, 27"><span class="single">Evening Psalms</span><strong><i>☾</i>23, 27</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 24:28-38, 49-51">Old Testament<strong>Genesis 24:28-38, 49-51</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 12:12-29">New Testament<strong>Hebrews 12:12-29</strong></a>
+<a href="#gospel" aria-label="Gospel John 7:14-36">Gospel<strong>John 7:14-36</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fourth Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, you govern all things both in heaven and on earth: Mercifully hear the supplications of your people, and in our time grant us your peace; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>75, 76</h3>
-<p class="edition">World English Bible</p><h3>Psalm 75</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>75, 76</span><span><i>☾</i>23, 27</span></span><span class="one">75, 76</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 75</h3>
 <p><b>1</b> We give thanks to you, God. We give thanks, for your Name is near. Men tell about your wondrous works.</p>
 <p><b>2</b> When I choose the appointed time, I will judge blamelessly.</p>
 <p><b>3</b> The earth and all its inhabitants quake. I firmly hold its pillars. Selah.</p>
@@ -49,13 +59,13 @@
 <p><b>9</b> when God arose to judgment, to save all the afflicted ones of the earth. Selah.</p>
 <p><b>10</b> Surely the wrath of man praises you. The survivors of your wrath are restrained.</p>
 <p><b>11</b> Make vows to the LORD your God, and fulfill them! Let all of his neighbors bring presents to him who is to be feared.</p>
-<p><b>12</b> He will cut off the spirit of princes. He is feared by the kings of the earth.</p>
+<p><b>12</b> He will cut off the spirit of princes. He is feared by the kings of the earth.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>23, 27</h3>
-<p class="edition">World English Bible</p><h3>Psalm 23</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>75, 76</span><span><i>☾</i>23, 27</span></span><span class="one">23, 27</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 23</h3>
 <p><b>1</b> The LORD is my shepherd; I shall lack nothing.</p>
 <p><b>2</b> He makes me lie down in green pastures. He leads me beside still waters.</p>
 <p><b>3</b> He restores my soul. He guides me in the paths of righteousness for his name’s sake.</p>
@@ -76,13 +86,13 @@
 <p><b>11</b> Teach me your way, LORD. Lead me in a straight path, because of my enemies.</p>
 <p><b>12</b> Don’t deliver me over to the desire of my adversaries, for false witnesses have risen up against me, such as breathe out cruelty.</p>
 <p><b>13</b> I am still confident of this: I will see the goodness of the LORD in the land of the living.</p>
-<p><b>14</b> Wait for the LORD. Be strong, and let your heart take courage. Yes, wait for the LORD.</p>
+<p><b>14</b> Wait for the LORD. Be strong, and let your heart take courage. Yes, wait for the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 24:28-38, 49-51</h3>
-<p class="edition">World English Bible</p><p><b>28</b> The young lady ran, and told her mother’s house about these words.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 24:28-38, 49-51</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 24:28-38, 49-51</h3><p><b>28</b> The young lady ran, and told her mother’s house about these words.</p>
 <p><b>29</b> Rebekah had a brother, and his name was Laban. Laban ran out to the man, to the spring.</p>
 <p><b>30</b> When he saw the ring, and the bracelets on his sister’s hands, and when he heard the words of Rebekah his sister, saying, “This is what the man said to me,” he came to the man. Behold, he was standing by the camels at the spring.</p>
 <p><b>31</b> He said, “Come in, you blessed of the LORD. Why do you stand outside? For I have prepared the house, and room for the camels.”</p>
@@ -95,13 +105,13 @@
 <p><b>38</b> but you shall go to my father’s house, and to my relatives, and take a wife for my son.’</p>
 <p><b>49</b> Now if you will deal kindly and truly with my master, tell me. If not, tell me, that I may turn to the right hand, or to the left.”</p>
 <p><b>50</b> Then Laban and Bethuel answered, “The thing proceeds from the LORD. We can’t speak to you bad or good.</p>
-<p><b>51</b> Behold, Rebekah is before you. Take her, and go, and let her be your master’s son’s wife, as the LORD has spoken.”</p>
+<p><b>51</b> Behold, Rebekah is before you. Take her, and go, and let her be your master’s son’s wife, as the LORD has spoken.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 12:12-29</h3>
-<p class="edition">World English Bible</p><p><b>12</b> Therefore lift up the hands that hang down and the feeble knees,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 12:12-29</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 12:12-29</h3><p><b>12</b> Therefore lift up the hands that hang down and the feeble knees,</p>
 <p><b>13</b> and make straight paths for your feet, so what is lame may not be dislocated, but rather be healed.</p>
 <p><b>14</b> Follow after peace with all men, and the sanctification without which no man will see the Lord,</p>
 <p><b>15</b> looking carefully lest there be any man who falls short of the grace of God, lest any root of bitterness springing up trouble you and many be defiled by it,</p>
@@ -118,13 +128,13 @@
 <p><b>26</b> whose voice shook the earth then, but now he has promised, saying, “Yet once more I will shake not only the earth, but also the heavens.”</p>
 <p><b>27</b> This phrase, “Yet once more” signifies the removing of those things that are shaken, as of things that have been made, that those things which are not shaken may remain.</p>
 <p><b>28</b> Therefore, receiving a Kingdom that can’t be shaken, let’s have grace, through which we serve God acceptably, with reverence and awe,</p>
-<p><b>29</b> for our God is a consuming fire.</p>
+<p><b>29</b> for our God is a consuming fire.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 7:14-36</h3>
-<p class="edition">World English Bible</p><p><b>14</b> But when it was now the middle of the feast, Jesus went up into the temple and taught.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 7:14-36</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 7:14-36</h3><p><b>14</b> But when it was now the middle of the feast, Jesus went up into the temple and taught.</p>
 <p><b>15</b> The Jews therefore marveled, saying, “How does this man know letters, having never been educated?”</p>
 <p><b>16</b> Jesus therefore answered them, “My teaching is not mine, but his who sent me.</p>
 <p><b>17</b> If anyone desires to do his will, he will know about the teaching, whether it is from God or if I am speaking from myself.</p>
@@ -146,13 +156,49 @@
 <p><b>33</b> Then Jesus said, “I will be with you a little while longer, then I go to him who sent me.</p>
 <p><b>34</b> You will seek me and won’t find me. You can’t come where I am.”</p>
 <p><b>35</b> The Jews therefore said among themselves, “Where will this man go that we won’t find him? Will he go to the Dispersion among the Greeks and teach the Greeks?</p>
-<p><b>36</b> What is this word that he said, ‘You will seek me, and won’t find me;’ and ‘Where I am, you can’t come’?”</p>
+<p><b>36</b> What is this word that he said, ‘You will seek me, and won’t find me;’ and ‘Where I am, you can’t come’?”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

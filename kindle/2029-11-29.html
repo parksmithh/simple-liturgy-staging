@@ -7,26 +7,36 @@
   <title>Thursday, November 29, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-11-29">Thursday, November 29, 2029</time></h1>
-<p class="occasion">Week of Proper 29 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, whose will it is to restore all things in your well-beloved Son, the King of kings and Lord of lords: Mercifully grant that the peoples of the earth, divided and enslaved by sin, may be freed and brought together under his most gracious rule; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>131, 132, [133]</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>134, 135</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Zephaniah 3:1-13</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Peter 2:11-25</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 20:1-16</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2029-11-29">Nov 29, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 29 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 131, 132, [133]"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>131, 132, [133]</strong></a>
+<a href="#evening" aria-label="Evening Psalms 134, 135"><span class="single">Evening Psalms</span><strong><i>☾</i>134, 135</strong></a>
+<a href="#first" aria-label="Old Testament Zephaniah 3:1-13">Old Testament<strong>Zephaniah 3:1-13</strong></a>
+<a href="#second" aria-label="New Testament 1 Peter 2:11-25">New Testament<strong>1 Peter 2:11-25</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 20:1-16">Gospel<strong>Matthew 20:1-16</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 29</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, whose will it is to restore all things in your well-beloved Son, the King of kings and Lord of lords: Mercifully grant that the peoples of the earth, divided and enslaved by sin, may be freed and brought together under his most gracious rule; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>131, 132, [133]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 131</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>131, 132, [133]</span><span><i>☾</i>134, 135</span></span><span class="one">131, 132, [133]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 131</h3>
 <p><b>1</b> LORD, my heart isn’t arrogant, nor my eyes lofty; nor do I concern myself with great matters, or things too wonderful for me.</p>
 <p><b>2</b> Surely I have stilled and quieted my soul, like a weaned child with his mother, like a weaned child is my soul within me.</p>
 <p><b>3</b> Israel, hope in the LORD, from this time forward and forever more.</p>
@@ -52,13 +62,13 @@
 <h3>Psalm 133</h3>
 <p><b>1</b> See how good and how pleasant it is for brothers to live together in unity!</p>
 <p><b>2</b> It is like the precious oil on the head, that ran down on the beard, even Aaron’s beard, that came down on the edge of his robes,</p>
-<p><b>3</b> like the dew of Hermon, that comes down on the hills of Zion; for there the LORD gives the blessing, even life forever more.</p>
+<p><b>3</b> like the dew of Hermon, that comes down on the hills of Zion; for there the LORD gives the blessing, even life forever more.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>134, 135</h3>
-<p class="edition">World English Bible</p><h3>Psalm 134</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>131, 132, [133]</span><span><i>☾</i>134, 135</span></span><span class="one">134, 135</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 134</h3>
 <p><b>1</b> Look! Praise the LORD, all you servants of the LORD, who stand by night in the LORD’s house!</p>
 <p><b>2</b> Lift up your hands in the sanctuary. Praise the LORD!</p>
 <p><b>3</b> May the LORD bless you from Zion, even he who made heaven and earth.</p>
@@ -83,13 +93,13 @@
 <p><b>18</b> Those who make them will be like them, yes, everyone who trusts in them.</p>
 <p><b>19</b> House of Israel, praise the LORD! House of Aaron, praise the LORD!</p>
 <p><b>20</b> House of Levi, praise the LORD! You who fear the LORD, praise the LORD!</p>
-<p><b>21</b> Blessed be the LORD from Zion, who dwells in Jerusalem. Praise the LORD!</p>
+<p><b>21</b> Blessed be the LORD from Zion, who dwells in Jerusalem. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Zephaniah 3:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Woe to her who is rebellious and polluted, the oppressing city!</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Zephaniah 3:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Zephaniah 3:1-13</h3><p><b>1</b> Woe to her who is rebellious and polluted, the oppressing city!</p>
 <p><b>2</b> She didn’t obey the voice. She didn’t receive correction. She didn’t trust in the LORD. She didn’t draw near to her God.</p>
 <p><b>3</b> Her princes within her are roaring lions. Her judges are evening wolves. They leave nothing until the next day.</p>
 <p><b>4</b> Her prophets are arrogant and treacherous people. Her priests have profaned the sanctuary. They have done violence to the law.</p>
@@ -101,13 +111,13 @@
 <p><b>10</b> From beyond the rivers of Cush, my worshipers, even the daughter of my dispersed people, will bring my offering.</p>
 <p><b>11</b> In that day you will not be disappointed for all your doings in which you have transgressed against me; for then I will take away out from among you your proudly exulting ones, and you will no more be arrogant in my holy mountain.</p>
 <p><b>12</b> But I will leave among you an afflicted and poor people, and they will take refuge in the LORD’s name.</p>
-<p><b>13</b> The remnant of Israel will not do iniquity nor speak lies, neither will a deceitful tongue be found in their mouth, for they will feed and lie down, and no one will make them afraid.”</p>
+<p><b>13</b> The remnant of Israel will not do iniquity nor speak lies, neither will a deceitful tongue be found in their mouth, for they will feed and lie down, and no one will make them afraid.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Peter 2:11-25</h3>
-<p class="edition">World English Bible</p><p><b>11</b> Beloved, I beg you as foreigners and pilgrims to abstain from fleshly lusts which war against the soul,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Peter 2:11-25</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Peter 2:11-25</h3><p><b>11</b> Beloved, I beg you as foreigners and pilgrims to abstain from fleshly lusts which war against the soul,</p>
 <p><b>12</b> having good behavior among the nations, so in that of which they speak against you as evildoers, they may see your good works and glorify God in the day of visitation.</p>
 <p><b>13</b> Therefore subject yourselves to every ordinance of man for the Lord’s sake: whether to the king, as supreme,</p>
 <p><b>14</b> or to governors, as sent by him for vengeance on evildoers and for praise to those who do well.</p>
@@ -121,13 +131,13 @@
 <p><b>22</b> who didn’t sin, “neither was deceit found in his mouth.”</p>
 <p><b>23</b> When he was cursed, he didn’t curse back. When he suffered, he didn’t threaten, but committed himself to him who judges righteously.</p>
 <p><b>24</b> He himself bore our sins in his body on the tree, that we, having died to sins, might live to righteousness. You were healed by his wounds.</p>
-<p><b>25</b> For you were going astray like sheep; but now you have returned to the Shepherd and Overseer of your souls.</p>
+<p><b>25</b> For you were going astray like sheep; but now you have returned to the Shepherd and Overseer of your souls.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 20:1-16</h3>
-<p class="edition">World English Bible</p><p><b>1</b> “For the Kingdom of Heaven is like a man who was the master of a household, who went out early in the morning to hire laborers for his vineyard.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 20:1-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 20:1-16</h3><p><b>1</b> “For the Kingdom of Heaven is like a man who was the master of a household, who went out early in the morning to hire laborers for his vineyard.</p>
 <p><b>2</b> When he had agreed with the laborers for a denarius a day, he sent them into his vineyard.</p>
 <p><b>3</b> He went out about the third hour, and saw others standing idle in the marketplace.</p>
 <p><b>4</b> He said to them, ‘You also go into the vineyard, and whatever is right I will give you.’ So they went their way.</p>
@@ -142,13 +152,49 @@
 <p><b>13</b> “But he answered one of them, ‘Friend, I am doing you no wrong. Didn’t you agree with me for a denarius?</p>
 <p><b>14</b> Take that which is yours, and go your way. It is my desire to give to this last just as much as to you.</p>
 <p><b>15</b> Isn’t it lawful for me to do what I want to with what I own? Or is your eye evil, because I am good?’</p>
-<p><b>16</b> So the last will be first, and the first last. For many are called, but few are chosen.”</p>
+<p><b>16</b> So the last will be first, and the first last. For many are called, but few are chosen.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Wednesday, November 28, 2035 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2035-11-28">Wednesday, November 28, 2035</time></h1>
-<p class="occasion">Week of Proper 29 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, whose will it is to restore all things in your well-beloved Son, the King of kings and Lord of lords: Mercifully grant that the peoples of the earth, divided and enslaved by sin, may be freed and brought together under his most gracious rule; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:145-176</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>128, 129, 130</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Obadiah 15-21</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Peter 2:1-10</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 19:23-30</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2035-11-28">Nov 28, 2035</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 29 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:145-176"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:145-176</strong></a>
+<a href="#evening" aria-label="Evening Psalms 128, 129, 130"><span class="single">Evening Psalms</span><strong><i>☾</i>128, 129, 130</strong></a>
+<a href="#first" aria-label="Old Testament Obadiah 15-21">Old Testament<strong>Obadiah 15-21</strong></a>
+<a href="#second" aria-label="New Testament 1 Peter 2:1-10">New Testament<strong>1 Peter 2:1-10</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 19:23-30">Gospel<strong>Matthew 19:23-30</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 29</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, whose will it is to restore all things in your well-beloved Son, the King of kings and Lord of lords: Mercifully grant that the peoples of the earth, divided and enslaved by sin, may be freed and brought together under his most gracious rule; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:145-176</h3>
-<p class="edition">World English Bible</p><p><b>145</b> I have called with my whole heart. Answer me, LORD! I will keep your statutes.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:145-176</span><span><i>☾</i>128, 129, 130</span></span><span class="one">119:145-176</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:145-176</h3><p><b>145</b> I have called with my whole heart. Answer me, LORD! I will keep your statutes.</p>
 <p><b>146</b> I have called to you. Save me! I will obey your statutes.</p>
 <p><b>147</b> I rise before dawn and cry for help. I put my hope in your words.</p>
 <p><b>148</b> My eyes stay open through the night watches, that I might meditate on your word.</p>
@@ -57,13 +67,13 @@
 <p><b>173</b> Let your hand be ready to help me, for I have chosen your precepts.</p>
 <p><b>174</b> I have longed for your salvation, LORD. Your law is my delight.</p>
 <p><b>175</b> Let my soul live, that I may praise you. Let your ordinances help me.</p>
-<p><b>176</b> I have gone astray like a lost sheep. Seek your servant, for I don’t forget your commandments.</p>
+<p><b>176</b> I have gone astray like a lost sheep. Seek your servant, for I don’t forget your commandments.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>128, 129, 130</h3>
-<p class="edition">World English Bible</p><h3>Psalm 128</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:145-176</span><span><i>☾</i>128, 129, 130</span></span><span class="one">128, 129, 130</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 128</h3>
 <p><b>1</b> Blessed is everyone who fears the LORD, who walks in his ways.</p>
 <p><b>2</b> For you will eat the labor of your hands. You will be happy, and it will be well with you.</p>
 <p><b>3</b> Your wife will be as a fruitful vine in the innermost parts of your house, your children like olive shoots around your table.</p>
@@ -87,19 +97,19 @@
 <p><b>5</b> I wait for the LORD. My soul waits. I hope in his word.</p>
 <p><b>6</b> My soul longs for the Lord more than watchmen long for the morning, more than watchmen for the morning.</p>
 <p><b>7</b> Israel, hope in the LORD, for there is loving kindness with the LORD. Abundant redemption is with him.</p>
-<p><b>8</b> He will redeem Israel from all their sins.</p>
+<p><b>8</b> He will redeem Israel from all their sins.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Obadiah 15-21</h3>
-<p>Only the citation is available for this reading.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Obadiah 15-21</h3>
+<p class="edition"></p><div class="text" data-source="kjv"><h3 class="cite">Obadiah 15-21</h3>This passage is not in this translation.</div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Peter 2:1-10</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Putting away therefore all wickedness, all deceit, hypocrisies, envies, and all evil speaking,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Peter 2:1-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Peter 2:1-10</h3><p><b>1</b> Putting away therefore all wickedness, all deceit, hypocrisies, envies, and all evil speaking,</p>
 <p><b>2</b> as newborn babies, long for the pure spiritual milk, that with it you may grow,</p>
 <p><b>3</b> if indeed you have tasted that the Lord is gracious.</p>
 <p><b>4</b> Come to him, a living stone, rejected indeed by men, but chosen by God, precious.</p>
@@ -108,26 +118,62 @@
 <p><b>7</b> For you who believe therefore is the honor, but for those who are disobedient, “The stone which the builders rejected has become the chief cornerstone,”</p>
 <p><b>8</b> and, “a stumbling stone and a rock of offense.” For they stumble at the word, being disobedient, to which also they were appointed.</p>
 <p><b>9</b> But you are a chosen race, a royal priesthood, a holy nation, a people for God’s own possession, that you may proclaim the excellence of him who called you out of darkness into his marvelous light.</p>
-<p><b>10</b> In the past, you were not a people, but now are God’s people, who had not obtained mercy, but now have obtained mercy.</p>
+<p><b>10</b> In the past, you were not a people, but now are God’s people, who had not obtained mercy, but now have obtained mercy.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 19:23-30</h3>
-<p class="edition">World English Bible</p><p><b>23</b> Jesus said to his disciples, “Most certainly I say to you, a rich man will enter into the Kingdom of Heaven with difficulty.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 19:23-30</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 19:23-30</h3><p><b>23</b> Jesus said to his disciples, “Most certainly I say to you, a rich man will enter into the Kingdom of Heaven with difficulty.</p>
 <p><b>24</b> Again I tell you, it is easier for a camel to go through a needle’s eye than for a rich man to enter into God’s Kingdom.”</p>
 <p><b>25</b> When the disciples heard it, they were exceedingly astonished, saying, “Who then can be saved?”</p>
 <p><b>26</b> Looking at them, Jesus said, “With men this is impossible, but with God all things are possible.”</p>
 <p><b>27</b> Then Peter answered, “Behold, we have left everything and followed you. What then will we have?”</p>
 <p><b>28</b> Jesus said to them, “Most certainly I tell you that you who have followed me, in the regeneration when the Son of Man will sit on the throne of his glory, you also will sit on twelve thrones, judging the twelve tribes of Israel.</p>
 <p><b>29</b> Everyone who has left houses, or brothers, or sisters, or father, or mother, or wife, or children, or lands, for my name’s sake, will receive one hundred times, and will inherit eternal life.</p>
-<p><b>30</b> But many will be last who are first, and first who are last.</p>
+<p><b>30</b> But many will be last who are first, and first who are last.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

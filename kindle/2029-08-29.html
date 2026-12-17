@@ -7,26 +7,36 @@
   <title>Wednesday, August 29, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-08-29">Wednesday, August 29, 2029</time></h1>
-<p class="occasion">Week of Proper 16 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Grant, O merciful God, that your Church, being gathered together in unity by your Holy Spirit, may show forth your power among all peoples, to the glory of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:1-24</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>12, 13, 14</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Kings 3:1-15</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 27:9-26</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 14:1-11</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2029-08-29">Aug 29, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 16 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:1-24"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:1-24</strong></a>
+<a href="#evening" aria-label="Evening Psalms 12, 13, 14"><span class="single">Evening Psalms</span><strong><i>☾</i>12, 13, 14</strong></a>
+<a href="#first" aria-label="Old Testament 1 Kings 3:1-15">Old Testament<strong>1 Kings 3:1-15</strong></a>
+<a href="#second" aria-label="New Testament Acts 27:9-26">New Testament<strong>Acts 27:9-26</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 14:1-11">Gospel<strong>Mark 14:1-11</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 16</span></h2>
+
+<div class="text prayer"><p>Grant, O merciful God, that your Church, being gathered together in unity by your Holy Spirit, may show forth your power among all peoples, to the glory of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:1-24</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Blessed are those whose ways are blameless, who walk according to the LORD’s law.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:1-24</span><span><i>☾</i>12, 13, 14</span></span><span class="one">119:1-24</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:1-24</h3><p><b>1</b> Blessed are those whose ways are blameless, who walk according to the LORD’s law.</p>
 <p><b>2</b> Blessed are those who keep his statutes, who seek him with their whole heart.</p>
 <p><b>3</b> Yes, they do nothing wrong. They walk in his ways.</p>
 <p><b>4</b> You have commanded your precepts, that we should fully obey them.</p>
@@ -49,13 +59,13 @@
 <p><b>21</b> You have rebuked the proud who are cursed, who wander from your commandments.</p>
 <p><b>22</b> Take reproach and contempt away from me, for I have kept your statutes.</p>
 <p><b>23</b> Though princes sit and slander me, your servant will meditate on your statutes.</p>
-<p><b>24</b> Indeed your statutes are my delight, and my counselors.</p>
+<p><b>24</b> Indeed your statutes are my delight, and my counselors.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>12, 13, 14</h3>
-<p class="edition">World English Bible</p><h3>Psalm 12</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:1-24</span><span><i>☾</i>12, 13, 14</span></span><span class="one">12, 13, 14</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 12</h3>
 <p><b>1</b> Help, LORD; for the godly man ceases. For the faithful fail from among the children of men.</p>
 <p><b>2</b> Everyone lies to his neighbor. They speak with flattering lips, and with a double heart.</p>
 <p><b>3</b> May the LORD cut off all flattering lips, and the tongue that boasts,</p>
@@ -78,13 +88,13 @@
 <p><b>4</b> Have all the workers of iniquity no knowledge, who eat up my people as they eat bread, and don’t call on the LORD?</p>
 <p><b>5</b> There they were in great fear, for God is in the generation of the righteous.</p>
 <p><b>6</b> You frustrate the plan of the poor, because the LORD is his refuge.</p>
-<p><b>7</b> Oh that the salvation of Israel would come out of Zion! When the LORD restores the fortunes of his people, then Jacob shall rejoice, and Israel shall be glad.</p>
+<p><b>7</b> Oh that the salvation of Israel would come out of Zion! When the LORD restores the fortunes of his people, then Jacob shall rejoice, and Israel shall be glad.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Kings 3:1-15</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Solomon made a marriage alliance with Pharaoh king of Egypt. He took Pharaoh’s daughter and brought her into David’s city until he had finished building his own house, the LORD’s house, and the wall around Jerusalem.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Kings 3:1-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Kings 3:1-15</h3><p><b>1</b> Solomon made a marriage alliance with Pharaoh king of Egypt. He took Pharaoh’s daughter and brought her into David’s city until he had finished building his own house, the LORD’s house, and the wall around Jerusalem.</p>
 <p><b>2</b> However, the people sacrificed in the high places, because there was not yet a house built for the LORD’s name.</p>
 <p><b>3</b> Solomon loved the LORD, walking in the statutes of David his father, except that he sacrificed and burned incense in the high places.</p>
 <p><b>4</b> The king went to Gibeon to sacrifice there, for that was the great high place. Solomon offered a thousand burnt offerings on that altar.</p>
@@ -98,13 +108,13 @@
 <p><b>12</b> behold, I have done according to your word. Behold, I have given you a wise and understanding heart, so that there has been no one like you before you, and after you none will arise like you.</p>
 <p><b>13</b> I have also given you that which you have not asked, both riches and honor, so that there will not be any among the kings like you for all your days.</p>
 <p><b>14</b> If you will walk in my ways, to keep my statutes and my commandments, as your father David walked, then I will lengthen your days.”</p>
-<p><b>15</b> Solomon awoke; and behold, it was a dream. Then he came to Jerusalem and stood before the ark of the LORD’s covenant, and offered up burnt offerings, offered peace offerings, and made a feast for all his servants.</p>
+<p><b>15</b> Solomon awoke; and behold, it was a dream. Then he came to Jerusalem and stood before the ark of the LORD’s covenant, and offered up burnt offerings, offered peace offerings, and made a feast for all his servants.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 27:9-26</h3>
-<p class="edition">World English Bible</p><p><b>9</b> When much time had passed and the voyage was now dangerous because the Fast had now already gone by, Paul admonished them</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 27:9-26</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 27:9-26</h3><p><b>9</b> When much time had passed and the voyage was now dangerous because the Fast had now already gone by, Paul admonished them</p>
 <p><b>10</b> and said to them, “Sirs, I perceive that the voyage will be with injury and much loss, not only of the cargo and the ship, but also of our lives.”</p>
 <p><b>11</b> But the centurion gave more heed to the master and to the owner of the ship than to those things which were spoken by Paul.</p>
 <p><b>12</b> Because the haven was not suitable to winter in, the majority advised going to sea from there, if by any means they could reach Phoenix and winter there, which is a port of Crete, looking southwest and northwest.</p>
@@ -121,13 +131,13 @@
 <p><b>23</b> For there stood by me this night an angel, belonging to the God whose I am and whom I serve,</p>
 <p><b>24</b> saying, ‘Don’t be afraid, Paul. You must stand before Caesar. Behold, God has granted you all those who sail with you.’</p>
 <p><b>25</b> Therefore, sirs, cheer up! For I believe God, that it will be just as it has been spoken to me.</p>
-<p><b>26</b> But we must run aground on a certain island.”</p>
+<p><b>26</b> But we must run aground on a certain island.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 14:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> It was now two days before the Passover and the Feast of Unleavened Bread, and the chief priests and the scribes sought how they might seize him by deception and kill him.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 14:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 14:1-11</h3><p><b>1</b> It was now two days before the Passover and the Feast of Unleavened Bread, and the chief priests and the scribes sought how they might seize him by deception and kill him.</p>
 <p><b>2</b> For they said, “Not during the feast, because there might be a riot among the people.”</p>
 <p><b>3</b> While he was at Bethany, in the house of Simon the leper, as he sat at the table, a woman came having an alabaster jar of ointment of pure nard—very costly. She broke the jar and poured it over his head.</p>
 <p><b>4</b> But there were some who were indignant among themselves, saying, “Why has this ointment been wasted?</p>
@@ -137,13 +147,49 @@
 <p><b>8</b> She has done what she could. She has anointed my body beforehand for the burying.</p>
 <p><b>9</b> Most certainly I tell you, wherever this Good News may be preached throughout the whole world, that which this woman has done will also be spoken of for a memorial of her.”</p>
 <p><b>10</b> Judas Iscariot, who was one of the twelve, went away to the chief priests, that he might deliver him to them.</p>
-<p><b>11</b> They, when they heard it, were glad, and promised to give him money. He sought how he might conveniently deliver him.</p>
+<p><b>11</b> They, when they heard it, were glad, and promised to give him money. He sought how he might conveniently deliver him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

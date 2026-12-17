@@ -7,26 +7,36 @@
   <title>Sunday, January 7, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-01-07">Sunday, January 7, 2029</time></h1>
-<p class="occasion">Week of 1 Epiphany · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Father in heaven, who at the baptism of Jesus in the River Jordan proclaimed him your beloved Son and anointed him with the Holy Spirit: Grant that all who are baptized into his Name may keep the covenant they have made, and boldly confess him as Lord and Savior; who with you and the Holy Spirit lives and reigns, one God, in glory everlasting. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>146, 147</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>111, 112, 113</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 40:1-11</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Heb, 1:1-12</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 1:1-7, 19-20, 29-34</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2029-01-07">Jan 7, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 1 Epiphany · Y1</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 146, 147"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>146, 147</strong></a>
+<a href="#evening" aria-label="Evening Psalms 111, 112, 113"><span class="single">Evening Psalms</span><strong><i>☾</i>111, 112, 113</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 40:1-11">Old Testament<strong>Isaiah 40:1-11</strong></a>
+<a href="#second" aria-label="New Testament Heb, 1:1-12">New Testament<strong>Heb, 1:1-12</strong></a>
+<a href="#gospel" aria-label="Gospel John 1:1-7, 19-20, 29-34">Gospel<strong>John 1:1-7, 19-20, 29-34</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for First Sunday after the Epiphany: The Baptism of our Lord</span></h2>
+
+<div class="text prayer"><p>Father in heaven, who at the baptism of Jesus in the River Jordan proclaimed him your beloved Son and anointed him with the Holy Spirit: Grant that all who are baptized into his Name may keep the covenant they have made, and boldly confess him as Lord and Savior; who with you and the Holy Spirit lives and reigns, one God, in glory everlasting. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>146, 147</h3>
-<p class="edition">World English Bible</p><h3>Psalm 146</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>146, 147</span><span><i>☾</i>111, 112, 113</span></span><span class="one">146, 147</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 146</h3>
 <p><b>1</b> Praise the LORD! Praise the LORD, my soul.</p>
 <p><b>2</b> While I live, I will praise the LORD. I will sing praises to my God as long as I exist.</p>
 <p><b>3</b> Don’t put your trust in princes, in a son of man in whom there is no help.</p>
@@ -57,13 +67,13 @@
 <p><b>17</b> He hurls down his hail like pebbles. Who can stand before his cold?</p>
 <p><b>18</b> He sends out his word, and melts them. He causes his wind to blow, and the waters flow.</p>
 <p><b>19</b> He shows his word to Jacob, his statutes and his ordinances to Israel.</p>
-<p><b>20</b> He has not done this for just any nation. They don’t know his ordinances. Praise the LORD!</p>
+<p><b>20</b> He has not done this for just any nation. They don’t know his ordinances. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>111, 112, 113</h3>
-<p class="edition">World English Bible</p><h3>Psalm 111</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>146, 147</span><span><i>☾</i>111, 112, 113</span></span><span class="one">111, 112, 113</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 111</h3>
 <p><b>1</b> Praise the LORD! I will give thanks to the LORD with my whole heart, in the council of the upright, and in the congregation.</p>
 <p><b>2</b> The LORD’s works are great, pondered by all those who delight in them.</p>
 <p><b>3</b> His work is honor and majesty. His righteousness endures forever.</p>
@@ -94,13 +104,13 @@
 <p><b>6</b> who stoops down to see in heaven and on the earth?</p>
 <p><b>7</b> He raises up the poor out of the dust, and lifts up the needy from the ash heap,</p>
 <p><b>8</b> that he may set him with princes, even with the princes of his people.</p>
-<p><b>9</b> He settles the barren woman in her home as a joyful mother of children. Praise the LORD!</p>
+<p><b>9</b> He settles the barren woman in her home as a joyful mother of children. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 40:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> “Comfort, comfort my people,” says your God.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 40:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 40:1-11</h3><p><b>1</b> “Comfort, comfort my people,” says your God.</p>
 <p><b>2</b> “Speak comfortably to Jerusalem, and call out to her that her warfare is accomplished, that her iniquity is pardoned, that she has received of the LORD’s hand double for all her sins.”</p>
 <p><b>3</b> The voice of one who calls out, “Prepare the way of the LORD in the wilderness! Make a level highway in the desert for our God.</p>
 <p><b>4</b> Every valley shall be exalted, and every mountain and hill shall be made low. The uneven shall be made level, and the rough places a plain.</p>
@@ -110,19 +120,19 @@
 <p><b>8</b> The grass withers, the flower fades; but the word of our God stands forever.”</p>
 <p><b>9</b> You who tell good news to Zion, go up on a high mountain. You who tell good news to Jerusalem, lift up your voice with strength! Lift it up! Don’t be afraid! Say to the cities of Judah, “Behold, your God!”</p>
 <p><b>10</b> Behold, the Lord GOD will come as a mighty one, and his arm will rule for him. Behold, his reward is with him, and his recompense before him.</p>
-<p><b>11</b> He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom. He will gently lead those who have their young.</p>
+<p><b>11</b> He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom. He will gently lead those who have their young.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Heb, 1:1-12</h3>
-<p>Only the citation is available for this reading.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Heb, 1:1-12</h3>
+<p class="edition"></p><div class="text" data-source="kjv"><h3 class="cite">Heb, 1:1-12</h3>This passage is not in this translation.</div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 1:1-7, 19-20, 29-34</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In the beginning was the Word, and the Word was with God, and the Word was God.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 1:1-7, 19-20, 29-34</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 1:1-7, 19-20, 29-34</h3><p><b>1</b> In the beginning was the Word, and the Word was with God, and the Word was God.</p>
 <p><b>2</b> The same was in the beginning with God.</p>
 <p><b>3</b> All things were made through him. Without him, nothing was made that has been made.</p>
 <p><b>4</b> In him was life, and the life was the light of men.</p>
@@ -136,13 +146,49 @@
 <p><b>31</b> I didn’t know him, but for this reason I came baptizing in water, that he would be revealed to Israel.”</p>
 <p><b>32</b> John testified, saying, “I have seen the Spirit descending like a dove out of heaven, and it remained on him.</p>
 <p><b>33</b> I didn’t recognize him, but he who sent me to baptize in water said to me, ‘On whomever you will see the Spirit descending and remaining on him is he who baptizes in the Holy Spirit.’</p>
-<p><b>34</b> I have seen and have testified that this is the Son of God.”</p>
+<p><b>34</b> I have seen and have testified that this is the Son of God.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

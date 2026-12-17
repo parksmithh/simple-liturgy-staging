@@ -7,26 +7,36 @@
   <title>Sunday, July 26, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-07-26">Sunday, July 26, 2026</time></h1>
-<p class="occasion">Week of Proper 12 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, the protector of all who trust in you, without whom nothing is strong, nothing is holy: Increase and multiply upon us your mercy; that, with you as our ruler and guide, we may so pass through things temporal, that we lose not the things eternal; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>24, 29</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>8, 84</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Joshua 24:1-15</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 28:23-31</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 2:23-28</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2026-07-26">Jul 26, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 12 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 24, 29"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>24, 29</strong></a>
+<a href="#evening" aria-label="Evening Psalms 8, 84"><span class="single">Evening Psalms</span><strong><i>☾</i>8, 84</strong></a>
+<a href="#first" aria-label="Old Testament Joshua 24:1-15">Old Testament<strong>Joshua 24:1-15</strong></a>
+<a href="#second" aria-label="New Testament Acts 28:23-31">New Testament<strong>Acts 28:23-31</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 2:23-28">Gospel<strong>Mark 2:23-28</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 12</span></h2>
+
+<div class="text prayer"><p>O God, the protector of all who trust in you, without whom nothing is strong, nothing is holy: Increase and multiply upon us your mercy; that, with you as our ruler and guide, we may so pass through things temporal, that we lose not the things eternal; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>24, 29</h3>
-<p class="edition">World English Bible</p><h3>Psalm 24</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>24, 29</span><span><i>☾</i>8, 84</span></span><span class="one">24, 29</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 24</h3>
 <p><b>1</b> The earth is the LORD’s, with its fullness; the world, and those who dwell in it.</p>
 <p><b>2</b> For he has founded it on the seas, and established it on the floods.</p>
 <p><b>3</b> Who may ascend to the LORD’s hill? Who may stand in his holy place?</p>
@@ -48,13 +58,13 @@
 <p><b>8</b> The LORD’s voice shakes the wilderness. The LORD shakes the wilderness of Kadesh.</p>
 <p><b>9</b> The LORD’s voice makes the deer calve, and strips the forests bare. In his temple everything says, “Glory!”</p>
 <p><b>10</b> The LORD sat enthroned at the Flood. Yes, the LORD sits as King forever.</p>
-<p><b>11</b> The LORD will give strength to his people. The LORD will bless his people with peace.</p>
+<p><b>11</b> The LORD will give strength to his people. The LORD will bless his people with peace.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>8, 84</h3>
-<p class="edition">World English Bible</p><h3>Psalm 8</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>24, 29</span><span><i>☾</i>8, 84</span></span><span class="one">8, 84</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 8</h3>
 <p><b>1</b> LORD, our Lord, how majestic is your name in all the earth! You have set your glory above the heavens!</p>
 <p><b>2</b> From the lips of babes and infants you have established strength, because of your adversaries, that you might silence the enemy and the avenger.</p>
 <p><b>3</b> When I consider your heavens, the work of your fingers, the moon and the stars, which you have ordained,</p>
@@ -76,13 +86,13 @@
 <p><b>9</b> Behold, God our shield, look at the face of your anointed.</p>
 <p><b>10</b> For a day in your courts is better than a thousand. I would rather be a doorkeeper in the house of my God, than to dwell in the tents of wickedness.</p>
 <p><b>11</b> For the LORD God is a sun and a shield. The LORD will give grace and glory. He withholds no good thing from those who walk blamelessly.</p>
-<p><b>12</b> LORD of Armies, blessed is the man who trusts in you.</p>
+<p><b>12</b> LORD of Armies, blessed is the man who trusts in you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Joshua 24:1-15</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Joshua gathered all the tribes of Israel to Shechem, and called for the elders of Israel, for their heads, for their judges, and for their officers; and they presented themselves before God.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Joshua 24:1-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Joshua 24:1-15</h3><p><b>1</b> Joshua gathered all the tribes of Israel to Shechem, and called for the elders of Israel, for their heads, for their judges, and for their officers; and they presented themselves before God.</p>
 <p><b>2</b> Joshua said to all the people, “The LORD, the God of Israel, says, ‘Your fathers lived of old time beyond the River, even Terah, the father of Abraham, and the father of Nahor. They served other gods.</p>
 <p><b>3</b> I took your father Abraham from beyond the River, and led him throughout all the land of Canaan, and multiplied his offspring, and gave him Isaac.</p>
 <p><b>4</b> I gave to Isaac Jacob and Esau: and I gave to Esau Mount Seir, to possess it. Jacob and his children went down into Egypt.</p>
@@ -96,13 +106,13 @@
 <p><b>12</b> I sent the hornet before you, which drove them out from before you, even the two kings of the Amorites; not with your sword, nor with your bow.</p>
 <p><b>13</b> I gave you a land on which you had not labored, and cities which you didn’t build, and you live in them. You eat of vineyards and olive groves which you didn’t plant.’</p>
 <p><b>14</b> “Now therefore fear the LORD, and serve him in sincerity and in truth. Put away the gods which your fathers served beyond the River, in Egypt; and serve the LORD.</p>
-<p><b>15</b> If it seems evil to you to serve the LORD, choose today whom you will serve; whether the gods which your fathers served that were beyond the River, or the gods of the Amorites, in whose land you dwell; but as for me and my house, we will serve the LORD.”</p>
+<p><b>15</b> If it seems evil to you to serve the LORD, choose today whom you will serve; whether the gods which your fathers served that were beyond the River, or the gods of the Amorites, in whose land you dwell; but as for me and my house, we will serve the LORD.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 28:23-31</h3>
-<p class="edition">World English Bible</p><p><b>23</b> When they had appointed him a day, many people came to him at his lodging. He explained to them, testifying about God’s Kingdom, and persuading them concerning Jesus, both from the law of Moses and from the prophets, from morning until evening.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 28:23-31</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 28:23-31</h3><p><b>23</b> When they had appointed him a day, many people came to him at his lodging. He explained to them, testifying about God’s Kingdom, and persuading them concerning Jesus, both from the law of Moses and from the prophets, from morning until evening.</p>
 <p><b>24</b> Some believed the things which were spoken, and some disbelieved.</p>
 <p><b>25</b> When they didn’t agree among themselves, they departed after Paul had spoken one message: “The Holy Spirit spoke rightly through Isaiah the prophet to our fathers,</p>
 <p><b>26</b> saying, ‘Go to this people and say, in hearing, you will hear, but will in no way understand. In seeing, you will see, but will in no way perceive.</p>
@@ -110,24 +120,60 @@
 <p><b>28</b> “Be it known therefore to you that the salvation of God is sent to the nations, and they will listen.”</p>
 <p><b>29</b> When he had said these words, the Jews departed, having a great dispute among themselves.</p>
 <p><b>30</b> Paul stayed two whole years in his own rented house and received all who were coming to him,</p>
-<p><b>31</b> preaching God’s Kingdom and teaching the things concerning the Lord Jesus Christ with all boldness, without hindrance.</p>
+<p><b>31</b> preaching God’s Kingdom and teaching the things concerning the Lord Jesus Christ with all boldness, without hindrance.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 2:23-28</h3>
-<p class="edition">World English Bible</p><p><b>23</b> He was going on the Sabbath day through the grain fields; and his disciples began, as they went, to pluck the ears of grain.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 2:23-28</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 2:23-28</h3><p><b>23</b> He was going on the Sabbath day through the grain fields; and his disciples began, as they went, to pluck the ears of grain.</p>
 <p><b>24</b> The Pharisees said to him, “Behold, why do they do that which is not lawful on the Sabbath day?”</p>
 <p><b>25</b> He said to them, “Did you never read what David did when he had need and was hungry—he, and those who were with him?</p>
 <p><b>26</b> How he entered into God’s house at the time of Abiathar the high priest, and ate the show bread, which is not lawful to eat except for the priests, and gave also to those who were with him?”</p>
 <p><b>27</b> He said to them, “The Sabbath was made for man, not man for the Sabbath.</p>
-<p><b>28</b> Therefore the Son of Man is lord even of the Sabbath.”</p>
+<p><b>28</b> Therefore the Son of Man is lord even of the Sabbath.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

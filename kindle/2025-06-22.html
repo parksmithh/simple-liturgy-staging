@@ -7,26 +7,36 @@
   <title>Sunday, June 22, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-06-22">Sunday, June 22, 2025</time></h1>
-<p class="occasion">Week of Proper 7 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O Lord, make us have perpetual love and reverence for your holy Name, for you never fail to help and govern those whom you have set upon the sure foundation of your loving-kindness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>66, 67</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>19, 46</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Samuel 4:12-22</strong></a>
-<a href="#second"><span>New Testament</span> <strong>James 1:1-18</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 19:23-30</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2025-06-22">Jun 22, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 7 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 66, 67"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>66, 67</strong></a>
+<a href="#evening" aria-label="Evening Psalms 19, 46"><span class="single">Evening Psalms</span><strong><i>☾</i>19, 46</strong></a>
+<a href="#first" aria-label="Old Testament 1 Samuel 4:12-22">Old Testament<strong>1 Samuel 4:12-22</strong></a>
+<a href="#second" aria-label="New Testament James 1:1-18">New Testament<strong>James 1:1-18</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 19:23-30">Gospel<strong>Matthew 19:23-30</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 7</span></h2>
+
+<div class="text prayer"><p>O Lord, make us have perpetual love and reverence for your holy Name, for you never fail to help and govern those whom you have set upon the sure foundation of your loving-kindness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>66, 67</h3>
-<p class="edition">World English Bible</p><h3>Psalm 66</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>66, 67</span><span><i>☾</i>19, 46</span></span><span class="one">66, 67</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 66</h3>
 <p><b>1</b> Make a joyful shout to God, all the earth!</p>
 <p><b>2</b> Sing to the glory of his name! Offer glory and praise!</p>
 <p><b>3</b> Tell God, “How awesome are your deeds! Through the greatness of your power, your enemies submit themselves to you.</p>
@@ -54,13 +64,13 @@
 <p><b>4</b> Oh let the nations be glad and sing for joy, for you will judge the peoples with equity, and govern the nations on earth. Selah.</p>
 <p><b>5</b> Let the peoples praise you, God. Let all the peoples praise you.</p>
 <p><b>6</b> The earth has yielded its increase. God, even our own God, will bless us.</p>
-<p><b>7</b> God will bless us. All the ends of the earth shall fear him.</p>
+<p><b>7</b> God will bless us. All the ends of the earth shall fear him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>19, 46</h3>
-<p class="edition">World English Bible</p><h3>Psalm 19</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>66, 67</span><span><i>☾</i>19, 46</span></span><span class="one">19, 46</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 19</h3>
 <p><b>1</b> The heavens declare the glory of God. The expanse shows his handiwork.</p>
 <p><b>2</b> Day after day they pour out speech, and night after night they display knowledge.</p>
 <p><b>3</b> There is no speech nor language where their voice is not heard.</p>
@@ -86,13 +96,13 @@
 <p><b>8</b> Come, see the LORD’s works, what desolations he has made on the earth.</p>
 <p><b>9</b> He makes wars cease to the end of the earth. He breaks the bow, and shatters the spear. He burns the chariots in the fire.</p>
 <p><b>10</b> “Be still, and know that I am God. I will be exalted among the nations. I will be exalted on the earth.”</p>
-<p><b>11</b> The LORD of Armies is with us. The God of Jacob is our refuge. Selah.</p>
+<p><b>11</b> The LORD of Armies is with us. The God of Jacob is our refuge. Selah.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Samuel 4:12-22</h3>
-<p class="edition">World English Bible</p><p><b>12</b> A man of Benjamin ran out of the army and came to Shiloh the same day, with his clothes torn and with dirt on his head.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Samuel 4:12-22</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Samuel 4:12-22</h3><p><b>12</b> A man of Benjamin ran out of the army and came to Shiloh the same day, with his clothes torn and with dirt on his head.</p>
 <p><b>13</b> When he came, behold, Eli was sitting on his seat by the road watching, for his heart trembled for God’s ark. When the man came into the city and told about it, all the city cried out.</p>
 <p><b>14</b> When Eli heard the noise of the crying, he said, “What does the noise of this tumult mean?” The man hurried, and came and told Eli.</p>
 <p><b>15</b> Now Eli was ninety-eight years old. His eyes were set, so that he could not see.</p>
@@ -102,13 +112,13 @@
 <p><b>19</b> His daughter-in-law, Phinehas’ wife, was with child, near to giving birth. When she heard the news that God’s ark was taken and that her father-in-law and her husband were dead, she bowed herself and gave birth; for her pains came on her.</p>
 <p><b>20</b> About the time of her death the women who stood by her said to her, “Don’t be afraid, for you have given birth to a son.” But she didn’t answer, neither did she regard it.</p>
 <p><b>21</b> She named the child Ichabod, saying, “The glory has departed from Israel!” because God’s ark was taken, and because of her father-in-law and her husband.</p>
-<p><b>22</b> She said, “The glory has departed from Israel; for God’s ark has been taken.”</p>
+<p><b>22</b> She said, “The glory has departed from Israel; for God’s ark has been taken.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>James 1:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are in the Dispersion: Greetings.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">James 1:1-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">James 1:1-18</h3><p><b>1</b> James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are in the Dispersion: Greetings.</p>
 <p><b>2</b> Count it all joy, my brothers, when you fall into various temptations,</p>
 <p><b>3</b> knowing that the testing of your faith produces endurance.</p>
 <p><b>4</b> Let endurance have its perfect work, that you may be perfect and complete, lacking in nothing.</p>
@@ -125,26 +135,62 @@
 <p><b>15</b> Then the lust, when it has conceived, bears sin. The sin, when it is full grown, produces death.</p>
 <p><b>16</b> Don’t be deceived, my beloved brothers.</p>
 <p><b>17</b> Every good gift and every perfect gift is from above, coming down from the Father of lights, with whom can be no variation nor turning shadow.</p>
-<p><b>18</b> Of his own will he gave birth to us by the word of truth, that we should be a kind of first fruits of his creatures.</p>
+<p><b>18</b> Of his own will he gave birth to us by the word of truth, that we should be a kind of first fruits of his creatures.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 19:23-30</h3>
-<p class="edition">World English Bible</p><p><b>23</b> Jesus said to his disciples, “Most certainly I say to you, a rich man will enter into the Kingdom of Heaven with difficulty.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 19:23-30</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 19:23-30</h3><p><b>23</b> Jesus said to his disciples, “Most certainly I say to you, a rich man will enter into the Kingdom of Heaven with difficulty.</p>
 <p><b>24</b> Again I tell you, it is easier for a camel to go through a needle’s eye than for a rich man to enter into God’s Kingdom.”</p>
 <p><b>25</b> When the disciples heard it, they were exceedingly astonished, saying, “Who then can be saved?”</p>
 <p><b>26</b> Looking at them, Jesus said, “With men this is impossible, but with God all things are possible.”</p>
 <p><b>27</b> Then Peter answered, “Behold, we have left everything and followed you. What then will we have?”</p>
 <p><b>28</b> Jesus said to them, “Most certainly I tell you that you who have followed me, in the regeneration when the Son of Man will sit on the throne of his glory, you also will sit on twelve thrones, judging the twelve tribes of Israel.</p>
 <p><b>29</b> Everyone who has left houses, or brothers, or sisters, or father, or mother, or wife, or children, or lands, for my name’s sake, will receive one hundred times, and will inherit eternal life.</p>
-<p><b>30</b> But many will be last who are first, and first who are last.</p>
+<p><b>30</b> But many will be last who are first, and first who are last.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

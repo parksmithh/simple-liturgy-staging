@@ -7,26 +7,36 @@
   <title>Thursday, September 20, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-09-20">Thursday, September 20, 2029</time></h1>
-<p class="occasion">Week of Proper 19 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, because without you we are not able to please you, mercifully grant that your Holy Spirit may in all things direct and rule our hearts; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>[70], 71</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>74</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Kings 22:29-45</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 2:14-3:15</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 5:1-10</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2029-09-20">Sep 20, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 19 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms [70], 71"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>[70], 71</strong></a>
+<a href="#evening" aria-label="Evening Psalms 74"><span class="single">Evening Psalms</span><strong><i>☾</i>74</strong></a>
+<a href="#first" aria-label="Old Testament 1 Kings 22:29-45">Old Testament<strong>1 Kings 22:29-45</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 2:14-3:15">New Testament<strong>1 Corinthians 2:14-3:15</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 5:1-10">Gospel<strong>Matthew 5:1-10</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 19</span></h2>
+
+<div class="text prayer"><p>O God, because without you we are not able to please you, mercifully grant that your Holy Spirit may in all things direct and rule our hearts; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>[70], 71</h3>
-<p class="edition">World English Bible</p><h3>Psalm 70</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[70], 71</span><span><i>☾</i>74</span></span><span class="one">[70], 71</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 70</h3>
 <p><b>1</b> Hurry, God, to deliver me. Come quickly to help me, LORD.</p>
 <p><b>2</b> Let them be disappointed and confounded who seek my soul. Let those who desire my ruin be turned back in disgrace.</p>
 <p><b>3</b> Let them be turned because of their shame who say, “Aha! Aha!”</p>
@@ -56,13 +66,13 @@
 <p><b>21</b> Increase my honor and comfort me again.</p>
 <p><b>22</b> I will also praise you with the harp for your faithfulness, my God. I sing praises to you with the lyre, Holy One of Israel.</p>
 <p><b>23</b> My lips shall shout for joy! My soul, which you have redeemed, sings praises to you!</p>
-<p><b>24</b> My tongue will also talk about your righteousness all day long, for they are disappointed, and they are confounded, who want to harm me.</p>
+<p><b>24</b> My tongue will also talk about your righteousness all day long, for they are disappointed, and they are confounded, who want to harm me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>74</h3>
-<p class="edition">World English Bible</p><p><b>1</b> God, why have you rejected us forever? Why does your anger smolder against the sheep of your pasture?</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[70], 71</span><span><i>☾</i>74</span></span><span class="one">74</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 74</h3><p><b>1</b> God, why have you rejected us forever? Why does your anger smolder against the sheep of your pasture?</p>
 <p><b>2</b> Remember your congregation, which you purchased of old, which you have redeemed to be the tribe of your inheritance: Mount Zion, in which you have lived.</p>
 <p><b>3</b> Lift up your feet to the perpetual ruins, all the evil that the enemy has done in the sanctuary.</p>
 <p><b>4</b> Your adversaries have roared in the middle of your assembly. They have set up their standards as signs.</p>
@@ -84,13 +94,13 @@
 <p><b>20</b> Honor your covenant, for haunts of violence fill the dark places of the earth.</p>
 <p><b>21</b> Don’t let the oppressed return ashamed. Let the poor and needy praise your name.</p>
 <p><b>22</b> Arise, God! Plead your own cause. Remember how the foolish man mocks you all day.</p>
-<p><b>23</b> Don’t forget the voice of your adversaries. The tumult of those who rise up against you ascends continually.</p>
+<p><b>23</b> Don’t forget the voice of your adversaries. The tumult of those who rise up against you ascends continually.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Kings 22:29-45</h3>
-<p class="edition">World English Bible</p><p><b>29</b> So the king of Israel and Jehoshaphat the king of Judah went up to Ramoth Gilead.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Kings 22:29-45</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Kings 22:29-45</h3><p><b>29</b> So the king of Israel and Jehoshaphat the king of Judah went up to Ramoth Gilead.</p>
 <p><b>30</b> The king of Israel said to Jehoshaphat, “I will disguise myself and go into the battle, but you put on your robes.” The king of Israel disguised himself and went into the battle.</p>
 <p><b>31</b> Now the king of Syria had commanded the thirty-two captains of his chariots, saying, “Don’t fight with small nor great, except only with the king of Israel.”</p>
 <p><b>32</b> When the captains of the chariots saw Jehoshaphat, they said, “Surely that is the king of Israel!” and they came over to fight against him. Jehoshaphat cried out.</p>
@@ -106,13 +116,13 @@
 <p><b>42</b> Jehoshaphat was thirty-five years old when he began to reign; and he reigned twenty-five years in Jerusalem. His mother’s name was Azubah the daughter of Shilhi.</p>
 <p><b>43</b> He walked in all the way of Asa his father. He didn’t turn away from it, doing that which was right in the LORD’s eyes. However, the high places were not taken away. The people still sacrificed and burned incense on the high places.</p>
 <p><b>44</b> Jehoshaphat made peace with the king of Israel.</p>
-<p><b>45</b> Now the rest of the acts of Jehoshaphat, and his might that he showed, and how he fought, aren’t they written in the book of the chronicles of the kings of Judah?</p>
+<p><b>45</b> Now the rest of the acts of Jehoshaphat, and his might that he showed, and how he fought, aren’t they written in the book of the chronicles of the kings of Judah?</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 2:14-3:15</h3>
-<p class="edition">World English Bible</p><h3>1 Corinthians 2</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 2:14-3:15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 2:14-3:15</h3><h3>1 Corinthians 2</h3>
 <p><b>14</b> Now the natural man doesn’t receive the things of God’s Spirit, for they are foolishness to him; and he can’t know them, because they are spiritually discerned.</p>
 <p><b>15</b> But he who is spiritual discerns all things, and he himself is to be judged by no one.</p>
 <p><b>16</b> “For who has known the mind of the Lord that he should instruct him?” But we have Christ’s mind.</p>
@@ -131,13 +141,13 @@
 <p><b>12</b> But if anyone builds on the foundation with gold, silver, costly stones, wood, hay, or straw,</p>
 <p><b>13</b> each man’s work will be revealed. For the Day will declare it, because it is revealed in fire; and the fire itself will test what sort of work each man’s work is.</p>
 <p><b>14</b> If any man’s work remains which he built on it, he will receive a reward.</p>
-<p><b>15</b> If any man’s work is burned, he will suffer loss, but he himself will be saved, but as through fire.</p>
+<p><b>15</b> If any man’s work is burned, he will suffer loss, but he himself will be saved, but as through fire.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 5:1-10</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Seeing the multitudes, he went up onto the mountain. When he had sat down, his disciples came to him.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 5:1-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 5:1-10</h3><p><b>1</b> Seeing the multitudes, he went up onto the mountain. When he had sat down, his disciples came to him.</p>
 <p><b>2</b> He opened his mouth and taught them, saying,</p>
 <p><b>3</b> “Blessed are the poor in spirit, for theirs is the Kingdom of Heaven.</p>
 <p><b>4</b> Blessed are those who mourn, for they shall be comforted.</p>
@@ -146,13 +156,49 @@
 <p><b>7</b> Blessed are the merciful, for they shall obtain mercy.</p>
 <p><b>8</b> Blessed are the pure in heart, for they shall see God.</p>
 <p><b>9</b> Blessed are the peacemakers, for they shall be called children of God.</p>
-<p><b>10</b> Blessed are those who have been persecuted for righteousness’ sake, for theirs is the Kingdom of Heaven.</p>
+<p><b>10</b> Blessed are those who have been persecuted for righteousness’ sake, for theirs is the Kingdom of Heaven.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

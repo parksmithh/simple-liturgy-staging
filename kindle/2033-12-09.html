@@ -7,26 +7,36 @@
   <title>Friday, December 9, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-12-09">Friday, December 9, 2033</time></h1>
-<p class="occasion">Week of 2 Advent · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Merciful God, who sent your messengers the prophets to preach repentance and prepare the way for our salvation: Give us grace to heed their warnings and forsake our sins, that we may greet with joy the coming of Jesus Christ our Redeemer; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>31</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>35</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Haggai 1:1-15</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 2:18-29</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 23:27-39</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2033-12-09">Dec 9, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 2 Advent · Y2</p>
+<img class="icon" src="lit-21-advent.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 31"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>31</strong></a>
+<a href="#evening" aria-label="Evening Psalms 35"><span class="single">Evening Psalms</span><strong><i>☾</i>35</strong></a>
+<a href="#first" aria-label="Old Testament Haggai 1:1-15">Old Testament<strong>Haggai 1:1-15</strong></a>
+<a href="#second" aria-label="New Testament Revelation 2:18-29">New Testament<strong>Revelation 2:18-29</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 23:27-39">Gospel<strong>Matthew 23:27-39</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Second Sunday of Advent</span></h2>
+
+<div class="text prayer"><p>Merciful God, who sent your messengers the prophets to preach repentance and prepare the way for our salvation: Give us grace to heed their warnings and forsake our sins, that we may greet with joy the coming of Jesus Christ our Redeemer; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>31</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In you, LORD, I take refuge. Let me never be disappointed. Deliver me in your righteousness.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>31</span><span><i>☾</i>35</span></span><span class="one">31</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 31</h3><p><b>1</b> In you, LORD, I take refuge. Let me never be disappointed. Deliver me in your righteousness.</p>
 <p><b>2</b> Bow down your ear to me. Deliver me speedily. Be to me a strong rock, a house of defense to save me.</p>
 <p><b>3</b> For you are my rock and my fortress, therefore for your name’s sake lead me and guide me.</p>
 <p><b>4</b> Pluck me out of the net that they have laid secretly for me, for you are my stronghold.</p>
@@ -49,13 +59,13 @@
 <p><b>21</b> Praise be to the LORD, for he has shown me his marvelous loving kindness in a strong city.</p>
 <p><b>22</b> As for me, I said in my haste, “I am cut off from before your eyes.” Nevertheless you heard the voice of my petitions when I cried to you.</p>
 <p><b>23</b> Oh love the LORD, all you his saints! The LORD preserves the faithful, and fully recompenses him who behaves arrogantly.</p>
-<p><b>24</b> Be strong, and let your heart take courage, all you who hope in the LORD.</p>
+<p><b>24</b> Be strong, and let your heart take courage, all you who hope in the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>35</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Contend, LORD, with those who contend with me. Fight against those who fight against me.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>31</span><span><i>☾</i>35</span></span><span class="one">35</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 35</h3><p><b>1</b> Contend, LORD, with those who contend with me. Fight against those who fight against me.</p>
 <p><b>2</b> Take hold of shield and buckler, and stand up for my help.</p>
 <p><b>3</b> Brandish the spear and block those who pursue me. Tell my soul, “I am your salvation.”</p>
 <p><b>4</b> Let those who seek after my soul be disappointed and brought to dishonor. Let those who plot my ruin be turned back and confounded.</p>
@@ -82,13 +92,13 @@
 <p><b>25</b> Don’t let them say in their heart, “Aha! That’s the way we want it!” Don’t let them say, “We have swallowed him up!”</p>
 <p><b>26</b> Let them be disappointed and confounded together who rejoice at my calamity. Let them be clothed with shame and dishonor who magnify themselves against me.</p>
 <p><b>27</b> Let those who favor my righteous cause shout for joy and be glad. Yes, let them say continually, “May the LORD be magnified, who has pleasure in the prosperity of his servant!”</p>
-<p><b>28</b> My tongue shall talk about your righteousness and about your praise all day long.</p>
+<p><b>28</b> My tongue shall talk about your righteousness and about your praise all day long.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Haggai 1:1-15</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In the second year of Darius the king, in the sixth month, in the first day of the month, the LORD’s word came by Haggai the prophet, to Zerubbabel the son of Shealtiel, governor of Judah, and to Joshua the son of Jehozadak, the high priest, saying,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Haggai 1:1-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Haggai 1:1-15</h3><p><b>1</b> In the second year of Darius the king, in the sixth month, in the first day of the month, the LORD’s word came by Haggai the prophet, to Zerubbabel the son of Shealtiel, governor of Judah, and to Joshua the son of Jehozadak, the high priest, saying,</p>
 <p><b>2</b> “This is what the LORD of Armies says: These people say, ‘The time hasn’t yet come, the time for the LORD’s house to be built.’”</p>
 <p><b>3</b> Then the LORD’s word came by Haggai the prophet, saying,</p>
 <p><b>4</b> “Is it a time for you yourselves to dwell in your paneled houses, while this house lies waste?</p>
@@ -102,13 +112,13 @@
 <p><b>12</b> Then Zerubbabel the son of Shealtiel and Joshua the son of Jehozadak, the high priest, with all the remnant of the people, obeyed the LORD their God’s voice, and the words of Haggai the prophet, as the LORD their God had sent him; and the people feared the LORD.</p>
 <p><b>13</b> Then Haggai, the LORD’s messenger, spoke the LORD’s message to the people, saying, “I am with you,” says the LORD.</p>
 <p><b>14</b> The LORD stirred up the spirit of Zerubbabel the son of Shealtiel, governor of Judah, and the spirit of Joshua the son of Jehozadak, the high priest, and the spirit of all the remnant of the people; and they came and worked on the house of the LORD of Armies, their God,</p>
-<p><b>15</b> in the twenty-fourth day of the month, in the sixth month, in the second year of Darius the king.</p>
+<p><b>15</b> in the twenty-fourth day of the month, in the sixth month, in the second year of Darius the king.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 2:18-29</h3>
-<p class="edition">World English Bible</p><p><b>18</b> “To the angel of the assembly in Thyatira write: “The Son of God, who has his eyes like a flame of fire, and his feet are like burnished brass, says these things:</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 2:18-29</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 2:18-29</h3><p><b>18</b> “To the angel of the assembly in Thyatira write: “The Son of God, who has his eyes like a flame of fire, and his feet are like burnished brass, says these things:</p>
 <p><b>19</b> “I know your works, your love, faith, service, patient endurance, and that your last works are more than the first.</p>
 <p><b>20</b> But I have this against you, that you tolerate your woman Jezebel, who calls herself a prophetess. She teaches and seduces my servants to commit sexual immorality and to eat things sacrificed to idols.</p>
 <p><b>21</b> I gave her time to repent, but she refuses to repent of her sexual immorality.</p>
@@ -119,13 +129,13 @@
 <p><b>26</b> He who overcomes, and he who keeps my works to the end, to him I will give authority over the nations.</p>
 <p><b>27</b> He will rule them with a rod of iron, shattering them like clay pots, as I also have received of my Father;</p>
 <p><b>28</b> and I will give him the morning star.</p>
-<p><b>29</b> He who has an ear, let him hear what the Spirit says to the assemblies.</p>
+<p><b>29</b> He who has an ear, let him hear what the Spirit says to the assemblies.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 23:27-39</h3>
-<p class="edition">World English Bible</p><p><b>27</b> “Woe to you, scribes and Pharisees, hypocrites! For you are like whitened tombs, which outwardly appear beautiful, but inwardly are full of dead men’s bones and of all uncleanness.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 23:27-39</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 23:27-39</h3><p><b>27</b> “Woe to you, scribes and Pharisees, hypocrites! For you are like whitened tombs, which outwardly appear beautiful, but inwardly are full of dead men’s bones and of all uncleanness.</p>
 <p><b>28</b> Even so you also outwardly appear righteous to men, but inwardly you are full of hypocrisy and iniquity.</p>
 <p><b>29</b> “Woe to you, scribes and Pharisees, hypocrites! For you build the tombs of the prophets and decorate the tombs of the righteous,</p>
 <p><b>30</b> and say, ‘If we had lived in the days of our fathers, we wouldn’t have been partakers with them in the blood of the prophets.’</p>
@@ -137,13 +147,49 @@
 <p><b>36</b> Most certainly I tell you, all these things will come upon this generation.</p>
 <p><b>37</b> “Jerusalem, Jerusalem, who kills the prophets and stones those who are sent to her! How often I would have gathered your children together, even as a hen gathers her chicks under her wings, and you would not!</p>
 <p><b>38</b> Behold, your house is left to you desolate.</p>
-<p><b>39</b> For I tell you, you will not see me from now on, until you say, ‘Blessed is he who comes in the name of the Lord!’”</p>
+<p><b>39</b> For I tell you, you will not see me from now on, until you say, ‘Blessed is he who comes in the name of the Lord!’”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

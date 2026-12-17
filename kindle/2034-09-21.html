@@ -7,26 +7,36 @@
   <title>Thursday, September 21, 2034 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2034-09-21">Thursday, September 21, 2034</time></h1>
-<p class="occasion">St. Matthew · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>We thank you, heavenly Father, for the witness of your apostle and evangelist Matthew to the Gospel of your Son our Savior; and we pray that, after his example, we may with ready wills and hearts obey the calling of our Lord to follow him; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:41-64</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>19, 112</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 8:11-20</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Romans 10:1-15</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 13:44-52</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span><span class="feast">St. Matthew</span>
+<br><time datetime="2034-09-21">Sep 21, 2034</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 19 · Y2</p>
+<img class="icon" src="saint-30-all-saints.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:41-64"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:41-64</strong></a>
+<a href="#evening" aria-label="Evening Psalms 19, 112"><span class="single">Evening Psalms</span><strong><i>☾</i>19, 112</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 8:11-20">Old Testament<strong>Isaiah 8:11-20</strong></a>
+<a href="#second" aria-label="New Testament Romans 10:1-15">New Testament<strong>Romans 10:1-15</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 13:44-52">Gospel<strong>Matthew 13:44-52</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer of St. Matthew</span></h2>
+
+<div class="text prayer"><p>We thank you, heavenly Father, for the witness of your apostle and evangelist Matthew to the Gospel of your Son our Savior; and we pray that, after his example, we may with ready wills and hearts obey the calling of our Lord to follow him; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:41-64</h3>
-<p class="edition">World English Bible</p><p><b>41</b> Let your loving kindness also come to me, LORD, your salvation, according to your word.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:41-64</span><span><i>☾</i>19, 112</span></span><span class="one">119:41-64</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:41-64</h3><p><b>41</b> Let your loving kindness also come to me, LORD, your salvation, according to your word.</p>
 <p><b>42</b> So I will have an answer for him who reproaches me, for I trust in your word.</p>
 <p><b>43</b> Don’t snatch the word of truth out of my mouth, for I put my hope in your ordinances.</p>
 <p><b>44</b> So I will obey your law continually, forever and ever.</p>
@@ -49,13 +59,13 @@
 <p><b>61</b> The ropes of the wicked bind me, but I won’t forget your law.</p>
 <p><b>62</b> At midnight I will rise to give thanks to you, because of your righteous ordinances.</p>
 <p><b>63</b> I am a friend of all those who fear you, of those who observe your precepts.</p>
-<p><b>64</b> The earth is full of your loving kindness, LORD. Teach me your statutes.</p>
+<p><b>64</b> The earth is full of your loving kindness, LORD. Teach me your statutes.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>19, 112</h3>
-<p class="edition">World English Bible</p><h3>Psalm 19</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:41-64</span><span><i>☾</i>19, 112</span></span><span class="one">19, 112</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 19</h3>
 <p><b>1</b> The heavens declare the glory of God. The expanse shows his handiwork.</p>
 <p><b>2</b> Day after day they pour out speech, and night after night they display knowledge.</p>
 <p><b>3</b> There is no speech nor language where their voice is not heard.</p>
@@ -80,13 +90,13 @@
 <p><b>7</b> He will not be afraid of evil news. His heart is steadfast, trusting in the LORD.</p>
 <p><b>8</b> His heart is established. He will not be afraid in the end when he sees his adversaries.</p>
 <p><b>9</b> He has dispersed, he has given to the poor. His righteousness endures forever. His horn will be exalted with honor.</p>
-<p><b>10</b> The wicked will see it, and be grieved. He shall gnash with his teeth, and melt away. The desire of the wicked will perish.</p>
+<p><b>10</b> The wicked will see it, and be grieved. He shall gnash with his teeth, and melt away. The desire of the wicked will perish.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 8:11-20</h3>
-<p class="edition">World English Bible</p><p><b>11</b> For the LORD spoke this to me with a strong hand, and instructed me not to walk in the way of this people, saying,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 8:11-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 8:11-20</h3><p><b>11</b> For the LORD spoke this to me with a strong hand, and instructed me not to walk in the way of this people, saying,</p>
 <p><b>12</b> “Don’t call a conspiracy all that this people call a conspiracy. Don’t fear their threats or be terrorized.</p>
 <p><b>13</b> The LORD of Armies is who you must respect as holy. He is the one you must fear. He is the one you must dread.</p>
 <p><b>14</b> He will be a sanctuary, but for both houses of Israel, he will be a stumbling stone and a rock that makes them fall. For the people of Jerusalem, he will be a trap and a snare.</p>
@@ -95,13 +105,13 @@
 <p><b>17</b> I will wait for the LORD, who hides his face from the house of Jacob, and I will look for him.</p>
 <p><b>18</b> Behold, I and the children whom the LORD has given me are for signs and for wonders in Israel from the LORD of Armies, who dwells in Mount Zion.</p>
 <p><b>19</b> When they tell you, “Consult with those who have familiar spirits and with the wizards, who chirp and who mutter,” shouldn’t a people consult with their God? Should they consult the dead on behalf of the living?</p>
-<p><b>20</b> Turn to the law and to the covenant! If they don’t speak according to this word, surely there is no morning for them.</p>
+<p><b>20</b> Turn to the law and to the covenant! If they don’t speak according to this word, surely there is no morning for them.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Romans 10:1-15</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Brothers, my heart’s desire and my prayer to God is for Israel, that they may be saved.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Romans 10:1-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Romans 10:1-15</h3><p><b>1</b> Brothers, my heart’s desire and my prayer to God is for Israel, that they may be saved.</p>
 <p><b>2</b> For I testify about them that they have a zeal for God, but not according to knowledge.</p>
 <p><b>3</b> For being ignorant of God’s righteousness, and seeking to establish their own righteousness, they didn’t subject themselves to the righteousness of God.</p>
 <p><b>4</b> For Christ is the fulfillment of the law for righteousness to everyone who believes.</p>
@@ -115,13 +125,13 @@
 <p><b>12</b> For there is no distinction between Jew and Greek; for the same Lord is Lord of all, and is rich to all who call on him.</p>
 <p><b>13</b> For, “Whoever will call on the name of the Lord will be saved.”</p>
 <p><b>14</b> How then will they call on him in whom they have not believed? How will they believe in him whom they have not heard? How will they hear without a preacher?</p>
-<p><b>15</b> And how will they preach unless they are sent? As it is written: “How beautiful are the feet of those who preach the Good News of peace, who bring glad tidings of good things!”</p>
+<p><b>15</b> And how will they preach unless they are sent? As it is written: “How beautiful are the feet of those who preach the Good News of peace, who bring glad tidings of good things!”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 13:44-52</h3>
-<p class="edition">World English Bible</p><p><b>44</b> “Again, the Kingdom of Heaven is like treasure hidden in the field, which a man found and hid. In his joy, he goes and sells all that he has and buys that field.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 13:44-52</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 13:44-52</h3><p><b>44</b> “Again, the Kingdom of Heaven is like treasure hidden in the field, which a man found and hid. In his joy, he goes and sells all that he has and buys that field.</p>
 <p><b>45</b> “Again, the Kingdom of Heaven is like a man who is a merchant seeking fine pearls,</p>
 <p><b>46</b> who having found one pearl of great price, he went and sold all that he had and bought it.</p>
 <p><b>47</b> “Again, the Kingdom of Heaven is like a dragnet that was cast into the sea and gathered some fish of every kind,</p>
@@ -129,13 +139,49 @@
 <p><b>49</b> So it will be in the end of the world. The angels will come and separate the wicked from among the righteous,</p>
 <p><b>50</b> and will cast them into the furnace of fire. There will be weeping and gnashing of teeth.”</p>
 <p><b>51</b> Jesus said to them, “Have you understood all these things?” They answered him, “Yes, Lord.”</p>
-<p><b>52</b> He said to them, “Therefore every scribe who has been made a disciple in the Kingdom of Heaven is like a man who is a householder, who brings out of his treasure new and old things.”</p>
+<p><b>52</b> He said to them, “Therefore every scribe who has been made a disciple in the Kingdom of Heaven is like a man who is a householder, who brings out of his treasure new and old things.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

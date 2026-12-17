@@ -7,26 +7,36 @@
   <title>Tuesday, June 26, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-06-26">Tuesday, June 26, 2029</time></h1>
-<p class="occasion">Week of Proper 7 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O Lord, make us have perpetual love and reverence for your holy Name, for you never fail to help and govern those whom you have set upon the sure foundation of your loving-kindness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>97, 99, [100]</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>94, [95]</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Samuel 6:1-16</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 5:27-42</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 21:37-22:13</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2029-06-26">Jun 26, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 7 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 97, 99, [100]"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>97, 99, [100]</strong></a>
+<a href="#evening" aria-label="Evening Psalms 94, [95]"><span class="single">Evening Psalms</span><strong><i>☾</i>94, [95]</strong></a>
+<a href="#first" aria-label="Old Testament 1 Samuel 6:1-16">Old Testament<strong>1 Samuel 6:1-16</strong></a>
+<a href="#second" aria-label="New Testament Acts 5:27-42">New Testament<strong>Acts 5:27-42</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 21:37-22:13">Gospel<strong>Luke 21:37-22:13</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 7</span></h2>
+
+<div class="text prayer"><p>O Lord, make us have perpetual love and reverence for your holy Name, for you never fail to help and govern those whom you have set upon the sure foundation of your loving-kindness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>97, 99, [100]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 97</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>97, 99, [100]</span><span><i>☾</i>94, [95]</span></span><span class="one">97, 99, [100]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 97</h3>
 <p><b>1</b> The LORD reigns! Let the earth rejoice! Let the multitude of islands be glad!</p>
 <p><b>2</b> Clouds and darkness are around him. Righteousness and justice are the foundation of his throne.</p>
 <p><b>3</b> A fire goes before him, and burns up his adversaries on every side.</p>
@@ -54,13 +64,13 @@
 <p><b>2</b> Serve the LORD with gladness. Come before his presence with singing.</p>
 <p><b>3</b> Know that the LORD, he is God. It is he who has made us, and we are his. We are his people, and the sheep of his pasture.</p>
 <p><b>4</b> Enter into his gates with thanksgiving, and into his courts with praise. Give thanks to him, and bless his name.</p>
-<p><b>5</b> For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.</p>
+<p><b>5</b> For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>94, [95]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 94</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>97, 99, [100]</span><span><i>☾</i>94, [95]</span></span><span class="one">94, [95]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 94</h3>
 <p><b>1</b> LORD, you God to whom vengeance belongs, you God to whom vengeance belongs, shine out.</p>
 <p><b>2</b> Rise up, you judge of the earth. Pay back the proud what they deserve.</p>
 <p><b>3</b> LORD, how long will the wicked, how long will the wicked triumph?</p>
@@ -95,13 +105,13 @@
 <p><b>8</b> Don’t harden your heart, as at Meribah, as in the day of Massah in the wilderness,</p>
 <p><b>9</b> when your fathers tempted me, tested me, and saw my work.</p>
 <p><b>10</b> Forty long years I was grieved with that generation, and said, “They are a people who err in their heart. They have not known my ways.”</p>
-<p><b>11</b> Therefore I swore in my wrath, “They won’t enter into my rest.”</p>
+<p><b>11</b> Therefore I swore in my wrath, “They won’t enter into my rest.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Samuel 6:1-16</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The LORD’s ark was in the country of the Philistines seven months.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Samuel 6:1-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Samuel 6:1-16</h3><p><b>1</b> The LORD’s ark was in the country of the Philistines seven months.</p>
 <p><b>2</b> The Philistines called for the priests and the diviners, saying, “What shall we do with the LORD’s ark? Show us how we should send it to its place.”</p>
 <p><b>3</b> They said, “If you send away the ark of the God of Israel, don’t send it empty; but by all means return a trespass offering to him. Then you will be healed, and it will be known to you why his hand is not removed from you.”</p>
 <p><b>4</b> Then they said, “What should the trespass offering be which we shall return to him?” They said, “Five golden tumors and five golden mice, for the number of the lords of the Philistines; for one plague was on you all, and on your lords.</p>
@@ -116,13 +126,13 @@
 <p><b>13</b> The people of Beth Shemesh were reaping their wheat harvest in the valley; and they lifted up their eyes and saw the ark, and rejoiced to see it.</p>
 <p><b>14</b> The cart came into the field of Joshua of Beth Shemesh, and stood there, where there was a great stone. Then they split the wood of the cart and offered up the cows for a burnt offering to the LORD.</p>
 <p><b>15</b> The Levites took down the LORD’s ark and the box that was with it, in which the jewels of gold were, and put them on the great stone; and the men of Beth Shemesh offered burnt offerings and sacrificed sacrifices the same day to the LORD.</p>
-<p><b>16</b> When the five lords of the Philistines had seen it, they returned to Ekron the same day.</p>
+<p><b>16</b> When the five lords of the Philistines had seen it, they returned to Ekron the same day.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 5:27-42</h3>
-<p class="edition">World English Bible</p><p><b>27</b> When they had brought them, they set them before the council. The high priest questioned them,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 5:27-42</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 5:27-42</h3><p><b>27</b> When they had brought them, they set them before the council. The high priest questioned them,</p>
 <p><b>28</b> saying, “Didn’t we strictly command you not to teach in this name? Behold, you have filled Jerusalem with your teaching, and intend to bring this man’s blood on us.”</p>
 <p><b>29</b> But Peter and the apostles answered, “We must obey God rather than men.</p>
 <p><b>30</b> The God of our fathers raised up Jesus, whom you killed, hanging him on a tree.</p>
@@ -137,13 +147,13 @@
 <p><b>39</b> But if it is of God, you will not be able to overthrow it, and you would be found even to be fighting against God!”</p>
 <p><b>40</b> They agreed with him. Summoning the apostles, they beat them and commanded them not to speak in the name of Jesus, and let them go.</p>
 <p><b>41</b> They therefore departed from the presence of the council, rejoicing that they were counted worthy to suffer dishonor for Jesus’ name.</p>
-<p><b>42</b> Every day, in the temple and at home, they never stopped teaching and preaching Jesus, the Christ.</p>
+<p><b>42</b> Every day, in the temple and at home, they never stopped teaching and preaching Jesus, the Christ.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 21:37-22:13</h3>
-<p class="edition">World English Bible</p><h3>Luke 21</h3>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 21:37-22:13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 21:37-22:13</h3><h3>Luke 21</h3>
 <p><b>37</b> Every day Jesus was teaching in the temple, and every night he would go out and spend the night on the mountain that is called Olivet.</p>
 <p><b>38</b> All the people came early in the morning to him in the temple to hear him.</p>
 <h3>Luke 22</h3>
@@ -159,13 +169,49 @@
 <p><b>10</b> He said to them, “Behold, when you have entered into the city, a man carrying a pitcher of water will meet you. Follow him into the house which he enters.</p>
 <p><b>11</b> Tell the master of the house, ‘The Teacher says to you, “Where is the guest room, where I may eat the Passover with my disciples?”’</p>
 <p><b>12</b> He will show you a large, furnished upper room. Make preparations there.”</p>
-<p><b>13</b> They went, found things as Jesus had told them, and they prepared the Passover.</p>
+<p><b>13</b> They went, found things as Jesus had told them, and they prepared the Passover.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

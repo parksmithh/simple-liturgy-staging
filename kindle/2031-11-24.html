@@ -7,26 +7,36 @@
   <title>Monday, November 24, 2031 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2031-11-24">Monday, November 24, 2031</time></h1>
-<p class="occasion">Week of Proper 29 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, whose will it is to restore all things in your well-beloved Son, the King of kings and Lord of lords: Mercifully grant that the peoples of the earth, divided and enslaved by sin, may be freed and brought together under his most gracious rule; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>106:1-18</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>106:19-48</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Joel 3:1-2, 9-17</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Peter 1:1-12</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 19:1-12</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2031-11-24">Nov 24, 2031</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 29 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 106:1-18"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>106:1-18</strong></a>
+<a href="#evening" aria-label="Evening Psalms 106:19-48"><span class="single">Evening Psalms</span><strong><i>☾</i>106:19-48</strong></a>
+<a href="#first" aria-label="Old Testament Joel 3:1-2, 9-17">Old Testament<strong>Joel 3:1-2, 9-17</strong></a>
+<a href="#second" aria-label="New Testament 1 Peter 1:1-12">New Testament<strong>1 Peter 1:1-12</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 19:1-12">Gospel<strong>Matthew 19:1-12</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 29</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, whose will it is to restore all things in your well-beloved Son, the King of kings and Lord of lords: Mercifully grant that the peoples of the earth, divided and enslaved by sin, may be freed and brought together under his most gracious rule; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>106:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Praise the LORD! Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>106:1-18</span><span><i>☾</i>106:19-48</span></span><span class="one">106:1-18</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 106:1-18</h3><p><b>1</b> Praise the LORD! Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
 <p><b>2</b> Who can utter the mighty acts of the LORD, or fully declare all his praise?</p>
 <p><b>3</b> Blessed are those who keep justice. Blessed is one who does what is right at all times.</p>
 <p><b>4</b> Remember me, LORD, with the favor that you show to your people. Visit me with your salvation,</p>
@@ -43,13 +53,13 @@
 <p><b>15</b> He gave them their request, but sent leanness into their soul.</p>
 <p><b>16</b> They envied Moses also in the camp, and Aaron, the LORD’s saint.</p>
 <p><b>17</b> The earth opened and swallowed up Dathan, and covered the company of Abiram.</p>
-<p><b>18</b> A fire was kindled in their company. The flame burned up the wicked.</p>
+<p><b>18</b> A fire was kindled in their company. The flame burned up the wicked.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>106:19-48</h3>
-<p class="edition">World English Bible</p><p><b>19</b> They made a calf in Horeb, and worshiped a molten image.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>106:1-18</span><span><i>☾</i>106:19-48</span></span><span class="one">106:19-48</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 106:19-48</h3><p><b>19</b> They made a calf in Horeb, and worshiped a molten image.</p>
 <p><b>20</b> Thus they exchanged their glory for an image of a bull that eats grass.</p>
 <p><b>21</b> They forgot God, their Savior, who had done great things in Egypt,</p>
 <p><b>22</b> wondrous works in the land of Ham, and awesome things by the Red Sea.</p>
@@ -78,13 +88,13 @@
 <p><b>45</b> He remembered for them his covenant, and repented according to the multitude of his loving kindnesses.</p>
 <p><b>46</b> He made them also to be pitied by all those who carried them captive.</p>
 <p><b>47</b> Save us, LORD, our God, gather us from among the nations, to give thanks to your holy name, to triumph in your praise!</p>
-<p><b>48</b> Blessed be the LORD, the God of Israel, from everlasting even to everlasting! Let all the people say, “Amen.” Praise the LORD!</p>
+<p><b>48</b> Blessed be the LORD, the God of Israel, from everlasting even to everlasting! Let all the people say, “Amen.” Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Joel 3:1-2, 9-17</h3>
-<p class="edition">World English Bible</p><p><b>1</b> “For, behold, in those days, and in that time, when I restore the fortunes of Judah and Jerusalem,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Joel 3:1-2, 9-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Joel 3:1-2, 9-17</h3><p><b>1</b> “For, behold, in those days, and in that time, when I restore the fortunes of Judah and Jerusalem,</p>
 <p><b>2</b> I will gather all nations, and will bring them down into the valley of Jehoshaphat; and I will execute judgment on them there for my people, and for my heritage, Israel, whom they have scattered among the nations. They have divided my land,</p>
 <p><b>9</b> Proclaim this among the nations: “Prepare for war! Stir up the mighty men. Let all the warriors draw near. Let them come up.</p>
 <p><b>10</b> Beat your plowshares into swords, and your pruning hooks into spears. Let the weak say, ‘I am strong.’</p>
@@ -94,13 +104,13 @@
 <p><b>14</b> Multitudes, multitudes in the valley of decision! For the day of the LORD is near in the valley of decision.</p>
 <p><b>15</b> The sun and the moon are darkened, and the stars withdraw their shining.</p>
 <p><b>16</b> The LORD will roar from Zion, and thunder from Jerusalem; and the heavens and the earth will shake; but the LORD will be a refuge to his people, and a stronghold to the children of Israel.</p>
-<p><b>17</b> “So you will know that I am the LORD, your God, dwelling in Zion, my holy mountain. Then Jerusalem will be holy, and no strangers will pass through her any more.</p>
+<p><b>17</b> “So you will know that I am the LORD, your God, dwelling in Zion, my holy mountain. Then Jerusalem will be holy, and no strangers will pass through her any more.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Peter 1:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Peter, an apostle of Jesus Christ, to the chosen ones who are living as foreigners in the Dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Peter 1:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Peter 1:1-12</h3><p><b>1</b> Peter, an apostle of Jesus Christ, to the chosen ones who are living as foreigners in the Dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia,</p>
 <p><b>2</b> according to the foreknowledge of God the Father, in sanctification of the Spirit, that you may obey Jesus Christ and be sprinkled with his blood: Grace to you and peace be multiplied.</p>
 <p><b>3</b> Blessed be the God and Father of our Lord Jesus Christ, who according to his great mercy caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead,</p>
 <p><b>4</b> to an incorruptible and undefiled inheritance that doesn’t fade away, reserved in Heaven for you,</p>
@@ -111,13 +121,13 @@
 <p><b>9</b> receiving the result of your faith, the salvation of your souls.</p>
 <p><b>10</b> Concerning this salvation, the prophets sought and searched diligently. They prophesied of the grace that would come to you,</p>
 <p><b>11</b> searching for who or what kind of time the Spirit of Christ which was in them pointed to when he predicted the sufferings of Christ and the glories that would follow them.</p>
-<p><b>12</b> To them it was revealed that they served not themselves, but you, in these things, which now have been announced to you through those who preached the Good News to you by the Holy Spirit sent out from heaven; which things angels desire to look into.</p>
+<p><b>12</b> To them it was revealed that they served not themselves, but you, in these things, which now have been announced to you through those who preached the Good News to you by the Holy Spirit sent out from heaven; which things angels desire to look into.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 19:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When Jesus had finished these words, he departed from Galilee and came into the borders of Judea beyond the Jordan.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 19:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 19:1-12</h3><p><b>1</b> When Jesus had finished these words, he departed from Galilee and came into the borders of Judea beyond the Jordan.</p>
 <p><b>2</b> Great multitudes followed him, and he healed them there.</p>
 <p><b>3</b> Pharisees came to him, testing him and saying, “Is it lawful for a man to divorce his wife for any reason?”</p>
 <p><b>4</b> He answered, “Haven’t you read that he who made them from the beginning made them male and female,</p>
@@ -128,13 +138,49 @@
 <p><b>9</b> I tell you that whoever divorces his wife, except for sexual immorality, and marries another, commits adultery; and he who marries her when she is divorced commits adultery.”</p>
 <p><b>10</b> His disciples said to him, “If this is the case of the man with his wife, it is not expedient to marry.”</p>
 <p><b>11</b> But he said to them, “Not all men can receive this saying, but those to whom it is given.</p>
-<p><b>12</b> For there are eunuchs who were born that way from their mother’s womb, and there are eunuchs who were made eunuchs by men; and there are eunuchs who made themselves eunuchs for the Kingdom of Heaven’s sake. He who is able to receive it, let him receive it.”</p>
+<p><b>12</b> For there are eunuchs who were born that way from their mother’s womb, and there are eunuchs who were made eunuchs by men; and there are eunuchs who made themselves eunuchs for the Kingdom of Heaven’s sake. He who is able to receive it, let him receive it.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

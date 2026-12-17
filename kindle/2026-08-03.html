@@ -7,26 +7,36 @@
   <title>Monday, August 3, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-08-03">Monday, August 3, 2026</time></h1>
-<p class="occasion">Week of Proper 13 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Let your continual mercy, O Lord, cleanse and defend your Church; and, because it cannot continue in safety without your help, protect and govern it always by your goodness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>80</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>77, [79]</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Judges 6:25-40</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 2:37-47</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 1:1-18</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2026-08-03">Aug 3, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 13 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 80"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>80</strong></a>
+<a href="#evening" aria-label="Evening Psalms 77, [79]"><span class="single">Evening Psalms</span><strong><i>☾</i>77, [79]</strong></a>
+<a href="#first" aria-label="Old Testament Judges 6:25-40">Old Testament<strong>Judges 6:25-40</strong></a>
+<a href="#second" aria-label="New Testament Acts 2:37-47">New Testament<strong>Acts 2:37-47</strong></a>
+<a href="#gospel" aria-label="Gospel John 1:1-18">Gospel<strong>John 1:1-18</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 13</span></h2>
+
+<div class="text prayer"><p>Let your continual mercy, O Lord, cleanse and defend your Church; and, because it cannot continue in safety without your help, protect and govern it always by your goodness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>80</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Hear us, Shepherd of Israel, you who lead Joseph like a flock, you who sit above the cherubim, shine out.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>80</span><span><i>☾</i>77, [79]</span></span><span class="one">80</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 80</h3><p><b>1</b> Hear us, Shepherd of Israel, you who lead Joseph like a flock, you who sit above the cherubim, shine out.</p>
 <p><b>2</b> Before Ephraim, Benjamin, and Manasseh, stir up your might! Come to save us!</p>
 <p><b>3</b> Turn us again, God. Cause your face to shine, and we will be saved.</p>
 <p><b>4</b> LORD God of Armies, how long will you be angry against the prayer of your people?</p>
@@ -44,13 +54,13 @@
 <p><b>16</b> It’s burned with fire. It’s cut down. They perish at your rebuke.</p>
 <p><b>17</b> Let your hand be on the man of your right hand, on the son of man whom you made strong for yourself.</p>
 <p><b>18</b> So we will not turn away from you. Revive us, and we will call on your name.</p>
-<p><b>19</b> Turn us again, LORD God of Armies. Cause your face to shine, and we will be saved.</p>
+<p><b>19</b> Turn us again, LORD God of Armies. Cause your face to shine, and we will be saved.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>77, [79]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 77</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>80</span><span><i>☾</i>77, [79]</span></span><span class="one">77, [79]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 77</h3>
 <p><b>1</b> My cry goes to God! Indeed, I cry to God for help, and for him to listen to me.</p>
 <p><b>2</b> In the day of my trouble I sought the Lord. My hand was stretched out in the night, and didn’t get tired. My soul refused to be comforted.</p>
 <p><b>3</b> I remember God, and I groan. I complain, and my spirit is overwhelmed. Selah.</p>
@@ -84,13 +94,13 @@
 <p><b>10</b> Why should the nations say, “Where is their God?” Let it be known among the nations, before our eyes, that vengeance for your servants’ blood is being poured out.</p>
 <p><b>11</b> Let the sighing of the prisoner come before you. According to the greatness of your power, preserve those who are sentenced to death.</p>
 <p><b>12</b> Pay back to our neighbors seven times into their bosom their reproach with which they have reproached you, Lord.</p>
-<p><b>13</b> So we, your people and sheep of your pasture, will give you thanks forever. We will praise you forever, to all generations.</p>
+<p><b>13</b> So we, your people and sheep of your pasture, will give you thanks forever. We will praise you forever, to all generations.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Judges 6:25-40</h3>
-<p class="edition">World English Bible</p><p><b>25</b> That same night, the LORD said to him, “Take your father’s bull, even the second bull seven years old, and throw down the altar of Baal that your father has, and cut down the Asherah that is by it.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Judges 6:25-40</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Judges 6:25-40</h3><p><b>25</b> That same night, the LORD said to him, “Take your father’s bull, even the second bull seven years old, and throw down the altar of Baal that your father has, and cut down the Asherah that is by it.</p>
 <p><b>26</b> Then build an altar to the LORD your God on the top of this stronghold, in an orderly way, and take the second bull, and offer a burnt offering with the wood of the Asherah which you shall cut down.”</p>
 <p><b>27</b> Then Gideon took ten men of his servants, and did as the LORD had spoken to him. Because he feared his father’s household and the men of the city, he could not do it by day, but he did it by night.</p>
 <p><b>28</b> When the men of the city arose early in the morning, behold, the altar of Baal was broken down, and the Asherah was cut down that was by it, and the second bull was offered on the altar that was built.</p>
@@ -105,13 +115,13 @@
 <p><b>37</b> behold, I will put a fleece of wool on the threshing floor. If there is dew on the fleece only, and it is dry on all the ground, then I’ll know that you will save Israel by my hand, as you have spoken.”</p>
 <p><b>38</b> It was so; for he rose up early on the next day, and pressed the fleece together, and wrung the dew out of the fleece, a bowl full of water.</p>
 <p><b>39</b> Gideon said to God, “Don’t let your anger be kindled against me, and I will speak but this once. Please let me make a trial just this once with the fleece. Let it now be dry only on the fleece, and on all the ground let there be dew.”</p>
-<p><b>40</b> God did so that night; for it was dry on the fleece only, and there was dew on all the ground.</p>
+<p><b>40</b> God did so that night; for it was dry on the fleece only, and there was dew on all the ground.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 2:37-47</h3>
-<p class="edition">World English Bible</p><p><b>37</b> Now when they heard this, they were cut to the heart, and said to Peter and the rest of the apostles, “Brothers, what shall we do?”</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 2:37-47</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 2:37-47</h3><p><b>37</b> Now when they heard this, they were cut to the heart, and said to Peter and the rest of the apostles, “Brothers, what shall we do?”</p>
 <p><b>38</b> Peter said to them, “Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of sins, and you will receive the gift of the Holy Spirit.</p>
 <p><b>39</b> For the promise is to you and to your children, and to all who are far off, even as many as the Lord our God will call to himself.”</p>
 <p><b>40</b> With many other words he testified and exhorted them, saying, “Save yourselves from this crooked generation!”</p>
@@ -121,13 +131,13 @@
 <p><b>44</b> All who believed were together, and had all things in common.</p>
 <p><b>45</b> They sold their possessions and goods, and distributed them to all, according as anyone had need.</p>
 <p><b>46</b> Day by day, continuing steadfastly with one accord in the temple, and breaking bread at home, they took their food with gladness and singleness of heart,</p>
-<p><b>47</b> praising God and having favor with all the people. The Lord added to the assembly day by day those who were being saved.</p>
+<p><b>47</b> praising God and having favor with all the people. The Lord added to the assembly day by day those who were being saved.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 1:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In the beginning was the Word, and the Word was with God, and the Word was God.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 1:1-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 1:1-18</h3><p><b>1</b> In the beginning was the Word, and the Word was with God, and the Word was God.</p>
 <p><b>2</b> The same was in the beginning with God.</p>
 <p><b>3</b> All things were made through him. Without him, nothing was made that has been made.</p>
 <p><b>4</b> In him was life, and the life was the light of men.</p>
@@ -144,13 +154,49 @@
 <p><b>15</b> John testified about him. He cried out, saying, “This was he of whom I said, ‘He who comes after me has surpassed me, for he was before me.’”</p>
 <p><b>16</b> From his fullness we all received grace upon grace.</p>
 <p><b>17</b> For the law was given through Moses. Grace and truth were realized through Jesus Christ.</p>
-<p><b>18</b> No one has seen God at any time. The only born Son, who is in the bosom of the Father, has declared him.</p>
+<p><b>18</b> No one has seen God at any time. The only born Son, who is in the bosom of the Father, has declared him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

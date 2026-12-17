@@ -7,26 +7,36 @@
   <title>Wednesday, February 13, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-02-13">Wednesday, February 13, 2036</time></h1>
-<p class="occasion">Week of 5 Epiphany · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Set us free, O God, from the bondage of our sins, and give us the liberty of that abundant life which you have made known to us in your Son our Savior Jesus Christ; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:97-120</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>81, 82</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 27:1-29</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Romans 12:1-8</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 8:12-20</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2036-02-13">Feb 13, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 5 Epiphany · Y2</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:97-120"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:97-120</strong></a>
+<a href="#evening" aria-label="Evening Psalms 81, 82"><span class="single">Evening Psalms</span><strong><i>☾</i>81, 82</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 27:1-29">Old Testament<strong>Genesis 27:1-29</strong></a>
+<a href="#second" aria-label="New Testament Romans 12:1-8">New Testament<strong>Romans 12:1-8</strong></a>
+<a href="#gospel" aria-label="Gospel John 8:12-20">Gospel<strong>John 8:12-20</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fifth Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>Set us free, O God, from the bondage of our sins, and give us the liberty of that abundant life which you have made known to us in your Son our Savior Jesus Christ; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:97-120</h3>
-<p class="edition">World English Bible</p><p><b>97</b> How I love your law! It is my meditation all day.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:97-120</span><span><i>☾</i>81, 82</span></span><span class="one">119:97-120</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:97-120</h3><p><b>97</b> How I love your law! It is my meditation all day.</p>
 <p><b>98</b> Your commandments make me wiser than my enemies, for your commandments are always with me.</p>
 <p><b>99</b> I have more understanding than all my teachers, for your testimonies are my meditation.</p>
 <p><b>100</b> I understand more than the aged, because I have kept your precepts.</p>
@@ -49,13 +59,13 @@
 <p><b>117</b> Hold me up, and I will be safe, and will have respect for your statutes continually.</p>
 <p><b>118</b> You reject all those who stray from your statutes, for their deceit is in vain.</p>
 <p><b>119</b> You put away all the wicked of the earth like dross. Therefore I love your testimonies.</p>
-<p><b>120</b> My flesh trembles for fear of you. I am afraid of your judgments.</p>
+<p><b>120</b> My flesh trembles for fear of you. I am afraid of your judgments.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>81, 82</h3>
-<p class="edition">World English Bible</p><h3>Psalm 81</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:97-120</span><span><i>☾</i>81, 82</span></span><span class="one">81, 82</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 81</h3>
 <p><b>1</b> Sing aloud to God, our strength! Make a joyful shout to the God of Jacob!</p>
 <p><b>2</b> Raise a song, and bring here the tambourine, the pleasant lyre with the harp.</p>
 <p><b>3</b> Blow the trumpet at the New Moon, at the full moon, on our feast day.</p>
@@ -80,13 +90,13 @@
 <p><b>5</b> They don’t know, neither do they understand. They walk back and forth in darkness. All the foundations of the earth are shaken.</p>
 <p><b>6</b> I said, “You are gods, all of you are sons of the Most High.</p>
 <p><b>7</b> Nevertheless you shall die like men, and fall like one of the rulers.”</p>
-<p><b>8</b> Arise, God, judge the earth, for you inherit all of the nations.</p>
+<p><b>8</b> Arise, God, judge the earth, for you inherit all of the nations.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 27:1-29</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When Isaac was old, and his eyes were dim, so that he could not see, he called Esau his elder son, and said to him, “My son?” He said to him, “Here I am.”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 27:1-29</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 27:1-29</h3><p><b>1</b> When Isaac was old, and his eyes were dim, so that he could not see, he called Esau his elder son, and said to him, “My son?” He said to him, “Here I am.”</p>
 <p><b>2</b> He said, “See now, I am old. I don’t know the day of my death.</p>
 <p><b>3</b> Now therefore, please take your weapons, your quiver and your bow, and go out to the field, and get me venison.</p>
 <p><b>4</b> Make me savory food, such as I love, and bring it to me, that I may eat, and that my soul may bless you before I die.”</p>
@@ -114,26 +124,26 @@
 <p><b>26</b> His father Isaac said to him, “Come near now, and kiss me, my son.”</p>
 <p><b>27</b> He came near, and kissed him. He smelled the smell of his clothing, and blessed him, and said, “Behold, the smell of my son is as the smell of a field which the LORD has blessed.</p>
 <p><b>28</b> God give you of the dew of the sky, of the fatness of the earth, and plenty of grain and new wine.</p>
-<p><b>29</b> Let peoples serve you, and nations bow down to you. Be lord over your brothers. Let your mother’s sons bow down to you. Cursed be everyone who curses you. Blessed be everyone who blesses you.”</p>
+<p><b>29</b> Let peoples serve you, and nations bow down to you. Be lord over your brothers. Let your mother’s sons bow down to you. Cursed be everyone who curses you. Blessed be everyone who blesses you.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Romans 12:1-8</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Therefore I urge you, brothers, by the mercies of God, to present your bodies a living sacrifice, holy, acceptable to God, which is your spiritual service.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Romans 12:1-8</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Romans 12:1-8</h3><p><b>1</b> Therefore I urge you, brothers, by the mercies of God, to present your bodies a living sacrifice, holy, acceptable to God, which is your spiritual service.</p>
 <p><b>2</b> Don’t be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what is the good, well-pleasing, and perfect will of God.</p>
 <p><b>3</b> For I say through the grace that was given me, to everyone who is among you, not to think of yourself more highly than you ought to think; but to think reasonably, as God has apportioned to each person a measure of faith.</p>
 <p><b>4</b> For even as we have many members in one body, and all the members don’t have the same function,</p>
 <p><b>5</b> so we, who are many, are one body in Christ, and individually members of one another,</p>
 <p><b>6</b> having gifts differing according to the grace that was given to us: if prophecy, let’s prophesy according to the proportion of our faith;</p>
 <p><b>7</b> or service, let’s give ourselves to service; or he who teaches, to his teaching;</p>
-<p><b>8</b> or he who exhorts, to his exhorting; he who gives, let him do it with generosity; he who rules, with diligence; he who shows mercy, with cheerfulness.</p>
+<p><b>8</b> or he who exhorts, to his exhorting; he who gives, let him do it with generosity; he who rules, with diligence; he who shows mercy, with cheerfulness.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 8:12-20</h3>
-<p class="edition">World English Bible</p><p><b>12</b> Again, therefore, Jesus spoke to them, saying, “I am the light of the world. He who follows me will not walk in the darkness, but will have the light of life.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 8:12-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 8:12-20</h3><p><b>12</b> Again, therefore, Jesus spoke to them, saying, “I am the light of the world. He who follows me will not walk in the darkness, but will have the light of life.”</p>
 <p><b>13</b> The Pharisees therefore said to him, “You testify about yourself. Your testimony is not valid.”</p>
 <p><b>14</b> Jesus answered them, “Even if I testify about myself, my testimony is true, for I know where I came from, and where I am going; but you don’t know where I came from, or where I am going.</p>
 <p><b>15</b> You judge according to the flesh. I judge no one.</p>
@@ -141,13 +151,49 @@
 <p><b>17</b> It’s also written in your law that the testimony of two people is valid.</p>
 <p><b>18</b> I am one who testifies about myself, and the Father who sent me testifies about me.”</p>
 <p><b>19</b> They said therefore to him, “Where is your Father?” Jesus answered, “You know neither me nor my Father. If you knew me, you would know my Father also.”</p>
-<p><b>20</b> Jesus spoke these words in the treasury, as he taught in the temple. Yet no one arrested him, because his hour had not yet come.</p>
+<p><b>20</b> Jesus spoke these words in the treasury, as he taught in the temple. Yet no one arrested him, because his hour had not yet come.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Thursday, February 28, 2030 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2030-02-28">Thursday, February 28, 2030</time></h1>
-<p class="occasion">Week of 7 Epiphany · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O Lord, you have taught us that without love whatever we do is worth nothing; Send your Holy Spirit and pour into our hearts your greatest gift, which is love, the true bond of peace and of all virtue, without which whoever lives is accounted dead before you. Grant this for the sake of your only Son Jesus Christ, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>131, 132, [133]</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>134, 135</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Proverbs 7:1-27</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 John 5:13-21</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 11:55-12:8</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2030-02-28">Feb 28, 2030</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 7 Epiphany · Y2</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 131, 132, [133]"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>131, 132, [133]</strong></a>
+<a href="#evening" aria-label="Evening Psalms 134, 135"><span class="single">Evening Psalms</span><strong><i>☾</i>134, 135</strong></a>
+<a href="#first" aria-label="Old Testament Proverbs 7:1-27">Old Testament<strong>Proverbs 7:1-27</strong></a>
+<a href="#second" aria-label="New Testament 1 John 5:13-21">New Testament<strong>1 John 5:13-21</strong></a>
+<a href="#gospel" aria-label="Gospel John 11:55-12:8">Gospel<strong>John 11:55-12:8</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Seventh Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>O Lord, you have taught us that without love whatever we do is worth nothing; Send your Holy Spirit and pour into our hearts your greatest gift, which is love, the true bond of peace and of all virtue, without which whoever lives is accounted dead before you. Grant this for the sake of your only Son Jesus Christ, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>131, 132, [133]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 131</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>131, 132, [133]</span><span><i>☾</i>134, 135</span></span><span class="one">131, 132, [133]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 131</h3>
 <p><b>1</b> LORD, my heart isn’t arrogant, nor my eyes lofty; nor do I concern myself with great matters, or things too wonderful for me.</p>
 <p><b>2</b> Surely I have stilled and quieted my soul, like a weaned child with his mother, like a weaned child is my soul within me.</p>
 <p><b>3</b> Israel, hope in the LORD, from this time forward and forever more.</p>
@@ -52,13 +62,13 @@
 <h3>Psalm 133</h3>
 <p><b>1</b> See how good and how pleasant it is for brothers to live together in unity!</p>
 <p><b>2</b> It is like the precious oil on the head, that ran down on the beard, even Aaron’s beard, that came down on the edge of his robes,</p>
-<p><b>3</b> like the dew of Hermon, that comes down on the hills of Zion; for there the LORD gives the blessing, even life forever more.</p>
+<p><b>3</b> like the dew of Hermon, that comes down on the hills of Zion; for there the LORD gives the blessing, even life forever more.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>134, 135</h3>
-<p class="edition">World English Bible</p><h3>Psalm 134</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>131, 132, [133]</span><span><i>☾</i>134, 135</span></span><span class="one">134, 135</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 134</h3>
 <p><b>1</b> Look! Praise the LORD, all you servants of the LORD, who stand by night in the LORD’s house!</p>
 <p><b>2</b> Lift up your hands in the sanctuary. Praise the LORD!</p>
 <p><b>3</b> May the LORD bless you from Zion, even he who made heaven and earth.</p>
@@ -83,13 +93,13 @@
 <p><b>18</b> Those who make them will be like them, yes, everyone who trusts in them.</p>
 <p><b>19</b> House of Israel, praise the LORD! House of Aaron, praise the LORD!</p>
 <p><b>20</b> House of Levi, praise the LORD! You who fear the LORD, praise the LORD!</p>
-<p><b>21</b> Blessed be the LORD from Zion, who dwells in Jerusalem. Praise the LORD!</p>
+<p><b>21</b> Blessed be the LORD from Zion, who dwells in Jerusalem. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Proverbs 7:1-27</h3>
-<p class="edition">World English Bible</p><p><b>1</b> My son, keep my words. Lay up my commandments within you.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Proverbs 7:1-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Proverbs 7:1-27</h3><p><b>1</b> My son, keep my words. Lay up my commandments within you.</p>
 <p><b>2</b> Keep my commandments and live! Guard my teaching as the apple of your eye.</p>
 <p><b>3</b> Bind them on your fingers. Write them on the tablet of your heart.</p>
 <p><b>4</b> Tell wisdom, “You are my sister.” Call understanding your relative,</p>
@@ -115,13 +125,13 @@
 <p><b>24</b> Now therefore, sons, listen to me. Pay attention to the words of my mouth.</p>
 <p><b>25</b> Don’t let your heart turn to her ways. Don’t go astray in her paths,</p>
 <p><b>26</b> for she has thrown down many wounded. Yes, all her slain are a mighty army.</p>
-<p><b>27</b> Her house is the way to Sheol, going down to the rooms of death.</p>
+<p><b>27</b> Her house is the way to Sheol, going down to the rooms of death.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 John 5:13-21</h3>
-<p class="edition">World English Bible</p><p><b>13</b> These things I have written to you who believe in the name of the Son of God, that you may know that you have eternal life, and that you may continue to believe in the name of the Son of God.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 John 5:13-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 John 5:13-21</h3><p><b>13</b> These things I have written to you who believe in the name of the Son of God, that you may know that you have eternal life, and that you may continue to believe in the name of the Son of God.</p>
 <p><b>14</b> This is the boldness which we have toward him, that if we ask anything according to his will, he listens to us.</p>
 <p><b>15</b> And if we know that he listens to us, whatever we ask, we know that we have the petitions which we have asked of him.</p>
 <p><b>16</b> If anyone sees his brother sinning a sin not leading to death, he shall ask, and God will give him life for those who sin not leading to death. There is sin leading to death. I don’t say that he should make a request concerning this.</p>
@@ -129,13 +139,13 @@
 <p><b>18</b> We know that whoever is born of God doesn’t sin, but he who was born of God keeps himself, and the evil one doesn’t touch him.</p>
 <p><b>19</b> We know that we are of God, and the whole world lies in the power of the evil one.</p>
 <p><b>20</b> We know that the Son of God has come and has given us an understanding, that we know him who is true; and we are in him who is true, in his Son Jesus Christ. This is the true God and eternal life.</p>
-<p><b>21</b> Little children, keep yourselves from idols.</p>
+<p><b>21</b> Little children, keep yourselves from idols.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 11:55-12:8</h3>
-<p class="edition">World English Bible</p><h3>John 11</h3>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 11:55-12:8</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 11:55-12:8</h3><h3>John 11</h3>
 <p><b>55</b> Now the Passover of the Jews was at hand. Many went up from the country to Jerusalem before the Passover, to purify themselves.</p>
 <p><b>56</b> Then they sought for Jesus and spoke with one another as they stood in the temple, “What do you think—that he isn’t coming to the feast at all?”</p>
 <p><b>57</b> Now the chief priests and the Pharisees had commanded that if anyone knew where he was, he should report it, that they might seize him.</p>
@@ -147,13 +157,49 @@
 <p><b>5</b> “Why wasn’t this ointment sold for three hundred denarii and given to the poor?”</p>
 <p><b>6</b> Now he said this, not because he cared for the poor, but because he was a thief, and having the money box, used to steal what was put into it.</p>
 <p><b>7</b> But Jesus said, “Leave her alone. She has kept this for the day of my burial.</p>
-<p><b>8</b> For you always have the poor with you, but you don’t always have me.”</p>
+<p><b>8</b> For you always have the poor with you, but you don’t always have me.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

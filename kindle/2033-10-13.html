@@ -7,26 +7,36 @@
   <title>Thursday, October 13, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-10-13">Thursday, October 13, 2033</time></h1>
-<p class="occasion">Week of Proper 23 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Lord, we pray that your grace may always precede and follow us, that we may continually be given to good works; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>18:1-20</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>18:21-50</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Jeremiah 38:1-13</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 14:26-33a, 37-40</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 10:34-42</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2033-10-13">Oct 13, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 23 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 18:1-20"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>18:1-20</strong></a>
+<a href="#evening" aria-label="Evening Psalms 18:21-50"><span class="single">Evening Psalms</span><strong><i>☾</i>18:21-50</strong></a>
+<a href="#first" aria-label="Old Testament Jeremiah 38:1-13">Old Testament<strong>Jeremiah 38:1-13</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 14:26-33a, 37-40">New Testament<strong>1 Corinthians 14:26-33a, 37-40</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 10:34-42">Gospel<strong>Matthew 10:34-42</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 23</span></h2>
+
+<div class="text prayer"><p>Lord, we pray that your grace may always precede and follow us, that we may continually be given to good works; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>18:1-20</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I love you, LORD, my strength.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>18:1-20</span><span><i>☾</i>18:21-50</span></span><span class="one">18:1-20</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 18:1-20</h3><p><b>1</b> I love you, LORD, my strength.</p>
 <p><b>2</b> The LORD is my rock, my fortress, and my deliverer; my God, my rock, in whom I take refuge; my shield, and the horn of my salvation, my high tower.</p>
 <p><b>3</b> I call on the LORD, who is worthy to be praised; and I am saved from my enemies.</p>
 <p><b>4</b> The cords of death surrounded me. The floods of ungodliness made me afraid.</p>
@@ -45,13 +55,13 @@
 <p><b>17</b> He delivered me from my strong enemy, from those who hated me; for they were too mighty for me.</p>
 <p><b>18</b> They came on me in the day of my calamity, but the LORD was my support.</p>
 <p><b>19</b> He brought me out also into a large place. He delivered me, because he delighted in me.</p>
-<p><b>20</b> The LORD has rewarded me according to my righteousness. According to the cleanness of my hands, he has recompensed me.</p>
+<p><b>20</b> The LORD has rewarded me according to my righteousness. According to the cleanness of my hands, he has recompensed me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>18:21-50</h3>
-<p class="edition">World English Bible</p><p><b>21</b> For I have kept the ways of the LORD, and have not wickedly departed from my God.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>18:1-20</span><span><i>☾</i>18:21-50</span></span><span class="one">18:21-50</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 18:21-50</h3><p><b>21</b> For I have kept the ways of the LORD, and have not wickedly departed from my God.</p>
 <p><b>22</b> For all his ordinances were before me. I didn’t put away his statutes from me.</p>
 <p><b>23</b> I was also blameless with him. I kept myself from my iniquity.</p>
 <p><b>24</b> Therefore the LORD has rewarded me according to my righteousness, according to the cleanness of my hands in his eyesight.</p>
@@ -80,13 +90,13 @@
 <p><b>47</b> even the God who executes vengeance for me, and subdues peoples under me.</p>
 <p><b>48</b> He rescues me from my enemies. Yes, you lift me up above those who rise up against me. You deliver me from the violent man.</p>
 <p><b>49</b> Therefore I will give thanks to you, LORD, among the nations, and will sing praises to your name.</p>
-<p><b>50</b> He gives great deliverance to his king, and shows loving kindness to his anointed, to David and to his offspring, forever more.</p>
+<p><b>50</b> He gives great deliverance to his king, and shows loving kindness to his anointed, to David and to his offspring, forever more.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Jeremiah 38:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Shephatiah the son of Mattan, Gedaliah the son of Pashhur, Jucal the son of Shelemiah, and Pashhur the son of Malchijah heard the words that Jeremiah spoke to all the people, saying,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Jeremiah 38:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Jeremiah 38:1-13</h3><p><b>1</b> Shephatiah the son of Mattan, Gedaliah the son of Pashhur, Jucal the son of Shelemiah, and Pashhur the son of Malchijah heard the words that Jeremiah spoke to all the people, saying,</p>
 <p><b>2</b> “The LORD says, ‘He who remains in this city will die by the sword, by the famine, and by the pestilence, but he who goes out to the Chaldeans will live. He will escape with his life and he will live.’</p>
 <p><b>3</b> The LORD says, ‘This city will surely be given into the hand of the army of the king of Babylon, and he will take it.’”</p>
 <p><b>4</b> Then the princes said to the king, “Please let this man be put to death, because he weakens the hands of the men of war who remain in this city, and the hands of all the people, in speaking such words to them; for this man doesn’t seek the welfare of this people, but harm.”</p>
@@ -98,13 +108,13 @@
 <p><b>10</b> Then the king commanded Ebedmelech the Ethiopian, saying, “Take from here thirty men with you, and take up Jeremiah the prophet out of the dungeon, before he dies.”</p>
 <p><b>11</b> So Ebedmelech took the men with him, and went into the house of the king under the treasury, and took from there rags and worn-out garments, and let them down by cords into the dungeon to Jeremiah.</p>
 <p><b>12</b> Ebedmelech the Ethiopian said to Jeremiah, “Now put these rags and worn-out garments under your armpits under the cords.” Jeremiah did so.</p>
-<p><b>13</b> So they lifted Jeremiah up with the cords, and took him up out of the dungeon; and Jeremiah remained in the court of the guard.</p>
+<p><b>13</b> So they lifted Jeremiah up with the cords, and took him up out of the dungeon; and Jeremiah remained in the court of the guard.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 14:26-33a, 37-40</h3>
-<p class="edition">World English Bible</p><p><b>26</b> What is it then, brothers? When you come together, each one of you has a psalm, has a teaching, has a revelation, has another language, or has an interpretation. Let all things be done to build each other up.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 14:26-33a, 37-40</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 14:26-33a, 37-40</h3><p><b>26</b> What is it then, brothers? When you come together, each one of you has a psalm, has a teaching, has a revelation, has another language, or has an interpretation. Let all things be done to build each other up.</p>
 <p><b>27</b> If any man speaks in another language, let there be two, or at the most three, and in turn; and let one interpret.</p>
 <p><b>28</b> But if there is no interpreter, let him keep silent in the assembly, and let him speak to himself and to God.</p>
 <p><b>29</b> Let two or three of the prophets speak, and let the others discern.</p>
@@ -115,13 +125,13 @@
 <p><b>37</b> If any man thinks himself to be a prophet or spiritual, let him recognize the things which I write to you, that they are the commandment of the Lord.</p>
 <p><b>38</b> But if anyone is ignorant, let him be ignorant.</p>
 <p><b>39</b> Therefore, brothers, desire earnestly to prophesy, and don’t forbid speaking with other languages.</p>
-<p><b>40</b> Let all things be done decently and in order.</p>
+<p><b>40</b> Let all things be done decently and in order.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 10:34-42</h3>
-<p class="edition">World English Bible</p><p><b>34</b> “Don’t think that I came to send peace on the earth. I didn’t come to send peace, but a sword.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 10:34-42</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 10:34-42</h3><p><b>34</b> “Don’t think that I came to send peace on the earth. I didn’t come to send peace, but a sword.</p>
 <p><b>35</b> For I came to set a man at odds against his father, and a daughter against her mother, and a daughter-in-law against her mother-in-law.</p>
 <p><b>36</b> A man’s foes will be those of his own household.</p>
 <p><b>37</b> He who loves father or mother more than me is not worthy of me; and he who loves son or daughter more than me isn’t worthy of me.</p>
@@ -129,13 +139,49 @@
 <p><b>39</b> He who seeks his life will lose it; and he who loses his life for my sake will find it.</p>
 <p><b>40</b> “He who receives you receives me, and he who receives me receives him who sent me.</p>
 <p><b>41</b> He who receives a prophet in the name of a prophet will receive a prophet’s reward. He who receives a righteous man in the name of a righteous man will receive a righteous man’s reward.</p>
-<p><b>42</b> Whoever gives one of these little ones just a cup of cold water to drink in the name of a disciple, most certainly I tell you, he will in no way lose his reward.”</p>
+<p><b>42</b> Whoever gives one of these little ones just a cup of cold water to drink in the name of a disciple, most certainly I tell you, he will in no way lose his reward.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

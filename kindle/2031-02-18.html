@@ -7,26 +7,36 @@
   <title>Tuesday, February 18, 2031 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2031-02-18">Tuesday, February 18, 2031</time></h1>
-<p class="occasion">Week of 6 Epiphany · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, the strength of all who put their trust in you: Mercifully accept our prayers; and because in our weakness we can do nothing good without you, give us the help of your grace, that in keeping your commandments we may please you both in will and deed; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>97, 99, [100]</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>94, [95]</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 63:7-14</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Timothy 1:18-2:8</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 11:12-26</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2031-02-18">Feb 18, 2031</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 6 Epiphany · Y1</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 97, 99, [100]"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>97, 99, [100]</strong></a>
+<a href="#evening" aria-label="Evening Psalms 94, [95]"><span class="single">Evening Psalms</span><strong><i>☾</i>94, [95]</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 63:7-14">Old Testament<strong>Isaiah 63:7-14</strong></a>
+<a href="#second" aria-label="New Testament 1 Timothy 1:18-2:8">New Testament<strong>1 Timothy 1:18-2:8</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 11:12-26">Gospel<strong>Mark 11:12-26</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Sixth Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>O God, the strength of all who put their trust in you: Mercifully accept our prayers; and because in our weakness we can do nothing good without you, give us the help of your grace, that in keeping your commandments we may please you both in will and deed; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>97, 99, [100]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 97</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>97, 99, [100]</span><span><i>☾</i>94, [95]</span></span><span class="one">97, 99, [100]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 97</h3>
 <p><b>1</b> The LORD reigns! Let the earth rejoice! Let the multitude of islands be glad!</p>
 <p><b>2</b> Clouds and darkness are around him. Righteousness and justice are the foundation of his throne.</p>
 <p><b>3</b> A fire goes before him, and burns up his adversaries on every side.</p>
@@ -54,13 +64,13 @@
 <p><b>2</b> Serve the LORD with gladness. Come before his presence with singing.</p>
 <p><b>3</b> Know that the LORD, he is God. It is he who has made us, and we are his. We are his people, and the sheep of his pasture.</p>
 <p><b>4</b> Enter into his gates with thanksgiving, and into his courts with praise. Give thanks to him, and bless his name.</p>
-<p><b>5</b> For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.</p>
+<p><b>5</b> For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>94, [95]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 94</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>97, 99, [100]</span><span><i>☾</i>94, [95]</span></span><span class="one">94, [95]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 94</h3>
 <p><b>1</b> LORD, you God to whom vengeance belongs, you God to whom vengeance belongs, shine out.</p>
 <p><b>2</b> Rise up, you judge of the earth. Pay back the proud what they deserve.</p>
 <p><b>3</b> LORD, how long will the wicked, how long will the wicked triumph?</p>
@@ -95,26 +105,26 @@
 <p><b>8</b> Don’t harden your heart, as at Meribah, as in the day of Massah in the wilderness,</p>
 <p><b>9</b> when your fathers tempted me, tested me, and saw my work.</p>
 <p><b>10</b> Forty long years I was grieved with that generation, and said, “They are a people who err in their heart. They have not known my ways.”</p>
-<p><b>11</b> Therefore I swore in my wrath, “They won’t enter into my rest.”</p>
+<p><b>11</b> Therefore I swore in my wrath, “They won’t enter into my rest.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 63:7-14</h3>
-<p class="edition">World English Bible</p><p><b>7</b> I will tell of the loving kindnesses of the LORD and the praises of the LORD, according to all that the LORD has given to us, and the great goodness toward the house of Israel, which he has given to them according to his mercies, and according to the multitude of his loving kindnesses.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 63:7-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 63:7-14</h3><p><b>7</b> I will tell of the loving kindnesses of the LORD and the praises of the LORD, according to all that the LORD has given to us, and the great goodness toward the house of Israel, which he has given to them according to his mercies, and according to the multitude of his loving kindnesses.</p>
 <p><b>8</b> For he said, “Surely, they are my people, children who will not deal falsely;” so he became their Savior.</p>
 <p><b>9</b> In all their affliction he was afflicted, and the angel of his presence saved them. In his love and in his pity he redeemed them. He bore them, and carried them all the days of old.</p>
 <p><b>10</b> But they rebelled and grieved his Holy Spirit. Therefore he turned and became their enemy, and he himself fought against them.</p>
 <p><b>11</b> Then he remembered the days of old, Moses and his people, saying, “Where is he who brought them up out of the sea with the shepherds of his flock? Where is he who put his Holy Spirit among them?”</p>
 <p><b>12</b> Who caused his glorious arm to be at Moses’ right hand? Who divided the waters before them, to make himself an everlasting name?</p>
 <p><b>13</b> Who led them through the depths, like a horse in the wilderness, so that they didn’t stumble?</p>
-<p><b>14</b> As the livestock that go down into the valley, the LORD’s Spirit caused them to rest. So you led your people to make yourself a glorious name.</p>
+<p><b>14</b> As the livestock that go down into the valley, the LORD’s Spirit caused them to rest. So you led your people to make yourself a glorious name.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Timothy 1:18-2:8</h3>
-<p class="edition">World English Bible</p><h3>1 Timothy 1</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Timothy 1:18-2:8</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Timothy 1:18-2:8</h3><h3>1 Timothy 1</h3>
 <p><b>18</b> I commit this instruction to you, my child Timothy, according to the prophecies which were given to you before, that by them you may wage the good warfare,</p>
 <p><b>19</b> holding faith and a good conscience, which some having thrust away made a shipwreck concerning the faith,</p>
 <p><b>20</b> of whom are Hymenaeus and Alexander, whom I delivered to Satan that they might be taught not to blaspheme.</p>
@@ -126,13 +136,13 @@
 <p><b>5</b> For there is one God and one mediator between God and men, the man Christ Jesus,</p>
 <p><b>6</b> who gave himself as a ransom for all, the testimony at the proper time,</p>
 <p><b>7</b> to which I was appointed a preacher and an apostle—I am telling the truth in Christ, not lying—a teacher of the Gentiles in faith and truth.</p>
-<p><b>8</b> I desire therefore that the men in every place pray, lifting up holy hands without anger and doubting.</p>
+<p><b>8</b> I desire therefore that the men in every place pray, lifting up holy hands without anger and doubting.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 11:12-26</h3>
-<p class="edition">World English Bible</p><p><b>12</b> The next day, when they had come out from Bethany, he was hungry.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 11:12-26</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 11:12-26</h3><p><b>12</b> The next day, when they had come out from Bethany, he was hungry.</p>
 <p><b>13</b> Seeing a fig tree afar off having leaves, he came to see if perhaps he might find anything on it. When he came to it, he found nothing but leaves, for it was not the season for figs.</p>
 <p><b>14</b> Jesus told it, “May no one ever eat fruit from you again!” and his disciples heard it.</p>
 <p><b>15</b> They came to Jerusalem, and Jesus entered into the temple and began to throw out those who sold and those who bought in the temple, and overthrew the money changers’ tables and the seats of those who sold the doves.</p>
@@ -146,13 +156,49 @@
 <p><b>23</b> For most certainly I tell you, whoever may tell this mountain, ‘Be taken up and cast into the sea,’ and doesn’t doubt in his heart, but believes that what he says is happening, he shall have whatever he says.</p>
 <p><b>24</b> Therefore I tell you, all things whatever you pray and ask for, believe that you have received them, and you shall have them.</p>
 <p><b>25</b> Whenever you stand praying, forgive, if you have anything against anyone; so that your Father, who is in heaven, may also forgive you your transgressions.</p>
-<p><b>26</b> But if you do not forgive, neither will your Father in heaven forgive your transgressions.”</p>
+<p><b>26</b> But if you do not forgive, neither will your Father in heaven forgive your transgressions.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

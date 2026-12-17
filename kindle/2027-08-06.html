@@ -7,26 +7,36 @@
   <title>Friday, August 6, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-08-06">Friday, August 6, 2027</time></h1>
-<p class="occasion">The Transfiguration · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, who on the holy mount revealed to chosen witnesses your well-beloved Son, wonderfully transfigured, in raiment white and glistening: Mercifully grant that we, being delivered from the disquietude of this world, may by faith behold the King in his beauty; who with you, O Father, and you, O Holy Spirit, lives and reigns, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>2, 24</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>72</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Exodus 24:12-18</strong></a>
-<a href="#second"><span>New Testament</span> <strong>2 Corinthians 4:1-6</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 12:27-36a</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span><span class="feast">The Transfiguration</span>
+<br><time datetime="2027-08-06">Aug 6, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 13 · Y1</p>
+<img class="icon" src="lit-27-transfiguration.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 2, 24"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>2, 24</strong></a>
+<a href="#evening" aria-label="Evening Psalms 72"><span class="single">Evening Psalms</span><strong><i>☾</i>72</strong></a>
+<a href="#first" aria-label="Old Testament Exodus 24:12-18">Old Testament<strong>Exodus 24:12-18</strong></a>
+<a href="#second" aria-label="New Testament 2 Corinthians 4:1-6">New Testament<strong>2 Corinthians 4:1-6</strong></a>
+<a href="#gospel" aria-label="Gospel John 12:27-36a">Gospel<strong>John 12:27-36a</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for The Transfiguration</span></h2>
+
+<div class="text prayer"><p>O God, who on the holy mount revealed to chosen witnesses your well-beloved Son, wonderfully transfigured, in raiment white and glistening: Mercifully grant that we, being delivered from the disquietude of this world, may by faith behold the King in his beauty; who with you, O Father, and you, O Holy Spirit, lives and reigns, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>2, 24</h3>
-<p class="edition">World English Bible</p><h3>Psalm 2</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>2, 24</span><span><i>☾</i>72</span></span><span class="one">2, 24</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 2</h3>
 <p><b>1</b> Why do the nations rage, and the peoples plot a vain thing?</p>
 <p><b>2</b> The kings of the earth take a stand, and the rulers take counsel together, against the LORD, and against his Anointed, saying,</p>
 <p><b>3</b> “Let’s break their bonds apart, and cast their cords from us.”</p>
@@ -49,13 +59,13 @@
 <p><b>7</b> Lift up your heads, you gates! Be lifted up, you everlasting doors, and the King of glory will come in.</p>
 <p><b>8</b> Who is the King of glory? The LORD strong and mighty, the LORD mighty in battle.</p>
 <p><b>9</b> Lift up your heads, you gates; yes, lift them up, you everlasting doors, and the King of glory will come in.</p>
-<p><b>10</b> Who is this King of glory? The LORD of Armies is the King of glory! Selah.</p>
+<p><b>10</b> Who is this King of glory? The LORD of Armies is the King of glory! Selah.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>72</h3>
-<p class="edition">World English Bible</p><p><b>1</b> God, give the king your justice; your righteousness to the royal son.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>2, 24</span><span><i>☾</i>72</span></span><span class="one">72</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 72</h3><p><b>1</b> God, give the king your justice; your righteousness to the royal son.</p>
 <p><b>2</b> He will judge your people with righteousness, and your poor with justice.</p>
 <p><b>3</b> The mountains shall bring prosperity to the people. The hills bring the fruit of righteousness.</p>
 <p><b>4</b> He will judge the poor of the people. He will save the children of the needy, and will break the oppressor in pieces.</p>
@@ -74,36 +84,36 @@
 <p><b>17</b> His name endures forever. His name continues as long as the sun. Men shall be blessed by him. All nations will call him blessed.</p>
 <p><b>18</b> Praise be to the LORD God, the God of Israel, who alone does marvelous deeds.</p>
 <p><b>19</b> Blessed be his glorious name forever! Let the whole earth be filled with his glory! Amen and amen.</p>
-<p><b>20</b> This ends the prayers by David, the son of Jesse.</p>
+<p><b>20</b> This ends the prayers by David, the son of Jesse.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Exodus 24:12-18</h3>
-<p class="edition">World English Bible</p><p><b>12</b> The LORD said to Moses, “Come up to me on the mountain, and stay here, and I will give you the stone tablets with the law and the commands that I have written, that you may teach them.”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Exodus 24:12-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Exodus 24:12-18</h3><p><b>12</b> The LORD said to Moses, “Come up to me on the mountain, and stay here, and I will give you the stone tablets with the law and the commands that I have written, that you may teach them.”</p>
 <p><b>13</b> Moses rose up with Joshua, his servant, and Moses went up onto God’s Mountain.</p>
 <p><b>14</b> He said to the elders, “Wait here for us, until we come again to you. Behold, Aaron and Hur are with you. Whoever is involved in a dispute can go to them.”</p>
 <p><b>15</b> Moses went up on the mountain, and the cloud covered the mountain.</p>
 <p><b>16</b> The LORD’s glory settled on Mount Sinai, and the cloud covered it six days. The seventh day he called to Moses out of the middle of the cloud.</p>
 <p><b>17</b> The appearance of the LORD’s glory was like devouring fire on the top of the mountain in the eyes of the children of Israel.</p>
-<p><b>18</b> Moses entered into the middle of the cloud, and went up on the mountain; and Moses was on the mountain forty days and forty nights.</p>
+<p><b>18</b> Moses entered into the middle of the cloud, and went up on the mountain; and Moses was on the mountain forty days and forty nights.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>2 Corinthians 4:1-6</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Therefore, seeing we have this ministry, even as we obtained mercy, we don’t faint.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">2 Corinthians 4:1-6</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Corinthians 4:1-6</h3><p><b>1</b> Therefore, seeing we have this ministry, even as we obtained mercy, we don’t faint.</p>
 <p><b>2</b> But we have renounced the hidden things of shame, not walking in craftiness nor handling the word of God deceitfully, but by the manifestation of the truth commending ourselves to every man’s conscience in the sight of God.</p>
 <p><b>3</b> Even if our Good News is veiled, it is veiled in those who are dying,</p>
 <p><b>4</b> in whom the god of this world has blinded the minds of the unbelieving, that the light of the Good News of the glory of Christ, who is the image of God, should not dawn on them.</p>
 <p><b>5</b> For we don’t preach ourselves, but Christ Jesus as Lord, and ourselves as your servants for Jesus’ sake,</p>
-<p><b>6</b> seeing it is God who said, “Light will shine out of darkness,” who has shone in our hearts to give the light of the knowledge of the glory of God in the face of Jesus Christ.</p>
+<p><b>6</b> seeing it is God who said, “Light will shine out of darkness,” who has shone in our hearts to give the light of the knowledge of the glory of God in the face of Jesus Christ.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 12:27-36a</h3>
-<p class="edition">World English Bible</p><p><b>27</b> “Now my soul is troubled. What shall I say? ‘Father, save me from this time’? But I came to this time for this cause.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 12:27-36a</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 12:27-36a</h3><p><b>27</b> “Now my soul is troubled. What shall I say? ‘Father, save me from this time’? But I came to this time for this cause.</p>
 <p><b>28</b> Father, glorify your name!” Then a voice came out of the sky, saying, “I have both glorified it and will glorify it again.”</p>
 <p><b>29</b> Therefore the multitude who stood by and heard it said that it had thundered. Others said, “An angel has spoken to him.”</p>
 <p><b>30</b> Jesus answered, “This voice hasn’t come for my sake, but for your sakes.</p>
@@ -112,13 +122,49 @@
 <p><b>33</b> But he said this, signifying by what kind of death he should die.</p>
 <p><b>34</b> The multitude answered him, “We have heard out of the law that the Christ remains forever. How do you say, ‘The Son of Man must be lifted up’? Who is this Son of Man?”</p>
 <p><b>35</b> Jesus therefore said to them, “Yet a little while the light is with you. Walk while you have the light, that darkness doesn’t overtake you. He who walks in the darkness doesn’t know where he is going.</p>
-<p><b>36</b> While you have the light, believe in the light, that you may become children of light.” Jesus said these things, and he departed and hid himself from them.</p>
+<p><b>36</b> While you have the light, believe in the light, that you may become children of light.” Jesus said these things, and he departed and hid himself from them.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

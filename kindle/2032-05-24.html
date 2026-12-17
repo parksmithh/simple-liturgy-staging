@@ -7,26 +7,36 @@
   <title>Monday, May 24, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-05-24">Monday, May 24, 2032</time></h1>
-<p class="occasion">Week of Proper 3 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Grant, O Lord, that the course of this world may be peaceably governed by your providence; and that your Church may joyfully serve you in confidence and serenity; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>25</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>9, 15</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Proverbs 10:1-12</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Timothy 1:1-17</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 12:22-32</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2032-05-24">May 24, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 3 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 25"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>25</strong></a>
+<a href="#evening" aria-label="Evening Psalms 9, 15"><span class="single">Evening Psalms</span><strong><i>☾</i>9, 15</strong></a>
+<a href="#first" aria-label="Old Testament Proverbs 10:1-12">Old Testament<strong>Proverbs 10:1-12</strong></a>
+<a href="#second" aria-label="New Testament 1 Timothy 1:1-17">New Testament<strong>1 Timothy 1:1-17</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 12:22-32">Gospel<strong>Matthew 12:22-32</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 3</span></h2>
+
+<div class="text prayer"><p>Grant, O Lord, that the course of this world may be peaceably governed by your providence; and that your Church may joyfully serve you in confidence and serenity; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>25</h3>
-<p class="edition">World English Bible</p><p><b>1</b> To you, LORD, I lift up my soul.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>25</span><span><i>☾</i>9, 15</span></span><span class="one">25</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 25</h3><p><b>1</b> To you, LORD, I lift up my soul.</p>
 <p><b>2</b> My God, I have trusted in you. Don’t let me be shamed. Don’t let my enemies triumph over me.</p>
 <p><b>3</b> Yes, no one who waits for you will be shamed. They will be shamed who deal treacherously without cause.</p>
 <p><b>4</b> Show me your ways, LORD. Teach me your paths.</p>
@@ -47,13 +57,13 @@
 <p><b>19</b> Consider my enemies, for they are many. They hate me with cruel hatred.</p>
 <p><b>20</b> Oh keep my soul, and deliver me. Let me not be disappointed, for I take refuge in you.</p>
 <p><b>21</b> Let integrity and uprightness preserve me, for I wait for you.</p>
-<p><b>22</b> God, redeem Israel out of all his troubles.</p>
+<p><b>22</b> God, redeem Israel out of all his troubles.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>9, 15</h3>
-<p class="edition">World English Bible</p><h3>Psalm 9</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>25</span><span><i>☾</i>9, 15</span></span><span class="one">9, 15</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 9</h3>
 <p><b>1</b> I will give thanks to the LORD with my whole heart. I will tell of all your marvelous works.</p>
 <p><b>2</b> I will be glad and rejoice in you. I will sing praise to your name, O Most High.</p>
 <p><b>3</b> When my enemies turn back, they stumble and perish in your presence.</p>
@@ -79,13 +89,13 @@
 <p><b>2</b> He who walks blamelessly and does what is right, and speaks truth in his heart;</p>
 <p><b>3</b> he who doesn’t slander with his tongue, nor does evil to his friend, nor casts slurs against his fellow man;</p>
 <p><b>4</b> in whose eyes a vile man is despised, but who honors those who fear the LORD; he who keeps an oath even when it hurts, and doesn’t change;</p>
-<p><b>5</b> he who doesn’t lend out his money for usury, nor take a bribe against the innocent. He who does these things shall never be shaken.</p>
+<p><b>5</b> he who doesn’t lend out his money for usury, nor take a bribe against the innocent. He who does these things shall never be shaken.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Proverbs 10:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The proverbs of Solomon. A wise son makes a glad father; but a foolish son brings grief to his mother.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Proverbs 10:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Proverbs 10:1-12</h3><p><b>1</b> The proverbs of Solomon. A wise son makes a glad father; but a foolish son brings grief to his mother.</p>
 <p><b>2</b> Treasures of wickedness profit nothing, but righteousness delivers from death.</p>
 <p><b>3</b> The LORD will not allow the soul of the righteous to go hungry, but he thrusts away the desire of the wicked.</p>
 <p><b>4</b> He becomes poor who works with a lazy hand, but the hand of the diligent brings wealth.</p>
@@ -96,13 +106,13 @@
 <p><b>9</b> He who walks blamelessly walks surely, but he who perverts his ways will be found out.</p>
 <p><b>10</b> One who winks with the eye causes sorrow, but a chattering fool will fall.</p>
 <p><b>11</b> The mouth of the righteous is a spring of life, but violence covers the mouth of the wicked.</p>
-<p><b>12</b> Hatred stirs up strife, but love covers all wrongs.</p>
+<p><b>12</b> Hatred stirs up strife, but love covers all wrongs.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Timothy 1:1-17</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Paul, an apostle of Jesus Christ according to the commandment of God our Savior and the Lord Jesus Christ our hope,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Timothy 1:1-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Timothy 1:1-17</h3><p><b>1</b> Paul, an apostle of Jesus Christ according to the commandment of God our Savior and the Lord Jesus Christ our hope,</p>
 <p><b>2</b> to Timothy, my true child in faith: Grace, mercy, and peace from God our Father and Christ Jesus our Lord.</p>
 <p><b>3</b> As I urged you when I was going into Macedonia, stay at Ephesus that you might command certain men not to teach a different doctrine,</p>
 <p><b>4</b> and not to pay attention to myths and endless genealogies, which cause disputes rather than God’s stewardship, which is in faith.</p>
@@ -118,13 +128,13 @@
 <p><b>14</b> The grace of our Lord abounded exceedingly with faith and love which is in Christ Jesus.</p>
 <p><b>15</b> The saying is faithful and worthy of all acceptance, that Christ Jesus came into the world to save sinners, of whom I am chief.</p>
 <p><b>16</b> However, for this cause I obtained mercy, that in me first, Jesus Christ might display all his patience for an example of those who were going to believe in him for eternal life.</p>
-<p><b>17</b> Now to the King eternal, immortal, invisible, to God who alone is wise, be honor and glory forever and ever. Amen.</p>
+<p><b>17</b> Now to the King eternal, immortal, invisible, to God who alone is wise, be honor and glory forever and ever. Amen.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 12:22-32</h3>
-<p class="edition">World English Bible</p><p><b>22</b> Then one possessed by a demon, blind and mute, was brought to him; and he healed him, so that the blind and mute man both spoke and saw.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 12:22-32</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 12:22-32</h3><p><b>22</b> Then one possessed by a demon, blind and mute, was brought to him; and he healed him, so that the blind and mute man both spoke and saw.</p>
 <p><b>23</b> All the multitudes were amazed, and said, “Can this be the son of David?”</p>
 <p><b>24</b> But when the Pharisees heard it, they said, “This man does not cast out demons except by Beelzebul, the prince of the demons.”</p>
 <p><b>25</b> Knowing their thoughts, Jesus said to them, “Every kingdom divided against itself is brought to desolation, and every city or house divided against itself will not stand.</p>
@@ -134,13 +144,49 @@
 <p><b>29</b> Or how can one enter into the house of the strong man and plunder his goods, unless he first bind the strong man? Then he will plunder his house.</p>
 <p><b>30</b> “He who is not with me is against me, and he who doesn’t gather with me, scatters.</p>
 <p><b>31</b> Therefore I tell you, every sin and blasphemy will be forgiven men, but the blasphemy against the Spirit will not be forgiven men.</p>
-<p><b>32</b> Whoever speaks a word against the Son of Man, it will be forgiven him; but whoever speaks against the Holy Spirit, it will not be forgiven him, either in this age, or in that which is to come.</p>
+<p><b>32</b> Whoever speaks a word against the Son of Man, it will be forgiven him; but whoever speaks against the Holy Spirit, it will not be forgiven him, either in this age, or in that which is to come.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

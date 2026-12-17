@@ -7,26 +7,36 @@
   <title>Saturday, October 6, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-10-06">Saturday, October 6, 2029</time></h1>
-<p class="occasion">Week of Proper 21 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, you declare your almighty power chiefly in showing mercy and pity: Grant us the fullness of your grace, that we, running to obtain your promises, may become partakers of your heavenly treasure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>107:33-43, 108:1-6(7-13)</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>33</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>2 Kings 19:21-36</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 10:1-13</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 8:18-27</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2029-10-06">Oct 6, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 21 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 107:33-43, 108:1-6(7-13)"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>107:33-43, 108:1-6(7-13)</strong></a>
+<a href="#evening" aria-label="Evening Psalms 33"><span class="single">Evening Psalms</span><strong><i>☾</i>33</strong></a>
+<a href="#first" aria-label="Old Testament 2 Kings 19:21-36">Old Testament<strong>2 Kings 19:21-36</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 10:1-13">New Testament<strong>1 Corinthians 10:1-13</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 8:18-27">Gospel<strong>Matthew 8:18-27</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 21</span></h2>
+
+<div class="text prayer"><p>O God, you declare your almighty power chiefly in showing mercy and pity: Grant us the fullness of your grace, that we, running to obtain your promises, may become partakers of your heavenly treasure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>107:33-43, 108:1-6(7-13)</h3>
-<p class="edition">World English Bible</p><h3>Psalm 107</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>107:33-43, 108:1-6(7-13)</span><span><i>☾</i>33</span></span><span class="one">107:33-43, 108:1-6(7-13)</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 107</h3>
 <p><b>33</b> He turns rivers into a desert, water springs into a thirsty ground,</p>
 <p><b>34</b> and a fruitful land into a salt waste, for the wickedness of those who dwell in it.</p>
 <p><b>35</b> He turns a desert into a pool of water, and a dry land into water springs.</p>
@@ -51,13 +61,13 @@
 <p><b>10</b> Who will bring me into the fortified city? Who will lead me to Edom?</p>
 <p><b>11</b> Haven’t you rejected us, God? You don’t go out, God, with our armies.</p>
 <p><b>12</b> Give us help against the enemy, for the help of man is vain.</p>
-<p><b>13</b> Through God, we will do valiantly, for it is he who will tread down our enemies.</p>
+<p><b>13</b> Through God, we will do valiantly, for it is he who will tread down our enemies.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>33</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Rejoice in the LORD, you righteous! Praise is fitting for the upright.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>107:33-43, 108:1-6(7-13)</span><span><i>☾</i>33</span></span><span class="one">33</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 33</h3><p><b>1</b> Rejoice in the LORD, you righteous! Praise is fitting for the upright.</p>
 <p><b>2</b> Give thanks to the LORD with the lyre. Sing praises to him with the harp of ten strings.</p>
 <p><b>3</b> Sing to him a new song. Play skillfully with a shout of joy!</p>
 <p><b>4</b> For the LORD’s word is right. All his work is done in faithfulness.</p>
@@ -78,13 +88,13 @@
 <p><b>19</b> to deliver their soul from death, to keep them alive in famine.</p>
 <p><b>20</b> Our soul has waited for the LORD. He is our help and our shield.</p>
 <p><b>21</b> For our heart rejoices in him, because we have trusted in his holy name.</p>
-<p><b>22</b> Let your loving kindness be on us, LORD, since we have hoped in you.</p>
+<p><b>22</b> Let your loving kindness be on us, LORD, since we have hoped in you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>2 Kings 19:21-36</h3>
-<p class="edition">World English Bible</p><p><b>21</b> This is the word that the LORD has spoken concerning him: ‘The virgin daughter of Zion has despised you and ridiculed you. The daughter of Jerusalem has shaken her head at you.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">2 Kings 19:21-36</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Kings 19:21-36</h3><p><b>21</b> This is the word that the LORD has spoken concerning him: ‘The virgin daughter of Zion has despised you and ridiculed you. The daughter of Jerusalem has shaken her head at you.</p>
 <p><b>22</b> Whom have you defied and blasphemed? Against whom have you exalted your voice and lifted up your eyes on high? Against the Holy One of Israel!</p>
 <p><b>23</b> By your messengers, you have defied the Lord, and have said, “With the multitude of my chariots, I have come up to the height of the mountains, to the innermost parts of Lebanon, and I will cut down its tall cedars and its choice cypress trees; and I will enter into his farthest lodging place, the forest of his fruitful field.</p>
 <p><b>24</b> I have dug and drunk strange waters, and I will dry up all the rivers of Egypt with the sole of my feet.”</p>
@@ -99,13 +109,13 @@
 <p><b>33</b> He will return the same way that he came, and he will not come to this city,’ says the LORD.</p>
 <p><b>34</b> ‘For I will defend this city to save it, for my own sake and for my servant David’s sake.’”</p>
 <p><b>35</b> That night, the LORD’s angel went out and struck one hundred eighty-five thousand in the camp of the Assyrians. When men arose early in the morning, behold, these were all dead bodies.</p>
-<p><b>36</b> So Sennacherib king of Assyria departed, went home, and lived at Nineveh.</p>
+<p><b>36</b> So Sennacherib king of Assyria departed, went home, and lived at Nineveh.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 10:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now I would not have you ignorant, brothers, that our fathers were all under the cloud, and all passed through the sea;</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 10:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 10:1-13</h3><p><b>1</b> Now I would not have you ignorant, brothers, that our fathers were all under the cloud, and all passed through the sea;</p>
 <p><b>2</b> and were all baptized into Moses in the cloud and in the sea;</p>
 <p><b>3</b> and all ate the same spiritual food;</p>
 <p><b>4</b> and all drank the same spiritual drink. For they drank of a spiritual rock that followed them, and the rock was Christ.</p>
@@ -117,13 +127,13 @@
 <p><b>10</b> Don’t grumble, as some of them also grumbled, and perished by the destroyer.</p>
 <p><b>11</b> Now all these things happened to them by way of example, and they were written for our admonition, on whom the ends of the ages have come.</p>
 <p><b>12</b> Therefore let him who thinks he stands be careful that he doesn’t fall.</p>
-<p><b>13</b> No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it.</p>
+<p><b>13</b> No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 8:18-27</h3>
-<p class="edition">World English Bible</p><p><b>18</b> Now when Jesus saw great multitudes around him, he gave the order to depart to the other side.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 8:18-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 8:18-27</h3><p><b>18</b> Now when Jesus saw great multitudes around him, he gave the order to depart to the other side.</p>
 <p><b>19</b> A scribe came and said to him, “Teacher, I will follow you wherever you go.”</p>
 <p><b>20</b> Jesus said to him, “The foxes have holes and the birds of the sky have nests, but the Son of Man has nowhere to lay his head.”</p>
 <p><b>21</b> Another of his disciples said to him, “Lord, allow me first to go and bury my father.”</p>
@@ -132,13 +142,49 @@
 <p><b>24</b> Behold, a violent storm came up on the sea, so much that the boat was covered with the waves; but he was asleep.</p>
 <p><b>25</b> The disciples came to him and woke him up, saying, “Save us, Lord! We are dying!”</p>
 <p><b>26</b> He said to them, “Why are you fearful, O you of little faith?” Then he got up, rebuked the wind and the sea, and there was a great calm.</p>
-<p><b>27</b> The men marveled, saying, “What kind of man is this, that even the wind and the sea obey him?”</p>
+<p><b>27</b> The men marveled, saying, “What kind of man is this, that even the wind and the sea obey him?”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

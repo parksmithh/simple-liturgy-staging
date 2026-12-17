@@ -7,26 +7,36 @@
   <title>Sunday, October 10, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-10-10">Sunday, October 10, 2032</time></h1>
-<p class="occasion">Week of Proper 23 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Lord, we pray that your grace may always precede and follow us, that we may continually be given to good works; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>146, 147</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>111, 112, 113</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Micah 6:1-8</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 4:9-16</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 15:21-28</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2032-10-10">Oct 10, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 23 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 146, 147"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>146, 147</strong></a>
+<a href="#evening" aria-label="Evening Psalms 111, 112, 113"><span class="single">Evening Psalms</span><strong><i>☾</i>111, 112, 113</strong></a>
+<a href="#first" aria-label="Old Testament Micah 6:1-8">Old Testament<strong>Micah 6:1-8</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 4:9-16">New Testament<strong>1 Corinthians 4:9-16</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 15:21-28">Gospel<strong>Matthew 15:21-28</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 23</span></h2>
+
+<div class="text prayer"><p>Lord, we pray that your grace may always precede and follow us, that we may continually be given to good works; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>146, 147</h3>
-<p class="edition">World English Bible</p><h3>Psalm 146</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>146, 147</span><span><i>☾</i>111, 112, 113</span></span><span class="one">146, 147</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 146</h3>
 <p><b>1</b> Praise the LORD! Praise the LORD, my soul.</p>
 <p><b>2</b> While I live, I will praise the LORD. I will sing praises to my God as long as I exist.</p>
 <p><b>3</b> Don’t put your trust in princes, in a son of man in whom there is no help.</p>
@@ -57,13 +67,13 @@
 <p><b>17</b> He hurls down his hail like pebbles. Who can stand before his cold?</p>
 <p><b>18</b> He sends out his word, and melts them. He causes his wind to blow, and the waters flow.</p>
 <p><b>19</b> He shows his word to Jacob, his statutes and his ordinances to Israel.</p>
-<p><b>20</b> He has not done this for just any nation. They don’t know his ordinances. Praise the LORD!</p>
+<p><b>20</b> He has not done this for just any nation. They don’t know his ordinances. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>111, 112, 113</h3>
-<p class="edition">World English Bible</p><h3>Psalm 111</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>146, 147</span><span><i>☾</i>111, 112, 113</span></span><span class="one">111, 112, 113</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 111</h3>
 <p><b>1</b> Praise the LORD! I will give thanks to the LORD with my whole heart, in the council of the upright, and in the congregation.</p>
 <p><b>2</b> The LORD’s works are great, pondered by all those who delight in them.</p>
 <p><b>3</b> His work is honor and majesty. His righteousness endures forever.</p>
@@ -94,52 +104,88 @@
 <p><b>6</b> who stoops down to see in heaven and on the earth?</p>
 <p><b>7</b> He raises up the poor out of the dust, and lifts up the needy from the ash heap,</p>
 <p><b>8</b> that he may set him with princes, even with the princes of his people.</p>
-<p><b>9</b> He settles the barren woman in her home as a joyful mother of children. Praise the LORD!</p>
+<p><b>9</b> He settles the barren woman in her home as a joyful mother of children. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Micah 6:1-8</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Listen now to what the LORD says: “Arise, plead your case before the mountains, and let the hills hear what you have to say.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Micah 6:1-8</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Micah 6:1-8</h3><p><b>1</b> Listen now to what the LORD says: “Arise, plead your case before the mountains, and let the hills hear what you have to say.</p>
 <p><b>2</b> Hear, you mountains, the LORD’s indictment, and you enduring foundations of the earth; for the LORD has a case against his people, and he will contend with Israel.</p>
 <p><b>3</b> My people, what have I done to you? How have I burdened you? Answer me!</p>
 <p><b>4</b> For I brought you up out of the land of Egypt, and redeemed you out of the house of bondage. I sent before you Moses, Aaron, and Miriam.</p>
 <p><b>5</b> My people, remember now what Balak king of Moab devised, and what Balaam the son of Beor answered him from Shittim to Gilgal, that you may know the righteous acts of the LORD.”</p>
 <p><b>6</b> How shall I come before the LORD, and bow myself before the exalted God? Shall I come before him with burnt offerings, with calves a year old?</p>
 <p><b>7</b> Will the LORD be pleased with thousands of rams? With tens of thousands of rivers of oil? Shall I give my firstborn for my disobedience? The fruit of my body for the sin of my soul?</p>
-<p><b>8</b> He has shown you, O man, what is good. What does the LORD require of you, but to act justly, to love mercy, and to walk humbly with your God?</p>
+<p><b>8</b> He has shown you, O man, what is good. What does the LORD require of you, but to act justly, to love mercy, and to walk humbly with your God?</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 4:9-16</h3>
-<p class="edition">World English Bible</p><p><b>9</b> For I think that God has displayed us, the apostles, last of all, like men sentenced to death. For we are made a spectacle to the world, both to angels and men.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 4:9-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 4:9-16</h3><p><b>9</b> For I think that God has displayed us, the apostles, last of all, like men sentenced to death. For we are made a spectacle to the world, both to angels and men.</p>
 <p><b>10</b> We are fools for Christ’s sake, but you are wise in Christ. We are weak, but you are strong. You have honor, but we have dishonor.</p>
 <p><b>11</b> Even to this present hour we hunger, thirst, are naked, are beaten, and have no certain dwelling place.</p>
 <p><b>12</b> We toil, working with our own hands. When people curse us, we bless. Being persecuted, we endure.</p>
 <p><b>13</b> Being defamed, we entreat. We are made as the filth of the world, the dirt wiped off by all, even until now.</p>
 <p><b>14</b> I don’t write these things to shame you, but to admonish you as my beloved children.</p>
 <p><b>15</b> For though you have ten thousand tutors in Christ, you don’t have many fathers. For in Christ Jesus, I became your father through the Good News.</p>
-<p><b>16</b> I beg you therefore, be imitators of me.</p>
+<p><b>16</b> I beg you therefore, be imitators of me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 15:21-28</h3>
-<p class="edition">World English Bible</p><p><b>21</b> Jesus went out from there and withdrew into the region of Tyre and Sidon.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 15:21-28</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 15:21-28</h3><p><b>21</b> Jesus went out from there and withdrew into the region of Tyre and Sidon.</p>
 <p><b>22</b> Behold, a Canaanite woman came out from those borders and cried, saying, “Have mercy on me, Lord, you son of David! My daughter is severely possessed by a demon!”</p>
 <p><b>23</b> But he answered her not a word. His disciples came and begged him, saying, “Send her away; for she cries after us.”</p>
 <p><b>24</b> But he answered, “I wasn’t sent to anyone but the lost sheep of the house of Israel.”</p>
 <p><b>25</b> But she came and worshiped him, saying, “Lord, help me.”</p>
 <p><b>26</b> But he answered, “It is not appropriate to take the children’s bread and throw it to the dogs.”</p>
 <p><b>27</b> But she said, “Yes, Lord, but even the dogs eat the crumbs which fall from their masters’ table.”</p>
-<p><b>28</b> Then Jesus answered her, “Woman, great is your faith! Be it done to you even as you desire.” And her daughter was healed from that hour.</p>
+<p><b>28</b> Then Jesus answered her, “Woman, great is your faith! Be it done to you even as you desire.” And her daughter was healed from that hour.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

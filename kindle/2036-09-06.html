@@ -7,26 +7,36 @@
   <title>Saturday, September 6, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-09-06">Saturday, September 6, 2036</time></h1>
-<p class="occasion">Week of Proper 17 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Lord of all power and might, the author and giver of all good things: Graft in our hearts the love of your Name; increase in us true religion; nourish us with all goodness; and bring forth in us the fruit of good works; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>30, 32</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>42. 43</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Job 22:1-4, 21-23:7</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 13:26-43</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 10:1-18</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2036-09-06">Sep 6, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 17 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 30, 32"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>30, 32</strong></a>
+<a href="#evening" aria-label="Evening Psalms 42. 43"><span class="single">Evening Psalms</span><strong><i>☾</i>42. 43</strong></a>
+<a href="#first" aria-label="Old Testament Job 22:1-4, 21-23:7">Old Testament<strong>Job 22:1-4, 21-23:7</strong></a>
+<a href="#second" aria-label="New Testament Acts 13:26-43">New Testament<strong>Acts 13:26-43</strong></a>
+<a href="#gospel" aria-label="Gospel John 10:1-18">Gospel<strong>John 10:1-18</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 17</span></h2>
+
+<div class="text prayer"><p>Lord of all power and might, the author and giver of all good things: Graft in our hearts the love of your Name; increase in us true religion; nourish us with all goodness; and bring forth in us the fruit of good works; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>30, 32</h3>
-<p class="edition">World English Bible</p><h3>Psalm 30</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>30, 32</span><span><i>☾</i>42. 43</span></span><span class="one">30, 32</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 30</h3>
 <p><b>1</b> I will extol you, LORD, for you have raised me up, and have not made my foes to rejoice over me.</p>
 <p><b>2</b> LORD my God, I cried to you, and you have healed me.</p>
 <p><b>3</b> LORD, you have brought up my soul from Sheol. You have kept me alive, that I should not go down to the pit.</p>
@@ -50,28 +60,28 @@
 <p><b>8</b> I will instruct you and teach you in the way which you shall go. I will counsel you with my eye on you.</p>
 <p><b>9</b> Don’t be like the horse, or like the mule, which have no understanding, who are controlled by bit and bridle, or else they will not come near to you.</p>
 <p><b>10</b> Many sorrows come to the wicked, but loving kindness shall surround him who trusts in the LORD.</p>
-<p><b>11</b> Be glad in the LORD, and rejoice, you righteous! Shout for joy, all you who are upright in heart!</p>
+<p><b>11</b> Be glad in the LORD, and rejoice, you righteous! Shout for joy, all you who are upright in heart!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>42. 43</h3>
-<p>Only the citation is available for this reading.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>30, 32</span><span><i>☾</i>42. 43</span></span><span class="one">42. 43</span></h3>
+<p class="edition"></p><div class="text" data-source="kjv"><h3 class="cite">Psalm 42. 43</h3>This passage is not in this translation.</div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Job 22:1-4, 21-23:7</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Then Eliphaz the Temanite answered,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Job 22:1-4, 21-23:7</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Job 22:1-4, 21-23:7</h3><p><b>1</b> Then Eliphaz the Temanite answered,</p>
 <p><b>2</b> “Can a man be profitable to God? Surely he who is wise is profitable to himself.</p>
 <p><b>3</b> Is it any pleasure to the Almighty that you are righteous? Or does it benefit him that you make your ways perfect?</p>
-<p><b>4</b> Is it for your piety that he reproves you, that he enters with you into judgment?</p>
+<p><b>4</b> Is it for your piety that he reproves you, that he enters with you into judgment?</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 13:26-43</h3>
-<p class="edition">World English Bible</p><p><b>26</b> “Brothers, children of the stock of Abraham, and those among you who fear God, the word of this salvation is sent out to you.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 13:26-43</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 13:26-43</h3><p><b>26</b> “Brothers, children of the stock of Abraham, and those among you who fear God, the word of this salvation is sent out to you.</p>
 <p><b>27</b> For those who dwell in Jerusalem, and their rulers, because they didn’t know him, nor the voices of the prophets which are read every Sabbath, fulfilled them by condemning him.</p>
 <p><b>28</b> Though they found no cause for death, they still asked Pilate to have him killed.</p>
 <p><b>29</b> When they had fulfilled all things that were written about him, they took him down from the tree and laid him in a tomb.</p>
@@ -88,13 +98,13 @@
 <p><b>40</b> Beware therefore, lest that come on you which is spoken in the prophets:</p>
 <p><b>41</b> ‘Behold, you scoffers! Wonder and perish, for I work a work in your days, a work which you will in no way believe, if one declares it to you.’”</p>
 <p><b>42</b> So when the Jews went out of the synagogue, the Gentiles begged that these words might be preached to them the next Sabbath.</p>
-<p><b>43</b> Now when the synagogue broke up, many of the Jews and of the devout proselytes followed Paul and Barnabas; who, speaking to them, urged them to continue in the grace of God.</p>
+<p><b>43</b> Now when the synagogue broke up, many of the Jews and of the devout proselytes followed Paul and Barnabas; who, speaking to them, urged them to continue in the grace of God.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 10:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> “Most certainly, I tell you, one who doesn’t enter by the door into the sheep fold, but climbs up some other way, is a thief and a robber.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 10:1-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 10:1-18</h3><p><b>1</b> “Most certainly, I tell you, one who doesn’t enter by the door into the sheep fold, but climbs up some other way, is a thief and a robber.</p>
 <p><b>2</b> But one who enters in by the door is the shepherd of the sheep.</p>
 <p><b>3</b> The gatekeeper opens the gate for him, and the sheep listen to his voice. He calls his own sheep by name and leads them out.</p>
 <p><b>4</b> Whenever he brings out his own sheep, he goes before them; and the sheep follow him, for they know his voice.</p>
@@ -111,13 +121,49 @@
 <p><b>15</b> even as the Father knows me, and I know the Father. I lay down my life for the sheep.</p>
 <p><b>16</b> I have other sheep which are not of this fold. I must bring them also, and they will hear my voice. They will become one flock with one shepherd.</p>
 <p><b>17</b> Therefore the Father loves me, because I lay down my life, that I may take it again.</p>
-<p><b>18</b> No one takes it away from me, but I lay it down by myself. I have power to lay it down, and I have power to take it again. I received this commandment from my Father.”</p>
+<p><b>18</b> No one takes it away from me, but I lay it down by myself. I have power to lay it down, and I have power to take it again. I received this commandment from my Father.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

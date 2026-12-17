@@ -7,26 +7,36 @@
   <title>Saturday, May 29, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-05-29">Saturday, May 29, 2032</time></h1>
-<p class="occasion">Week of Proper 3 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Grant, O Lord, that the course of this world may be peaceably governed by your providence; and that your Church may joyfully serve you in confidence and serenity; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>30, 32</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>42, 43</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Proverbs 25:15-28</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Timothy 6:6-21</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 13:36-43</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2032-05-29">May 29, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 3 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 30, 32"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>30, 32</strong></a>
+<a href="#evening" aria-label="Evening Psalms 42, 43"><span class="single">Evening Psalms</span><strong><i>☾</i>42, 43</strong></a>
+<a href="#first" aria-label="Old Testament Proverbs 25:15-28">Old Testament<strong>Proverbs 25:15-28</strong></a>
+<a href="#second" aria-label="New Testament 1 Timothy 6:6-21">New Testament<strong>1 Timothy 6:6-21</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 13:36-43">Gospel<strong>Matthew 13:36-43</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 3</span></h2>
+
+<div class="text prayer"><p>Grant, O Lord, that the course of this world may be peaceably governed by your providence; and that your Church may joyfully serve you in confidence and serenity; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>30, 32</h3>
-<p class="edition">World English Bible</p><h3>Psalm 30</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>30, 32</span><span><i>☾</i>42, 43</span></span><span class="one">30, 32</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 30</h3>
 <p><b>1</b> I will extol you, LORD, for you have raised me up, and have not made my foes to rejoice over me.</p>
 <p><b>2</b> LORD my God, I cried to you, and you have healed me.</p>
 <p><b>3</b> LORD, you have brought up my soul from Sheol. You have kept me alive, that I should not go down to the pit.</p>
@@ -50,13 +60,13 @@
 <p><b>8</b> I will instruct you and teach you in the way which you shall go. I will counsel you with my eye on you.</p>
 <p><b>9</b> Don’t be like the horse, or like the mule, which have no understanding, who are controlled by bit and bridle, or else they will not come near to you.</p>
 <p><b>10</b> Many sorrows come to the wicked, but loving kindness shall surround him who trusts in the LORD.</p>
-<p><b>11</b> Be glad in the LORD, and rejoice, you righteous! Shout for joy, all you who are upright in heart!</p>
+<p><b>11</b> Be glad in the LORD, and rejoice, you righteous! Shout for joy, all you who are upright in heart!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>42, 43</h3>
-<p class="edition">World English Bible</p><h3>Psalm 42</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>30, 32</span><span><i>☾</i>42, 43</span></span><span class="one">42, 43</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 42</h3>
 <p><b>1</b> As the deer pants for the water brooks, so my soul pants after you, God.</p>
 <p><b>2</b> My soul thirsts for God, for the living God. When shall I come and appear before God?</p>
 <p><b>3</b> My tears have been my food day and night, while they continually ask me, “Where is your God?”</p>
@@ -73,13 +83,13 @@
 <p><b>2</b> For you are the God of my strength. Why have you rejected me? Why do I go mourning because of the oppression of the enemy?</p>
 <p><b>3</b> Oh, send out your light and your truth. Let them lead me. Let them bring me to your holy hill, to your tents.</p>
 <p><b>4</b> Then I will go to the altar of God, to God, my exceeding joy. I will praise you on the harp, God, my God.</p>
-<p><b>5</b> Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him: my Savior, my helper, and my God.</p>
+<p><b>5</b> Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him: my Savior, my helper, and my God.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Proverbs 25:15-28</h3>
-<p class="edition">World English Bible</p><p><b>15</b> By patience a ruler is persuaded. A soft tongue breaks the bone.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Proverbs 25:15-28</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Proverbs 25:15-28</h3><p><b>15</b> By patience a ruler is persuaded. A soft tongue breaks the bone.</p>
 <p><b>16</b> Have you found honey? Eat as much as is sufficient for you, lest you eat too much, and vomit it.</p>
 <p><b>17</b> Let your foot be seldom in your neighbor’s house, lest he be weary of you, and hate you.</p>
 <p><b>18</b> A man who gives false testimony against his neighbor is like a club, a sword, or a sharp arrow.</p>
@@ -92,13 +102,13 @@
 <p><b>25</b> Like cold water to a thirsty soul, so is good news from a far country.</p>
 <p><b>26</b> Like a muddied spring and a polluted well, so is a righteous man who gives way before the wicked.</p>
 <p><b>27</b> It is not good to eat much honey, nor is it honorable to seek one’s own honor.</p>
-<p><b>28</b> Like a city that is broken down and without walls is a man whose spirit is without restraint.</p>
+<p><b>28</b> Like a city that is broken down and without walls is a man whose spirit is without restraint.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Timothy 6:6-21</h3>
-<p class="edition">World English Bible</p><p><b>6</b> But godliness with contentment is great gain.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Timothy 6:6-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Timothy 6:6-21</h3><p><b>6</b> But godliness with contentment is great gain.</p>
 <p><b>7</b> For we brought nothing into the world, and we certainly can’t carry anything out.</p>
 <p><b>8</b> But having food and clothing, we will be content with that.</p>
 <p><b>9</b> But those who are determined to be rich fall into a temptation, a snare, and many foolish and harmful lusts, such as drown men in ruin and destruction.</p>
@@ -113,26 +123,62 @@
 <p><b>18</b> that they do good, that they be rich in good works, that they be ready to distribute, willing to share;</p>
 <p><b>19</b> laying up in store for themselves a good foundation against the time to come, that they may lay hold of eternal life.</p>
 <p><b>20</b> Timothy, guard that which is committed to you, turning away from the empty chatter and oppositions of what is falsely called knowledge,</p>
-<p><b>21</b> which some profess, and thus have wandered from the faith. Grace be with you. Amen.</p>
+<p><b>21</b> which some profess, and thus have wandered from the faith. Grace be with you. Amen.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 13:36-43</h3>
-<p class="edition">World English Bible</p><p><b>36</b> Then Jesus sent the multitudes away, and went into the house. His disciples came to him, saying, “Explain to us the parable of the darnel weeds of the field.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 13:36-43</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 13:36-43</h3><p><b>36</b> Then Jesus sent the multitudes away, and went into the house. His disciples came to him, saying, “Explain to us the parable of the darnel weeds of the field.”</p>
 <p><b>37</b> He answered them, “He who sows the good seed is the Son of Man,</p>
 <p><b>38</b> the field is the world, the good seeds are the children of the Kingdom, and the darnel weeds are the children of the evil one.</p>
 <p><b>39</b> The enemy who sowed them is the devil. The harvest is the end of the age, and the reapers are angels.</p>
 <p><b>40</b> As therefore the darnel weeds are gathered up and burned with fire; so will it be at the end of this age.</p>
 <p><b>41</b> The Son of Man will send out his angels, and they will gather out of his Kingdom all things that cause stumbling and those who do iniquity,</p>
 <p><b>42</b> and will cast them into the furnace of fire. There will be weeping and gnashing of teeth.</p>
-<p><b>43</b> Then the righteous will shine like the sun in the Kingdom of their Father. He who has ears to hear, let him hear.</p>
+<p><b>43</b> Then the righteous will shine like the sun in the Kingdom of their Father. He who has ears to hear, let him hear.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

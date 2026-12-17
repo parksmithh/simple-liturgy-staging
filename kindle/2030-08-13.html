@@ -7,26 +7,36 @@
   <title>Tuesday, August 13, 2030 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2030-08-13">Tuesday, August 13, 2030</time></h1>
-<p class="occasion">Week of Proper 14 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Grant to us, Lord, we pray, the spirit to think and do always those things that are right, that we, who cannot exist without you, may by you be enabled to live according to your will; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>97, 99, [100]</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>94, [95]</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Judges 13:1-15</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 5:27-42</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 3:22-36</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2030-08-13">Aug 13, 2030</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 14 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 97, 99, [100]"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>97, 99, [100]</strong></a>
+<a href="#evening" aria-label="Evening Psalms 94, [95]"><span class="single">Evening Psalms</span><strong><i>☾</i>94, [95]</strong></a>
+<a href="#first" aria-label="Old Testament Judges 13:1-15">Old Testament<strong>Judges 13:1-15</strong></a>
+<a href="#second" aria-label="New Testament Acts 5:27-42">New Testament<strong>Acts 5:27-42</strong></a>
+<a href="#gospel" aria-label="Gospel John 3:22-36">Gospel<strong>John 3:22-36</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 14</span></h2>
+
+<div class="text prayer"><p>Grant to us, Lord, we pray, the spirit to think and do always those things that are right, that we, who cannot exist without you, may by you be enabled to live according to your will; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>97, 99, [100]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 97</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>97, 99, [100]</span><span><i>☾</i>94, [95]</span></span><span class="one">97, 99, [100]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 97</h3>
 <p><b>1</b> The LORD reigns! Let the earth rejoice! Let the multitude of islands be glad!</p>
 <p><b>2</b> Clouds and darkness are around him. Righteousness and justice are the foundation of his throne.</p>
 <p><b>3</b> A fire goes before him, and burns up his adversaries on every side.</p>
@@ -54,13 +64,13 @@
 <p><b>2</b> Serve the LORD with gladness. Come before his presence with singing.</p>
 <p><b>3</b> Know that the LORD, he is God. It is he who has made us, and we are his. We are his people, and the sheep of his pasture.</p>
 <p><b>4</b> Enter into his gates with thanksgiving, and into his courts with praise. Give thanks to him, and bless his name.</p>
-<p><b>5</b> For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.</p>
+<p><b>5</b> For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>94, [95]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 94</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>97, 99, [100]</span><span><i>☾</i>94, [95]</span></span><span class="one">94, [95]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 94</h3>
 <p><b>1</b> LORD, you God to whom vengeance belongs, you God to whom vengeance belongs, shine out.</p>
 <p><b>2</b> Rise up, you judge of the earth. Pay back the proud what they deserve.</p>
 <p><b>3</b> LORD, how long will the wicked, how long will the wicked triumph?</p>
@@ -95,13 +105,13 @@
 <p><b>8</b> Don’t harden your heart, as at Meribah, as in the day of Massah in the wilderness,</p>
 <p><b>9</b> when your fathers tempted me, tested me, and saw my work.</p>
 <p><b>10</b> Forty long years I was grieved with that generation, and said, “They are a people who err in their heart. They have not known my ways.”</p>
-<p><b>11</b> Therefore I swore in my wrath, “They won’t enter into my rest.”</p>
+<p><b>11</b> Therefore I swore in my wrath, “They won’t enter into my rest.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Judges 13:1-15</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The children of Israel again did that which was evil in the LORD’s sight; and the LORD delivered them into the hand of the Philistines forty years.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Judges 13:1-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Judges 13:1-15</h3><p><b>1</b> The children of Israel again did that which was evil in the LORD’s sight; and the LORD delivered them into the hand of the Philistines forty years.</p>
 <p><b>2</b> There was a certain man of Zorah, of the family of the Danites, whose name was Manoah; and his wife was barren, and childless.</p>
 <p><b>3</b> The LORD’s angel appeared to the woman, and said to her, “See now, you are barren and childless; but you shall conceive and bear a son.</p>
 <p><b>4</b> Now therefore please beware and drink no wine nor strong drink, and don’t eat any unclean thing;</p>
@@ -115,13 +125,13 @@
 <p><b>12</b> Manoah said, “Now let your words happen. What shall the child’s way of life and mission be?”</p>
 <p><b>13</b> The LORD’s angel said to Manoah, “Of all that I said to the woman let her beware.</p>
 <p><b>14</b> She may not eat of anything that comes of the vine, neither let her drink wine or strong drink, nor eat any unclean thing. Let her observe all that I commanded her.”</p>
-<p><b>15</b> Manoah said to the LORD’s angel, “Please stay with us, that we may make a young goat ready for you.”</p>
+<p><b>15</b> Manoah said to the LORD’s angel, “Please stay with us, that we may make a young goat ready for you.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 5:27-42</h3>
-<p class="edition">World English Bible</p><p><b>27</b> When they had brought them, they set them before the council. The high priest questioned them,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 5:27-42</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 5:27-42</h3><p><b>27</b> When they had brought them, they set them before the council. The high priest questioned them,</p>
 <p><b>28</b> saying, “Didn’t we strictly command you not to teach in this name? Behold, you have filled Jerusalem with your teaching, and intend to bring this man’s blood on us.”</p>
 <p><b>29</b> But Peter and the apostles answered, “We must obey God rather than men.</p>
 <p><b>30</b> The God of our fathers raised up Jesus, whom you killed, hanging him on a tree.</p>
@@ -136,13 +146,13 @@
 <p><b>39</b> But if it is of God, you will not be able to overthrow it, and you would be found even to be fighting against God!”</p>
 <p><b>40</b> They agreed with him. Summoning the apostles, they beat them and commanded them not to speak in the name of Jesus, and let them go.</p>
 <p><b>41</b> They therefore departed from the presence of the council, rejoicing that they were counted worthy to suffer dishonor for Jesus’ name.</p>
-<p><b>42</b> Every day, in the temple and at home, they never stopped teaching and preaching Jesus, the Christ.</p>
+<p><b>42</b> Every day, in the temple and at home, they never stopped teaching and preaching Jesus, the Christ.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 3:22-36</h3>
-<p class="edition">World English Bible</p><p><b>22</b> After these things, Jesus came with his disciples into the land of Judea. He stayed there with them and baptized.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 3:22-36</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 3:22-36</h3><p><b>22</b> After these things, Jesus came with his disciples into the land of Judea. He stayed there with them and baptized.</p>
 <p><b>23</b> John also was baptizing in Enon near Salim, because there was much water there. They came and were baptized;</p>
 <p><b>24</b> for John was not yet thrown into prison.</p>
 <p><b>25</b> Therefore a dispute arose on the part of John’s disciples with some Jews about purification.</p>
@@ -156,13 +166,49 @@
 <p><b>33</b> He who has received his witness has set his seal to this, that God is true.</p>
 <p><b>34</b> For he whom God has sent speaks the words of God; for God gives the Spirit without measure.</p>
 <p><b>35</b> The Father loves the Son, and has given all things into his hand.</p>
-<p><b>36</b> One who believes in the Son has eternal life, but one who disobeys the Son won’t see life, but the wrath of God remains on him.”</p>
+<p><b>36</b> One who believes in the Son has eternal life, but one who disobeys the Son won’t see life, but the wrath of God remains on him.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

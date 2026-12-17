@@ -7,26 +7,36 @@
   <title>Tuesday, October 7, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-10-07">Tuesday, October 7, 2036</time></h1>
-<p class="occasion">Week of Proper 22 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, you are always more ready to hear than we to pray, and to give more than we either desire or deserve: Pour upon us the abundance of your mercy, forgiving us those things of which our conscience is afraid, and giving us those good things for which we are not worthy to ask, except through the merits and mediation of Jesus Christ our Savior; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>[120], 121, 122, 123</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>124, 125, 126, [127]</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Micah 1:1-9</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 23:12-24</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 7:1-17</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2036-10-07">Oct 7, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 22 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms [120], 121, 122, 123"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>[120], 121, 122, 123</strong></a>
+<a href="#evening" aria-label="Evening Psalms 124, 125, 126, [127]"><span class="single">Evening Psalms</span><strong><i>☾</i>124, 125, 126, [127]</strong></a>
+<a href="#first" aria-label="Old Testament Micah 1:1-9">Old Testament<strong>Micah 1:1-9</strong></a>
+<a href="#second" aria-label="New Testament Acts 23:12-24">New Testament<strong>Acts 23:12-24</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 7:1-17">Gospel<strong>Luke 7:1-17</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 22</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, you are always more ready to hear than we to pray, and to give more than we either desire or deserve: Pour upon us the abundance of your mercy, forgiving us those things of which our conscience is afraid, and giving us those good things for which we are not worthy to ask, except through the merits and mediation of Jesus Christ our Savior; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>[120], 121, 122, 123</h3>
-<p class="edition">World English Bible</p><h3>Psalm 120</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[120], 121, 122, 123</span><span><i>☾</i>124, 125, 126, [127]</span></span><span class="one">[120], 121, 122, 123</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 120</h3>
 <p><b>1</b> In my distress, I cried to the LORD. He answered me.</p>
 <p><b>2</b> Deliver my soul, LORD, from lying lips, from a deceitful tongue.</p>
 <p><b>3</b> What will be given to you, and what will be done more to you, you deceitful tongue?</p>
@@ -57,13 +67,13 @@
 <p><b>1</b> I lift up my eyes to you, you who sit in the heavens.</p>
 <p><b>2</b> Behold, as the eyes of servants look to the hand of their master, as the eyes of a maid to the hand of her mistress, so our eyes look to the LORD, our God, until he has mercy on us.</p>
 <p><b>3</b> Have mercy on us, LORD, have mercy on us, for we have endured much contempt.</p>
-<p><b>4</b> Our soul is exceedingly filled with the scoffing of those who are at ease, with the contempt of the proud.</p>
+<p><b>4</b> Our soul is exceedingly filled with the scoffing of those who are at ease, with the contempt of the proud.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>124, 125, 126, [127]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 124</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>[120], 121, 122, 123</span><span><i>☾</i>124, 125, 126, [127]</span></span><span class="one">124, 125, 126, [127]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 124</h3>
 <p><b>1</b> If it had not been the LORD who was on our side, let Israel now say,</p>
 <p><b>2</b> if it had not been the LORD who was on our side, when men rose up against us,</p>
 <p><b>3</b> then they would have swallowed us up alive, when their wrath was kindled against us,</p>
@@ -90,13 +100,13 @@
 <p><b>2</b> It is vain for you to rise up early, to stay up late, eating the bread of toil, for he gives sleep to his loved ones.</p>
 <p><b>3</b> Behold, children are a heritage of the LORD. The fruit of the womb is his reward.</p>
 <p><b>4</b> As arrows in the hand of a mighty man, so are the children of youth.</p>
-<p><b>5</b> Happy is the man who has his quiver full of them. They won’t be disappointed when they speak with their enemies in the gate.</p>
+<p><b>5</b> Happy is the man who has his quiver full of them. They won’t be disappointed when they speak with their enemies in the gate.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Micah 1:1-9</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The LORD’s word that came to Micah of Morasheth in the days of Jotham, Ahaz, and Hezekiah, kings of Judah, which he saw concerning Samaria and Jerusalem.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Micah 1:1-9</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Micah 1:1-9</h3><p><b>1</b> The LORD’s word that came to Micah of Morasheth in the days of Jotham, Ahaz, and Hezekiah, kings of Judah, which he saw concerning Samaria and Jerusalem.</p>
 <p><b>2</b> Hear, you peoples, all of you! Listen, O earth, and all that is therein. Let the Lord GOD be witness against you, the Lord from his holy temple.</p>
 <p><b>3</b> For behold, the LORD comes out of his place, and will come down and tread on the high places of the earth.</p>
 <p><b>4</b> The mountains melt under him, and the valleys split apart like wax before the fire, like waters that are poured down a steep place.</p>
@@ -104,13 +114,13 @@
 <p><b>6</b> Therefore I will make Samaria like a rubble heap of the field, like places for planting vineyards; and I will pour down its stones into the valley, and I will uncover its foundations.</p>
 <p><b>7</b> All her idols will be beaten to pieces, all her temple gifts will be burned with fire, and I will destroy all her images; for of the hire of a prostitute has she gathered them, and to the hire of a prostitute shall they return.”</p>
 <p><b>8</b> For this I will lament and wail. I will go stripped and naked. I will howl like the jackals and mourn like the ostriches.</p>
-<p><b>9</b> For her wounds are incurable; for it has come even to Judah. It reaches to the gate of my people, even to Jerusalem.</p>
+<p><b>9</b> For her wounds are incurable; for it has come even to Judah. It reaches to the gate of my people, even to Jerusalem.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 23:12-24</h3>
-<p class="edition">World English Bible</p><p><b>12</b> When it was day, some of the Jews banded together and bound themselves under a curse, saying that they would neither eat nor drink until they had killed Paul.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 23:12-24</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 23:12-24</h3><p><b>12</b> When it was day, some of the Jews banded together and bound themselves under a curse, saying that they would neither eat nor drink until they had killed Paul.</p>
 <p><b>13</b> There were more than forty people who had made this conspiracy.</p>
 <p><b>14</b> They came to the chief priests and the elders, and said, “We have bound ourselves under a great curse to taste nothing until we have killed Paul.</p>
 <p><b>15</b> Now therefore, you with the council inform the commanding officer that he should bring him down to you tomorrow, as though you were going to judge his case more exactly. We are ready to kill him before he comes near.”</p>
@@ -122,13 +132,13 @@
 <p><b>21</b> Therefore don’t yield to them, for more than forty men lie in wait for him, who have bound themselves under a curse to neither eat nor drink until they have killed him. Now they are ready, looking for the promise from you.”</p>
 <p><b>22</b> So the commanding officer let the young man go, charging him, “Tell no one that you have revealed these things to me.”</p>
 <p><b>23</b> He called to himself two of the centurions, and said, “Prepare two hundred soldiers to go as far as Caesarea, with seventy horsemen and two hundred men armed with spears, at the third hour of the night.”</p>
-<p><b>24</b> He asked them to provide mounts, that they might set Paul on one, and bring him safely to Felix the governor.</p>
+<p><b>24</b> He asked them to provide mounts, that they might set Paul on one, and bring him safely to Felix the governor.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 7:1-17</h3>
-<p class="edition">World English Bible</p><p><b>1</b> After he had finished speaking in the hearing of the people, he entered into Capernaum.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 7:1-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 7:1-17</h3><p><b>1</b> After he had finished speaking in the hearing of the people, he entered into Capernaum.</p>
 <p><b>2</b> A certain centurion’s servant, who was dear to him, was sick and at the point of death.</p>
 <p><b>3</b> When he heard about Jesus, he sent to him elders of the Jews, asking him to come and save his servant.</p>
 <p><b>4</b> When they came to Jesus, they begged him earnestly, saying, “He is worthy for you to do this for him,</p>
@@ -144,13 +154,49 @@
 <p><b>14</b> He came near and touched the coffin, and the bearers stood still. He said, “Young man, I tell you, arise!”</p>
 <p><b>15</b> He who was dead sat up and began to speak. Then he gave him to his mother.</p>
 <p><b>16</b> Fear took hold of all, and they glorified God, saying, “A great prophet has arisen among us!” and, “God has visited his people!”</p>
-<p><b>17</b> This report went out concerning him in the whole of Judea and in all the surrounding region.</p>
+<p><b>17</b> This report went out concerning him in the whole of Judea and in all the surrounding region.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

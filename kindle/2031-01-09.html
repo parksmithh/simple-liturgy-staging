@@ -7,26 +7,36 @@
   <title>Thursday, January 9, 2031 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2031-01-09">Thursday, January 9, 2031</time></h1>
-<p class="occasion">The Epiphany and Following · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, by the leading of a star you manifested your only Son to the Peoples of the earth: Lead us, who know you now by faith, to your presence, where we may see your glory face to face; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>121, 122, 123</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>131, 132</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 63:1-5</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 2:18-29</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 5:1-15</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2031-01-09">Jan 9, 2031</time><span id="office"></span></a></h1>
+<p class="occasion">The Epiphany and Following · Y1</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 121, 122, 123"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>121, 122, 123</strong></a>
+<a href="#evening" aria-label="Evening Psalms 131, 132"><span class="single">Evening Psalms</span><strong><i>☾</i>131, 132</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 63:1-5">Old Testament<strong>Isaiah 63:1-5</strong></a>
+<a href="#second" aria-label="New Testament Revelation 2:18-29">New Testament<strong>Revelation 2:18-29</strong></a>
+<a href="#gospel" aria-label="Gospel John 5:1-15">Gospel<strong>John 5:1-15</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for The Epiphany</span></h2>
+
+<div class="text prayer"><p>O God, by the leading of a star you manifested your only Son to the Peoples of the earth: Lead us, who know you now by faith, to your presence, where we may see your glory face to face; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>121, 122, 123</h3>
-<p class="edition">World English Bible</p><h3>Psalm 121</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>121, 122, 123</span><span><i>☾</i>131, 132</span></span><span class="one">121, 122, 123</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 121</h3>
 <p><b>1</b> I will lift up my eyes to the hills. Where does my help come from?</p>
 <p><b>2</b> My help comes from the LORD, who made heaven and earth.</p>
 <p><b>3</b> He will not allow your foot to be moved. He who keeps you will not slumber.</p>
@@ -49,13 +59,13 @@
 <p><b>1</b> I lift up my eyes to you, you who sit in the heavens.</p>
 <p><b>2</b> Behold, as the eyes of servants look to the hand of their master, as the eyes of a maid to the hand of her mistress, so our eyes look to the LORD, our God, until he has mercy on us.</p>
 <p><b>3</b> Have mercy on us, LORD, have mercy on us, for we have endured much contempt.</p>
-<p><b>4</b> Our soul is exceedingly filled with the scoffing of those who are at ease, with the contempt of the proud.</p>
+<p><b>4</b> Our soul is exceedingly filled with the scoffing of those who are at ease, with the contempt of the proud.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>131, 132</h3>
-<p class="edition">World English Bible</p><h3>Psalm 131</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>121, 122, 123</span><span><i>☾</i>131, 132</span></span><span class="one">131, 132</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 131</h3>
 <p><b>1</b> LORD, my heart isn’t arrogant, nor my eyes lofty; nor do I concern myself with great matters, or things too wonderful for me.</p>
 <p><b>2</b> Surely I have stilled and quieted my soul, like a weaned child with his mother, like a weaned child is my soul within me.</p>
 <p><b>3</b> Israel, hope in the LORD, from this time forward and forever more.</p>
@@ -77,23 +87,23 @@
 <p><b>15</b> I will abundantly bless her provision. I will satisfy her poor with bread.</p>
 <p><b>16</b> I will also clothe her priests with salvation. Her saints will shout aloud for joy.</p>
 <p><b>17</b> I will make the horn of David to bud there. I have ordained a lamp for my anointed.</p>
-<p><b>18</b> I will clothe his enemies with shame, but on himself, his crown will shine.”</p>
+<p><b>18</b> I will clothe his enemies with shame, but on himself, his crown will shine.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 63:1-5</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Who is this who comes from Edom, with dyed garments from Bozrah? Who is this who is glorious in his clothing, marching in the greatness of his strength? “It is I who speak in righteousness, mighty to save.”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 63:1-5</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 63:1-5</h3><p><b>1</b> Who is this who comes from Edom, with dyed garments from Bozrah? Who is this who is glorious in his clothing, marching in the greatness of his strength? “It is I who speak in righteousness, mighty to save.”</p>
 <p><b>2</b> Why is your clothing red, and your garments like him who treads in the wine vat?</p>
 <p><b>3</b> “I have trodden the wine press alone. Of the peoples, no one was with me. Yes, I trod them in my anger and trampled them in my wrath. Their lifeblood is sprinkled on my garments, and I have stained all my clothing.</p>
 <p><b>4</b> For the day of vengeance was in my heart, and the year of my redeemed has come.</p>
-<p><b>5</b> I looked, and there was no one to help; and I wondered that there was no one to uphold. Therefore my own arm brought salvation to me. My own wrath upheld me.</p>
+<p><b>5</b> I looked, and there was no one to help; and I wondered that there was no one to uphold. Therefore my own arm brought salvation to me. My own wrath upheld me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 2:18-29</h3>
-<p class="edition">World English Bible</p><p><b>18</b> “To the angel of the assembly in Thyatira write: “The Son of God, who has his eyes like a flame of fire, and his feet are like burnished brass, says these things:</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 2:18-29</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 2:18-29</h3><p><b>18</b> “To the angel of the assembly in Thyatira write: “The Son of God, who has his eyes like a flame of fire, and his feet are like burnished brass, says these things:</p>
 <p><b>19</b> “I know your works, your love, faith, service, patient endurance, and that your last works are more than the first.</p>
 <p><b>20</b> But I have this against you, that you tolerate your woman Jezebel, who calls herself a prophetess. She teaches and seduces my servants to commit sexual immorality and to eat things sacrificed to idols.</p>
 <p><b>21</b> I gave her time to repent, but she refuses to repent of her sexual immorality.</p>
@@ -104,13 +114,13 @@
 <p><b>26</b> He who overcomes, and he who keeps my works to the end, to him I will give authority over the nations.</p>
 <p><b>27</b> He will rule them with a rod of iron, shattering them like clay pots, as I also have received of my Father;</p>
 <p><b>28</b> and I will give him the morning star.</p>
-<p><b>29</b> He who has an ear, let him hear what the Spirit says to the assemblies.</p>
+<p><b>29</b> He who has an ear, let him hear what the Spirit says to the assemblies.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 5:1-15</h3>
-<p class="edition">World English Bible</p><p><b>1</b> After these things, there was a feast of the Jews, and Jesus went up to Jerusalem.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 5:1-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 5:1-15</h3><p><b>1</b> After these things, there was a feast of the Jews, and Jesus went up to Jerusalem.</p>
 <p><b>2</b> Now in Jerusalem by the sheep gate, there is a pool, which is called in Hebrew, “Bethesda”, having five porches.</p>
 <p><b>3</b> In these lay a great multitude of those who were sick, blind, lame, or paralyzed, waiting for the moving of the water;</p>
 <p><b>4</b> for an angel went down at certain times into the pool and stirred up the water. Whoever stepped in first after the stirring of the water was healed of whatever disease he had.</p>
@@ -124,13 +134,49 @@
 <p><b>12</b> Then they asked him, “Who is the man who said to you, ‘Take up your mat and walk’?”</p>
 <p><b>13</b> But he who was healed didn’t know who it was, for Jesus had withdrawn, a crowd being in the place.</p>
 <p><b>14</b> Afterward Jesus found him in the temple and said to him, “Behold, you are made well. Sin no more, so that nothing worse happens to you.”</p>
-<p><b>15</b> The man went away, and told the Jews that it was Jesus who had made him well.</p>
+<p><b>15</b> The man went away, and told the Jews that it was Jesus who had made him well.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

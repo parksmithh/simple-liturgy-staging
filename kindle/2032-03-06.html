@@ -7,26 +7,36 @@
   <title>Saturday, March 6, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-03-06">Saturday, March 6, 2032</time></h1>
-<p class="occasion">Week of 3 Lent · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, you know that we have no power in ourselves to help ourselves: Keep us both outwardly in our bodies and inwardly in our souls, that we may be defended from all adversities which may happen to the body, and from all evil thoughts which may assault and hurt the soul; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>87, 90</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>136</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 47:27-48:7</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 10:1-13</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 7:1-23</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2032-03-06">Mar 6, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 3 Lent · Y2</p>
+<img class="icon" src="lit-37-prayer.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 87, 90"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>87, 90</strong></a>
+<a href="#evening" aria-label="Evening Psalms 136"><span class="single">Evening Psalms</span><strong><i>☾</i>136</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 47:27-48:7">Old Testament<strong>Genesis 47:27-48:7</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 10:1-13">New Testament<strong>1 Corinthians 10:1-13</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 7:1-23">Gospel<strong>Mark 7:1-23</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Third Sunday in Lent</span></h2>
+
+<div class="text prayer"><p>Almighty God, you know that we have no power in ourselves to help ourselves: Keep us both outwardly in our bodies and inwardly in our souls, that we may be defended from all adversities which may happen to the body, and from all evil thoughts which may assault and hurt the soul; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>87, 90</h3>
-<p class="edition">World English Bible</p><h3>Psalm 87</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>87, 90</span><span><i>☾</i>136</span></span><span class="one">87, 90</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 87</h3>
 <p><b>1</b> His foundation is in the holy mountains.</p>
 <p><b>2</b> The LORD loves the gates of Zion more than all the dwellings of Jacob.</p>
 <p><b>3</b> Glorious things are spoken about you, city of God. Selah.</p>
@@ -51,13 +61,13 @@
 <p><b>14</b> Satisfy us in the morning with your loving kindness, that we may rejoice and be glad all our days.</p>
 <p><b>15</b> Make us glad for as many days as you have afflicted us, for as many years as we have seen evil.</p>
 <p><b>16</b> Let your work appear to your servants, your glory to their children.</p>
-<p><b>17</b> Let the favor of the Lord our God be on us. Establish the work of our hands for us. Yes, establish the work of our hands.</p>
+<p><b>17</b> Let the favor of the Lord our God be on us. Establish the work of our hands for us. Yes, establish the work of our hands.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>136</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>87, 90</span><span><i>☾</i>136</span></span><span class="one">136</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 136</h3><p><b>1</b> Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
 <p><b>2</b> Give thanks to the God of gods, for his loving kindness endures forever.</p>
 <p><b>3</b> Give thanks to the Lord of lords, for his loving kindness endures forever;</p>
 <p><b>4</b> to him who alone does great wonders, for his loving kindness endures forever;</p>
@@ -82,13 +92,13 @@
 <p><b>23</b> who remembered us in our low estate, for his loving kindness endures forever;</p>
 <p><b>24</b> and has delivered us from our adversaries, for his loving kindness endures forever;</p>
 <p><b>25</b> who gives food to every creature, for his loving kindness endures forever.</p>
-<p><b>26</b> Oh give thanks to the God of heaven, for his loving kindness endures forever.</p>
+<p><b>26</b> Oh give thanks to the God of heaven, for his loving kindness endures forever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 47:27-48:7</h3>
-<p class="edition">World English Bible</p><h3>Genesis 47</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 47:27-48:7</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 47:27-48:7</h3><h3>Genesis 47</h3>
 <p><b>27</b> Israel lived in the land of Egypt, in the land of Goshen; and they got themselves possessions therein, and were fruitful, and multiplied exceedingly.</p>
 <p><b>28</b> Jacob lived in the land of Egypt seventeen years. So the days of Jacob, the years of his life, were one hundred forty-seven years.</p>
 <p><b>29</b> The time came near that Israel must die, and he called his son Joseph, and said to him, “If now I have found favor in your sight, please put your hand under my thigh, and deal kindly and truly with me. Please don’t bury me in Egypt,</p>
@@ -101,13 +111,13 @@
 <p><b>4</b> and said to me, ‘Behold, I will make you fruitful, and multiply you, and I will make of you a company of peoples, and will give this land to your offspring after you for an everlasting possession.’</p>
 <p><b>5</b> Now your two sons, who were born to you in the land of Egypt before I came to you into Egypt, are mine; Ephraim and Manasseh, even as Reuben and Simeon, will be mine.</p>
 <p><b>6</b> Your offspring, whom you become the father of after them, will be yours. They will be called after the name of their brothers in their inheritance.</p>
-<p><b>7</b> As for me, when I came from Paddan, Rachel died beside me in the land of Canaan on the way, when there was still some distance to come to Ephrath, and I buried her there on the way to Ephrath (also called Bethlehem).”</p>
+<p><b>7</b> As for me, when I came from Paddan, Rachel died beside me in the land of Canaan on the way, when there was still some distance to come to Ephrath, and I buried her there on the way to Ephrath (also called Bethlehem).”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 10:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now I would not have you ignorant, brothers, that our fathers were all under the cloud, and all passed through the sea;</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 10:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 10:1-13</h3><p><b>1</b> Now I would not have you ignorant, brothers, that our fathers were all under the cloud, and all passed through the sea;</p>
 <p><b>2</b> and were all baptized into Moses in the cloud and in the sea;</p>
 <p><b>3</b> and all ate the same spiritual food;</p>
 <p><b>4</b> and all drank the same spiritual drink. For they drank of a spiritual rock that followed them, and the rock was Christ.</p>
@@ -119,13 +129,13 @@
 <p><b>10</b> Don’t grumble, as some of them also grumbled, and perished by the destroyer.</p>
 <p><b>11</b> Now all these things happened to them by way of example, and they were written for our admonition, on whom the ends of the ages have come.</p>
 <p><b>12</b> Therefore let him who thinks he stands be careful that he doesn’t fall.</p>
-<p><b>13</b> No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it.</p>
+<p><b>13</b> No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 7:1-23</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Then the Pharisees and some of the scribes gathered together to him, having come from Jerusalem.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 7:1-23</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 7:1-23</h3><p><b>1</b> Then the Pharisees and some of the scribes gathered together to him, having come from Jerusalem.</p>
 <p><b>2</b> Now when they saw some of his disciples eating bread with defiled, that is unwashed, hands, they found fault.</p>
 <p><b>3</b> (For the Pharisees and all the Jews don’t eat unless they wash their hands and forearms, holding to the tradition of the elders.</p>
 <p><b>4</b> They don’t eat when they come from the marketplace unless they bathe themselves, and there are many other things which they have received to hold to: washings of cups, pitchers, bronze vessels, and couches.)</p>
@@ -147,13 +157,49 @@
 <p><b>20</b> He said, “That which proceeds out of the man, that defiles the man.</p>
 <p><b>21</b> For from within, out of the hearts of men, proceed evil thoughts, adulteries, sexual sins, murders, thefts,</p>
 <p><b>22</b> covetings, wickedness, deceit, lustful desires, an evil eye, blasphemy, pride, and foolishness.</p>
-<p><b>23</b> All these evil things come from within and defile the man.”</p>
+<p><b>23</b> All these evil things come from within and defile the man.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Saturday, October 3, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-10-03">Saturday, October 3, 2026</time></h1>
-<p class="occasion">Week of Proper 21 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, you declare your almighty power chiefly in showing mercy and pity: Grant us the fullness of your grace, that we, running to obtain your promises, may become partakers of your heavenly treasure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>107:33-43, 108:1-6(7-13)</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>33</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Hosea 11:1-9</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 22:17-29</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 6:27-38</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2026-10-03">Oct 3, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 21 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 107:33-43, 108:1-6(7-13)"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>107:33-43, 108:1-6(7-13)</strong></a>
+<a href="#evening" aria-label="Evening Psalms 33"><span class="single">Evening Psalms</span><strong><i>☾</i>33</strong></a>
+<a href="#first" aria-label="Old Testament Hosea 11:1-9">Old Testament<strong>Hosea 11:1-9</strong></a>
+<a href="#second" aria-label="New Testament Acts 22:17-29">New Testament<strong>Acts 22:17-29</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 6:27-38">Gospel<strong>Luke 6:27-38</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 21</span></h2>
+
+<div class="text prayer"><p>O God, you declare your almighty power chiefly in showing mercy and pity: Grant us the fullness of your grace, that we, running to obtain your promises, may become partakers of your heavenly treasure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>107:33-43, 108:1-6(7-13)</h3>
-<p class="edition">World English Bible</p><h3>Psalm 107</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>107:33-43, 108:1-6(7-13)</span><span><i>☾</i>33</span></span><span class="one">107:33-43, 108:1-6(7-13)</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 107</h3>
 <p><b>33</b> He turns rivers into a desert, water springs into a thirsty ground,</p>
 <p><b>34</b> and a fruitful land into a salt waste, for the wickedness of those who dwell in it.</p>
 <p><b>35</b> He turns a desert into a pool of water, and a dry land into water springs.</p>
@@ -51,13 +61,13 @@
 <p><b>10</b> Who will bring me into the fortified city? Who will lead me to Edom?</p>
 <p><b>11</b> Haven’t you rejected us, God? You don’t go out, God, with our armies.</p>
 <p><b>12</b> Give us help against the enemy, for the help of man is vain.</p>
-<p><b>13</b> Through God, we will do valiantly, for it is he who will tread down our enemies.</p>
+<p><b>13</b> Through God, we will do valiantly, for it is he who will tread down our enemies.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>33</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Rejoice in the LORD, you righteous! Praise is fitting for the upright.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>107:33-43, 108:1-6(7-13)</span><span><i>☾</i>33</span></span><span class="one">33</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 33</h3><p><b>1</b> Rejoice in the LORD, you righteous! Praise is fitting for the upright.</p>
 <p><b>2</b> Give thanks to the LORD with the lyre. Sing praises to him with the harp of ten strings.</p>
 <p><b>3</b> Sing to him a new song. Play skillfully with a shout of joy!</p>
 <p><b>4</b> For the LORD’s word is right. All his work is done in faithfulness.</p>
@@ -78,13 +88,13 @@
 <p><b>19</b> to deliver their soul from death, to keep them alive in famine.</p>
 <p><b>20</b> Our soul has waited for the LORD. He is our help and our shield.</p>
 <p><b>21</b> For our heart rejoices in him, because we have trusted in his holy name.</p>
-<p><b>22</b> Let your loving kindness be on us, LORD, since we have hoped in you.</p>
+<p><b>22</b> Let your loving kindness be on us, LORD, since we have hoped in you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Hosea 11:1-9</h3>
-<p class="edition">World English Bible</p><p><b>1</b> “When Israel was a child, then I loved him, and called my son out of Egypt.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Hosea 11:1-9</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hosea 11:1-9</h3><p><b>1</b> “When Israel was a child, then I loved him, and called my son out of Egypt.</p>
 <p><b>2</b> They called to them, so they went from them. They sacrificed to the Baals, and burned incense to engraved images.</p>
 <p><b>3</b> Yet I taught Ephraim to walk. I took them by their arms, but they didn’t know that I healed them.</p>
 <p><b>4</b> I drew them with cords of a man, with ties of love; and I was to them like those who lift up the yoke on their necks; and I bent down to him and I fed him.</p>
@@ -92,13 +102,13 @@
 <p><b>6</b> The sword will fall on their cities, and will destroy the bars of their gates, and will put an end to their plans.</p>
 <p><b>7</b> My people are determined to turn from me. Though they call to the Most High, he certainly won’t exalt them.</p>
 <p><b>8</b> “How can I give you up, Ephraim? How can I hand you over, Israel? How can I make you like Admah? How can I make you like Zeboiim? My heart is turned within me, my compassion is aroused.</p>
-<p><b>9</b> I will not execute the fierceness of my anger. I will not return to destroy Ephraim, for I am God, and not man—the Holy One among you. I will not come in wrath.</p>
+<p><b>9</b> I will not execute the fierceness of my anger. I will not return to destroy Ephraim, for I am God, and not man—the Holy One among you. I will not come in wrath.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 22:17-29</h3>
-<p class="edition">World English Bible</p><p><b>17</b> “When I had returned to Jerusalem and while I prayed in the temple, I fell into a trance</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 22:17-29</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 22:17-29</h3><p><b>17</b> “When I had returned to Jerusalem and while I prayed in the temple, I fell into a trance</p>
 <p><b>18</b> and saw him saying to me, ‘Hurry and get out of Jerusalem quickly, because they will not receive testimony concerning me from you.’</p>
 <p><b>19</b> I said, ‘Lord, they themselves know that I imprisoned and beat in every synagogue those who believed in you.</p>
 <p><b>20</b> When the blood of Stephen, your witness, was shed, I also was standing by, consenting to his death, and guarding the cloaks of those who killed him.’</p>
@@ -110,13 +120,13 @@
 <p><b>26</b> When the centurion heard it, he went to the commanding officer and told him, “Watch what you are about to do, for this man is a Roman!”</p>
 <p><b>27</b> The commanding officer came and asked him, “Tell me, are you a Roman?” He said, “Yes.”</p>
 <p><b>28</b> The commanding officer answered, “I bought my citizenship for a great price.” Paul said, “But I was born a Roman.”</p>
-<p><b>29</b> Immediately those who were about to examine him departed from him, and the commanding officer also was afraid when he realized that he was a Roman, because he had bound him.</p>
+<p><b>29</b> Immediately those who were about to examine him departed from him, and the commanding officer also was afraid when he realized that he was a Roman, because he had bound him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 6:27-38</h3>
-<p class="edition">World English Bible</p><p><b>27</b> “But I tell you who hear: love your enemies, do good to those who hate you,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 6:27-38</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 6:27-38</h3><p><b>27</b> “But I tell you who hear: love your enemies, do good to those who hate you,</p>
 <p><b>28</b> bless those who curse you, and pray for those who mistreat you.</p>
 <p><b>29</b> To him who strikes you on the cheek, offer also the other; and from him who takes away your cloak, don’t withhold your coat also.</p>
 <p><b>30</b> Give to everyone who asks you, and don’t ask him who takes away your goods to give them back again.</p>
@@ -127,13 +137,49 @@
 <p><b>35</b> But love your enemies, and do good, and lend, expecting nothing back; and your reward will be great, and you will be children of the Most High; for he is kind toward the unthankful and evil.</p>
 <p><b>36</b> “Therefore be merciful, even as your Father is also merciful.</p>
 <p><b>37</b> Don’t judge, and you won’t be judged. Don’t condemn, and you won’t be condemned. Set free, and you will be set free.</p>
-<p><b>38</b> “Give, and it will be given to you: good measure, pressed down, shaken together, and running over, will be given to you. For with the same measure you measure it will be measured back to you.”</p>
+<p><b>38</b> “Give, and it will be given to you: good measure, pressed down, shaken together, and running over, will be given to you. For with the same measure you measure it will be measured back to you.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

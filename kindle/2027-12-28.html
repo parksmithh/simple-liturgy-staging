@@ -7,26 +7,36 @@
   <title>Tuesday, December 28, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-12-28">Tuesday, December 28, 2027</time></h1>
-<p class="occasion">St. John · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Shed upon your Church, O Lord, the brightness of your light, that we, being illumined by the teaching of your apostle and evangelist John, may so walk in the light of your truth, that at length we may attain to the fullness of eternal life; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>97, 98</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>145</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Proverbs 8:22-30</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 John 5:1-12</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 13:20-35</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span><span class="feast">St. John</span>
+<br><time datetime="2027-12-28">Dec 28, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Christmas and Following · Y2</p>
+<img class="icon" src="saint-24-st-john-the-evangelist.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 97, 98"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>97, 98</strong></a>
+<a href="#evening" aria-label="Evening Psalms 145"><span class="single">Evening Psalms</span><strong><i>☾</i>145</strong></a>
+<a href="#first" aria-label="Old Testament Proverbs 8:22-30">Old Testament<strong>Proverbs 8:22-30</strong></a>
+<a href="#second" aria-label="New Testament 1 John 5:1-12">New Testament<strong>1 John 5:1-12</strong></a>
+<a href="#gospel" aria-label="Gospel John 13:20-35">Gospel<strong>John 13:20-35</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer of St. John</span></h2>
+
+<div class="text prayer"><p>Shed upon your Church, O Lord, the brightness of your light, that we, being illumined by the teaching of your apostle and evangelist John, may so walk in the light of your truth, that at length we may attain to the fullness of eternal life; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>97, 98</h3>
-<p class="edition">World English Bible</p><h3>Psalm 97</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>97, 98</span><span><i>☾</i>145</span></span><span class="one">97, 98</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 97</h3>
 <p><b>1</b> The LORD reigns! Let the earth rejoice! Let the multitude of islands be glad!</p>
 <p><b>2</b> Clouds and darkness are around him. Righteousness and justice are the foundation of his throne.</p>
 <p><b>3</b> A fire goes before him, and burns up his adversaries on every side.</p>
@@ -48,13 +58,13 @@
 <p><b>6</b> With trumpets and sound of the ram’s horn, make a joyful noise before the King, the LORD.</p>
 <p><b>7</b> Let the sea roar with its fullness; the world, and those who dwell therein.</p>
 <p><b>8</b> Let the rivers clap their hands. Let the mountains sing for joy together.</p>
-<p><b>9</b> Let them sing before the LORD, for he comes to judge the earth. He will judge the world with righteousness, and the peoples with equity.</p>
+<p><b>9</b> Let them sing before the LORD, for he comes to judge the earth. He will judge the world with righteousness, and the peoples with equity.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>145</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I will exalt you, my God, the King. I will praise your name forever and ever.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>97, 98</span><span><i>☾</i>145</span></span><span class="one">145</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 145</h3><p><b>1</b> I will exalt you, my God, the King. I will praise your name forever and ever.</p>
 <p><b>2</b> Every day I will praise you. I will extol your name forever and ever.</p>
 <p><b>3</b> Great is the LORD, and greatly to be praised! His greatness is unsearchable.</p>
 <p><b>4</b> One generation will commend your works to another, and will declare your mighty acts.</p>
@@ -74,13 +84,13 @@
 <p><b>18</b> The LORD is near to all those who call on him, to all who call on him in truth.</p>
 <p><b>19</b> He will fulfill the desire of those who fear him. He also will hear their cry, and will save them.</p>
 <p><b>20</b> The LORD preserves all those who love him, but he will destroy all the wicked.</p>
-<p><b>21</b> My mouth will speak the praise of the LORD. Let all flesh bless his holy name forever and ever.</p>
+<p><b>21</b> My mouth will speak the praise of the LORD. Let all flesh bless his holy name forever and ever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Proverbs 8:22-30</h3>
-<p class="edition">World English Bible</p><p><b>22</b> “The LORD possessed me in the beginning of his work, before his deeds of old.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Proverbs 8:22-30</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Proverbs 8:22-30</h3><p><b>22</b> “The LORD possessed me in the beginning of his work, before his deeds of old.</p>
 <p><b>23</b> I was set up from everlasting, from the beginning, before the earth existed.</p>
 <p><b>24</b> When there were no depths, I was born, when there were no springs abounding with water.</p>
 <p><b>25</b> Before the mountains were settled in place, before the hills, I was born;</p>
@@ -88,13 +98,13 @@
 <p><b>27</b> When he established the heavens, I was there. When he set a circle on the surface of the deep,</p>
 <p><b>28</b> when he established the clouds above, when the springs of the deep became strong,</p>
 <p><b>29</b> when he gave to the sea its boundary, that the waters should not violate his commandment, when he marked out the foundations of the earth,</p>
-<p><b>30</b> then I was the craftsman by his side. I was a delight day by day, always rejoicing before him,</p>
+<p><b>30</b> then I was the craftsman by his side. I was a delight day by day, always rejoicing before him,</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 John 5:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Whoever believes that Jesus is the Christ has been born of God. Whoever loves the Father also loves the child who is born of him.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 John 5:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 John 5:1-12</h3><p><b>1</b> Whoever believes that Jesus is the Christ has been born of God. Whoever loves the Father also loves the child who is born of him.</p>
 <p><b>2</b> By this we know that we love the children of God, when we love God and keep his commandments.</p>
 <p><b>3</b> For this is loving God, that we keep his commandments. His commandments are not grievous.</p>
 <p><b>4</b> For whatever is born of God overcomes the world. This is the victory that has overcome the world: your faith.</p>
@@ -105,13 +115,13 @@
 <p><b>9</b> If we receive the witness of men, the witness of God is greater; for this is God’s testimony which he has testified concerning his Son.</p>
 <p><b>10</b> He who believes in the Son of God has the testimony in himself. He who doesn’t believe God has made him a liar, because he has not believed in the testimony that God has given concerning his Son.</p>
 <p><b>11</b> The testimony is this: that God gave to us eternal life, and this life is in his Son.</p>
-<p><b>12</b> He who has the Son has the life. He who doesn’t have God’s Son doesn’t have the life.</p>
+<p><b>12</b> He who has the Son has the life. He who doesn’t have God’s Son doesn’t have the life.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 13:20-35</h3>
-<p class="edition">World English Bible</p><p><b>20</b> Most certainly I tell you, he who receives whomever I send, receives me; and he who receives me, receives him who sent me.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 13:20-35</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 13:20-35</h3><p><b>20</b> Most certainly I tell you, he who receives whomever I send, receives me; and he who receives me, receives him who sent me.”</p>
 <p><b>21</b> When Jesus had said this, he was troubled in spirit, and testified, “Most certainly I tell you that one of you will betray me.”</p>
 <p><b>22</b> The disciples looked at one another, perplexed about whom he spoke.</p>
 <p><b>23</b> One of his disciples, whom Jesus loved, was at the table, leaning against Jesus’ chest.</p>
@@ -126,13 +136,49 @@
 <p><b>32</b> If God has been glorified in him, God will also glorify him in himself, and he will glorify him immediately.</p>
 <p><b>33</b> Little children, I will be with you a little while longer. You will seek me, and as I said to the Jews, ‘Where I am going, you can’t come,’ so now I tell you.</p>
 <p><b>34</b> A new commandment I give to you, that you love one another. Just as I have loved you, you also love one another.</p>
-<p><b>35</b> By this everyone will know that you are my disciples, if you have love for one another.”</p>
+<p><b>35</b> By this everyone will know that you are my disciples, if you have love for one another.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Thursday, August 30, 2035 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2035-08-30">Thursday, August 30, 2035</time></h1>
-<p class="occasion">Week of Proper 16 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Grant, O merciful God, that your Church, being gathered together in unity by your Holy Spirit, may show forth your power among all peoples, to the glory of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>18:1-20</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>18:21-50</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Kings 3:16-28</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 27:27-44</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 14:12-26</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2035-08-30">Aug 30, 2035</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 16 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 18:1-20"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>18:1-20</strong></a>
+<a href="#evening" aria-label="Evening Psalms 18:21-50"><span class="single">Evening Psalms</span><strong><i>☾</i>18:21-50</strong></a>
+<a href="#first" aria-label="Old Testament 1 Kings 3:16-28">Old Testament<strong>1 Kings 3:16-28</strong></a>
+<a href="#second" aria-label="New Testament Acts 27:27-44">New Testament<strong>Acts 27:27-44</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 14:12-26">Gospel<strong>Mark 14:12-26</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 16</span></h2>
+
+<div class="text prayer"><p>Grant, O merciful God, that your Church, being gathered together in unity by your Holy Spirit, may show forth your power among all peoples, to the glory of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>18:1-20</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I love you, LORD, my strength.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>18:1-20</span><span><i>☾</i>18:21-50</span></span><span class="one">18:1-20</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 18:1-20</h3><p><b>1</b> I love you, LORD, my strength.</p>
 <p><b>2</b> The LORD is my rock, my fortress, and my deliverer; my God, my rock, in whom I take refuge; my shield, and the horn of my salvation, my high tower.</p>
 <p><b>3</b> I call on the LORD, who is worthy to be praised; and I am saved from my enemies.</p>
 <p><b>4</b> The cords of death surrounded me. The floods of ungodliness made me afraid.</p>
@@ -45,13 +55,13 @@
 <p><b>17</b> He delivered me from my strong enemy, from those who hated me; for they were too mighty for me.</p>
 <p><b>18</b> They came on me in the day of my calamity, but the LORD was my support.</p>
 <p><b>19</b> He brought me out also into a large place. He delivered me, because he delighted in me.</p>
-<p><b>20</b> The LORD has rewarded me according to my righteousness. According to the cleanness of my hands, he has recompensed me.</p>
+<p><b>20</b> The LORD has rewarded me according to my righteousness. According to the cleanness of my hands, he has recompensed me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>18:21-50</h3>
-<p class="edition">World English Bible</p><p><b>21</b> For I have kept the ways of the LORD, and have not wickedly departed from my God.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>18:1-20</span><span><i>☾</i>18:21-50</span></span><span class="one">18:21-50</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 18:21-50</h3><p><b>21</b> For I have kept the ways of the LORD, and have not wickedly departed from my God.</p>
 <p><b>22</b> For all his ordinances were before me. I didn’t put away his statutes from me.</p>
 <p><b>23</b> I was also blameless with him. I kept myself from my iniquity.</p>
 <p><b>24</b> Therefore the LORD has rewarded me according to my righteousness, according to the cleanness of my hands in his eyesight.</p>
@@ -80,13 +90,13 @@
 <p><b>47</b> even the God who executes vengeance for me, and subdues peoples under me.</p>
 <p><b>48</b> He rescues me from my enemies. Yes, you lift me up above those who rise up against me. You deliver me from the violent man.</p>
 <p><b>49</b> Therefore I will give thanks to you, LORD, among the nations, and will sing praises to your name.</p>
-<p><b>50</b> He gives great deliverance to his king, and shows loving kindness to his anointed, to David and to his offspring, forever more.</p>
+<p><b>50</b> He gives great deliverance to his king, and shows loving kindness to his anointed, to David and to his offspring, forever more.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Kings 3:16-28</h3>
-<p class="edition">World English Bible</p><p><b>16</b> Then two women who were prostitutes came to the king, and stood before him.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Kings 3:16-28</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Kings 3:16-28</h3><p><b>16</b> Then two women who were prostitutes came to the king, and stood before him.</p>
 <p><b>17</b> The one woman said, “Oh, my lord, I and this woman dwell in one house. I delivered a child with her in the house.</p>
 <p><b>18</b> The third day after I delivered, this woman delivered also. We were together. There was no stranger with us in the house, just us two in the house.</p>
 <p><b>19</b> This woman’s child died in the night, because she lay on it.</p>
@@ -98,13 +108,13 @@
 <p><b>25</b> The king said, “Divide the living child in two, and give half to the one, and half to the other.”</p>
 <p><b>26</b> Then the woman whose the living child was spoke to the king, for her heart yearned over her son, and she said, “Oh, my lord, give her the living child, and in no way kill him!” But the other said, “He shall be neither mine nor yours. Divide him.”</p>
 <p><b>27</b> Then the king answered, “Give the first woman the living child, and definitely do not kill him. She is his mother.”</p>
-<p><b>28</b> All Israel heard of the judgment which the king had judged; and they feared the king, for they saw that the wisdom of God was in him to do justice.</p>
+<p><b>28</b> All Israel heard of the judgment which the king had judged; and they feared the king, for they saw that the wisdom of God was in him to do justice.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 27:27-44</h3>
-<p class="edition">World English Bible</p><p><b>27</b> But when the fourteenth night had come, as we were driven back and forth in the Adriatic Sea, about midnight the sailors surmised that they were drawing near to some land.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 27:27-44</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 27:27-44</h3><p><b>27</b> But when the fourteenth night had come, as we were driven back and forth in the Adriatic Sea, about midnight the sailors surmised that they were drawing near to some land.</p>
 <p><b>28</b> They took soundings and found twenty fathoms. After a little while, they took soundings again, and found fifteen fathoms.</p>
 <p><b>29</b> Fearing that we would run aground on rocky ground, they let go four anchors from the stern, and wished for daylight.</p>
 <p><b>30</b> As the sailors were trying to flee out of the ship and had lowered the boat into the sea, pretending that they would lay out anchors from the bow,</p>
@@ -121,13 +131,13 @@
 <p><b>41</b> But coming to a place where two seas met, they ran the vessel aground. The bow struck and remained immovable, but the stern began to break up by the violence of the waves.</p>
 <p><b>42</b> The soldiers’ counsel was to kill the prisoners, so that none of them would swim out and escape.</p>
 <p><b>43</b> But the centurion, desiring to save Paul, stopped them from their purpose, and commanded that those who could swim should throw themselves overboard first to go toward the land;</p>
-<p><b>44</b> and the rest should follow, some on planks and some on other things from the ship. So they all escaped safely to the land.</p>
+<p><b>44</b> and the rest should follow, some on planks and some on other things from the ship. So they all escaped safely to the land.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 14:12-26</h3>
-<p class="edition">World English Bible</p><p><b>12</b> On the first day of unleavened bread, when they sacrificed the Passover, his disciples asked him, “Where do you want us to go and prepare that you may eat the Passover?”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 14:12-26</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 14:12-26</h3><p><b>12</b> On the first day of unleavened bread, when they sacrificed the Passover, his disciples asked him, “Where do you want us to go and prepare that you may eat the Passover?”</p>
 <p><b>13</b> He sent two of his disciples and said to them, “Go into the city, and there a man carrying a pitcher of water will meet you. Follow him,</p>
 <p><b>14</b> and wherever he enters in, tell the master of the house, ‘The Teacher says, “Where is the guest room, where I may eat the Passover with my disciples?”’</p>
 <p><b>15</b> He will himself show you a large upper room furnished and ready. Get ready for us there.”</p>
@@ -141,13 +151,49 @@
 <p><b>23</b> He took the cup, and when he had given thanks, he gave to them. They all drank of it.</p>
 <p><b>24</b> He said to them, “This is my blood of the new covenant, which is poured out for many.</p>
 <p><b>25</b> Most certainly I tell you, I will no more drink of the fruit of the vine until that day when I drink it anew in God’s Kingdom.”</p>
-<p><b>26</b> When they had sung a hymn, they went out to the Mount of Olives.</p>
+<p><b>26</b> When they had sung a hymn, they went out to the Mount of Olives.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

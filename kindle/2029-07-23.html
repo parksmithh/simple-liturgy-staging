@@ -7,26 +7,36 @@
   <title>Monday, July 23, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-07-23">Monday, July 23, 2029</time></h1>
-<p class="occasion">St. Mary Magdalene · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, whose blessed Son restored Mary Magdalene to health of body and of mind, and called her to be a witness of his resurrection: Mercifully grant that by your grace we may be healed from all our infirmities and know you in the power of his unending life; who with you and the Holy Spirit lives and reigns, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>116</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>30, 149</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Zephaniah 3:14-20</strong></a>
-<a href="#second"><span>New Testament</span> <strong>2 Corinthians 1:3-7</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 15:47-16:7</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span><span class="feast">St. Mary Magdalene</span>
+<br><time datetime="2029-07-23">Jul 23, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 11 · Y1</p>
+<img class="icon" src="saint-26-st-mary-magdalene.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 116"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>116</strong></a>
+<a href="#evening" aria-label="Evening Psalms 30, 149"><span class="single">Evening Psalms</span><strong><i>☾</i>30, 149</strong></a>
+<a href="#first" aria-label="Old Testament Zephaniah 3:14-20">Old Testament<strong>Zephaniah 3:14-20</strong></a>
+<a href="#second" aria-label="New Testament 2 Corinthians 1:3-7">New Testament<strong>2 Corinthians 1:3-7</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 15:47-16:7">Gospel<strong>Mark 15:47-16:7</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer of St. Mary Magdalene</span></h2>
+
+<div class="text prayer"><p>Almighty God, whose blessed Son restored Mary Magdalene to health of body and of mind, and called her to be a witness of his resurrection: Mercifully grant that by your grace we may be healed from all our infirmities and know you in the power of his unending life; who with you and the Holy Spirit lives and reigns, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>116</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I love the LORD, because he listens to my voice, and my cries for mercy.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>116</span><span><i>☾</i>30, 149</span></span><span class="one">116</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 116</h3><p><b>1</b> I love the LORD, because he listens to my voice, and my cries for mercy.</p>
 <p><b>2</b> Because he has turned his ear to me, therefore I will call on him as long as I live.</p>
 <p><b>3</b> The cords of death surrounded me, the pains of Sheol got a hold of me. I found trouble and sorrow.</p>
 <p><b>4</b> Then I called on the LORD’s name: “LORD, I beg you, deliver my soul.”</p>
@@ -44,13 +54,13 @@
 <p><b>16</b> LORD, truly I am your servant. I am your servant, the son of your servant girl. You have freed me from my chains.</p>
 <p><b>17</b> I will offer to you the sacrifice of thanksgiving, and will call on the LORD’s name.</p>
 <p><b>18</b> I will pay my vows to the LORD, yes, in the presence of all his people,</p>
-<p><b>19</b> in the courts of the LORD’s house, in the middle of you, Jerusalem. Praise the LORD!</p>
+<p><b>19</b> in the courts of the LORD’s house, in the middle of you, Jerusalem. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>30, 149</h3>
-<p class="edition">World English Bible</p><h3>Psalm 30</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>116</span><span><i>☾</i>30, 149</span></span><span class="one">30, 149</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 30</h3>
 <p><b>1</b> I will extol you, LORD, for you have raised me up, and have not made my foes to rejoice over me.</p>
 <p><b>2</b> LORD my God, I cried to you, and you have healed me.</p>
 <p><b>3</b> LORD, you have brought up my soul from Sheol. You have kept me alive, that I should not go down to the pit.</p>
@@ -72,35 +82,35 @@
 <p><b>6</b> May the high praises of God be in their mouths, and a two-edged sword in their hand,</p>
 <p><b>7</b> to execute vengeance on the nations, and punishments on the peoples;</p>
 <p><b>8</b> to bind their kings with chains, and their nobles with fetters of iron;</p>
-<p><b>9</b> to execute on them the written judgment. All his saints have this honor. Praise the LORD!</p>
+<p><b>9</b> to execute on them the written judgment. All his saints have this honor. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Zephaniah 3:14-20</h3>
-<p class="edition">World English Bible</p><p><b>14</b> Sing, daughter of Zion! Shout, Israel! Be glad and rejoice with all your heart, daughter of Jerusalem.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Zephaniah 3:14-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Zephaniah 3:14-20</h3><p><b>14</b> Sing, daughter of Zion! Shout, Israel! Be glad and rejoice with all your heart, daughter of Jerusalem.</p>
 <p><b>15</b> The LORD has taken away your judgments. He has thrown out your enemy. The King of Israel, the LORD, is among you. You will not be afraid of evil any more.</p>
 <p><b>16</b> In that day, it will be said to Jerusalem, “Don’t be afraid, Zion. Don’t let your hands be weak.”</p>
 <p><b>17</b> The LORD, your God, is among you, a mighty one who will save. He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing.</p>
 <p><b>18</b> I will remove those who grieve about the appointed feasts from you. They are a burden and a reproach to you.</p>
 <p><b>19</b> Behold, at that time I will deal with all those who afflict you; and I will save those who are lame and gather those who were driven away. I will give them praise and honor, whose shame has been in all the earth.</p>
-<p><b>20</b> At that time I will bring you in, and at that time I will gather you; for I will give you honor and praise among all the peoples of the earth when I restore your fortunes before your eyes, says the LORD.</p>
+<p><b>20</b> At that time I will bring you in, and at that time I will gather you; for I will give you honor and praise among all the peoples of the earth when I restore your fortunes before your eyes, says the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>2 Corinthians 1:3-7</h3>
-<p class="edition">World English Bible</p><p><b>3</b> Blessed be the God and Father of our Lord Jesus Christ, the Father of mercies and God of all comfort,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">2 Corinthians 1:3-7</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Corinthians 1:3-7</h3><p><b>3</b> Blessed be the God and Father of our Lord Jesus Christ, the Father of mercies and God of all comfort,</p>
 <p><b>4</b> who comforts us in all our affliction, that we may be able to comfort those who are in any affliction, through the comfort with which we ourselves are comforted by God.</p>
 <p><b>5</b> For as the sufferings of Christ abound to us, even so our comfort also abounds through Christ.</p>
 <p><b>6</b> But if we are afflicted, it is for your comfort and salvation. If we are comforted, it is for your comfort, which produces in you the patient enduring of the same sufferings which we also suffer.</p>
-<p><b>7</b> Our hope for you is steadfast, knowing that, since you are partakers of the sufferings, so you are also of the comfort.</p>
+<p><b>7</b> Our hope for you is steadfast, knowing that, since you are partakers of the sufferings, so you are also of the comfort.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 15:47-16:7</h3>
-<p class="edition">World English Bible</p><h3>Mark 15</h3>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 15:47-16:7</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 15:47-16:7</h3><h3>Mark 15</h3>
 <p><b>47</b> Mary Magdalene and Mary the mother of Joses, saw where he was laid.</p>
 <h3>Mark 16</h3>
 <p><b>1</b> When the Sabbath was past, Mary Magdalene, and Mary the mother of James, and Salome bought spices, that they might come and anoint him.</p>
@@ -109,13 +119,49 @@
 <p><b>4</b> for it was very big. Looking up, they saw that the stone was rolled back.</p>
 <p><b>5</b> Entering into the tomb, they saw a young man sitting on the right side, dressed in a white robe; and they were amazed.</p>
 <p><b>6</b> He said to them, “Don’t be amazed. You seek Jesus, the Nazarene, who has been crucified. He has risen! He is not here. See the place where they laid him!</p>
-<p><b>7</b> But go, tell his disciples and Peter, ‘He goes before you into Galilee. There you will see him, as he said to you.’”</p>
+<p><b>7</b> But go, tell his disciples and Peter, ‘He goes before you into Galilee. There you will see him, as he said to you.’”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Tuesday, September 4, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-09-04">Tuesday, September 4, 2029</time></h1>
-<p class="occasion">Week of Proper 17 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Lord of all power and might, the author and giver of all good things: Graft in our hearts the love of your Name; increase in us true religion; nourish us with all goodness; and bring forth in us the fruit of good works; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>26, 28</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>36, 39</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Kings 8:65-9:9</strong></a>
-<a href="#second"><span>New Testament</span> <strong>James 2:14-26</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 14:66-72</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2029-09-04">Sep 4, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 17 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 26, 28"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>26, 28</strong></a>
+<a href="#evening" aria-label="Evening Psalms 36, 39"><span class="single">Evening Psalms</span><strong><i>☾</i>36, 39</strong></a>
+<a href="#first" aria-label="Old Testament 1 Kings 8:65-9:9">Old Testament<strong>1 Kings 8:65-9:9</strong></a>
+<a href="#second" aria-label="New Testament James 2:14-26">New Testament<strong>James 2:14-26</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 14:66-72">Gospel<strong>Mark 14:66-72</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 17</span></h2>
+
+<div class="text prayer"><p>Lord of all power and might, the author and giver of all good things: Graft in our hearts the love of your Name; increase in us true religion; nourish us with all goodness; and bring forth in us the fruit of good works; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>26, 28</h3>
-<p class="edition">World English Bible</p><h3>Psalm 26</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>26, 28</span><span><i>☾</i>36, 39</span></span><span class="one">26, 28</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 26</h3>
 <p><b>1</b> Judge me, LORD, for I have walked in my integrity. I have trusted also in the LORD without wavering.</p>
 <p><b>2</b> Examine me, LORD, and prove me. Try my heart and my mind.</p>
 <p><b>3</b> For your loving kindness is before my eyes. I have walked in your truth.</p>
@@ -48,13 +58,13 @@
 <p><b>6</b> Blessed be the LORD, because he has heard the voice of my petitions.</p>
 <p><b>7</b> The LORD is my strength and my shield. My heart has trusted in him, and I am helped. Therefore my heart greatly rejoices. With my song I will thank him.</p>
 <p><b>8</b> The LORD is their strength. He is a stronghold of salvation to his anointed.</p>
-<p><b>9</b> Save your people, and bless your inheritance. Be their shepherd also, and bear them up forever.</p>
+<p><b>9</b> Save your people, and bless your inheritance. Be their shepherd also, and bear them up forever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>36, 39</h3>
-<p class="edition">World English Bible</p><h3>Psalm 36</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>26, 28</span><span><i>☾</i>36, 39</span></span><span class="one">36, 39</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 36</h3>
 <p><b>1</b> A revelation is within my heart about the disobedience of the wicked: There is no fear of God before his eyes.</p>
 <p><b>2</b> For he flatters himself in his own eyes, too much to detect and hate his sin.</p>
 <p><b>3</b> The words of his mouth are iniquity and deceit. He has ceased to be wise and to do good.</p>
@@ -80,13 +90,13 @@
 <p><b>10</b> Remove your scourge away from me. I am overcome by the blow of your hand.</p>
 <p><b>11</b> When you rebuke and correct man for iniquity, you consume his wealth like a moth. Surely every man is but a breath.” Selah.</p>
 <p><b>12</b> “Hear my prayer, LORD, and give ear to my cry. Don’t be silent at my tears. For I am a stranger with you, a foreigner, as all my fathers were.</p>
-<p><b>13</b> Oh spare me, that I may recover strength, before I go away and exist no more.”</p>
+<p><b>13</b> Oh spare me, that I may recover strength, before I go away and exist no more.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Kings 8:65-9:9</h3>
-<p class="edition">World English Bible</p><h3>1 Kings 8</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Kings 8:65-9:9</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Kings 8:65-9:9</h3><h3>1 Kings 8</h3>
 <p><b>65</b> So Solomon held the feast at that time, and all Israel with him, a great assembly, from the entrance of Hamath to the brook of Egypt, before the LORD our God, seven days and seven more days, even fourteen days.</p>
 <p><b>66</b> On the eighth day he sent the people away; and they blessed the king, and went to their tents joyful and glad in their hearts for all the goodness that the LORD had shown to David his servant, and to Israel his people.</p>
 <h3>1 Kings 9</h3>
@@ -98,13 +108,13 @@
 <p><b>6</b> But if you turn away from following me, you or your children, and not keep my commandments and my statutes which I have set before you, but go and serve other gods and worship them,</p>
 <p><b>7</b> then I will cut off Israel out of the land which I have given them; and I will cast this house, which I have made holy for my name, out of my sight; and Israel will be a proverb and a byword among all peoples.</p>
 <p><b>8</b> Though this house is so high, yet everyone who passes by it will be astonished and hiss; and they will say, ‘Why has the LORD done this to this land and to this house?’</p>
-<p><b>9</b> and they will answer, ‘Because they abandoned the LORD their God, who brought their fathers out of the land of Egypt, and embraced other gods, and worshiped them, and served them. Therefore the LORD has brought all this evil on them.’”</p>
+<p><b>9</b> and they will answer, ‘Because they abandoned the LORD their God, who brought their fathers out of the land of Egypt, and embraced other gods, and worshiped them, and served them. Therefore the LORD has brought all this evil on them.’”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>James 2:14-26</h3>
-<p class="edition">World English Bible</p><p><b>14</b> What good is it, my brothers, if a man says he has faith, but has no works? Can faith save him?</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">James 2:14-26</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">James 2:14-26</h3><p><b>14</b> What good is it, my brothers, if a man says he has faith, but has no works? Can faith save him?</p>
 <p><b>15</b> And if a brother or sister is naked and in lack of daily food,</p>
 <p><b>16</b> and one of you tells them, “Go in peace. Be warmed and filled;” yet you didn’t give them the things the body needs, what good is it?</p>
 <p><b>17</b> Even so faith, if it has no works, is dead in itself.</p>
@@ -116,25 +126,61 @@
 <p><b>23</b> So the Scripture was fulfilled which says, “Abraham believed God, and it was accounted to him as righteousness,” and he was called the friend of God.</p>
 <p><b>24</b> You see then that by works a man is justified, and not only by faith.</p>
 <p><b>25</b> In the same way, wasn’t Rahab the prostitute also justified by works when she received the messengers and sent them out another way?</p>
-<p><b>26</b> For as the body apart from the spirit is dead, even so faith apart from works is dead.</p>
+<p><b>26</b> For as the body apart from the spirit is dead, even so faith apart from works is dead.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 14:66-72</h3>
-<p class="edition">World English Bible</p><p><b>66</b> As Peter was in the courtyard below, one of the maids of the high priest came,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 14:66-72</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 14:66-72</h3><p><b>66</b> As Peter was in the courtyard below, one of the maids of the high priest came,</p>
 <p><b>67</b> and seeing Peter warming himself, she looked at him and said, “You were also with the Nazarene, Jesus!”</p>
 <p><b>68</b> But he denied it, saying, “I neither know nor understand what you are saying.” He went out on the porch, and the rooster crowed.</p>
 <p><b>69</b> The maid saw him and began again to tell those who stood by, “This is one of them.”</p>
 <p><b>70</b> But he again denied it. After a little while again those who stood by said to Peter, “You truly are one of them, for you are a Galilean, and your speech shows it.”</p>
 <p><b>71</b> But he began to curse and to swear, “I don’t know this man of whom you speak!”</p>
-<p><b>72</b> The rooster crowed the second time. Peter remembered the words that Jesus said to him, “Before the rooster crows twice, you will deny me three times.” When he thought about that, he wept.</p>
+<p><b>72</b> The rooster crowed the second time. Peter remembered the words that Jesus said to him, “Before the rooster crows twice, you will deny me three times.” When he thought about that, he wept.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

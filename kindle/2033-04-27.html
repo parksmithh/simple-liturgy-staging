@@ -7,26 +7,36 @@
   <title>Wednesday, April 27, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-04-27">Wednesday, April 27, 2033</time></h1>
-<p class="occasion">Week of 2 Easter · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, who in the Paschal mystery established the new covenant of reconciliation: Grant that all who have been reborn into the fellowship of Christ's Body may show forth in their lives what they profess by their faith; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:1-24</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>12, 13, 14</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Daniel 2:17-30</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 John 2:12-17</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 17:20-26</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2033-04-27">Apr 27, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 2 Easter · Y1</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:1-24"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:1-24</strong></a>
+<a href="#evening" aria-label="Evening Psalms 12, 13, 14"><span class="single">Evening Psalms</span><strong><i>☾</i>12, 13, 14</strong></a>
+<a href="#first" aria-label="Old Testament Daniel 2:17-30">Old Testament<strong>Daniel 2:17-30</strong></a>
+<a href="#second" aria-label="New Testament 1 John 2:12-17">New Testament<strong>1 John 2:12-17</strong></a>
+<a href="#gospel" aria-label="Gospel John 17:20-26">Gospel<strong>John 17:20-26</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Second Sunday of Easter</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, who in the Paschal mystery established the new covenant of reconciliation: Grant that all who have been reborn into the fellowship of Christ's Body may show forth in their lives what they profess by their faith; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:1-24</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Blessed are those whose ways are blameless, who walk according to the LORD’s law.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:1-24</span><span><i>☾</i>12, 13, 14</span></span><span class="one">119:1-24</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:1-24</h3><p><b>1</b> Blessed are those whose ways are blameless, who walk according to the LORD’s law.</p>
 <p><b>2</b> Blessed are those who keep his statutes, who seek him with their whole heart.</p>
 <p><b>3</b> Yes, they do nothing wrong. They walk in his ways.</p>
 <p><b>4</b> You have commanded your precepts, that we should fully obey them.</p>
@@ -49,13 +59,13 @@
 <p><b>21</b> You have rebuked the proud who are cursed, who wander from your commandments.</p>
 <p><b>22</b> Take reproach and contempt away from me, for I have kept your statutes.</p>
 <p><b>23</b> Though princes sit and slander me, your servant will meditate on your statutes.</p>
-<p><b>24</b> Indeed your statutes are my delight, and my counselors.</p>
+<p><b>24</b> Indeed your statutes are my delight, and my counselors.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>12, 13, 14</h3>
-<p class="edition">World English Bible</p><h3>Psalm 12</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:1-24</span><span><i>☾</i>12, 13, 14</span></span><span class="one">12, 13, 14</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 12</h3>
 <p><b>1</b> Help, LORD; for the godly man ceases. For the faithful fail from among the children of men.</p>
 <p><b>2</b> Everyone lies to his neighbor. They speak with flattering lips, and with a double heart.</p>
 <p><b>3</b> May the LORD cut off all flattering lips, and the tongue that boasts,</p>
@@ -78,13 +88,13 @@
 <p><b>4</b> Have all the workers of iniquity no knowledge, who eat up my people as they eat bread, and don’t call on the LORD?</p>
 <p><b>5</b> There they were in great fear, for God is in the generation of the righteous.</p>
 <p><b>6</b> You frustrate the plan of the poor, because the LORD is his refuge.</p>
-<p><b>7</b> Oh that the salvation of Israel would come out of Zion! When the LORD restores the fortunes of his people, then Jacob shall rejoice, and Israel shall be glad.</p>
+<p><b>7</b> Oh that the salvation of Israel would come out of Zion! When the LORD restores the fortunes of his people, then Jacob shall rejoice, and Israel shall be glad.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Daniel 2:17-30</h3>
-<p class="edition">World English Bible</p><p><b>17</b> Then Daniel went to his house and made the thing known to Hananiah, Mishael, and Azariah, his companions:</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Daniel 2:17-30</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Daniel 2:17-30</h3><p><b>17</b> Then Daniel went to his house and made the thing known to Hananiah, Mishael, and Azariah, his companions:</p>
 <p><b>18</b> that they would desire mercies of the God of heaven concerning this secret, that Daniel and his companions would not perish with the rest of the wise men of Babylon.</p>
 <p><b>19</b> Then the secret was revealed to Daniel in a vision of the night. Then Daniel blessed the God of heaven.</p>
 <p><b>20</b> Daniel answered, “Blessed be the name of God forever and ever; for wisdom and might are his.</p>
@@ -97,36 +107,72 @@
 <p><b>27</b> Daniel answered before the king, and said, “The secret which the king has demanded can’t be shown to the king by wise men, enchanters, magicians, or soothsayers;</p>
 <p><b>28</b> but there is a God in heaven who reveals secrets, and he has made known to King Nebuchadnezzar what will be in the latter days. Your dream and the visions of your head on your bed are these:</p>
 <p><b>29</b> “As for you, O king, your thoughts came on your bed, what should happen hereafter; and he who reveals secrets has made known to you what will happen.</p>
-<p><b>30</b> But as for me, this secret is not revealed to me for any wisdom that I have more than any living, but to the intent that the interpretation may be made known to the king, and that you may know the thoughts of your heart.</p>
+<p><b>30</b> But as for me, this secret is not revealed to me for any wisdom that I have more than any living, but to the intent that the interpretation may be made known to the king, and that you may know the thoughts of your heart.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 John 2:12-17</h3>
-<p class="edition">World English Bible</p><p><b>12</b> I write to you, little children, because your sins are forgiven you for his name’s sake.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 John 2:12-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 John 2:12-17</h3><p><b>12</b> I write to you, little children, because your sins are forgiven you for his name’s sake.</p>
 <p><b>13</b> I write to you, fathers, because you know him who is from the beginning. I write to you, young men, because you have overcome the evil one. I write to you, little children, because you know the Father.</p>
 <p><b>14</b> I have written to you, fathers, because you know him who is from the beginning. I have written to you, young men, because you are strong, and the word of God remains in you, and you have overcome the evil one.</p>
 <p><b>15</b> Don’t love the world or the things that are in the world. If anyone loves the world, the Father’s love isn’t in him.</p>
 <p><b>16</b> For all that is in the world—the lust of the flesh, the lust of the eyes, and the pride of life—isn’t the Father’s, but is the world’s.</p>
-<p><b>17</b> The world is passing away with its lusts, but he who does God’s will remains forever.</p>
+<p><b>17</b> The world is passing away with its lusts, but he who does God’s will remains forever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 17:20-26</h3>
-<p class="edition">World English Bible</p><p><b>20</b> “Not for these only do I pray, but for those also who will believe in me through their word,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 17:20-26</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 17:20-26</h3><p><b>20</b> “Not for these only do I pray, but for those also who will believe in me through their word,</p>
 <p><b>21</b> that they may all be one; even as you, Father, are in me, and I in you, that they also may be one in us; that the world may believe that you sent me.</p>
 <p><b>22</b> The glory which you have given me, I have given to them, that they may be one, even as we are one,</p>
 <p><b>23</b> I in them, and you in me, that they may be perfected into one, that the world may know that you sent me and loved them, even as you loved me.</p>
 <p><b>24</b> Father, I desire that they also whom you have given me be with me where I am, that they may see my glory which you have given me, for you loved me before the foundation of the world.</p>
 <p><b>25</b> Righteous Father, the world hasn’t known you, but I knew you; and these knew that you sent me.</p>
-<p><b>26</b> I made known to them your name, and will make it known; that the love with which you loved me may be in them, and I in them.”</p>
+<p><b>26</b> I made known to them your name, and will make it known; that the love with which you loved me may be in them, and I in them.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

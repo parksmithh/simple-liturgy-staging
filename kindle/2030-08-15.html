@@ -7,26 +7,36 @@
   <title>Thursday, August 15, 2030 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2030-08-15">Thursday, August 15, 2030</time></h1>
-<p class="occasion">St. Mary the Virgin · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, you have taken to yourself the blessed Virgin Mary, mother of your incarnate Son: Grant that we, who have been redeemed by his blood, may share with her the glory of your eternal kingdom; through Jesus Christ our Lord, who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>113, 115</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>45, or 138, 149</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Samuel 2:1-10</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 1:6-14</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 2:1-12</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span><span class="feast">St. Mary the Virgin</span>
+<br><time datetime="2030-08-15">Aug 15, 2030</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 14 · Y2</p>
+<img class="icon" src="saint-03-st-mary.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 113, 115"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>113, 115</strong></a>
+<a href="#evening" aria-label="Evening Psalms 45, or 138, 149"><span class="single">Evening Psalms</span><strong><i>☾</i>45, or 138, 149</strong></a>
+<a href="#first" aria-label="Old Testament 1 Samuel 2:1-10">Old Testament<strong>1 Samuel 2:1-10</strong></a>
+<a href="#second" aria-label="New Testament Acts 1:6-14">New Testament<strong>Acts 1:6-14</strong></a>
+<a href="#gospel" aria-label="Gospel John 2:1-12">Gospel<strong>John 2:1-12</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer of St. Mary the Virgin</span></h2>
+
+<div class="text prayer"><p>O God, you have taken to yourself the blessed Virgin Mary, mother of your incarnate Son: Grant that we, who have been redeemed by his blood, may share with her the glory of your eternal kingdom; through Jesus Christ our Lord, who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>113, 115</h3>
-<p class="edition">World English Bible</p><h3>Psalm 113</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>113, 115</span><span><i>☾</i>45, or 138, 149</span></span><span class="one">113, 115</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 113</h3>
 <p><b>1</b> Praise the LORD! Praise, you servants of the LORD, praise the LORD’s name.</p>
 <p><b>2</b> Blessed be the LORD’s name, from this time forward and forever more.</p>
 <p><b>3</b> From the rising of the sun to its going down, the LORD’s name is to be praised.</p>
@@ -54,13 +64,13 @@
 <p><b>15</b> Blessed are you by the LORD, who made heaven and earth.</p>
 <p><b>16</b> The heavens are the LORD’s heavens, but he has given the earth to the children of men.</p>
 <p><b>17</b> The dead don’t praise the LORD, nor any who go down into silence,</p>
-<p><b>18</b> but we will bless the LORD, from this time forward and forever more. Praise the LORD!</p>
+<p><b>18</b> but we will bless the LORD, from this time forward and forever more. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>45, or 138, 149</h3>
-<p class="edition">World English Bible</p><h3>Psalm 45</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>113, 115</span><span><i>☾</i>45, or 138, 149</span></span><span class="one">45, or 138, 149</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 45</h3>
 <p><b>1</b> My heart overflows with a noble theme. I recite my verses for the king. My tongue is like the pen of a skillful writer.</p>
 <p><b>2</b> You are the most excellent of the sons of men. Grace has anointed your lips, therefore God has blessed you forever.</p>
 <p><b>3</b> Strap your sword on your thigh, O mighty one, in your splendor and your majesty.</p>
@@ -87,13 +97,13 @@
 <p><b>6</b> May the high praises of God be in their mouths, and a two-edged sword in their hand,</p>
 <p><b>7</b> to execute vengeance on the nations, and punishments on the peoples;</p>
 <p><b>8</b> to bind their kings with chains, and their nobles with fetters of iron;</p>
-<p><b>9</b> to execute on them the written judgment. All his saints have this honor. Praise the LORD!</p>
+<p><b>9</b> to execute on them the written judgment. All his saints have this honor. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Samuel 2:1-10</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Hannah prayed, and said, “My heart exults in the LORD! My horn is exalted in the LORD. My mouth is enlarged over my enemies, because I rejoice in your salvation.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Samuel 2:1-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Samuel 2:1-10</h3><p><b>1</b> Hannah prayed, and said, “My heart exults in the LORD! My horn is exalted in the LORD. My mouth is enlarged over my enemies, because I rejoice in your salvation.</p>
 <p><b>2</b> There is no one as holy as the LORD, for there is no one besides you, nor is there any rock like our God.</p>
 <p><b>3</b> “Don’t keep talking so exceedingly proudly. Don’t let arrogance come out of your mouth, for the LORD is a God of knowledge. By him actions are weighed.</p>
 <p><b>4</b> “The bows of the mighty men are broken. Those who stumbled are armed with strength.</p>
@@ -102,13 +112,13 @@
 <p><b>7</b> The LORD makes poor and makes rich. He brings low, he also lifts up.</p>
 <p><b>8</b> He raises up the poor out of the dust. He lifts up the needy from the dunghill to make them sit with princes and inherit the throne of glory. For the pillars of the earth are the LORD’s. He has set the world on them.</p>
 <p><b>9</b> He will keep the feet of his holy ones, but the wicked will be put to silence in darkness; for no man will prevail by strength.</p>
-<p><b>10</b> Those who strive with the LORD shall be broken to pieces. He will thunder against them in the sky. “The LORD will judge the ends of the earth. He will give strength to his king, and exalt the horn of his anointed.”</p>
+<p><b>10</b> Those who strive with the LORD shall be broken to pieces. He will thunder against them in the sky. “The LORD will judge the ends of the earth. He will give strength to his king, and exalt the horn of his anointed.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 1:6-14</h3>
-<p class="edition">World English Bible</p><p><b>6</b> Therefore, when they had come together, they asked him, “Lord, are you now restoring the kingdom to Israel?”</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 1:6-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 1:6-14</h3><p><b>6</b> Therefore, when they had come together, they asked him, “Lord, are you now restoring the kingdom to Israel?”</p>
 <p><b>7</b> He said to them, “It isn’t for you to know times or seasons which the Father has set within his own authority.</p>
 <p><b>8</b> But you will receive power when the Holy Spirit has come upon you. You will be witnesses to me in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth.”</p>
 <p><b>9</b> When he had said these things, as they were looking, he was taken up, and a cloud received him out of their sight.</p>
@@ -116,13 +126,13 @@
 <p><b>11</b> who also said, “You men of Galilee, why do you stand looking into the sky? This Jesus, who was received up from you into the sky, will come back in the same way as you saw him going into the sky.”</p>
 <p><b>12</b> Then they returned to Jerusalem from the mountain called Olivet, which is near Jerusalem, a Sabbath day’s journey away.</p>
 <p><b>13</b> When they had come in, they went up into the upper room where they were staying, that is Peter, John, James, Andrew, Philip, Thomas, Bartholomew, Matthew, James the son of Alphaeus, Simon the Zealot, and Judas the son of James.</p>
-<p><b>14</b> All these with one accord continued steadfastly in prayer and supplication, along with the women and Mary the mother of Jesus, and with his brothers.</p>
+<p><b>14</b> All these with one accord continued steadfastly in prayer and supplication, along with the women and Mary the mother of Jesus, and with his brothers.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 2:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The third day, there was a wedding in Cana of Galilee. Jesus’ mother was there.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 2:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 2:1-12</h3><p><b>1</b> The third day, there was a wedding in Cana of Galilee. Jesus’ mother was there.</p>
 <p><b>2</b> Jesus also was invited, with his disciples, to the wedding.</p>
 <p><b>3</b> When the wine ran out, Jesus’ mother said to him, “They have no wine.”</p>
 <p><b>4</b> Jesus said to her, “Woman, what does that have to do with you and me? My hour has not yet come.”</p>
@@ -133,13 +143,49 @@
 <p><b>9</b> When the ruler of the feast tasted the water now become wine, and didn’t know where it came from (but the servants who had drawn the water knew), the ruler of the feast called the bridegroom</p>
 <p><b>10</b> and said to him, “Everyone serves the good wine first, and when the guests have drunk freely, then that which is worse. You have kept the good wine until now!”</p>
 <p><b>11</b> This beginning of his signs Jesus did in Cana of Galilee, and revealed his glory; and his disciples believed in him.</p>
-<p><b>12</b> After this, he went down to Capernaum, he, and his mother, his brothers, and his disciples; and they stayed there a few days.</p>
+<p><b>12</b> After this, he went down to Capernaum, he, and his mother, his brothers, and his disciples; and they stayed there a few days.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

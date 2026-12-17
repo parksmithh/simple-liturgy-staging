@@ -7,25 +7,35 @@
   <title>Wednesday, December 24, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-12-24">Wednesday, December 24, 2025</time></h1>
-<p class="occasion">Christmas and Following · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, you make us glad by the yearly festival of the birth of your only Son Jesus Christ: Grant that we, who joyfully receive him as our Redeemer, may with sure confidence behold him when he comes to be our Judge; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>45, 46</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Baruch 4:36-5:9</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Galatians 3:23-4:7</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 1:18-25</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2025-12-24">Dec 24, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Christmas and Following · Y2</p>
+<img class="icon" src="lit-22-christmas-eve.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 45, 46"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>45, 46</strong></a>
+<a href="#first" aria-label="Old Testament Baruch 4:36-5:9">Old Testament<strong>Baruch 4:36-5:9</strong></a>
+<a href="#second" aria-label="New Testament Galatians 3:23-4:7">New Testament<strong>Galatians 3:23-4:7</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 1:18-25">Gospel<strong>Matthew 1:18-25</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for The Nativity of Our Lord: Christmas Day</span></h2>
+
+<div class="text prayer"><p>O God, you make us glad by the yearly festival of the birth of your only Son Jesus Christ: Grant that we, who joyfully receive him as our Redeemer, may with sure confidence behold him when he comes to be our Judge; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>45, 46</h3>
-<p class="edition">World English Bible</p><h3>Psalm 45</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>45, 46</span></span><span class="one">45, 46</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 45</h3>
 <p><b>1</b> My heart overflows with a noble theme. I recite my verses for the king. My tongue is like the pen of a skillful writer.</p>
 <p><b>2</b> You are the most excellent of the sons of men. Grace has anointed your lips, therefore God has blessed you forever.</p>
 <p><b>3</b> Strap your sword on your thigh, O mighty one, in your splendor and your majesty.</p>
@@ -54,13 +64,13 @@
 <p><b>8</b> Come, see the LORD’s works, what desolations he has made on the earth.</p>
 <p><b>9</b> He makes wars cease to the end of the earth. He breaks the bow, and shatters the spear. He burns the chariots in the fire.</p>
 <p><b>10</b> “Be still, and know that I am God. I will be exalted among the nations. I will be exalted on the earth.”</p>
-<p><b>11</b> The LORD of Armies is with us. The God of Jacob is our refuge. Selah.</p>
+<p><b>11</b> The LORD of Armies is with us. The God of Jacob is our refuge. Selah.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Baruch 4:36-5:9</h3>
-<p class="edition">King James Version</p><h3>Baruch 4</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Baruch 4:36-5:9</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">Baruch 4:36-5:9</h3><h3>Baruch 4</h3>
 <p><b>36</b> O Jerusalem, look about thee toward the east, and behold the joy that cometh unto thee from God.</p>
 <p><b>37</b> Lo, thy sons come, whom thou sentest away, they come gathered together from the east to the west by the word of the Holy One, rejoicing in the glory of God.</p>
 <h3>Baruch 5</h3>
@@ -72,13 +82,13 @@
 <p><b>6</b> For they departed from thee on foot, and were led away of their enemies: but God bringeth them unto thee exalted with glory, as children of the kingdom.</p>
 <p><b>7</b> For God hath appointed that every high hill, and banks of long continuance, should be cast down, and valleys filled up, to make even the ground, that Israel may go safely in the glory of God,</p>
 <p><b>8</b> Moreover even the woods and every sweetsmelling tree shall overshadow Israel by the commandment of God.</p>
-<p><b>9</b> For God shall lead Israel with joy in the light of his glory with the mercy and righteousness that cometh from him.</p>
+<p><b>9</b> For God shall lead Israel with joy in the light of his glory with the mercy and righteousness that cometh from him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Galatians 3:23-4:7</h3>
-<p class="edition">World English Bible</p><h3>Galatians 3</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Galatians 3:23-4:7</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Galatians 3:23-4:7</h3><h3>Galatians 3</h3>
 <p><b>23</b> But before faith came, we were kept in custody under the law, confined for the faith which should afterwards be revealed.</p>
 <p><b>24</b> So that the law has become our tutor to bring us to Christ, that we might be justified by faith.</p>
 <p><b>25</b> But now that faith has come, we are no longer under a tutor.</p>
@@ -93,26 +103,62 @@
 <p><b>4</b> But when the fullness of the time came, God sent out his Son, born to a woman, born under the law,</p>
 <p><b>5</b> that he might redeem those who were under the law, that we might receive the adoption as children.</p>
 <p><b>6</b> And because you are children, God sent out the Spirit of his Son into your hearts, crying, “Abba, Father!”</p>
-<p><b>7</b> So you are no longer a bondservant, but a son; and if a son, then an heir of God through Christ.</p>
+<p><b>7</b> So you are no longer a bondservant, but a son; and if a son, then an heir of God through Christ.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 1:18-25</h3>
-<p class="edition">World English Bible</p><p><b>18</b> Now the birth of Jesus Christ was like this: After his mother, Mary, was engaged to Joseph, before they came together, she was found pregnant by the Holy Spirit.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 1:18-25</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 1:18-25</h3><p><b>18</b> Now the birth of Jesus Christ was like this: After his mother, Mary, was engaged to Joseph, before they came together, she was found pregnant by the Holy Spirit.</p>
 <p><b>19</b> Joseph, her husband, being a righteous man, and not willing to make her a public example, intended to put her away secretly.</p>
 <p><b>20</b> But when he thought about these things, behold, an angel of the Lord appeared to him in a dream, saying, “Joseph, son of David, don’t be afraid to take to yourself Mary as your wife, for that which is conceived in her is of the Holy Spirit.</p>
 <p><b>21</b> She shall give birth to a son. You shall name him Jesus, for it is he who shall save his people from their sins.”</p>
 <p><b>22</b> Now all this has happened that it might be fulfilled which was spoken by the Lord through the prophet, saying,</p>
 <p><b>23</b> “Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel,” which is, being interpreted, “God with us.”</p>
 <p><b>24</b> Joseph arose from his sleep, and did as the angel of the Lord commanded him, and took his wife to himself;</p>
-<p><b>25</b> and didn’t know her sexually until she had given birth to her firstborn son. He named him Jesus.</p>
+<p><b>25</b> and didn’t know her sexually until she had given birth to her firstborn son. He named him Jesus.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

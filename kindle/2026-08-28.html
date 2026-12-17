@@ -7,26 +7,36 @@
   <title>Friday, August 28, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-08-28">Friday, August 28, 2026</time></h1>
-<p class="occasion">Week of Proper 16 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Grant, O merciful God, that your Church, being gathered together in unity by your Holy Spirit, may show forth your power among all peoples, to the glory of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>16, 17</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>22</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Job 9:1-15, 32-35</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 10:34-48</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 7:37-52</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2026-08-28">Aug 28, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 16 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 16, 17"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>16, 17</strong></a>
+<a href="#evening" aria-label="Evening Psalms 22"><span class="single">Evening Psalms</span><strong><i>☾</i>22</strong></a>
+<a href="#first" aria-label="Old Testament Job 9:1-15, 32-35">Old Testament<strong>Job 9:1-15, 32-35</strong></a>
+<a href="#second" aria-label="New Testament Acts 10:34-48">New Testament<strong>Acts 10:34-48</strong></a>
+<a href="#gospel" aria-label="Gospel John 7:37-52">Gospel<strong>John 7:37-52</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 16</span></h2>
+
+<div class="text prayer"><p>Grant, O merciful God, that your Church, being gathered together in unity by your Holy Spirit, may show forth your power among all peoples, to the glory of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>16, 17</h3>
-<p class="edition">World English Bible</p><h3>Psalm 16</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>16, 17</span><span><i>☾</i>22</span></span><span class="one">16, 17</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 16</h3>
 <p><b>1</b> Preserve me, God, for I take refuge in you.</p>
 <p><b>2</b> My soul, you have said to the LORD, “You are my Lord. Apart from you I have no good thing.”</p>
 <p><b>3</b> As for the saints who are on the earth, they are the excellent ones in whom is all my delight.</p>
@@ -53,13 +63,13 @@
 <p><b>12</b> He is like a lion that is greedy of his prey, as it were a young lion lurking in secret places.</p>
 <p><b>13</b> Arise, LORD, confront him. Cast him down. Deliver my soul from the wicked by your sword,</p>
 <p><b>14</b> from men by your hand, LORD, from men of the world, whose portion is in this life. You fill the belly of your cherished ones. Your sons have plenty, and they store up wealth for their children.</p>
-<p><b>15</b> As for me, I shall see your face in righteousness. I shall be satisfied, when I awake, with seeing your form.</p>
+<p><b>15</b> As for me, I shall see your face in righteousness. I shall be satisfied, when I awake, with seeing your form.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>22</h3>
-<p class="edition">World English Bible</p><p><b>1</b> My God, my God, why have you forsaken me? Why are you so far from helping me, and from the words of my groaning?</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>16, 17</span><span><i>☾</i>22</span></span><span class="one">22</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 22</h3><p><b>1</b> My God, my God, why have you forsaken me? Why are you so far from helping me, and from the words of my groaning?</p>
 <p><b>2</b> My God, I cry in the daytime, but you don’t answer; in the night season, and am not silent.</p>
 <p><b>3</b> But you are holy, you who inhabit the praises of Israel.</p>
 <p><b>4</b> Our fathers trusted in you. They trusted, and you delivered them.</p>
@@ -89,13 +99,13 @@
 <p><b>28</b> For the kingdom is the LORD’s. He is the ruler over the nations.</p>
 <p><b>29</b> All the rich ones of the earth shall eat and worship. All those who go down to the dust shall bow before him, even he who can’t keep his soul alive.</p>
 <p><b>30</b> Posterity shall serve him. Future generations shall be told about the Lord.</p>
-<p><b>31</b> They shall come and shall declare his righteousness to a people that shall be born, for he has done it.</p>
+<p><b>31</b> They shall come and shall declare his righteousness to a people that shall be born, for he has done it.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Job 9:1-15, 32-35</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Then Job answered,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Job 9:1-15, 32-35</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Job 9:1-15, 32-35</h3><p><b>1</b> Then Job answered,</p>
 <p><b>2</b> “Truly I know that it is so, but how can man be just with God?</p>
 <p><b>3</b> If he is pleased to contend with him, he can’t answer him one time in a thousand.</p>
 <p><b>4</b> God is wise in heart, and mighty in strength. Who has hardened himself against him and prospered?</p>
@@ -113,13 +123,13 @@
 <p><b>32</b> For he is not a man, as I am, that I should answer him, that we should come together in judgment.</p>
 <p><b>33</b> There is no umpire between us, that might lay his hand on us both.</p>
 <p><b>34</b> Let him take his rod away from me. Let his terror not make me afraid;</p>
-<p><b>35</b> then I would speak, and not fear him, for I am not so in myself.</p>
+<p><b>35</b> then I would speak, and not fear him, for I am not so in myself.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 10:34-48</h3>
-<p class="edition">World English Bible</p><p><b>34</b> Peter opened his mouth and said, “Truly I perceive that God doesn’t show favoritism;</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 10:34-48</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 10:34-48</h3><p><b>34</b> Peter opened his mouth and said, “Truly I perceive that God doesn’t show favoritism;</p>
 <p><b>35</b> but in every nation he who fears him and works righteousness is acceptable to him.</p>
 <p><b>36</b> The word which he sent to the children of Israel, preaching good news of peace by Jesus Christ—he is Lord of all—</p>
 <p><b>37</b> you yourselves know what happened, which was proclaimed throughout all Judea, beginning from Galilee, after the baptism which John preached;</p>
@@ -133,13 +143,13 @@
 <p><b>45</b> They of the circumcision who believed were amazed, as many as came with Peter, because the gift of the Holy Spirit was also poured out on the Gentiles.</p>
 <p><b>46</b> For they heard them speaking in other languages and magnifying God. Then Peter answered,</p>
 <p><b>47</b> “Can anyone forbid these people from being baptized with water? They have received the Holy Spirit just like us.”</p>
-<p><b>48</b> He commanded them to be baptized in the name of Jesus Christ. Then they asked him to stay some days.</p>
+<p><b>48</b> He commanded them to be baptized in the name of Jesus Christ. Then they asked him to stay some days.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 7:37-52</h3>
-<p class="edition">World English Bible</p><p><b>37</b> Now on the last and greatest day of the feast, Jesus stood and cried out, “If anyone is thirsty, let him come to me and drink!</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 7:37-52</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 7:37-52</h3><p><b>37</b> Now on the last and greatest day of the feast, Jesus stood and cried out, “If anyone is thirsty, let him come to me and drink!</p>
 <p><b>38</b> He who believes in me, as the Scripture has said, from within him will flow rivers of living water.”</p>
 <p><b>39</b> But he said this about the Spirit, which those believing in him were to receive. For the Holy Spirit was not yet given, because Jesus wasn’t yet glorified.</p>
 <p><b>40</b> Many of the multitude therefore, when they heard these words, said, “This is truly the prophet.”</p>
@@ -154,13 +164,49 @@
 <p><b>49</b> But this multitude that doesn’t know the law is cursed.”</p>
 <p><b>50</b> Nicodemus (he who came to him by night, being one of them) said to them,</p>
 <p><b>51</b> “Does our law judge a man unless it first hears from him personally and knows what he does?”</p>
-<p><b>52</b> They answered him, “Are you also from Galilee? Search and see that no prophet has arisen out of Galilee.”</p>
+<p><b>52</b> They answered him, “Are you also from Galilee? Search and see that no prophet has arisen out of Galilee.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

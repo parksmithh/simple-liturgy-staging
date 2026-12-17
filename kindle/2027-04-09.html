@@ -7,26 +7,36 @@
   <title>Friday, April 9, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-04-09">Friday, April 9, 2027</time></h1>
-<p class="occasion">Week of 2 Easter · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, who in the Paschal mystery established the new covenant of reconciliation: Grant that all who have been reborn into the fellowship of Christ's Body may show forth in their lives what they profess by their faith; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>16, 17</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>134, 135</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Daniel 3:1-18</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 John 3:1-10</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 3:15-22</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2027-04-09">Apr 9, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 2 Easter · Y1</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 16, 17"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>16, 17</strong></a>
+<a href="#evening" aria-label="Evening Psalms 134, 135"><span class="single">Evening Psalms</span><strong><i>☾</i>134, 135</strong></a>
+<a href="#first" aria-label="Old Testament Daniel 3:1-18">Old Testament<strong>Daniel 3:1-18</strong></a>
+<a href="#second" aria-label="New Testament 1 John 3:1-10">New Testament<strong>1 John 3:1-10</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 3:15-22">Gospel<strong>Luke 3:15-22</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Second Sunday of Easter</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, who in the Paschal mystery established the new covenant of reconciliation: Grant that all who have been reborn into the fellowship of Christ's Body may show forth in their lives what they profess by their faith; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>16, 17</h3>
-<p class="edition">World English Bible</p><h3>Psalm 16</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>16, 17</span><span><i>☾</i>134, 135</span></span><span class="one">16, 17</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 16</h3>
 <p><b>1</b> Preserve me, God, for I take refuge in you.</p>
 <p><b>2</b> My soul, you have said to the LORD, “You are my Lord. Apart from you I have no good thing.”</p>
 <p><b>3</b> As for the saints who are on the earth, they are the excellent ones in whom is all my delight.</p>
@@ -53,13 +63,13 @@
 <p><b>12</b> He is like a lion that is greedy of his prey, as it were a young lion lurking in secret places.</p>
 <p><b>13</b> Arise, LORD, confront him. Cast him down. Deliver my soul from the wicked by your sword,</p>
 <p><b>14</b> from men by your hand, LORD, from men of the world, whose portion is in this life. You fill the belly of your cherished ones. Your sons have plenty, and they store up wealth for their children.</p>
-<p><b>15</b> As for me, I shall see your face in righteousness. I shall be satisfied, when I awake, with seeing your form.</p>
+<p><b>15</b> As for me, I shall see your face in righteousness. I shall be satisfied, when I awake, with seeing your form.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>134, 135</h3>
-<p class="edition">World English Bible</p><h3>Psalm 134</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>16, 17</span><span><i>☾</i>134, 135</span></span><span class="one">134, 135</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 134</h3>
 <p><b>1</b> Look! Praise the LORD, all you servants of the LORD, who stand by night in the LORD’s house!</p>
 <p><b>2</b> Lift up your hands in the sanctuary. Praise the LORD!</p>
 <p><b>3</b> May the LORD bless you from Zion, even he who made heaven and earth.</p>
@@ -84,13 +94,13 @@
 <p><b>18</b> Those who make them will be like them, yes, everyone who trusts in them.</p>
 <p><b>19</b> House of Israel, praise the LORD! House of Aaron, praise the LORD!</p>
 <p><b>20</b> House of Levi, praise the LORD! You who fear the LORD, praise the LORD!</p>
-<p><b>21</b> Blessed be the LORD from Zion, who dwells in Jerusalem. Praise the LORD!</p>
+<p><b>21</b> Blessed be the LORD from Zion, who dwells in Jerusalem. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Daniel 3:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Nebuchadnezzar the king made an image of gold, whose height was sixty cubits and its width six cubits. He set it up in the plain of Dura, in the province of Babylon.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Daniel 3:1-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Daniel 3:1-18</h3><p><b>1</b> Nebuchadnezzar the king made an image of gold, whose height was sixty cubits and its width six cubits. He set it up in the plain of Dura, in the province of Babylon.</p>
 <p><b>2</b> Then Nebuchadnezzar the king sent to gather together the local governors, the deputies, and the governors, the judges, the treasurers, the counselors, the sheriffs, and all the rulers of the provinces, to come to the dedication of the image which Nebuchadnezzar the king had set up.</p>
 <p><b>3</b> Then the local governors, the deputies, and the governors, the judges, the treasurers, the counselors, the sheriffs, and all the rulers of the provinces were gathered together to the dedication of the image that Nebuchadnezzar the king had set up; and they stood before the image that Nebuchadnezzar had set up.</p>
 <p><b>4</b> Then the herald cried aloud, “To you it is commanded, peoples, nations, and languages,</p>
@@ -107,13 +117,13 @@
 <p><b>15</b> Now if you are ready whenever you hear the sound of the horn, flute, zither, lyre, harp, pipe, and all kinds of music to fall down and worship the image which I have made, good; but if you don’t worship, you shall be cast the same hour into the middle of a burning fiery furnace. Who is that god who will deliver you out of my hands?”</p>
 <p><b>16</b> Shadrach, Meshach, and Abednego answered the king, “Nebuchadnezzar, we have no need to answer you in this matter.</p>
 <p><b>17</b> If it happens, our God whom we serve is able to deliver us from the burning fiery furnace; and he will deliver us out of your hand, O king.</p>
-<p><b>18</b> But if not, let it be known to you, O king, that we will not serve your gods or worship the golden image which you have set up.”</p>
+<p><b>18</b> But if not, let it be known to you, O king, that we will not serve your gods or worship the golden image which you have set up.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 John 3:1-10</h3>
-<p class="edition">World English Bible</p><p><b>1</b> See how great a love the Father has given to us, that we should be called children of God! For this cause the world doesn’t know us, because it didn’t know him.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 John 3:1-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 John 3:1-10</h3><p><b>1</b> See how great a love the Father has given to us, that we should be called children of God! For this cause the world doesn’t know us, because it didn’t know him.</p>
 <p><b>2</b> Beloved, now we are children of God. It is not yet revealed what we will be; but we know that when he is revealed, we will be like him, for we will see him just as he is.</p>
 <p><b>3</b> Everyone who has this hope set on him purifies himself, even as he is pure.</p>
 <p><b>4</b> Everyone who sins also commits lawlessness. Sin is lawlessness.</p>
@@ -122,26 +132,62 @@
 <p><b>7</b> Little children, let no one lead you astray. He who does righteousness is righteous, even as he is righteous.</p>
 <p><b>8</b> He who sins is of the devil, for the devil has been sinning from the beginning. To this end the Son of God was revealed: that he might destroy the works of the devil.</p>
 <p><b>9</b> Whoever is born of God doesn’t commit sin, because his seed remains in him, and he can’t sin, because he is born of God.</p>
-<p><b>10</b> In this the children of God are revealed, and the children of the devil. Whoever doesn’t do righteousness is not of God, neither is he who doesn’t love his brother.</p>
+<p><b>10</b> In this the children of God are revealed, and the children of the devil. Whoever doesn’t do righteousness is not of God, neither is he who doesn’t love his brother.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 3:15-22</h3>
-<p class="edition">World English Bible</p><p><b>15</b> As the people were in expectation, and all men reasoned in their hearts concerning John, whether perhaps he was the Christ,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 3:15-22</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 3:15-22</h3><p><b>15</b> As the people were in expectation, and all men reasoned in their hearts concerning John, whether perhaps he was the Christ,</p>
 <p><b>16</b> John answered them all, “I indeed baptize you with water, but he comes who is mightier than I, the strap of whose sandals I am not worthy to loosen. He will baptize you in the Holy Spirit and fire.</p>
 <p><b>17</b> His winnowing fan is in his hand, and he will thoroughly cleanse his threshing floor, and will gather the wheat into his barn; but he will burn up the chaff with unquenchable fire.”</p>
 <p><b>18</b> Then with many other exhortations he preached good news to the people,</p>
 <p><b>19</b> but Herod the tetrarch, being reproved by him for Herodias, his brother’s wife, and for all the evil things which Herod had done,</p>
 <p><b>20</b> added this also to them all, that he shut up John in prison.</p>
 <p><b>21</b> Now when all the people were baptized, Jesus also had been baptized and was praying. The sky was opened,</p>
-<p><b>22</b> and the Holy Spirit descended in a bodily form like a dove on him; and a voice came out of the sky, saying “You are my beloved Son. In you I am well pleased.”</p>
+<p><b>22</b> and the Holy Spirit descended in a bodily form like a dove on him; and a voice came out of the sky, saying “You are my beloved Son. In you I am well pleased.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

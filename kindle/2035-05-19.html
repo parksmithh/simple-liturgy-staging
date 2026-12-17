@@ -7,26 +7,36 @@
   <title>Saturday, May 19, 2035 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2035-05-19">Saturday, May 19, 2035</time></h1>
-<p class="occasion">Week of Proper 1 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Remember, O Lord, what you have wrought in us and not what we deserve; and, as you have called us to your service, make us worthy of our calling; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>137:1-6(7-9), 144</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>104</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 66:7-14</strong></a>
-<a href="#second"><span>New Testament</span> <strong>2 Timothy 4:9-22</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 12:49-59</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2035-05-19">May 19, 2035</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 1 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 137:1-6(7-9), 144"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>137:1-6(7-9), 144</strong></a>
+<a href="#evening" aria-label="Evening Psalms 104"><span class="single">Evening Psalms</span><strong><i>☾</i>104</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 66:7-14">Old Testament<strong>Isaiah 66:7-14</strong></a>
+<a href="#second" aria-label="New Testament 2 Timothy 4:9-22">New Testament<strong>2 Timothy 4:9-22</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 12:49-59">Gospel<strong>Luke 12:49-59</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 1</span></h2>
+
+<div class="text prayer"><p>Remember, O Lord, what you have wrought in us and not what we deserve; and, as you have called us to your service, make us worthy of our calling; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>137:1-6(7-9), 144</h3>
-<p class="edition">World English Bible</p><h3>Psalm 137</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>137:1-6(7-9), 144</span><span><i>☾</i>104</span></span><span class="one">137:1-6(7-9), 144</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 137</h3>
 <p><b>1</b> By the rivers of Babylon, there we sat down. Yes, we wept, when we remembered Zion.</p>
 <p><b>2</b> On the willows in that land, we hung up our harps.</p>
 <p><b>3</b> For there, those who led us captive asked us for songs. Those who tormented us demanded songs of joy: “Sing us one of the songs of Zion!”</p>
@@ -51,13 +61,13 @@
 <p><b>12</b> Then our sons will be like well-nurtured plants, our daughters like pillars carved to adorn a palace.</p>
 <p><b>13</b> Our barns are full, filled with all kinds of provision. Our sheep produce thousands and ten thousands in our fields.</p>
 <p><b>14</b> Our oxen will pull heavy loads. There is no breaking in, and no going away, and no outcry in our streets.</p>
-<p><b>15</b> Happy are the people who are in such a situation. Happy are the people whose God is the LORD.</p>
+<p><b>15</b> Happy are the people who are in such a situation. Happy are the people whose God is the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>104</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Bless the LORD, my soul. The LORD, my God, you are very great. You are clothed with honor and majesty.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>137:1-6(7-9), 144</span><span><i>☾</i>104</span></span><span class="one">104</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 104</h3><p><b>1</b> Bless the LORD, my soul. The LORD, my God, you are very great. You are clothed with honor and majesty.</p>
 <p><b>2</b> He covers himself with light as with a garment. He stretches out the heavens like a curtain.</p>
 <p><b>3</b> He lays the beams of his rooms in the waters. He makes the clouds his chariot. He walks on the wings of the wind.</p>
 <p><b>4</b> He makes his messengers winds, and his servants flames of fire.</p>
@@ -91,26 +101,26 @@
 <p><b>32</b> He looks at the earth, and it trembles. He touches the mountains, and they smoke.</p>
 <p><b>33</b> I will sing to the LORD as long as I live. I will sing praise to my God while I have any being.</p>
 <p><b>34</b> Let my meditation be sweet to him. I will rejoice in the LORD.</p>
-<p><b>35</b> Let sinners be consumed out of the earth. Let the wicked be no more. Bless the LORD, my soul. Praise the LORD!</p>
+<p><b>35</b> Let sinners be consumed out of the earth. Let the wicked be no more. Bless the LORD, my soul. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 66:7-14</h3>
-<p class="edition">World English Bible</p><p><b>7</b> “Before she travailed, she gave birth. Before her pain came, she delivered a son.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 66:7-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 66:7-14</h3><p><b>7</b> “Before she travailed, she gave birth. Before her pain came, she delivered a son.</p>
 <p><b>8</b> Who has heard of such a thing? Who has seen such things? Shall a land be born in one day? Shall a nation be born at once? For as soon as Zion travailed, she gave birth to her children.</p>
 <p><b>9</b> Shall I bring to the birth, and not cause to be delivered?” says the LORD. “Shall I who cause to give birth shut the womb?” says your God.</p>
 <p><b>10</b> “Rejoice with Jerusalem, and be glad for her, all you who love her. Rejoice for joy with her, all you who mourn over her;</p>
 <p><b>11</b> that you may nurse and be satisfied at the comforting breasts; that you may drink deeply, and be delighted with the abundance of her glory.”</p>
 <p><b>12</b> For the LORD says, “Behold, I will extend peace to her like a river, and the glory of the nations like an overflowing stream, and you will nurse. You will be carried on her side, and will be dandled on her knees.</p>
 <p><b>13</b> As one whom his mother comforts, so I will comfort you. You will be comforted in Jerusalem.”</p>
-<p><b>14</b> You will see it, and your heart shall rejoice, and your bones will flourish like the tender grass. The LORD’s hand will be known among his servants; and he will have indignation against his enemies.</p>
+<p><b>14</b> You will see it, and your heart shall rejoice, and your bones will flourish like the tender grass. The LORD’s hand will be known among his servants; and he will have indignation against his enemies.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>2 Timothy 4:9-22</h3>
-<p class="edition">World English Bible</p><p><b>9</b> Be diligent to come to me soon,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">2 Timothy 4:9-22</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Timothy 4:9-22</h3><p><b>9</b> Be diligent to come to me soon,</p>
 <p><b>10</b> for Demas left me, having loved this present world, and went to Thessalonica; Crescens to Galatia; and Titus to Dalmatia.</p>
 <p><b>11</b> Only Luke is with me. Take Mark and bring him with you, for he is useful to me for service.</p>
 <p><b>12</b> But I sent Tychicus to Ephesus.</p>
@@ -123,13 +133,13 @@
 <p><b>19</b> Greet Prisca and Aquila, and the house of Onesiphorus.</p>
 <p><b>20</b> Erastus remained at Corinth, but I left Trophimus at Miletus sick.</p>
 <p><b>21</b> Be diligent to come before winter. Eubulus salutes you, as do Pudens, Linus, Claudia, and all the brothers.</p>
-<p><b>22</b> The Lord Jesus Christ be with your spirit. Grace be with you. Amen.</p>
+<p><b>22</b> The Lord Jesus Christ be with your spirit. Grace be with you. Amen.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 12:49-59</h3>
-<p class="edition">World English Bible</p><p><b>49</b> “I came to throw fire on the earth. I wish it were already kindled.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 12:49-59</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 12:49-59</h3><p><b>49</b> “I came to throw fire on the earth. I wish it were already kindled.</p>
 <p><b>50</b> But I have a baptism to be baptized with, and how distressed I am until it is accomplished!</p>
 <p><b>51</b> Do you think that I have come to give peace on the earth? I tell you, no, but rather division.</p>
 <p><b>52</b> For from now on, there will be five in one house divided, three against two, and two against three.</p>
@@ -139,13 +149,49 @@
 <p><b>56</b> You hypocrites! You know how to interpret the appearance of the earth and the sky, but how is it that you don’t interpret this time?</p>
 <p><b>57</b> “Why don’t you judge for yourselves what is right?</p>
 <p><b>58</b> For when you are going with your adversary before the magistrate, try diligently on the way to be released from him, lest perhaps he drag you to the judge, and the judge deliver you to the officer, and the officer throw you into prison.</p>
-<p><b>59</b> I tell you, you will by no means get out of there until you have paid the very last penny.”</p>
+<p><b>59</b> I tell you, you will by no means get out of there until you have paid the very last penny.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

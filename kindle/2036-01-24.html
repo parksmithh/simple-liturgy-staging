@@ -7,26 +7,36 @@
   <title>Thursday, January 24, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-01-24">Thursday, January 24, 2036</time></h1>
-<p class="occasion">Week of 2 Epiphany · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, whose Son our Savior Jesus Christ is the light of the world: Grant that your people, illumined by your Word and Sacraments, may shine with the radiance of Christ's glory, that he may be known, worshiped, and obeyed to the ends of the earth; through Jesus Christ our Lord, who with you and the Holy Spirit lives and reigns, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>37:1-18</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>37:19-42</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 11:1-9</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 6:13-20</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 4:1-15</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2036-01-24">Jan 24, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 2 Epiphany · Y2</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 37:1-18"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>37:1-18</strong></a>
+<a href="#evening" aria-label="Evening Psalms 37:19-42"><span class="single">Evening Psalms</span><strong><i>☾</i>37:19-42</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 11:1-9">Old Testament<strong>Genesis 11:1-9</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 6:13-20">New Testament<strong>Hebrews 6:13-20</strong></a>
+<a href="#gospel" aria-label="Gospel John 4:1-15">Gospel<strong>John 4:1-15</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Second Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>Almighty God, whose Son our Savior Jesus Christ is the light of the world: Grant that your people, illumined by your Word and Sacraments, may shine with the radiance of Christ's glory, that he may be known, worshiped, and obeyed to the ends of the earth; through Jesus Christ our Lord, who with you and the Holy Spirit lives and reigns, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>37:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Don’t fret because of evildoers, neither be envious against those who work unrighteousness.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>37:1-18</span><span><i>☾</i>37:19-42</span></span><span class="one">37:1-18</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 37:1-18</h3><p><b>1</b> Don’t fret because of evildoers, neither be envious against those who work unrighteousness.</p>
 <p><b>2</b> For they shall soon be cut down like the grass, and wither like the green herb.</p>
 <p><b>3</b> Trust in the LORD, and do good. Dwell in the land, and enjoy safe pasture.</p>
 <p><b>4</b> Also delight yourself in the LORD, and he will give you the desires of your heart.</p>
@@ -43,13 +53,13 @@
 <p><b>15</b> Their sword shall enter into their own heart. Their bows shall be broken.</p>
 <p><b>16</b> Better is a little that the righteous has, than the abundance of many wicked.</p>
 <p><b>17</b> For the arms of the wicked shall be broken, but the LORD upholds the righteous.</p>
-<p><b>18</b> The LORD knows the days of the perfect. Their inheritance shall be forever.</p>
+<p><b>18</b> The LORD knows the days of the perfect. Their inheritance shall be forever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>37:19-42</h3>
-<p class="edition">World English Bible</p><p><b>19</b> They shall not be disappointed in the time of evil. In the days of famine they shall be satisfied.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>37:1-18</span><span><i>☾</i>37:19-42</span></span><span class="one">37:19-42</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 37:19-42</h3><p><b>19</b> They shall not be disappointed in the time of evil. In the days of famine they shall be satisfied.</p>
 <p><b>20</b> But the wicked shall perish. The enemies of the LORD shall be like the beauty of the fields. They will vanish— vanish like smoke.</p>
 <p><b>21</b> The wicked borrow, and don’t pay back, but the righteous give generously.</p>
 <p><b>22</b> For such as are blessed by him shall inherit the land. Those who are cursed by him shall be cut off.</p>
@@ -70,13 +80,13 @@
 <p><b>37</b> Mark the perfect man, and see the upright, for there is a future for the man of peace.</p>
 <p><b>38</b> As for transgressors, they shall be destroyed together. The future of the wicked shall be cut off.</p>
 <p><b>39</b> But the salvation of the righteous is from the LORD. He is their stronghold in the time of trouble.</p>
-<p><b>40</b> The LORD helps them and rescues them. He rescues them from the wicked and saves them, because they have taken refuge in him.</p>
+<p><b>40</b> The LORD helps them and rescues them. He rescues them from the wicked and saves them, because they have taken refuge in him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 11:1-9</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The whole earth was of one language and of one speech.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 11:1-9</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 11:1-9</h3><p><b>1</b> The whole earth was of one language and of one speech.</p>
 <p><b>2</b> As they traveled east, they found a plain in the land of Shinar, and they lived there.</p>
 <p><b>3</b> They said to one another, “Come, let’s make bricks, and burn them thoroughly.” They had brick for stone, and they used tar for mortar.</p>
 <p><b>4</b> They said, “Come, let’s build ourselves a city, and a tower whose top reaches to the sky, and let’s make a name for ourselves, lest we be scattered abroad on the surface of the whole earth.”</p>
@@ -84,26 +94,26 @@
 <p><b>6</b> The LORD said, “Behold, they are one people, and they all have one language, and this is what they begin to do. Now nothing will be withheld from them, which they intend to do.</p>
 <p><b>7</b> Come, let’s go down, and there confuse their language, that they may not understand one another’s speech.”</p>
 <p><b>8</b> So the LORD scattered them abroad from there on the surface of all the earth. They stopped building the city.</p>
-<p><b>9</b> Therefore its name was called Babel, because there the LORD confused the language of all the earth. From there, the LORD scattered them abroad on the surface of all the earth.</p>
+<p><b>9</b> Therefore its name was called Babel, because there the LORD confused the language of all the earth. From there, the LORD scattered them abroad on the surface of all the earth.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 6:13-20</h3>
-<p class="edition">World English Bible</p><p><b>13</b> For when God made a promise to Abraham, since he could swear by no one greater, he swore by himself,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 6:13-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 6:13-20</h3><p><b>13</b> For when God made a promise to Abraham, since he could swear by no one greater, he swore by himself,</p>
 <p><b>14</b> saying, “Surely blessing I will bless you, and multiplying I will multiply you.”</p>
 <p><b>15</b> Thus, having patiently endured, he obtained the promise.</p>
 <p><b>16</b> For men indeed swear by a greater one, and in every dispute of theirs the oath is final for confirmation.</p>
 <p><b>17</b> In this way God, being determined to show more abundantly to the heirs of the promise the immutability of his counsel, interposed with an oath,</p>
 <p><b>18</b> that by two immutable things, in which it is impossible for God to lie, we may have a strong encouragement, who have fled for refuge to take hold of the hope set before us.</p>
 <p><b>19</b> This hope we have as an anchor of the soul, a hope both sure and steadfast and entering into that which is within the veil,</p>
-<p><b>20</b> where as a forerunner Jesus entered for us, having become a high priest forever after the order of Melchizedek.</p>
+<p><b>20</b> where as a forerunner Jesus entered for us, having become a high priest forever after the order of Melchizedek.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 4:1-15</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Therefore when the Lord knew that the Pharisees had heard that Jesus was making and baptizing more disciples than John</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 4:1-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 4:1-15</h3><p><b>1</b> Therefore when the Lord knew that the Pharisees had heard that Jesus was making and baptizing more disciples than John</p>
 <p><b>2</b> (although Jesus himself didn’t baptize, but his disciples),</p>
 <p><b>3</b> he left Judea and departed into Galilee.</p>
 <p><b>4</b> He needed to pass through Samaria.</p>
@@ -117,13 +127,49 @@
 <p><b>12</b> Are you greater than our father Jacob, who gave us the well and drank from it himself, as did his children and his livestock?”</p>
 <p><b>13</b> Jesus answered her, “Everyone who drinks of this water will thirst again,</p>
 <p><b>14</b> but whoever drinks of the water that I will give him will never thirst again; but the water that I will give him will become in him a well of water springing up to eternal life.”</p>
-<p><b>15</b> The woman said to him, “Sir, give me this water, so that I don’t get thirsty, neither come all the way here to draw.”</p>
+<p><b>15</b> The woman said to him, “Sir, give me this water, so that I don’t get thirsty, neither come all the way here to draw.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

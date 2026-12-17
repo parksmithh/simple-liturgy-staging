@@ -7,26 +7,36 @@
   <title>Tuesday, November 18, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-11-18">Tuesday, November 18, 2036</time></h1>
-<p class="occasion">Week of Proper 28 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Blessed Lord, who caused all holy Scriptures to be written for our learning: Grant us so to hear them, read, mark, learn, and inwardly digest them, that we may embrace and ever hold fast the blessed hope of everlasting life, which you have given us in our Savior Jesus Christ; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>97, 99, [100]</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>94, [95]</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Habakkuk 3:1-10(11-15)16-18</strong></a>
-<a href="#second"><span>New Testament</span> <strong>James 3:1-12</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 17:1-10</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2036-11-18">Nov 18, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 28 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 97, 99, [100]"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>97, 99, [100]</strong></a>
+<a href="#evening" aria-label="Evening Psalms 94, [95]"><span class="single">Evening Psalms</span><strong><i>☾</i>94, [95]</strong></a>
+<a href="#first" aria-label="Old Testament Habakkuk 3:1-10(11-15)16-18">Old Testament<strong>Habakkuk 3:1-10(11-15)16-18</strong></a>
+<a href="#second" aria-label="New Testament James 3:1-12">New Testament<strong>James 3:1-12</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 17:1-10">Gospel<strong>Luke 17:1-10</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 28</span></h2>
+
+<div class="text prayer"><p>Blessed Lord, who caused all holy Scriptures to be written for our learning: Grant us so to hear them, read, mark, learn, and inwardly digest them, that we may embrace and ever hold fast the blessed hope of everlasting life, which you have given us in our Savior Jesus Christ; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>97, 99, [100]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 97</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>97, 99, [100]</span><span><i>☾</i>94, [95]</span></span><span class="one">97, 99, [100]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 97</h3>
 <p><b>1</b> The LORD reigns! Let the earth rejoice! Let the multitude of islands be glad!</p>
 <p><b>2</b> Clouds and darkness are around him. Righteousness and justice are the foundation of his throne.</p>
 <p><b>3</b> A fire goes before him, and burns up his adversaries on every side.</p>
@@ -54,13 +64,13 @@
 <p><b>2</b> Serve the LORD with gladness. Come before his presence with singing.</p>
 <p><b>3</b> Know that the LORD, he is God. It is he who has made us, and we are his. We are his people, and the sheep of his pasture.</p>
 <p><b>4</b> Enter into his gates with thanksgiving, and into his courts with praise. Give thanks to him, and bless his name.</p>
-<p><b>5</b> For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.</p>
+<p><b>5</b> For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>94, [95]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 94</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>97, 99, [100]</span><span><i>☾</i>94, [95]</span></span><span class="one">94, [95]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 94</h3>
 <p><b>1</b> LORD, you God to whom vengeance belongs, you God to whom vengeance belongs, shine out.</p>
 <p><b>2</b> Rise up, you judge of the earth. Pay back the proud what they deserve.</p>
 <p><b>3</b> LORD, how long will the wicked, how long will the wicked triumph?</p>
@@ -95,13 +105,13 @@
 <p><b>8</b> Don’t harden your heart, as at Meribah, as in the day of Massah in the wilderness,</p>
 <p><b>9</b> when your fathers tempted me, tested me, and saw my work.</p>
 <p><b>10</b> Forty long years I was grieved with that generation, and said, “They are a people who err in their heart. They have not known my ways.”</p>
-<p><b>11</b> Therefore I swore in my wrath, “They won’t enter into my rest.”</p>
+<p><b>11</b> Therefore I swore in my wrath, “They won’t enter into my rest.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Habakkuk 3:1-10(11-15)16-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> A prayer of Habakkuk, the prophet, set to victorious music.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Habakkuk 3:1-10(11-15)16-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Habakkuk 3:1-10(11-15)16-18</h3><p><b>1</b> A prayer of Habakkuk, the prophet, set to victorious music.</p>
 <p><b>2</b> LORD, I have heard of your fame. I stand in awe of your deeds, LORD. Renew your work in the middle of the years. In the middle of the years make it known. In wrath, you remember mercy.</p>
 <p><b>3</b> God came from Teman, the Holy One from Mount Paran. Selah. His glory covered the heavens, and his praise filled the earth.</p>
 <p><b>4</b> His splendor is like the sunrise. Rays shine from his hand, where his power is hidden.</p>
@@ -118,13 +128,13 @@
 <p><b>15</b> You trampled the sea with your horses, churning mighty waters.</p>
 <p><b>16</b> I heard, and my body trembled. My lips quivered at the voice. Rottenness enters into my bones, and I tremble in my place because I must wait quietly for the day of trouble, for the coming up of the people who invade us.</p>
 <p><b>17</b> For even though the fig tree doesn’t flourish, nor fruit be in the vines, the labor of the olive fails, the fields yield no food, the flocks are cut off from the fold, and there is no herd in the stalls,</p>
-<p><b>18</b> yet I will rejoice in the LORD. I will be joyful in the God of my salvation!</p>
+<p><b>18</b> yet I will rejoice in the LORD. I will be joyful in the God of my salvation!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>James 3:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Let not many of you be teachers, my brothers, knowing that we will receive heavier judgment.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">James 3:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">James 3:1-12</h3><p><b>1</b> Let not many of you be teachers, my brothers, knowing that we will receive heavier judgment.</p>
 <p><b>2</b> For we all stumble in many things. Anyone who doesn’t stumble in word is a perfect person, able to bridle the whole body also.</p>
 <p><b>3</b> Indeed, we put bits into the horses’ mouths so that they may obey us, and we guide their whole body.</p>
 <p><b>4</b> Behold, the ships also, though they are so big and are driven by fierce winds, are yet guided by a very small rudder, wherever the pilot desires.</p>
@@ -135,13 +145,13 @@
 <p><b>9</b> With it we bless our God and Father, and with it we curse men who are made in the image of God.</p>
 <p><b>10</b> Out of the same mouth comes blessing and cursing. My brothers, these things ought not to be so.</p>
 <p><b>11</b> Does a spring send out from the same opening fresh and bitter water?</p>
-<p><b>12</b> Can a fig tree, my brothers, yield olives, or a vine figs? Thus no spring yields both salt water and fresh water.</p>
+<p><b>12</b> Can a fig tree, my brothers, yield olives, or a vine figs? Thus no spring yields both salt water and fresh water.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 17:1-10</h3>
-<p class="edition">World English Bible</p><p><b>1</b> He said to the disciples, “It is impossible that no occasions of stumbling should come, but woe to him through whom they come!</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 17:1-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 17:1-10</h3><p><b>1</b> He said to the disciples, “It is impossible that no occasions of stumbling should come, but woe to him through whom they come!</p>
 <p><b>2</b> It would be better for him if a millstone were hung around his neck, and he were thrown into the sea, rather than that he should cause one of these little ones to stumble.</p>
 <p><b>3</b> Be careful. If your brother sins against you, rebuke him. If he repents, forgive him.</p>
 <p><b>4</b> If he sins against you seven times in the day, and seven times returns, saying, ‘I repent,’ you shall forgive him.”</p>
@@ -150,13 +160,49 @@
 <p><b>7</b> But who is there among you, having a servant plowing or keeping sheep, that will say when he comes in from the field, ‘Come immediately and sit down at the table’?</p>
 <p><b>8</b> Wouldn’t he rather tell him, ‘Prepare my supper, clothe yourself properly, and serve me while I eat and drink. Afterward you shall eat and drink’?</p>
 <p><b>9</b> Does he thank that servant because he did the things that were commanded? I think not.</p>
-<p><b>10</b> Even so you also, when you have done all the things that are commanded you, say, ‘We are unworthy servants. We have done our duty.’”</p>
+<p><b>10</b> Even so you also, when you have done all the things that are commanded you, say, ‘We are unworthy servants. We have done our duty.’”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

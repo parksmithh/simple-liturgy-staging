@@ -7,26 +7,36 @@
   <title>Wednesday, December 7, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-12-07">Wednesday, December 7, 2033</time></h1>
-<p class="occasion">Week of 2 Advent · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Merciful God, who sent your messengers the prophets to preach repentance and prepare the way for our salvation: Give us grace to heed their warnings and forsake our sins, that we may greet with joy the coming of Jesus Christ our Redeemer; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>38</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>119:25-48</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Amos 8:1-14</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 1:17-2:7</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 23:1-12</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2033-12-07">Dec 7, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 2 Advent · Y2</p>
+<img class="icon" src="lit-21-advent.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 38"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>38</strong></a>
+<a href="#evening" aria-label="Evening Psalms 119:25-48"><span class="single">Evening Psalms</span><strong><i>☾</i>119:25-48</strong></a>
+<a href="#first" aria-label="Old Testament Amos 8:1-14">Old Testament<strong>Amos 8:1-14</strong></a>
+<a href="#second" aria-label="New Testament Revelation 1:17-2:7">New Testament<strong>Revelation 1:17-2:7</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 23:1-12">Gospel<strong>Matthew 23:1-12</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Second Sunday of Advent</span></h2>
+
+<div class="text prayer"><p>Merciful God, who sent your messengers the prophets to preach repentance and prepare the way for our salvation: Give us grace to heed their warnings and forsake our sins, that we may greet with joy the coming of Jesus Christ our Redeemer; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>38</h3>
-<p class="edition">World English Bible</p><p><b>1</b> LORD, don’t rebuke me in your wrath, neither chasten me in your hot displeasure.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>38</span><span><i>☾</i>119:25-48</span></span><span class="one">38</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 38</h3><p><b>1</b> LORD, don’t rebuke me in your wrath, neither chasten me in your hot displeasure.</p>
 <p><b>2</b> For your arrows have pierced me, your hand presses hard on me.</p>
 <p><b>3</b> There is no soundness in my flesh because of your indignation, neither is there any health in my bones because of my sin.</p>
 <p><b>4</b> For my iniquities have gone over my head. As a heavy burden, they are too heavy for me.</p>
@@ -47,13 +57,13 @@
 <p><b>19</b> But my enemies are vigorous and many. Those who hate me without reason are numerous.</p>
 <p><b>20</b> They who give evil for good are also adversaries to me, because I follow what is good.</p>
 <p><b>21</b> Don’t forsake me, LORD. My God, don’t be far from me.</p>
-<p><b>22</b> Hurry to help me, Lord, my salvation.</p>
+<p><b>22</b> Hurry to help me, Lord, my salvation.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>119:25-48</h3>
-<p class="edition">World English Bible</p><p><b>25</b> My soul is laid low in the dust. Revive me according to your word!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>38</span><span><i>☾</i>119:25-48</span></span><span class="one">119:25-48</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:25-48</h3><p><b>25</b> My soul is laid low in the dust. Revive me according to your word!</p>
 <p><b>26</b> I declared my ways, and you answered me. Teach me your statutes.</p>
 <p><b>27</b> Let me understand the teaching of your precepts! Then I will meditate on your wondrous works.</p>
 <p><b>28</b> My soul is weary with sorrow; strengthen me according to your word.</p>
@@ -76,13 +86,13 @@
 <p><b>45</b> I will walk in liberty, for I have sought your precepts.</p>
 <p><b>46</b> I will also speak of your statutes before kings, and will not be disappointed.</p>
 <p><b>47</b> I will delight myself in your commandments, because I love them.</p>
-<p><b>48</b> I reach out my hands for your commandments, which I love. I will meditate on your statutes.</p>
+<p><b>48</b> I reach out my hands for your commandments, which I love. I will meditate on your statutes.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Amos 8:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Thus the Lord GOD showed me: behold, a basket of summer fruit.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Amos 8:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Amos 8:1-14</h3><p><b>1</b> Thus the Lord GOD showed me: behold, a basket of summer fruit.</p>
 <p><b>2</b> He said, “Amos, what do you see?” I said, “A basket of summer fruit.” Then the LORD said to me, “The end has come on my people Israel. I will not again pass by them any more.</p>
 <p><b>3</b> The songs of the temple will be wailing in that day,” says the Lord GOD. “The dead bodies will be many. In every place they will throw them out with silence.</p>
 <p><b>4</b> Hear this, you who desire to swallow up the needy, and cause the poor of the land to fail,</p>
@@ -95,13 +105,13 @@
 <p><b>11</b> Behold, the days come,” says the Lord GOD, “that I will send a famine in the land, not a famine of bread, nor a thirst for water, but of hearing the LORD’s words.</p>
 <p><b>12</b> They will wander from sea to sea, and from the north even to the east; they will run back and forth to seek the LORD’s word, and will not find it.</p>
 <p><b>13</b> In that day the beautiful virgins and the young men will faint for thirst.</p>
-<p><b>14</b> Those who swear by the sin of Samaria, and say, ‘As your god, Dan, lives,’ and, ‘As the way of Beersheba lives,’ they will fall, and never rise up again.”</p>
+<p><b>14</b> Those who swear by the sin of Samaria, and say, ‘As your god, Dan, lives,’ and, ‘As the way of Beersheba lives,’ they will fall, and never rise up again.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 1:17-2:7</h3>
-<p class="edition">World English Bible</p><h3>Revelation 1</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 1:17-2:7</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 1:17-2:7</h3><h3>Revelation 1</h3>
 <p><b>17</b> When I saw him, I fell at his feet like a dead man. He laid his right hand on me, saying, “Don’t be afraid. I am the first and the last,</p>
 <p><b>18</b> and the Living one. I was dead, and behold, I am alive forever and ever. Amen. I have the keys of Death and of Hades.</p>
 <p><b>19</b> Write therefore the things which you have seen, and the things which are, and the things which will happen hereafter.</p>
@@ -113,13 +123,13 @@
 <p><b>4</b> But I have this against you, that you left your first love.</p>
 <p><b>5</b> Remember therefore from where you have fallen, and repent and do the first works; or else I am coming to you swiftly, and will move your lamp stand out of its place, unless you repent.</p>
 <p><b>6</b> But this you have, that you hate the works of the Nicolaitans, which I also hate.</p>
-<p><b>7</b> He who has an ear, let him hear what the Spirit says to the assemblies. To him who overcomes I will give to eat from the tree of life, which is in the Paradise of my God.</p>
+<p><b>7</b> He who has an ear, let him hear what the Spirit says to the assemblies. To him who overcomes I will give to eat from the tree of life, which is in the Paradise of my God.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 23:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Then Jesus spoke to the multitudes and to his disciples,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 23:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 23:1-12</h3><p><b>1</b> Then Jesus spoke to the multitudes and to his disciples,</p>
 <p><b>2</b> saying, “The scribes and the Pharisees sit on Moses’ seat.</p>
 <p><b>3</b> All things therefore whatever they tell you to observe, observe and do, but don’t do their works; for they say, and don’t do.</p>
 <p><b>4</b> For they bind heavy burdens that are grievous to be borne, and lay them on men’s shoulders; but they themselves will not lift a finger to help them.</p>
@@ -130,13 +140,49 @@
 <p><b>9</b> Call no man on the earth your father, for one is your Father, he who is in heaven.</p>
 <p><b>10</b> Neither be called masters, for one is your master, the Christ.</p>
 <p><b>11</b> But he who is greatest among you will be your servant.</p>
-<p><b>12</b> Whoever exalts himself will be humbled, and whoever humbles himself will be exalted.</p>
+<p><b>12</b> Whoever exalts himself will be humbled, and whoever humbles himself will be exalted.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

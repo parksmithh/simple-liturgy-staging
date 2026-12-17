@@ -7,26 +7,36 @@
   <title>Wednesday, September 17, 2031 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2031-09-17">Wednesday, September 17, 2031</time></h1>
-<p class="occasion">Week of Proper 19 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, because without you we are not able to please you, mercifully grant that your Holy Spirit may in all things direct and rule our hearts; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>72</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>119:73-96</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Kings 22:1-28</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 2:1-13</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 4:18-25</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2031-09-17">Sep 17, 2031</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 19 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 72"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>72</strong></a>
+<a href="#evening" aria-label="Evening Psalms 119:73-96"><span class="single">Evening Psalms</span><strong><i>☾</i>119:73-96</strong></a>
+<a href="#first" aria-label="Old Testament 1 Kings 22:1-28">Old Testament<strong>1 Kings 22:1-28</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 2:1-13">New Testament<strong>1 Corinthians 2:1-13</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 4:18-25">Gospel<strong>Matthew 4:18-25</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 19</span></h2>
+
+<div class="text prayer"><p>O God, because without you we are not able to please you, mercifully grant that your Holy Spirit may in all things direct and rule our hearts; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>72</h3>
-<p class="edition">World English Bible</p><p><b>1</b> God, give the king your justice; your righteousness to the royal son.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>72</span><span><i>☾</i>119:73-96</span></span><span class="one">72</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 72</h3><p><b>1</b> God, give the king your justice; your righteousness to the royal son.</p>
 <p><b>2</b> He will judge your people with righteousness, and your poor with justice.</p>
 <p><b>3</b> The mountains shall bring prosperity to the people. The hills bring the fruit of righteousness.</p>
 <p><b>4</b> He will judge the poor of the people. He will save the children of the needy, and will break the oppressor in pieces.</p>
@@ -45,13 +55,13 @@
 <p><b>17</b> His name endures forever. His name continues as long as the sun. Men shall be blessed by him. All nations will call him blessed.</p>
 <p><b>18</b> Praise be to the LORD God, the God of Israel, who alone does marvelous deeds.</p>
 <p><b>19</b> Blessed be his glorious name forever! Let the whole earth be filled with his glory! Amen and amen.</p>
-<p><b>20</b> This ends the prayers by David, the son of Jesse.</p>
+<p><b>20</b> This ends the prayers by David, the son of Jesse.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>119:73-96</h3>
-<p class="edition">World English Bible</p><p><b>73</b> Your hands have made me and formed me. Give me understanding, that I may learn your commandments.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>72</span><span><i>☾</i>119:73-96</span></span><span class="one">119:73-96</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:73-96</h3><p><b>73</b> Your hands have made me and formed me. Give me understanding, that I may learn your commandments.</p>
 <p><b>74</b> Those who fear you will see me and be glad, because I have put my hope in your word.</p>
 <p><b>75</b> LORD, I know that your judgments are righteous, that in faithfulness you have afflicted me.</p>
 <p><b>76</b> Please let your loving kindness be for my comfort, according to your word to your servant.</p>
@@ -74,13 +84,13 @@
 <p><b>93</b> I will never forget your precepts, for with them, you have revived me.</p>
 <p><b>94</b> I am yours. Save me, for I have sought your precepts.</p>
 <p><b>95</b> The wicked have waited for me, to destroy me. I will consider your statutes.</p>
-<p><b>96</b> I have seen a limit to all perfection, but your commands are boundless.</p>
+<p><b>96</b> I have seen a limit to all perfection, but your commands are boundless.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Kings 22:1-28</h3>
-<p class="edition">World English Bible</p><p><b>1</b> They continued three years without war between Syria and Israel.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Kings 22:1-28</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Kings 22:1-28</h3><p><b>1</b> They continued three years without war between Syria and Israel.</p>
 <p><b>2</b> In the third year, Jehoshaphat the king of Judah came down to the king of Israel.</p>
 <p><b>3</b> The king of Israel said to his servants, “You know that Ramoth Gilead is ours, and we do nothing, and don’t take it out of the hand of the king of Syria?”</p>
 <p><b>4</b> He said to Jehoshaphat, “Will you go with me to battle to Ramoth Gilead?” Jehoshaphat said to the king of Israel, “I am as you are, my people as your people, my horses as your horses.”</p>
@@ -107,13 +117,13 @@
 <p><b>25</b> Micaiah said, “Behold, you will see on that day when you go into an inner room to hide yourself.”</p>
 <p><b>26</b> The king of Israel said, “Take Micaiah, and carry him back to Amon the governor of the city and to Joash the king’s son.</p>
 <p><b>27</b> Say, ‘The king says, “Put this fellow in the prison, and feed him with bread of affliction and with water of affliction, until I come in peace.”’”</p>
-<p><b>28</b> Micaiah said, “If you return at all in peace, the LORD has not spoken by me.” He said, “Listen, all you people!”</p>
+<p><b>28</b> Micaiah said, “If you return at all in peace, the LORD has not spoken by me.” He said, “Listen, all you people!”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 2:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When I came to you, brothers, I didn’t come with excellence of speech or of wisdom, proclaiming to you the testimony of God.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 2:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 2:1-13</h3><p><b>1</b> When I came to you, brothers, I didn’t come with excellence of speech or of wisdom, proclaiming to you the testimony of God.</p>
 <p><b>2</b> For I determined not to know anything among you except Jesus Christ and him crucified.</p>
 <p><b>3</b> I was with you in weakness, in fear, and in much trembling.</p>
 <p><b>4</b> My speech and my preaching were not in persuasive words of human wisdom, but in demonstration of the Spirit and of power,</p>
@@ -125,26 +135,62 @@
 <p><b>10</b> But to us, God revealed them through the Spirit. For the Spirit searches all things, yes, the deep things of God.</p>
 <p><b>11</b> For who among men knows the things of a man except the spirit of the man which is in him? Even so, no one knows the things of God except God’s Spirit.</p>
 <p><b>12</b> But we received not the spirit of the world, but the Spirit which is from God, that we might know the things that were freely given to us by God.</p>
-<p><b>13</b> We also speak these things, not in words which man’s wisdom teaches but which the Holy Spirit teaches, comparing spiritual things with spiritual things.</p>
+<p><b>13</b> We also speak these things, not in words which man’s wisdom teaches but which the Holy Spirit teaches, comparing spiritual things with spiritual things.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 4:18-25</h3>
-<p class="edition">World English Bible</p><p><b>18</b> Walking by the sea of Galilee, he saw two brothers: Simon, who is called Peter, and Andrew, his brother, casting a net into the sea; for they were fishermen.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 4:18-25</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 4:18-25</h3><p><b>18</b> Walking by the sea of Galilee, he saw two brothers: Simon, who is called Peter, and Andrew, his brother, casting a net into the sea; for they were fishermen.</p>
 <p><b>19</b> He said to them, “Come after me, and I will make you fishers for men.”</p>
 <p><b>20</b> They immediately left their nets and followed him.</p>
 <p><b>21</b> Going on from there, he saw two other brothers, James the son of Zebedee, and John his brother, in the boat with Zebedee their father, mending their nets. He called them.</p>
 <p><b>22</b> They immediately left the boat and their father, and followed him.</p>
 <p><b>23</b> Jesus went about in all Galilee, teaching in their synagogues, preaching the Good News of the Kingdom, and healing every disease and every sickness among the people.</p>
 <p><b>24</b> The report about him went out into all Syria. They brought to him all who were sick, afflicted with various diseases and torments, possessed with demons, epileptics, and paralytics; and he healed them.</p>
-<p><b>25</b> Great multitudes from Galilee, Decapolis, Jerusalem, Judea, and from beyond the Jordan followed him.</p>
+<p><b>25</b> Great multitudes from Galilee, Decapolis, Jerusalem, Judea, and from beyond the Jordan followed him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

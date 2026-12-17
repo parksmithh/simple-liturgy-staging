@@ -7,26 +7,36 @@
   <title>Sunday, July 4, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-07-04">Sunday, July 4, 2027</time></h1>
-<p class="occasion">Week of Proper 9 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, you have taught us to keep all your commandments by loving you and our neighbor: Grant us the grace of your Holy Spirit, that we may be devoted to you with our whole heart, and united to one another with pure affection; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>146, 147</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>111, 112, 113</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Samuel 14:36-45</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Romans 5:1-11</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 22:1-14</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2027-07-04">Jul 4, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 9 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 146, 147"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>146, 147</strong></a>
+<a href="#evening" aria-label="Evening Psalms 111, 112, 113"><span class="single">Evening Psalms</span><strong><i>☾</i>111, 112, 113</strong></a>
+<a href="#first" aria-label="Old Testament 1 Samuel 14:36-45">Old Testament<strong>1 Samuel 14:36-45</strong></a>
+<a href="#second" aria-label="New Testament Romans 5:1-11">New Testament<strong>Romans 5:1-11</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 22:1-14">Gospel<strong>Matthew 22:1-14</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 9</span></h2>
+
+<div class="text prayer"><p>O God, you have taught us to keep all your commandments by loving you and our neighbor: Grant us the grace of your Holy Spirit, that we may be devoted to you with our whole heart, and united to one another with pure affection; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>146, 147</h3>
-<p class="edition">World English Bible</p><h3>Psalm 146</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>146, 147</span><span><i>☾</i>111, 112, 113</span></span><span class="one">146, 147</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 146</h3>
 <p><b>1</b> Praise the LORD! Praise the LORD, my soul.</p>
 <p><b>2</b> While I live, I will praise the LORD. I will sing praises to my God as long as I exist.</p>
 <p><b>3</b> Don’t put your trust in princes, in a son of man in whom there is no help.</p>
@@ -57,13 +67,13 @@
 <p><b>17</b> He hurls down his hail like pebbles. Who can stand before his cold?</p>
 <p><b>18</b> He sends out his word, and melts them. He causes his wind to blow, and the waters flow.</p>
 <p><b>19</b> He shows his word to Jacob, his statutes and his ordinances to Israel.</p>
-<p><b>20</b> He has not done this for just any nation. They don’t know his ordinances. Praise the LORD!</p>
+<p><b>20</b> He has not done this for just any nation. They don’t know his ordinances. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>111, 112, 113</h3>
-<p class="edition">World English Bible</p><h3>Psalm 111</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>146, 147</span><span><i>☾</i>111, 112, 113</span></span><span class="one">111, 112, 113</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 111</h3>
 <p><b>1</b> Praise the LORD! I will give thanks to the LORD with my whole heart, in the council of the upright, and in the congregation.</p>
 <p><b>2</b> The LORD’s works are great, pondered by all those who delight in them.</p>
 <p><b>3</b> His work is honor and majesty. His righteousness endures forever.</p>
@@ -94,13 +104,13 @@
 <p><b>6</b> who stoops down to see in heaven and on the earth?</p>
 <p><b>7</b> He raises up the poor out of the dust, and lifts up the needy from the ash heap,</p>
 <p><b>8</b> that he may set him with princes, even with the princes of his people.</p>
-<p><b>9</b> He settles the barren woman in her home as a joyful mother of children. Praise the LORD!</p>
+<p><b>9</b> He settles the barren woman in her home as a joyful mother of children. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Samuel 14:36-45</h3>
-<p class="edition">World English Bible</p><p><b>36</b> Saul said, “Let’s go down after the Philistines by night, and take plunder among them until the morning light. Let’s not leave a man of them.” They said, “Do whatever seems good to you.” Then the priest said, “Let’s draw near here to God.”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Samuel 14:36-45</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Samuel 14:36-45</h3><p><b>36</b> Saul said, “Let’s go down after the Philistines by night, and take plunder among them until the morning light. Let’s not leave a man of them.” They said, “Do whatever seems good to you.” Then the priest said, “Let’s draw near here to God.”</p>
 <p><b>37</b> Saul asked counsel of God: “Shall I go down after the Philistines? Will you deliver them into the hand of Israel?” But he didn’t answer him that day.</p>
 <p><b>38</b> Saul said, “Draw near here, all you chiefs of the people, and know and see in whom this sin has been today.</p>
 <p><b>39</b> For as the LORD lives, who saves Israel, though it is in Jonathan my son, he shall surely die.” But there was not a man among all the people who answered him.</p>
@@ -109,13 +119,13 @@
 <p><b>42</b> Saul said, “Cast lots between me and Jonathan my son.” Jonathan was selected.</p>
 <p><b>43</b> Then Saul said to Jonathan, “Tell me what you have done!” Jonathan told him, and said, “I certainly did taste a little honey with the end of the rod that was in my hand; and behold, I must die.”</p>
 <p><b>44</b> Saul said, “God do so and more also; for you shall surely die, Jonathan.”</p>
-<p><b>45</b> The people said to Saul, “Shall Jonathan die, who has worked this great salvation in Israel? Far from it! As the LORD lives, there shall not one hair of his head fall to the ground, for he has worked with God today!” So the people rescued Jonathan, so he didn’t die.</p>
+<p><b>45</b> The people said to Saul, “Shall Jonathan die, who has worked this great salvation in Israel? Far from it! As the LORD lives, there shall not one hair of his head fall to the ground, for he has worked with God today!” So the people rescued Jonathan, so he didn’t die.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Romans 5:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Being therefore justified by faith, we have peace with God through our Lord Jesus Christ;</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Romans 5:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Romans 5:1-11</h3><p><b>1</b> Being therefore justified by faith, we have peace with God through our Lord Jesus Christ;</p>
 <p><b>2</b> through whom we also have our access by faith into this grace in which we stand. We rejoice in hope of the glory of God.</p>
 <p><b>3</b> Not only this, but we also rejoice in our sufferings, knowing that suffering produces perseverance;</p>
 <p><b>4</b> and perseverance, proven character; and proven character, hope;</p>
@@ -125,13 +135,13 @@
 <p><b>8</b> But God commends his own love toward us, in that while we were yet sinners, Christ died for us.</p>
 <p><b>9</b> Much more then, being now justified by his blood, we will be saved from God’s wrath through him.</p>
 <p><b>10</b> For if while we were enemies, we were reconciled to God through the death of his Son, much more, being reconciled, we will be saved by his life.</p>
-<p><b>11</b> Not only so, but we also rejoice in God through our Lord Jesus Christ, through whom we have now received the reconciliation.</p>
+<p><b>11</b> Not only so, but we also rejoice in God through our Lord Jesus Christ, through whom we have now received the reconciliation.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 22:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Jesus answered and spoke to them again in parables, saying,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 22:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 22:1-14</h3><p><b>1</b> Jesus answered and spoke to them again in parables, saying,</p>
 <p><b>2</b> “The Kingdom of Heaven is like a certain king, who made a wedding feast for his son,</p>
 <p><b>3</b> and sent out his servants to call those who were invited to the wedding feast, but they would not come.</p>
 <p><b>4</b> Again he sent out other servants, saying, ‘Tell those who are invited, “Behold, I have prepared my dinner. My cattle and my fatlings are killed, and all things are ready. Come to the wedding feast!”’</p>
@@ -144,13 +154,49 @@
 <p><b>11</b> “But when the king came in to see the guests, he saw there a man who didn’t have on wedding clothing,</p>
 <p><b>12</b> and he said to him, ‘Friend, how did you come in here not wearing wedding clothing?’ He was speechless.</p>
 <p><b>13</b> Then the king said to the servants, ‘Bind him hand and foot, take him away, and throw him into the outer darkness. That is where the weeping and grinding of teeth will be.’</p>
-<p><b>14</b> For many are called, but few chosen.”</p>
+<p><b>14</b> For many are called, but few chosen.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

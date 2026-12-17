@@ -7,26 +7,36 @@
   <title>Monday, April 21, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-04-21">Monday, April 21, 2036</time></h1>
-<p class="occasion">Week of 2 Easter · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, who in the Paschal mystery established the new covenant of reconciliation: Grant that all who have been reborn into the fellowship of Christ's Body may show forth in their lives what they profess by their faith; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>1, 2, 3</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>4, 7</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Exodus 14:21-31</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Peter 1:1-12</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 14:(1-7)8-17</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2036-04-21">Apr 21, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 2 Easter · Y2</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 1, 2, 3"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>1, 2, 3</strong></a>
+<a href="#evening" aria-label="Evening Psalms 4, 7"><span class="single">Evening Psalms</span><strong><i>☾</i>4, 7</strong></a>
+<a href="#first" aria-label="Old Testament Exodus 14:21-31">Old Testament<strong>Exodus 14:21-31</strong></a>
+<a href="#second" aria-label="New Testament 1 Peter 1:1-12">New Testament<strong>1 Peter 1:1-12</strong></a>
+<a href="#gospel" aria-label="Gospel John 14:(1-7)8-17">Gospel<strong>John 14:(1-7)8-17</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Second Sunday of Easter</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, who in the Paschal mystery established the new covenant of reconciliation: Grant that all who have been reborn into the fellowship of Christ's Body may show forth in their lives what they profess by their faith; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>1, 2, 3</h3>
-<p class="edition">World English Bible</p><h3>Psalm 1</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>1, 2, 3</span><span><i>☾</i>4, 7</span></span><span class="one">1, 2, 3</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 1</h3>
 <p><b>1</b> Blessed is the man who doesn’t walk in the counsel of the wicked, nor stand on the path of sinners, nor sit in the seat of scoffers;</p>
 <p><b>2</b> but his delight is in the LORD’s law. On his law he meditates day and night.</p>
 <p><b>3</b> He will be like a tree planted by the streams of water, that produces its fruit in its season, whose leaf also does not wither. Whatever he does shall prosper.</p>
@@ -54,13 +64,13 @@
 <p><b>5</b> I laid myself down and slept. I awakened, for the LORD sustains me.</p>
 <p><b>6</b> I will not be afraid of tens of thousands of people who have set themselves against me on every side.</p>
 <p><b>7</b> Arise, LORD! Save me, my God! For you have struck all of my enemies on the cheek bone. You have broken the teeth of the wicked.</p>
-<p><b>8</b> Salvation belongs to the LORD. May your blessing be on your people. Selah.</p>
+<p><b>8</b> Salvation belongs to the LORD. May your blessing be on your people. Selah.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>4, 7</h3>
-<p class="edition">World English Bible</p><h3>Psalm 4</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>1, 2, 3</span><span><i>☾</i>4, 7</span></span><span class="one">4, 7</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 4</h3>
 <p><b>1</b> Answer me when I call, God of my righteousness. Give me relief from my distress. Have mercy on me, and hear my prayer.</p>
 <p><b>2</b> You sons of men, how long shall my glory be turned into dishonor? Will you love vanity and seek after falsehood? Selah.</p>
 <p><b>3</b> But know that the LORD has set apart for himself him who is godly; The LORD will hear when I call to him.</p>
@@ -86,13 +96,13 @@
 <p><b>14</b> Behold, he travails with iniquity. Yes, he has conceived mischief, and brought out falsehood.</p>
 <p><b>15</b> He has dug a hole, and has fallen into the pit which he made.</p>
 <p><b>16</b> The trouble he causes shall return to his own head. His violence shall come down on the crown of his own head.</p>
-<p><b>17</b> I will give thanks to the LORD according to his righteousness, and will sing praise to the name of the LORD Most High.</p>
+<p><b>17</b> I will give thanks to the LORD according to his righteousness, and will sing praise to the name of the LORD Most High.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Exodus 14:21-31</h3>
-<p class="edition">World English Bible</p><p><b>21</b> Moses stretched out his hand over the sea, and the LORD caused the sea to go back by a strong east wind all night, and made the sea dry land, and the waters were divided.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Exodus 14:21-31</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Exodus 14:21-31</h3><p><b>21</b> Moses stretched out his hand over the sea, and the LORD caused the sea to go back by a strong east wind all night, and made the sea dry land, and the waters were divided.</p>
 <p><b>22</b> The children of Israel went into the middle of the sea on the dry ground; and the waters were a wall to them on their right hand and on their left.</p>
 <p><b>23</b> The Egyptians pursued, and went in after them into the middle of the sea: all of Pharaoh’s horses, his chariots, and his horsemen.</p>
 <p><b>24</b> In the morning watch, the LORD looked out on the Egyptian army through the pillar of fire and of cloud, and confused the Egyptian army.</p>
@@ -102,13 +112,13 @@
 <p><b>28</b> The waters returned, and covered the chariots and the horsemen, even all Pharaoh’s army that went in after them into the sea. There remained not so much as one of them.</p>
 <p><b>29</b> But the children of Israel walked on dry land in the middle of the sea, and the waters were a wall to them on their right hand and on their left.</p>
 <p><b>30</b> Thus the LORD saved Israel that day out of the hand of the Egyptians; and Israel saw the Egyptians dead on the seashore.</p>
-<p><b>31</b> Israel saw the great work which the LORD did to the Egyptians, and the people feared the LORD; and they believed in the LORD and in his servant Moses.</p>
+<p><b>31</b> Israel saw the great work which the LORD did to the Egyptians, and the people feared the LORD; and they believed in the LORD and in his servant Moses.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Peter 1:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Peter, an apostle of Jesus Christ, to the chosen ones who are living as foreigners in the Dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Peter 1:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Peter 1:1-12</h3><p><b>1</b> Peter, an apostle of Jesus Christ, to the chosen ones who are living as foreigners in the Dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia,</p>
 <p><b>2</b> according to the foreknowledge of God the Father, in sanctification of the Spirit, that you may obey Jesus Christ and be sprinkled with his blood: Grace to you and peace be multiplied.</p>
 <p><b>3</b> Blessed be the God and Father of our Lord Jesus Christ, who according to his great mercy caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead,</p>
 <p><b>4</b> to an incorruptible and undefiled inheritance that doesn’t fade away, reserved in Heaven for you,</p>
@@ -119,13 +129,13 @@
 <p><b>9</b> receiving the result of your faith, the salvation of your souls.</p>
 <p><b>10</b> Concerning this salvation, the prophets sought and searched diligently. They prophesied of the grace that would come to you,</p>
 <p><b>11</b> searching for who or what kind of time the Spirit of Christ which was in them pointed to when he predicted the sufferings of Christ and the glories that would follow them.</p>
-<p><b>12</b> To them it was revealed that they served not themselves, but you, in these things, which now have been announced to you through those who preached the Good News to you by the Holy Spirit sent out from heaven; which things angels desire to look into.</p>
+<p><b>12</b> To them it was revealed that they served not themselves, but you, in these things, which now have been announced to you through those who preached the Good News to you by the Holy Spirit sent out from heaven; which things angels desire to look into.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 14:(1-7)8-17</h3>
-<p class="edition">World English Bible</p><p><b>1</b> “Don’t let your heart be troubled. Believe in God. Believe also in me.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 14:(1-7)8-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 14:(1-7)8-17</h3><p><b>1</b> “Don’t let your heart be troubled. Believe in God. Believe also in me.</p>
 <p><b>2</b> In my Father’s house are many homes. If it weren’t so, I would have told you. I am going to prepare a place for you.</p>
 <p><b>3</b> If I go and prepare a place for you, I will come again and will receive you to myself; that where I am, you may be there also.</p>
 <p><b>4</b> You know where I go, and you know the way.”</p>
@@ -141,13 +151,49 @@
 <p><b>14</b> If you will ask anything in my name, I will do it.</p>
 <p><b>15</b> If you love me, keep my commandments.</p>
 <p><b>16</b> I will pray to the Father, and he will give you another Counselor, that he may be with you forever:</p>
-<p><b>17</b> the Spirit of truth, whom the world can’t receive, for it doesn’t see him and doesn’t know him. You know him, for he lives with you and will be in you.</p>
+<p><b>17</b> the Spirit of truth, whom the world can’t receive, for it doesn’t see him and doesn’t know him. You know him, for he lives with you and will be in you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

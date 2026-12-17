@@ -7,26 +7,36 @@
   <title>Saturday, September 28, 2030 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2030-09-28">Saturday, September 28, 2030</time></h1>
-<p class="occasion">Week of Proper 20 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Grant us, Lord, not to be anxious about earthly things, but to love things heavenly; and even now, while we are placed among things that are passing away, to hold fast to those that shall endure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>87, 90</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>136</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Hosea 1:1-2:1</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 20:1-16</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 4:38-44</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2030-09-28">Sep 28, 2030</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 20 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 87, 90"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>87, 90</strong></a>
+<a href="#evening" aria-label="Evening Psalms 136"><span class="single">Evening Psalms</span><strong><i>☾</i>136</strong></a>
+<a href="#first" aria-label="Old Testament Hosea 1:1-2:1">Old Testament<strong>Hosea 1:1-2:1</strong></a>
+<a href="#second" aria-label="New Testament Acts 20:1-16">New Testament<strong>Acts 20:1-16</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 4:38-44">Gospel<strong>Luke 4:38-44</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 20</span></h2>
+
+<div class="text prayer"><p>Grant us, Lord, not to be anxious about earthly things, but to love things heavenly; and even now, while we are placed among things that are passing away, to hold fast to those that shall endure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>87, 90</h3>
-<p class="edition">World English Bible</p><h3>Psalm 87</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>87, 90</span><span><i>☾</i>136</span></span><span class="one">87, 90</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 87</h3>
 <p><b>1</b> His foundation is in the holy mountains.</p>
 <p><b>2</b> The LORD loves the gates of Zion more than all the dwellings of Jacob.</p>
 <p><b>3</b> Glorious things are spoken about you, city of God. Selah.</p>
@@ -51,13 +61,13 @@
 <p><b>14</b> Satisfy us in the morning with your loving kindness, that we may rejoice and be glad all our days.</p>
 <p><b>15</b> Make us glad for as many days as you have afflicted us, for as many years as we have seen evil.</p>
 <p><b>16</b> Let your work appear to your servants, your glory to their children.</p>
-<p><b>17</b> Let the favor of the Lord our God be on us. Establish the work of our hands for us. Yes, establish the work of our hands.</p>
+<p><b>17</b> Let the favor of the Lord our God be on us. Establish the work of our hands for us. Yes, establish the work of our hands.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>136</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>87, 90</span><span><i>☾</i>136</span></span><span class="one">136</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 136</h3><p><b>1</b> Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
 <p><b>2</b> Give thanks to the God of gods, for his loving kindness endures forever.</p>
 <p><b>3</b> Give thanks to the Lord of lords, for his loving kindness endures forever;</p>
 <p><b>4</b> to him who alone does great wonders, for his loving kindness endures forever;</p>
@@ -82,13 +92,13 @@
 <p><b>23</b> who remembered us in our low estate, for his loving kindness endures forever;</p>
 <p><b>24</b> and has delivered us from our adversaries, for his loving kindness endures forever;</p>
 <p><b>25</b> who gives food to every creature, for his loving kindness endures forever.</p>
-<p><b>26</b> Oh give thanks to the God of heaven, for his loving kindness endures forever.</p>
+<p><b>26</b> Oh give thanks to the God of heaven, for his loving kindness endures forever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Hosea 1:1-2:1</h3>
-<p class="edition">World English Bible</p><h3>Hosea 1</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Hosea 1:1-2:1</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hosea 1:1-2:1</h3><h3>Hosea 1</h3>
 <p><b>1</b> The LORD’s word that came to Hosea the son of Beeri, in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and in the days of Jeroboam the son of Joash, king of Israel.</p>
 <p><b>2</b> When the LORD spoke at first by Hosea, the LORD said to Hosea, “Go, take for yourself a wife of prostitution and children of unfaithfulness; for the land commits great adultery, forsaking the LORD.”</p>
 <p><b>3</b> So he went and took Gomer the daughter of Diblaim; and she conceived, and bore him a son.</p>
@@ -101,13 +111,13 @@
 <p><b>10</b> Yet the number of the children of Israel will be as the sand of the sea, which can’t be measured or counted; and it will come to pass that, in the place where it was said to them, ‘You are not my people,’ they will be called ‘sons of the living God.’</p>
 <p><b>11</b> The children of Judah and the children of Israel will be gathered together, and they will appoint themselves one head, and will go up from the land; for great will be the day of Jezreel.</p>
 <h3>Hosea 2</h3>
-<p><b>1</b> “Say to your brothers, ‘My people!’ and to your sisters, ‘My loved one!’</p>
+<p><b>1</b> “Say to your brothers, ‘My people!’ and to your sisters, ‘My loved one!’</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 20:1-16</h3>
-<p class="edition">World English Bible</p><p><b>1</b> After the uproar had ceased, Paul sent for the disciples, took leave of them, and departed to go into Macedonia.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 20:1-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 20:1-16</h3><p><b>1</b> After the uproar had ceased, Paul sent for the disciples, took leave of them, and departed to go into Macedonia.</p>
 <p><b>2</b> When he had gone through those parts and had encouraged them with many words, he came into Greece.</p>
 <p><b>3</b> When he had spent three months there, and a plot was made against him by Jews as he was about to set sail for Syria, he determined to return through Macedonia.</p>
 <p><b>4</b> These accompanied him as far as Asia: Sopater of Beroea, Aristarchus and Secundus of the Thessalonians, Gaius of Derbe, Timothy, and Tychicus and Trophimus of Asia.</p>
@@ -122,25 +132,61 @@
 <p><b>13</b> But we, going ahead to the ship, set sail for Assos, intending to take Paul aboard there; for he had so arranged, intending himself to go by land.</p>
 <p><b>14</b> When he met us at Assos, we took him aboard and came to Mitylene.</p>
 <p><b>15</b> Sailing from there, we came the following day opposite Chios. The next day we touched at Samos and stayed at Trogyllium, and the day after we came to Miletus.</p>
-<p><b>16</b> For Paul had determined to sail past Ephesus, that he might not have to spend time in Asia; for he was hastening, if it were possible for him, to be in Jerusalem on the day of Pentecost.</p>
+<p><b>16</b> For Paul had determined to sail past Ephesus, that he might not have to spend time in Asia; for he was hastening, if it were possible for him, to be in Jerusalem on the day of Pentecost.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 4:38-44</h3>
-<p class="edition">World English Bible</p><p><b>38</b> He rose up from the synagogue and entered into Simon’s house. Simon’s mother-in-law was afflicted with a great fever, and they begged him to help her.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 4:38-44</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 4:38-44</h3><p><b>38</b> He rose up from the synagogue and entered into Simon’s house. Simon’s mother-in-law was afflicted with a great fever, and they begged him to help her.</p>
 <p><b>39</b> He stood over her and rebuked the fever, and it left her. Immediately she rose up and served them.</p>
 <p><b>40</b> When the sun was setting, all those who had any sick with various diseases brought them to him; and he laid his hands on every one of them, and healed them.</p>
 <p><b>41</b> Demons also came out of many, crying out and saying, “You are the Christ, the Son of God!” Rebuking them, he didn’t allow them to speak, because they knew that he was the Christ.</p>
 <p><b>42</b> When it was day, he departed and went into an uninhabited place and the multitudes looked for him, and came to him, and held on to him, so that he wouldn’t go away from them.</p>
 <p><b>43</b> But he said to them, “I must preach the good news of God’s Kingdom to the other cities also. For this reason I have been sent.”</p>
-<p><b>44</b> He was preaching in the synagogues of Galilee.</p>
+<p><b>44</b> He was preaching in the synagogues of Galilee.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

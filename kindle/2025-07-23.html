@@ -7,26 +7,36 @@
   <title>Wednesday, July 23, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-07-23">Wednesday, July 23, 2025</time></h1>
-<p class="occasion">Week of Proper 11 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, the fountain of all wisdom, you know our necessities before we ask and our ignorance in asking: Have compassion on our weakness, and mercifully give us those things which for our unworthiness we dare not, and for our blindness we cannot ask; through the worthiness of your Son Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:49-72</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>49, [53]</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Samuel 25:23-44</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 14:19-28</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 4:35-41</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2025-07-23">Jul 23, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 11 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:49-72"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:49-72</strong></a>
+<a href="#evening" aria-label="Evening Psalms 49, [53]"><span class="single">Evening Psalms</span><strong><i>☾</i>49, [53]</strong></a>
+<a href="#first" aria-label="Old Testament 1 Samuel 25:23-44">Old Testament<strong>1 Samuel 25:23-44</strong></a>
+<a href="#second" aria-label="New Testament Acts 14:19-28">New Testament<strong>Acts 14:19-28</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 4:35-41">Gospel<strong>Mark 4:35-41</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 11</span></h2>
+
+<div class="text prayer"><p>Almighty God, the fountain of all wisdom, you know our necessities before we ask and our ignorance in asking: Have compassion on our weakness, and mercifully give us those things which for our unworthiness we dare not, and for our blindness we cannot ask; through the worthiness of your Son Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:49-72</h3>
-<p class="edition">World English Bible</p><p><b>49</b> Remember your word to your servant, because you gave me hope.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:49-72</span><span><i>☾</i>49, [53]</span></span><span class="one">119:49-72</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:49-72</h3><p><b>49</b> Remember your word to your servant, because you gave me hope.</p>
 <p><b>50</b> This is my comfort in my affliction, for your word has revived me.</p>
 <p><b>51</b> The arrogant mock me excessively, but I don’t swerve from your law.</p>
 <p><b>52</b> I remember your ordinances of old, LORD, and have comforted myself.</p>
@@ -49,13 +59,13 @@
 <p><b>69</b> The proud have smeared a lie upon me. With my whole heart, I will keep your precepts.</p>
 <p><b>70</b> Their heart is as callous as the fat, but I delight in your law.</p>
 <p><b>71</b> It is good for me that I have been afflicted, that I may learn your statutes.</p>
-<p><b>72</b> The law of your mouth is better to me than thousands of pieces of gold and silver.</p>
+<p><b>72</b> The law of your mouth is better to me than thousands of pieces of gold and silver.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>49, [53]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 49</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:49-72</span><span><i>☾</i>49, [53]</span></span><span class="one">49, [53]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 49</h3>
 <p><b>1</b> Hear this, all you peoples. Listen, all you inhabitants of the world,</p>
 <p><b>2</b> both low and high, rich and poor together.</p>
 <p><b>3</b> My mouth will speak words of wisdom. My heart will utter understanding.</p>
@@ -82,13 +92,13 @@
 <p><b>3</b> Every one of them has gone back. They have become filthy together. There is no one who does good, no, not one.</p>
 <p><b>4</b> Have the workers of iniquity no knowledge, who eat up my people as they eat bread, and don’t call on God?</p>
 <p><b>5</b> There they were in great fear, where no fear was, for God has scattered the bones of him who encamps against you. You have put them to shame, because God has rejected them.</p>
-<p><b>6</b> Oh that the salvation of Israel would come out of Zion! When God brings back his people from captivity, then Jacob shall rejoice, and Israel shall be glad.</p>
+<p><b>6</b> Oh that the salvation of Israel would come out of Zion! When God brings back his people from captivity, then Jacob shall rejoice, and Israel shall be glad.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Samuel 25:23-44</h3>
-<p class="edition">World English Bible</p><p><b>23</b> When Abigail saw David, she hurried and got off her donkey, and fell before David on her face and bowed herself to the ground.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Samuel 25:23-44</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Samuel 25:23-44</h3><p><b>23</b> When Abigail saw David, she hurried and got off her donkey, and fell before David on her face and bowed herself to the ground.</p>
 <p><b>24</b> She fell at his feet and said, “On me, my lord, on me be the blame! Please let your servant speak in your ears. Hear the words of your servant.</p>
 <p><b>25</b> Please don’t let my lord pay attention to this worthless fellow, Nabal, for as his name is, so is he. Nabal is his name, and folly is with him; but I, your servant, didn’t see my lord’s young men whom you sent.</p>
 <p><b>26</b> Now therefore, my lord, as the LORD lives and as your soul lives, since the LORD has withheld you from blood guiltiness and from avenging yourself with your own hand, now therefore let your enemies and those who seek evil to my lord be as Nabal.</p>
@@ -109,13 +119,13 @@
 <p><b>41</b> She arose and bowed herself with her face to the earth, and said, “Behold, your servant is a servant to wash the feet of the servants of my lord.”</p>
 <p><b>42</b> Abigail hurriedly arose and rode on a donkey with her five maids who followed her; and she went after the messengers of David, and became his wife.</p>
 <p><b>43</b> David also took Ahinoam of Jezreel; and they both became his wives.</p>
-<p><b>44</b> Now Saul had given Michal his daughter, David’s wife, to Palti the son of Laish, who was of Gallim.</p>
+<p><b>44</b> Now Saul had given Michal his daughter, David’s wife, to Palti the son of Laish, who was of Gallim.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 14:19-28</h3>
-<p class="edition">World English Bible</p><p><b>19</b> But some Jews from Antioch and Iconium came there, and having persuaded the multitudes, they stoned Paul and dragged him out of the city, supposing that he was dead.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 14:19-28</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 14:19-28</h3><p><b>19</b> But some Jews from Antioch and Iconium came there, and having persuaded the multitudes, they stoned Paul and dragged him out of the city, supposing that he was dead.</p>
 <p><b>20</b> But as the disciples stood around him, he rose up, and entered into the city. On the next day he went out with Barnabas to Derbe.</p>
 <p><b>21</b> When they had preached the Good News to that city and had made many disciples, they returned to Lystra, Iconium, and Antioch,</p>
 <p><b>22</b> strengthening the souls of the disciples, exhorting them to continue in the faith, and that through many afflictions we must enter into God’s Kingdom.</p>
@@ -124,25 +134,61 @@
 <p><b>25</b> When they had spoken the word in Perga, they went down to Attalia.</p>
 <p><b>26</b> From there they sailed to Antioch, from where they had been committed to the grace of God for the work which they had fulfilled.</p>
 <p><b>27</b> When they had arrived and had gathered the assembly together, they reported all the things that God had done with them, and that he had opened a door of faith to the nations.</p>
-<p><b>28</b> They stayed there with the disciples for a long time.</p>
+<p><b>28</b> They stayed there with the disciples for a long time.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 4:35-41</h3>
-<p class="edition">World English Bible</p><p><b>35</b> On that day, when evening had come, he said to them, “Let’s go over to the other side.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 4:35-41</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 4:35-41</h3><p><b>35</b> On that day, when evening had come, he said to them, “Let’s go over to the other side.”</p>
 <p><b>36</b> Leaving the multitude, they took him with them, even as he was, in the boat. Other small boats were also with him.</p>
 <p><b>37</b> A big wind storm arose, and the waves beat into the boat, so much that the boat was already filled.</p>
 <p><b>38</b> He himself was in the stern, asleep on the cushion; and they woke him up and asked him, “Teacher, don’t you care that we are dying?”</p>
 <p><b>39</b> He awoke and rebuked the wind, and said to the sea, “Peace! Be still!” The wind ceased and there was a great calm.</p>
 <p><b>40</b> He said to them, “Why are you so afraid? How is it that you have no faith?”</p>
-<p><b>41</b> They were greatly afraid and said to one another, “Who then is this, that even the wind and the sea obey him?”</p>
+<p><b>41</b> They were greatly afraid and said to one another, “Who then is this, that even the wind and the sea obey him?”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

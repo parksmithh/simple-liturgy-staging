@@ -7,26 +7,36 @@
   <title>Tuesday, August 5, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-08-05">Tuesday, August 5, 2036</time></h1>
-<p class="occasion">Week of Proper 13 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Let your continual mercy, O Lord, cleanse and defend your Church; and, because it cannot continue in safety without your help, protect and govern it always by your goodness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>78:1-39</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>78:40-72</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Judges 7:1-18</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 3:1-11</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 1:19-28</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2036-08-05">Aug 5, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 13 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 78:1-39"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>78:1-39</strong></a>
+<a href="#evening" aria-label="Evening Psalms 78:40-72"><span class="single">Evening Psalms</span><strong><i>☾</i>78:40-72</strong></a>
+<a href="#first" aria-label="Old Testament Judges 7:1-18">Old Testament<strong>Judges 7:1-18</strong></a>
+<a href="#second" aria-label="New Testament Acts 3:1-11">New Testament<strong>Acts 3:1-11</strong></a>
+<a href="#gospel" aria-label="Gospel John 1:19-28">Gospel<strong>John 1:19-28</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 13</span></h2>
+
+<div class="text prayer"><p>Let your continual mercy, O Lord, cleanse and defend your Church; and, because it cannot continue in safety without your help, protect and govern it always by your goodness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>78:1-39</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Hear my teaching, my people. Turn your ears to the words of my mouth.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>78:1-39</span><span><i>☾</i>78:40-72</span></span><span class="one">78:1-39</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 78:1-39</h3><p><b>1</b> Hear my teaching, my people. Turn your ears to the words of my mouth.</p>
 <p><b>2</b> I will open my mouth in a parable. I will utter dark sayings of old,</p>
 <p><b>3</b> which we have heard and known, and our fathers have told us.</p>
 <p><b>4</b> We will not hide them from their children, telling to the generation to come the praises of the LORD, his strength, and his wondrous deeds that he has done.</p>
@@ -64,13 +74,13 @@
 <p><b>36</b> But they flattered him with their mouth, and lied to him with their tongue.</p>
 <p><b>37</b> For their heart was not right with him, neither were they faithful in his covenant.</p>
 <p><b>38</b> But he, being merciful, forgave iniquity, and didn’t destroy them. Yes, many times he turned his anger away, and didn’t stir up all his wrath.</p>
-<p><b>39</b> He remembered that they were but flesh, a wind that passes away, and doesn’t come again.</p>
+<p><b>39</b> He remembered that they were but flesh, a wind that passes away, and doesn’t come again.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>78:40-72</h3>
-<p class="edition">World English Bible</p><p><b>40</b> How often they rebelled against him in the wilderness, and grieved him in the desert!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>78:1-39</span><span><i>☾</i>78:40-72</span></span><span class="one">78:40-72</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 78:40-72</h3><p><b>40</b> How often they rebelled against him in the wilderness, and grieved him in the desert!</p>
 <p><b>41</b> They turned again and tempted God, and provoked the Holy One of Israel.</p>
 <p><b>42</b> They didn’t remember his hand, nor the day when he redeemed them from the adversary;</p>
 <p><b>43</b> how he set his signs in Egypt, his wonders in the field of Zoan,</p>
@@ -102,13 +112,13 @@
 <p><b>69</b> He built his sanctuary like the heights, like the earth which he has established forever.</p>
 <p><b>70</b> He also chose David his servant, and took him from the sheepfolds;</p>
 <p><b>71</b> from following the ewes that have their young, he brought him to be the shepherd of Jacob, his people, and Israel, his inheritance.</p>
-<p><b>72</b> So he was their shepherd according to the integrity of his heart, and guided them by the skillfulness of his hands.</p>
+<p><b>72</b> So he was their shepherd according to the integrity of his heart, and guided them by the skillfulness of his hands.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Judges 7:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Then Jerubbaal, who is Gideon, and all the people who were with him, rose up early and encamped beside the spring of Harod. Midian’s camp was on the north side of them, by the hill of Moreh, in the valley.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Judges 7:1-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Judges 7:1-18</h3><p><b>1</b> Then Jerubbaal, who is Gideon, and all the people who were with him, rose up early and encamped beside the spring of Harod. Midian’s camp was on the north side of them, by the hill of Moreh, in the valley.</p>
 <p><b>2</b> The LORD said to Gideon, “The people who are with you are too many for me to give the Midianites into their hand, lest Israel brag against me, saying, ‘My own hand has saved me.’</p>
 <p><b>3</b> Now therefore proclaim in the ears of the people, saying, ‘Whoever is fearful and trembling, let him return and depart from Mount Gilead.’” So twenty-two thousand of the people returned, and ten thousand remained.</p>
 <p><b>4</b> The LORD said to Gideon, “There are still too many people. Bring them down to the water, and I will test them for you there. It shall be, that those whom I tell you, ‘This shall go with you,’ shall go with you; and whoever I tell you, ‘This shall not go with you,’ shall not go.”</p>
@@ -125,13 +135,13 @@
 <p><b>15</b> It was so, when Gideon heard the telling of the dream and its interpretation, that he worshiped. Then he returned into the camp of Israel and said, “Arise, for the LORD has delivered the army of Midian into your hand!”</p>
 <p><b>16</b> He divided the three hundred men into three companies, and he put into the hands of all of them trumpets and empty pitchers, with torches within the pitchers.</p>
 <p><b>17</b> He said to them, “Watch me, and do likewise. Behold, when I come to the outermost part of the camp, it shall be that, as I do, so you shall do.</p>
-<p><b>18</b> When I blow the trumpet, I and all who are with me, then blow the trumpets also on every side of all the camp, and shout, ‘For the LORD and for Gideon!’”</p>
+<p><b>18</b> When I blow the trumpet, I and all who are with me, then blow the trumpets also on every side of all the camp, and shout, ‘For the LORD and for Gideon!’”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 3:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Peter and John were going up into the temple at the hour of prayer, the ninth hour.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 3:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 3:1-11</h3><p><b>1</b> Peter and John were going up into the temple at the hour of prayer, the ninth hour.</p>
 <p><b>2</b> A certain man who was lame from his mother’s womb was being carried, whom they laid daily at the door of the temple which is called Beautiful, to ask gifts for the needy of those who entered into the temple.</p>
 <p><b>3</b> Seeing Peter and John about to go into the temple, he asked to receive gifts for the needy.</p>
 <p><b>4</b> Peter, fastening his eyes on him, with John, said, “Look at us.”</p>
@@ -141,13 +151,13 @@
 <p><b>8</b> Leaping up, he stood and began to walk. He entered with them into the temple, walking, leaping, and praising God.</p>
 <p><b>9</b> All the people saw him walking and praising God.</p>
 <p><b>10</b> They recognized him, that it was he who used to sit begging for gifts for the needy at the Beautiful Gate of the temple. They were filled with wonder and amazement at what had happened to him.</p>
-<p><b>11</b> As the lame man who was healed held on to Peter and John, all the people ran together to them in the porch that is called Solomon’s, greatly wondering.</p>
+<p><b>11</b> As the lame man who was healed held on to Peter and John, all the people ran together to them in the porch that is called Solomon’s, greatly wondering.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 1:19-28</h3>
-<p class="edition">World English Bible</p><p><b>19</b> This is John’s testimony, when the Jews sent priests and Levites from Jerusalem to ask him, “Who are you?”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 1:19-28</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 1:19-28</h3><p><b>19</b> This is John’s testimony, when the Jews sent priests and Levites from Jerusalem to ask him, “Who are you?”</p>
 <p><b>20</b> He declared, and didn’t deny, but he declared, “I am not the Christ.”</p>
 <p><b>21</b> They asked him, “What then? Are you Elijah?” He said, “I am not.” “Are you the prophet?” He answered, “No.”</p>
 <p><b>22</b> They said therefore to him, “Who are you? Give us an answer to take back to those who sent us. What do you say about yourself?”</p>
@@ -156,13 +166,49 @@
 <p><b>25</b> They asked him, “Why then do you baptize if you are not the Christ, nor Elijah, nor the prophet?”</p>
 <p><b>26</b> John answered them, “I baptize in water, but among you stands one whom you don’t know.</p>
 <p><b>27</b> He is the one who comes after me, who is preferred before me, whose sandal strap I’m not worthy to loosen.”</p>
-<p><b>28</b> These things were done in Bethany beyond the Jordan, where John was baptizing.</p>
+<p><b>28</b> These things were done in Bethany beyond the Jordan, where John was baptizing.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Tuesday, April 26, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-04-26">Tuesday, April 26, 2033</time></h1>
-<p class="occasion">Week of 2 Easter · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, who in the Paschal mystery established the new covenant of reconciliation: Grant that all who have been reborn into the fellowship of Christ's Body may show forth in their lives what they profess by their faith; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>5, 6</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>10, 11</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Daniel 2:1-16</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 John 2:1-11</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 17:12-19</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2033-04-26">Apr 26, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 2 Easter · Y1</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 5, 6"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>5, 6</strong></a>
+<a href="#evening" aria-label="Evening Psalms 10, 11"><span class="single">Evening Psalms</span><strong><i>☾</i>10, 11</strong></a>
+<a href="#first" aria-label="Old Testament Daniel 2:1-16">Old Testament<strong>Daniel 2:1-16</strong></a>
+<a href="#second" aria-label="New Testament 1 John 2:1-11">New Testament<strong>1 John 2:1-11</strong></a>
+<a href="#gospel" aria-label="Gospel John 17:12-19">Gospel<strong>John 17:12-19</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Second Sunday of Easter</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, who in the Paschal mystery established the new covenant of reconciliation: Grant that all who have been reborn into the fellowship of Christ's Body may show forth in their lives what they profess by their faith; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>5, 6</h3>
-<p class="edition">World English Bible</p><h3>Psalm 5</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>5, 6</span><span><i>☾</i>10, 11</span></span><span class="one">5, 6</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 5</h3>
 <p><b>1</b> Give ear to my words, LORD. Consider my meditation.</p>
 <p><b>2</b> Listen to the voice of my cry, my King and my God, for I pray to you.</p>
 <p><b>3</b> LORD, in the morning you will hear my voice. In the morning I will lay my requests before you, and will watch expectantly.</p>
@@ -49,13 +59,13 @@
 <p><b>7</b> My eye wastes away because of grief. It grows old because of all my adversaries.</p>
 <p><b>8</b> Depart from me, all you workers of iniquity, for the LORD has heard the voice of my weeping.</p>
 <p><b>9</b> The LORD has heard my supplication. The LORD accepts my prayer.</p>
-<p><b>10</b> May all my enemies be ashamed and dismayed. They shall turn back, they shall be disgraced suddenly.</p>
+<p><b>10</b> May all my enemies be ashamed and dismayed. They shall turn back, they shall be disgraced suddenly.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>10, 11</h3>
-<p class="edition">World English Bible</p><h3>Psalm 10</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>5, 6</span><span><i>☾</i>10, 11</span></span><span class="one">10, 11</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 10</h3>
 <p><b>1</b> Why do you stand far off, LORD? Why do you hide yourself in times of trouble?</p>
 <p><b>2</b> In arrogance, the wicked hunt down the weak. They are caught in the schemes that they devise.</p>
 <p><b>3</b> For the wicked boasts of his heart’s cravings. He blesses the greedy and condemns the LORD.</p>
@@ -81,13 +91,13 @@
 <p><b>4</b> The LORD is in his holy temple. The LORD is on his throne in heaven. His eyes observe. His eyes examine the children of men.</p>
 <p><b>5</b> The LORD examines the righteous, but his soul hates the wicked and him who loves violence.</p>
 <p><b>6</b> On the wicked he will rain blazing coals; fire, sulfur, and scorching wind shall be the portion of their cup.</p>
-<p><b>7</b> For the LORD is righteous. He loves righteousness. The upright shall see his face.</p>
+<p><b>7</b> For the LORD is righteous. He loves righteousness. The upright shall see his face.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Daniel 2:1-16</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In the second year of the reign of Nebuchadnezzar, Nebuchadnezzar dreamed dreams; and his spirit was troubled, and his sleep went from him.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Daniel 2:1-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Daniel 2:1-16</h3><p><b>1</b> In the second year of the reign of Nebuchadnezzar, Nebuchadnezzar dreamed dreams; and his spirit was troubled, and his sleep went from him.</p>
 <p><b>2</b> Then the king commanded that the magicians, the enchanters, the sorcerers, and the Chaldeans be called to tell the king his dreams. So they came in and stood before the king.</p>
 <p><b>3</b> The king said to them, “I have dreamed a dream, and my spirit is troubled to know the dream.”</p>
 <p><b>4</b> Then the Chaldeans spoke to the king in the Syrian language, “O king, live forever! Tell your servants the dream, and we will show the interpretation.”</p>
@@ -102,13 +112,13 @@
 <p><b>13</b> So the decree went out, and the wise men were to be slain. They sought Daniel and his companions to be slain.</p>
 <p><b>14</b> Then Daniel returned answer with counsel and prudence to Arioch the captain of the king’s guard, who had gone out to kill the wise men of Babylon.</p>
 <p><b>15</b> He answered Arioch the king’s captain, “Why is the decree so urgent from the king?” Then Arioch made the thing known to Daniel.</p>
-<p><b>16</b> Daniel went in, and desired of the king that he would appoint him a time, and he would show the king the interpretation.</p>
+<p><b>16</b> Daniel went in, and desired of the king that he would appoint him a time, and he would show the king the interpretation.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 John 2:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> My little children, I write these things to you so that you may not sin. If anyone sins, we have a Counselor with the Father, Jesus Christ, the righteous.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 John 2:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 John 2:1-11</h3><p><b>1</b> My little children, I write these things to you so that you may not sin. If anyone sins, we have a Counselor with the Father, Jesus Christ, the righteous.</p>
 <p><b>2</b> And he is the atoning sacrifice for our sins, and not for ours only, but also for the whole world.</p>
 <p><b>3</b> This is how we know that we know him: if we keep his commandments.</p>
 <p><b>4</b> One who says, “I know him,” and doesn’t keep his commandments, is a liar, and the truth isn’t in him.</p>
@@ -118,26 +128,62 @@
 <p><b>8</b> Again, I write a new commandment to you, which is true in him and in you, because the darkness is passing away and the true light already shines.</p>
 <p><b>9</b> He who says he is in the light and hates his brother is in the darkness even until now.</p>
 <p><b>10</b> He who loves his brother remains in the light, and there is no occasion for stumbling in him.</p>
-<p><b>11</b> But he who hates his brother is in the darkness, and walks in the darkness, and doesn’t know where he is going, because the darkness has blinded his eyes.</p>
+<p><b>11</b> But he who hates his brother is in the darkness, and walks in the darkness, and doesn’t know where he is going, because the darkness has blinded his eyes.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 17:12-19</h3>
-<p class="edition">World English Bible</p><p><b>12</b> While I was with them in the world, I kept them in your name. I have kept those whom you have given me. None of them is lost except the son of destruction, that the Scripture might be fulfilled.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 17:12-19</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 17:12-19</h3><p><b>12</b> While I was with them in the world, I kept them in your name. I have kept those whom you have given me. None of them is lost except the son of destruction, that the Scripture might be fulfilled.</p>
 <p><b>13</b> But now I come to you, and I say these things in the world, that they may have my joy made full in themselves.</p>
 <p><b>14</b> I have given them your word. The world hated them because they are not of the world, even as I am not of the world.</p>
 <p><b>15</b> I pray not that you would take them from the world, but that you would keep them from the evil one.</p>
 <p><b>16</b> They are not of the world, even as I am not of the world.</p>
 <p><b>17</b> Sanctify them in your truth. Your word is truth.</p>
 <p><b>18</b> As you sent me into the world, even so I have sent them into the world.</p>
-<p><b>19</b> For their sakes I sanctify myself, that they themselves also may be sanctified in truth.</p>
+<p><b>19</b> For their sakes I sanctify myself, that they themselves also may be sanctified in truth.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

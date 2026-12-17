@@ -7,26 +7,36 @@
   <title>Monday, January 13, 2031 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2031-01-13">Monday, January 13, 2031</time></h1>
-<p class="occasion">Week of 1 Epiphany · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Father in heaven, who at the baptism of Jesus in the River Jordan proclaimed him your beloved Son and anointed him with the Holy Spirit: Grant that all who are baptized into his Name may keep the covenant they have made, and boldly confess him as Lord and Savior; who with you and the Holy Spirit lives and reigns, one God, in glory everlasting. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>1, 2, 3</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>4, 7</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 40:12-23</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Ephesians 1:1-14</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 1:1-13</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2031-01-13">Jan 13, 2031</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 1 Epiphany · Y1</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 1, 2, 3"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>1, 2, 3</strong></a>
+<a href="#evening" aria-label="Evening Psalms 4, 7"><span class="single">Evening Psalms</span><strong><i>☾</i>4, 7</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 40:12-23">Old Testament<strong>Isaiah 40:12-23</strong></a>
+<a href="#second" aria-label="New Testament Ephesians 1:1-14">New Testament<strong>Ephesians 1:1-14</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 1:1-13">Gospel<strong>Mark 1:1-13</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for First Sunday after the Epiphany: The Baptism of our Lord</span></h2>
+
+<div class="text prayer"><p>Father in heaven, who at the baptism of Jesus in the River Jordan proclaimed him your beloved Son and anointed him with the Holy Spirit: Grant that all who are baptized into his Name may keep the covenant they have made, and boldly confess him as Lord and Savior; who with you and the Holy Spirit lives and reigns, one God, in glory everlasting. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>1, 2, 3</h3>
-<p class="edition">World English Bible</p><h3>Psalm 1</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>1, 2, 3</span><span><i>☾</i>4, 7</span></span><span class="one">1, 2, 3</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 1</h3>
 <p><b>1</b> Blessed is the man who doesn’t walk in the counsel of the wicked, nor stand on the path of sinners, nor sit in the seat of scoffers;</p>
 <p><b>2</b> but his delight is in the LORD’s law. On his law he meditates day and night.</p>
 <p><b>3</b> He will be like a tree planted by the streams of water, that produces its fruit in its season, whose leaf also does not wither. Whatever he does shall prosper.</p>
@@ -54,13 +64,13 @@
 <p><b>5</b> I laid myself down and slept. I awakened, for the LORD sustains me.</p>
 <p><b>6</b> I will not be afraid of tens of thousands of people who have set themselves against me on every side.</p>
 <p><b>7</b> Arise, LORD! Save me, my God! For you have struck all of my enemies on the cheek bone. You have broken the teeth of the wicked.</p>
-<p><b>8</b> Salvation belongs to the LORD. May your blessing be on your people. Selah.</p>
+<p><b>8</b> Salvation belongs to the LORD. May your blessing be on your people. Selah.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>4, 7</h3>
-<p class="edition">World English Bible</p><h3>Psalm 4</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>1, 2, 3</span><span><i>☾</i>4, 7</span></span><span class="one">4, 7</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 4</h3>
 <p><b>1</b> Answer me when I call, God of my righteousness. Give me relief from my distress. Have mercy on me, and hear my prayer.</p>
 <p><b>2</b> You sons of men, how long shall my glory be turned into dishonor? Will you love vanity and seek after falsehood? Selah.</p>
 <p><b>3</b> But know that the LORD has set apart for himself him who is godly; The LORD will hear when I call to him.</p>
@@ -86,13 +96,13 @@
 <p><b>14</b> Behold, he travails with iniquity. Yes, he has conceived mischief, and brought out falsehood.</p>
 <p><b>15</b> He has dug a hole, and has fallen into the pit which he made.</p>
 <p><b>16</b> The trouble he causes shall return to his own head. His violence shall come down on the crown of his own head.</p>
-<p><b>17</b> I will give thanks to the LORD according to his righteousness, and will sing praise to the name of the LORD Most High.</p>
+<p><b>17</b> I will give thanks to the LORD according to his righteousness, and will sing praise to the name of the LORD Most High.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 40:12-23</h3>
-<p class="edition">World English Bible</p><p><b>12</b> Who has measured the waters in the hollow of his hand, and marked off the sky with his span, and calculated the dust of the earth in a measuring basket, and weighed the mountains in scales, and the hills in a balance?</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 40:12-23</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 40:12-23</h3><p><b>12</b> Who has measured the waters in the hollow of his hand, and marked off the sky with his span, and calculated the dust of the earth in a measuring basket, and weighed the mountains in scales, and the hills in a balance?</p>
 <p><b>13</b> Who has directed the LORD’s Spirit, or has taught him as his counselor?</p>
 <p><b>14</b> Who did he take counsel with, and who instructed him, and taught him in the path of justice, and taught him knowledge, and showed him the way of understanding?</p>
 <p><b>15</b> Behold, the nations are like a drop in a bucket, and are regarded as a speck of dust on a balance. Behold, he lifts up the islands like a very little thing.</p>
@@ -103,13 +113,13 @@
 <p><b>20</b> He who is too impoverished for such an offering chooses a tree that will not rot. He seeks a skillful workman to set up a carved image for him that will not be moved.</p>
 <p><b>21</b> Haven’t you known? Haven’t you heard? Haven’t you been told from the beginning? Haven’t you understood from the foundations of the earth?</p>
 <p><b>22</b> It is he who sits above the circle of the earth, and its inhabitants are like grasshoppers; who stretches out the heavens like a curtain, and spreads them out like a tent to dwell in,</p>
-<p><b>23</b> who brings princes to nothing, who makes the judges of the earth meaningless.</p>
+<p><b>23</b> who brings princes to nothing, who makes the judges of the earth meaningless.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Ephesians 1:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Paul, an apostle of Christ Jesus through the will of God, to the saints who are at Ephesus, and the faithful in Christ Jesus:</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Ephesians 1:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ephesians 1:1-14</h3><p><b>1</b> Paul, an apostle of Christ Jesus through the will of God, to the saints who are at Ephesus, and the faithful in Christ Jesus:</p>
 <p><b>2</b> Grace to you and peace from God our Father and the Lord Jesus Christ.</p>
 <p><b>3</b> Blessed be the God and Father of our Lord Jesus Christ, who has blessed us with every spiritual blessing in the heavenly places in Christ,</p>
 <p><b>4</b> even as he chose us in him before the foundation of the world, that we would be holy and without defect before him in love,</p>
@@ -122,13 +132,13 @@
 <p><b>11</b> We were also assigned an inheritance in him, having been foreordained according to the purpose of him who does all things after the counsel of his will,</p>
 <p><b>12</b> to the end that we should be to the praise of his glory, we who had before hoped in Christ.</p>
 <p><b>13</b> In him you also, having heard the word of the truth, the Good News of your salvation—in whom, having also believed, you were sealed with the promised Holy Spirit,</p>
-<p><b>14</b> who is a pledge of our inheritance, to the redemption of God’s own possession, to the praise of his glory.</p>
+<p><b>14</b> who is a pledge of our inheritance, to the redemption of God’s own possession, to the praise of his glory.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 1:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The beginning of the Good News of Jesus Christ, the Son of God.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 1:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 1:1-13</h3><p><b>1</b> The beginning of the Good News of Jesus Christ, the Son of God.</p>
 <p><b>2</b> As it is written in the prophets, “Behold, I send my messenger before your face, who will prepare your way before you:</p>
 <p><b>3</b> the voice of one crying in the wilderness, ‘Make ready the way of the Lord! Make his paths straight!’”</p>
 <p><b>4</b> John came baptizing in the wilderness and preaching the baptism of repentance for forgiveness of sins.</p>
@@ -140,13 +150,49 @@
 <p><b>10</b> Immediately coming up from the water, he saw the heavens parting and the Spirit descending on him like a dove.</p>
 <p><b>11</b> A voice came out of the sky, “You are my beloved Son, in whom I am well pleased.”</p>
 <p><b>12</b> Immediately the Spirit drove him out into the wilderness.</p>
-<p><b>13</b> He was there in the wilderness forty days, tempted by Satan. He was with the wild animals; and the angels were serving him.</p>
+<p><b>13</b> He was there in the wilderness forty days, tempted by Satan. He was with the wild animals; and the angels were serving him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

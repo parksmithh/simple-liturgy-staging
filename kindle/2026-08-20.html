@@ -7,26 +7,36 @@
   <title>Thursday, August 20, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-08-20">Thursday, August 20, 2026</time></h1>
-<p class="occasion">Week of Proper 15 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, you have given your only Son to be for us a sacrifice for sin, and also an example of godly life: Give us grace to receive thankfully the fruits of his redeeming work, and to follow daily in the blessed steps of his most holy life; through Jesus Christ your Son our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>131, 132, [133]</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>134, 135</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Job 1:1-22</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 8:26-40</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 6:16-27</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2026-08-20">Aug 20, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 15 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 131, 132, [133]"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>131, 132, [133]</strong></a>
+<a href="#evening" aria-label="Evening Psalms 134, 135"><span class="single">Evening Psalms</span><strong><i>☾</i>134, 135</strong></a>
+<a href="#first" aria-label="Old Testament Job 1:1-22">Old Testament<strong>Job 1:1-22</strong></a>
+<a href="#second" aria-label="New Testament Acts 8:26-40">New Testament<strong>Acts 8:26-40</strong></a>
+<a href="#gospel" aria-label="Gospel John 6:16-27">Gospel<strong>John 6:16-27</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 15</span></h2>
+
+<div class="text prayer"><p>Almighty God, you have given your only Son to be for us a sacrifice for sin, and also an example of godly life: Give us grace to receive thankfully the fruits of his redeeming work, and to follow daily in the blessed steps of his most holy life; through Jesus Christ your Son our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>131, 132, [133]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 131</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>131, 132, [133]</span><span><i>☾</i>134, 135</span></span><span class="one">131, 132, [133]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 131</h3>
 <p><b>1</b> LORD, my heart isn’t arrogant, nor my eyes lofty; nor do I concern myself with great matters, or things too wonderful for me.</p>
 <p><b>2</b> Surely I have stilled and quieted my soul, like a weaned child with his mother, like a weaned child is my soul within me.</p>
 <p><b>3</b> Israel, hope in the LORD, from this time forward and forever more.</p>
@@ -52,13 +62,13 @@
 <h3>Psalm 133</h3>
 <p><b>1</b> See how good and how pleasant it is for brothers to live together in unity!</p>
 <p><b>2</b> It is like the precious oil on the head, that ran down on the beard, even Aaron’s beard, that came down on the edge of his robes,</p>
-<p><b>3</b> like the dew of Hermon, that comes down on the hills of Zion; for there the LORD gives the blessing, even life forever more.</p>
+<p><b>3</b> like the dew of Hermon, that comes down on the hills of Zion; for there the LORD gives the blessing, even life forever more.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>134, 135</h3>
-<p class="edition">World English Bible</p><h3>Psalm 134</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>131, 132, [133]</span><span><i>☾</i>134, 135</span></span><span class="one">134, 135</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 134</h3>
 <p><b>1</b> Look! Praise the LORD, all you servants of the LORD, who stand by night in the LORD’s house!</p>
 <p><b>2</b> Lift up your hands in the sanctuary. Praise the LORD!</p>
 <p><b>3</b> May the LORD bless you from Zion, even he who made heaven and earth.</p>
@@ -83,13 +93,13 @@
 <p><b>18</b> Those who make them will be like them, yes, everyone who trusts in them.</p>
 <p><b>19</b> House of Israel, praise the LORD! House of Aaron, praise the LORD!</p>
 <p><b>20</b> House of Levi, praise the LORD! You who fear the LORD, praise the LORD!</p>
-<p><b>21</b> Blessed be the LORD from Zion, who dwells in Jerusalem. Praise the LORD!</p>
+<p><b>21</b> Blessed be the LORD from Zion, who dwells in Jerusalem. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Job 1:1-22</h3>
-<p class="edition">World English Bible</p><p><b>1</b> There was a man in the land of Uz, whose name was Job. That man was blameless and upright, and one who feared God, and turned away from evil.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Job 1:1-22</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Job 1:1-22</h3><p><b>1</b> There was a man in the land of Uz, whose name was Job. That man was blameless and upright, and one who feared God, and turned away from evil.</p>
 <p><b>2</b> There were born to him seven sons and three daughters.</p>
 <p><b>3</b> His possessions also were seven thousand sheep, three thousand camels, five hundred yoke of oxen, five hundred female donkeys, and a very great household; so that this man was the greatest of all the children of the east.</p>
 <p><b>4</b> His sons went and held a feast in the house of each one on his birthday; and they sent and called for their three sisters to eat and to drink with them.</p>
@@ -110,13 +120,13 @@
 <p><b>19</b> and behold, there came a great wind from the wilderness, and struck the four corners of the house, and it fell on the young men, and they are dead. I alone have escaped to tell you.”</p>
 <p><b>20</b> Then Job arose, and tore his robe, and shaved his head, and fell down on the ground, and worshiped.</p>
 <p><b>21</b> He said, “Naked I came out of my mother’s womb, and naked will I return there. The LORD gave, and the LORD has taken away. Blessed be the LORD’s name.”</p>
-<p><b>22</b> In all this, Job didn’t sin, nor charge God with wrongdoing.</p>
+<p><b>22</b> In all this, Job didn’t sin, nor charge God with wrongdoing.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 8:26-40</h3>
-<p class="edition">World English Bible</p><p><b>26</b> Then an angel of the Lord spoke to Philip, saying, “Arise, and go toward the south to the way that goes down from Jerusalem to Gaza. This is a desert.”</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 8:26-40</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 8:26-40</h3><p><b>26</b> Then an angel of the Lord spoke to Philip, saying, “Arise, and go toward the south to the way that goes down from Jerusalem to Gaza. This is a desert.”</p>
 <p><b>27</b> He arose and went; and behold, there was a man of Ethiopia, a eunuch of great authority under Candace, queen of the Ethiopians, who was over all her treasure, who had come to Jerusalem to worship.</p>
 <p><b>28</b> He was returning and sitting in his chariot, and was reading the prophet Isaiah.</p>
 <p><b>29</b> The Spirit said to Philip, “Go near, and join yourself to this chariot.”</p>
@@ -129,13 +139,13 @@
 <p><b>36</b> As they went on the way, they came to some water; and the eunuch said, “Behold, here is water. What is keeping me from being baptized?”</p>
 <p><b>38</b> He commanded the chariot to stand still, and they both went down into the water, both Philip and the eunuch, and he baptized him.</p>
 <p><b>39</b> When they came up out of the water, the Spirit of the Lord caught Philip away, and the eunuch didn’t see him any more, for he went on his way rejoicing.</p>
-<p><b>40</b> But Philip was found at Azotus. Passing through, he preached the Good News to all the cities until he came to Caesarea.</p>
+<p><b>40</b> But Philip was found at Azotus. Passing through, he preached the Good News to all the cities until he came to Caesarea.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 6:16-27</h3>
-<p class="edition">World English Bible</p><p><b>16</b> When evening came, his disciples went down to the sea.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 6:16-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 6:16-27</h3><p><b>16</b> When evening came, his disciples went down to the sea.</p>
 <p><b>17</b> They entered into the boat, and were going over the sea to Capernaum. It was now dark, and Jesus had not come to them.</p>
 <p><b>18</b> The sea was tossed by a great wind blowing.</p>
 <p><b>19</b> When therefore they had rowed about twenty-five or thirty stadia, they saw Jesus walking on the sea and drawing near to the boat; and they were afraid.</p>
@@ -146,13 +156,49 @@
 <p><b>24</b> When the multitude therefore saw that Jesus wasn’t there, nor his disciples, they themselves got into the boats and came to Capernaum, seeking Jesus.</p>
 <p><b>25</b> When they found him on the other side of the sea, they asked him, “Rabbi, when did you come here?”</p>
 <p><b>26</b> Jesus answered them, “Most certainly I tell you, you seek me, not because you saw signs, but because you ate of the loaves and were filled.</p>
-<p><b>27</b> Don’t work for the food which perishes, but for the food which remains to eternal life, which the Son of Man will give to you. For God the Father has sealed him.”</p>
+<p><b>27</b> Don’t work for the food which perishes, but for the food which remains to eternal life, which the Son of Man will give to you. For God the Father has sealed him.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

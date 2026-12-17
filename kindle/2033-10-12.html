@@ -7,26 +7,36 @@
   <title>Wednesday, October 12, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-10-12">Wednesday, October 12, 2033</time></h1>
-<p class="occasion">Week of Proper 23 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Lord, we pray that your grace may always precede and follow us, that we may continually be given to good works; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:1-24</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>12, 13, 14</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Jeremiah 37:3-21</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 14:13-25</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 10:24-33</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2033-10-12">Oct 12, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 23 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:1-24"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:1-24</strong></a>
+<a href="#evening" aria-label="Evening Psalms 12, 13, 14"><span class="single">Evening Psalms</span><strong><i>☾</i>12, 13, 14</strong></a>
+<a href="#first" aria-label="Old Testament Jeremiah 37:3-21">Old Testament<strong>Jeremiah 37:3-21</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 14:13-25">New Testament<strong>1 Corinthians 14:13-25</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 10:24-33">Gospel<strong>Matthew 10:24-33</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 23</span></h2>
+
+<div class="text prayer"><p>Lord, we pray that your grace may always precede and follow us, that we may continually be given to good works; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:1-24</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Blessed are those whose ways are blameless, who walk according to the LORD’s law.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:1-24</span><span><i>☾</i>12, 13, 14</span></span><span class="one">119:1-24</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:1-24</h3><p><b>1</b> Blessed are those whose ways are blameless, who walk according to the LORD’s law.</p>
 <p><b>2</b> Blessed are those who keep his statutes, who seek him with their whole heart.</p>
 <p><b>3</b> Yes, they do nothing wrong. They walk in his ways.</p>
 <p><b>4</b> You have commanded your precepts, that we should fully obey them.</p>
@@ -49,13 +59,13 @@
 <p><b>21</b> You have rebuked the proud who are cursed, who wander from your commandments.</p>
 <p><b>22</b> Take reproach and contempt away from me, for I have kept your statutes.</p>
 <p><b>23</b> Though princes sit and slander me, your servant will meditate on your statutes.</p>
-<p><b>24</b> Indeed your statutes are my delight, and my counselors.</p>
+<p><b>24</b> Indeed your statutes are my delight, and my counselors.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>12, 13, 14</h3>
-<p class="edition">World English Bible</p><h3>Psalm 12</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:1-24</span><span><i>☾</i>12, 13, 14</span></span><span class="one">12, 13, 14</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 12</h3>
 <p><b>1</b> Help, LORD; for the godly man ceases. For the faithful fail from among the children of men.</p>
 <p><b>2</b> Everyone lies to his neighbor. They speak with flattering lips, and with a double heart.</p>
 <p><b>3</b> May the LORD cut off all flattering lips, and the tongue that boasts,</p>
@@ -78,13 +88,13 @@
 <p><b>4</b> Have all the workers of iniquity no knowledge, who eat up my people as they eat bread, and don’t call on the LORD?</p>
 <p><b>5</b> There they were in great fear, for God is in the generation of the righteous.</p>
 <p><b>6</b> You frustrate the plan of the poor, because the LORD is his refuge.</p>
-<p><b>7</b> Oh that the salvation of Israel would come out of Zion! When the LORD restores the fortunes of his people, then Jacob shall rejoice, and Israel shall be glad.</p>
+<p><b>7</b> Oh that the salvation of Israel would come out of Zion! When the LORD restores the fortunes of his people, then Jacob shall rejoice, and Israel shall be glad.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Jeremiah 37:3-21</h3>
-<p class="edition">World English Bible</p><p><b>3</b> Zedekiah the king sent Jehucal the son of Shelemiah and Zephaniah the son of Maaseiah, the priest, to the prophet Jeremiah, saying, “Pray now to the LORD our God for us.”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Jeremiah 37:3-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Jeremiah 37:3-21</h3><p><b>3</b> Zedekiah the king sent Jehucal the son of Shelemiah and Zephaniah the son of Maaseiah, the priest, to the prophet Jeremiah, saying, “Pray now to the LORD our God for us.”</p>
 <p><b>4</b> Now Jeremiah came in and went out among the people, for they had not put him into prison.</p>
 <p><b>5</b> Pharaoh’s army had come out of Egypt; and when the Chaldeans who were besieging Jerusalem heard news of them, they withdrew from Jerusalem.</p>
 <p><b>6</b> Then the LORD’s word came to the prophet Jeremiah, saying,</p>
@@ -102,13 +112,13 @@
 <p><b>18</b> Moreover Jeremiah said to King Zedekiah, “How have I sinned against you, against your servants, or against this people, that you have put me in prison?</p>
 <p><b>19</b> Now where are your prophets who prophesied to you, saying, ‘The king of Babylon will not come against you, nor against this land’?</p>
 <p><b>20</b> Now please hear, my lord the king: please let my supplication be presented before you, that you not cause me to return to the house of Jonathan the scribe, lest I die there.”</p>
-<p><b>21</b> Then Zedekiah the king commanded, and they committed Jeremiah into the court of the guard. They gave him daily a loaf of bread out of the bakers’ street, until all the bread in the city was gone. Thus Jeremiah remained in the court of the guard.</p>
+<p><b>21</b> Then Zedekiah the king commanded, and they committed Jeremiah into the court of the guard. They gave him daily a loaf of bread out of the bakers’ street, until all the bread in the city was gone. Thus Jeremiah remained in the court of the guard.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 14:13-25</h3>
-<p class="edition">World English Bible</p><p><b>13</b> Therefore let him who speaks in another language pray that he may interpret.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 14:13-25</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 14:13-25</h3><p><b>13</b> Therefore let him who speaks in another language pray that he may interpret.</p>
 <p><b>14</b> For if I pray in another language, my spirit prays, but my understanding is unfruitful.</p>
 <p><b>15</b> What should I do? I will pray with the spirit, and I will pray with the understanding also. I will sing with the spirit, and I will sing with the understanding also.</p>
 <p><b>16</b> Otherwise, if you bless with the spirit, how will he who fills the place of the unlearned say the “Amen” at your giving of thanks, seeing he doesn’t know what you say?</p>
@@ -120,13 +130,13 @@
 <p><b>22</b> Therefore other languages are for a sign, not to those who believe, but to the unbelieving; but prophesying is for a sign, not to the unbelieving, but to those who believe.</p>
 <p><b>23</b> If therefore the whole assembly is assembled together and all speak with other languages, and unlearned or unbelieving people come in, won’t they say that you are crazy?</p>
 <p><b>24</b> But if all prophesy, and someone unbelieving or unlearned comes in, he is reproved by all, and he is judged by all.</p>
-<p><b>25</b> And thus the secrets of his heart are revealed. So he will fall down on his face and worship God, declaring that God is among you indeed.</p>
+<p><b>25</b> And thus the secrets of his heart are revealed. So he will fall down on his face and worship God, declaring that God is among you indeed.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 10:24-33</h3>
-<p class="edition">World English Bible</p><p><b>24</b> “A disciple is not above his teacher, nor a servant above his lord.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 10:24-33</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 10:24-33</h3><p><b>24</b> “A disciple is not above his teacher, nor a servant above his lord.</p>
 <p><b>25</b> It is enough for the disciple that he be like his teacher, and the servant like his lord. If they have called the master of the house Beelzebul, how much more those of his household!</p>
 <p><b>26</b> Therefore don’t be afraid of them, for there is nothing covered that will not be revealed, or hidden that will not be known.</p>
 <p><b>27</b> What I tell you in the darkness, speak in the light; and what you hear whispered in the ear, proclaim on the housetops.</p>
@@ -135,13 +145,49 @@
 <p><b>30</b> But the very hairs of your head are all numbered.</p>
 <p><b>31</b> Therefore don’t be afraid. You are of more value than many sparrows.</p>
 <p><b>32</b> Everyone therefore who confesses me before men, I will also confess him before my Father who is in heaven.</p>
-<p><b>33</b> But whoever denies me before men, I will also deny him before my Father who is in heaven.</p>
+<p><b>33</b> But whoever denies me before men, I will also deny him before my Father who is in heaven.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

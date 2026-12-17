@@ -7,26 +7,36 @@
   <title>Monday, August 9, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-08-09">Monday, August 9, 2032</time></h1>
-<p class="occasion">Week of Proper 14 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Grant to us, Lord, we pray, the spirit to think and do always those things that are right, that we, who cannot exist without you, may by you be enabled to live according to your will; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>89:1-18</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>89:19-52</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Judges 12:1-7</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 5:12-26</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 3:1-21</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2032-08-09">Aug 9, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 14 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 89:1-18"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>89:1-18</strong></a>
+<a href="#evening" aria-label="Evening Psalms 89:19-52"><span class="single">Evening Psalms</span><strong><i>☾</i>89:19-52</strong></a>
+<a href="#first" aria-label="Old Testament Judges 12:1-7">Old Testament<strong>Judges 12:1-7</strong></a>
+<a href="#second" aria-label="New Testament Acts 5:12-26">New Testament<strong>Acts 5:12-26</strong></a>
+<a href="#gospel" aria-label="Gospel John 3:1-21">Gospel<strong>John 3:1-21</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 14</span></h2>
+
+<div class="text prayer"><p>Grant to us, Lord, we pray, the spirit to think and do always those things that are right, that we, who cannot exist without you, may by you be enabled to live according to your will; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>89:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I will sing of the loving kindness of the LORD forever. With my mouth, I will make known your faithfulness to all generations.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>89:1-18</span><span><i>☾</i>89:19-52</span></span><span class="one">89:1-18</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 89:1-18</h3><p><b>1</b> I will sing of the loving kindness of the LORD forever. With my mouth, I will make known your faithfulness to all generations.</p>
 <p><b>2</b> I indeed declare, “Love stands firm forever. You established the heavens. Your faithfulness is in them.”</p>
 <p><b>3</b> “I have made a covenant with my chosen one, I have sworn to David, my servant,</p>
 <p><b>4</b> ‘I will establish your offspring forever, and build up your throne to all generations.’” Selah.</p>
@@ -43,13 +53,13 @@
 <p><b>15</b> Blessed are the people who learn to acclaim you. They walk in the light of your presence, LORD.</p>
 <p><b>16</b> In your name they rejoice all day. In your righteousness, they are exalted.</p>
 <p><b>17</b> For you are the glory of their strength. In your favor, our horn will be exalted.</p>
-<p><b>18</b> For our shield belongs to the LORD, our king to the Holy One of Israel.</p>
+<p><b>18</b> For our shield belongs to the LORD, our king to the Holy One of Israel.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>89:19-52</h3>
-<p class="edition">World English Bible</p><p><b>19</b> Then you spoke in vision to your saints, and said, “I have given strength to the warrior. I have exalted a young man from the people.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>89:1-18</span><span><i>☾</i>89:19-52</span></span><span class="one">89:19-52</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 89:19-52</h3><p><b>19</b> Then you spoke in vision to your saints, and said, “I have given strength to the warrior. I have exalted a young man from the people.</p>
 <p><b>20</b> I have found David, my servant. I have anointed him with my holy oil,</p>
 <p><b>21</b> with whom my hand shall be established. My arm will also strengthen him.</p>
 <p><b>22</b> No enemy will tax him. No wicked man will oppress him.</p>
@@ -82,25 +92,25 @@
 <p><b>49</b> Lord, where are your former loving kindnesses, which you swore to David in your faithfulness?</p>
 <p><b>50</b> Remember, Lord, the reproach of your servants, how I bear in my heart the taunts of all the mighty peoples,</p>
 <p><b>51</b> With which your enemies have mocked, LORD, with which they have mocked the footsteps of your anointed one.</p>
-<p><b>52</b> Blessed be the LORD forever more. Amen, and Amen.</p>
+<p><b>52</b> Blessed be the LORD forever more. Amen, and Amen.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Judges 12:1-7</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The men of Ephraim were gathered together, and passed northward; and they said to Jephthah, “Why did you pass over to fight against the children of Ammon, and didn’t call us to go with you? We will burn your house around you with fire!”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Judges 12:1-7</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Judges 12:1-7</h3><p><b>1</b> The men of Ephraim were gathered together, and passed northward; and they said to Jephthah, “Why did you pass over to fight against the children of Ammon, and didn’t call us to go with you? We will burn your house around you with fire!”</p>
 <p><b>2</b> Jephthah said to them, “I and my people were at great strife with the children of Ammon; and when I called you, you didn’t save me out of their hand.</p>
 <p><b>3</b> When I saw that you didn’t save me, I put my life in my hand, and passed over against the children of Ammon, and the LORD delivered them into my hand. Why then have you come up to me today, to fight against me?”</p>
 <p><b>4</b> Then Jephthah gathered together all the men of Gilead, and fought with Ephraim. The men of Gilead struck Ephraim, because they said, “You are fugitives of Ephraim, you Gileadites, in the middle of Ephraim, and in the middle of Manasseh.”</p>
 <p><b>5</b> The Gileadites took the fords of the Jordan against the Ephraimites. Whenever a fugitive of Ephraim said, “Let me go over,” the men of Gilead said to him, “Are you an Ephraimite?” If he said, “No;”</p>
 <p><b>6</b> then they said to him, “Now say ‘Shibboleth;’” and he said “Sibboleth”; for he couldn’t manage to pronounce it correctly, then they seized him and killed him at the fords of the Jordan. At that time, forty-two thousand of Ephraim fell.</p>
-<p><b>7</b> Jephthah judged Israel six years. Then Jephthah the Gileadite died, and was buried in the cities of Gilead.</p>
+<p><b>7</b> Jephthah judged Israel six years. Then Jephthah the Gileadite died, and was buried in the cities of Gilead.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 5:12-26</h3>
-<p class="edition">World English Bible</p><p><b>12</b> By the hands of the apostles many signs and wonders were done among the people. They were all with one accord in Solomon’s porch.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 5:12-26</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 5:12-26</h3><p><b>12</b> By the hands of the apostles many signs and wonders were done among the people. They were all with one accord in Solomon’s porch.</p>
 <p><b>13</b> None of the rest dared to join them; however, the people honored them.</p>
 <p><b>14</b> More believers were added to the Lord, multitudes of both men and women.</p>
 <p><b>15</b> They even carried out the sick into the streets and laid them on cots and mattresses, so that as Peter came by, at least his shadow might overshadow some of them.</p>
@@ -114,13 +124,13 @@
 <p><b>23</b> “We found the prison shut and locked, and the guards standing before the doors, but when we opened them, we found no one inside!”</p>
 <p><b>24</b> Now when the high priest, the captain of the temple, and the chief priests heard these words, they were very perplexed about them and what might become of this.</p>
 <p><b>25</b> One came and told them, “Behold, the men whom you put in prison are in the temple, standing and teaching the people.”</p>
-<p><b>26</b> Then the captain went with the officers, and brought them without violence, for they were afraid that the people might stone them.</p>
+<p><b>26</b> Then the captain went with the officers, and brought them without violence, for they were afraid that the people might stone them.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 3:1-21</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now there was a man of the Pharisees named Nicodemus, a ruler of the Jews.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 3:1-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 3:1-21</h3><p><b>1</b> Now there was a man of the Pharisees named Nicodemus, a ruler of the Jews.</p>
 <p><b>2</b> He came to Jesus by night and said to him, “Rabbi, we know that you are a teacher who has come from God, for no one can do these signs that you do, unless God is with him.”</p>
 <p><b>3</b> Jesus answered him, “Most certainly I tell you, unless one is born anew, he can’t see God’s Kingdom.”</p>
 <p><b>4</b> Nicodemus said to him, “How can a man be born when he is old? Can he enter a second time into his mother’s womb and be born?”</p>
@@ -140,13 +150,49 @@
 <p><b>18</b> He who believes in him is not judged. He who doesn’t believe has been judged already, because he has not believed in the name of the only born Son of God.</p>
 <p><b>19</b> This is the judgment, that the light has come into the world, and men loved the darkness rather than the light, for their works were evil.</p>
 <p><b>20</b> For everyone who does evil hates the light and doesn’t come to the light, lest his works would be exposed.</p>
-<p><b>21</b> But he who does the truth comes to the light, that his works may be revealed, that they have been done in God.”</p>
+<p><b>21</b> But he who does the truth comes to the light, that his works may be revealed, that they have been done in God.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

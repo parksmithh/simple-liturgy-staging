@@ -7,26 +7,36 @@
   <title>Wednesday, February 18, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-02-18">Wednesday, February 18, 2032</time></h1>
-<p class="occasion">Week of 1 Lent · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, whose blessed Son was led by the Spirit to be tempted by Satan: Come quickly to help us who are assaulted by many temptations; and, as you know the weaknesses of each of us, let each one find you mighty to save; through Jesus Christ your Son our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:49-72</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>49, [53]</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 37:25-36</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 2:1-13</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 1:29-45</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2032-02-18">Feb 18, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 1 Lent · Y2</p>
+<img class="icon" src="lit-37-prayer.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:49-72"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:49-72</strong></a>
+<a href="#evening" aria-label="Evening Psalms 49, [53]"><span class="single">Evening Psalms</span><strong><i>☾</i>49, [53]</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 37:25-36">Old Testament<strong>Genesis 37:25-36</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 2:1-13">New Testament<strong>1 Corinthians 2:1-13</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 1:29-45">Gospel<strong>Mark 1:29-45</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for First Sunday in Lent</span></h2>
+
+<div class="text prayer"><p>Almighty God, whose blessed Son was led by the Spirit to be tempted by Satan: Come quickly to help us who are assaulted by many temptations; and, as you know the weaknesses of each of us, let each one find you mighty to save; through Jesus Christ your Son our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:49-72</h3>
-<p class="edition">World English Bible</p><p><b>49</b> Remember your word to your servant, because you gave me hope.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:49-72</span><span><i>☾</i>49, [53]</span></span><span class="one">119:49-72</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:49-72</h3><p><b>49</b> Remember your word to your servant, because you gave me hope.</p>
 <p><b>50</b> This is my comfort in my affliction, for your word has revived me.</p>
 <p><b>51</b> The arrogant mock me excessively, but I don’t swerve from your law.</p>
 <p><b>52</b> I remember your ordinances of old, LORD, and have comforted myself.</p>
@@ -49,13 +59,13 @@
 <p><b>69</b> The proud have smeared a lie upon me. With my whole heart, I will keep your precepts.</p>
 <p><b>70</b> Their heart is as callous as the fat, but I delight in your law.</p>
 <p><b>71</b> It is good for me that I have been afflicted, that I may learn your statutes.</p>
-<p><b>72</b> The law of your mouth is better to me than thousands of pieces of gold and silver.</p>
+<p><b>72</b> The law of your mouth is better to me than thousands of pieces of gold and silver.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>49, [53]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 49</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:49-72</span><span><i>☾</i>49, [53]</span></span><span class="one">49, [53]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 49</h3>
 <p><b>1</b> Hear this, all you peoples. Listen, all you inhabitants of the world,</p>
 <p><b>2</b> both low and high, rich and poor together.</p>
 <p><b>3</b> My mouth will speak words of wisdom. My heart will utter understanding.</p>
@@ -82,13 +92,13 @@
 <p><b>3</b> Every one of them has gone back. They have become filthy together. There is no one who does good, no, not one.</p>
 <p><b>4</b> Have the workers of iniquity no knowledge, who eat up my people as they eat bread, and don’t call on God?</p>
 <p><b>5</b> There they were in great fear, where no fear was, for God has scattered the bones of him who encamps against you. You have put them to shame, because God has rejected them.</p>
-<p><b>6</b> Oh that the salvation of Israel would come out of Zion! When God brings back his people from captivity, then Jacob shall rejoice, and Israel shall be glad.</p>
+<p><b>6</b> Oh that the salvation of Israel would come out of Zion! When God brings back his people from captivity, then Jacob shall rejoice, and Israel shall be glad.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 37:25-36</h3>
-<p class="edition">World English Bible</p><p><b>25</b> They sat down to eat bread, and they lifted up their eyes and looked, and saw a caravan of Ishmaelites coming from Gilead, with their camels bearing spices and balm and myrrh, going to carry it down to Egypt.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 37:25-36</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 37:25-36</h3><p><b>25</b> They sat down to eat bread, and they lifted up their eyes and looked, and saw a caravan of Ishmaelites coming from Gilead, with their camels bearing spices and balm and myrrh, going to carry it down to Egypt.</p>
 <p><b>26</b> Judah said to his brothers, “What profit is it if we kill our brother and conceal his blood?</p>
 <p><b>27</b> Come, and let’s sell him to the Ishmaelites, and not let our hand be on him; for he is our brother, our flesh.” His brothers listened to him.</p>
 <p><b>28</b> Midianites who were merchants passed by, and they drew and lifted up Joseph out of the pit, and sold Joseph to the Ishmaelites for twenty pieces of silver. The merchants brought Joseph into Egypt.</p>
@@ -99,13 +109,13 @@
 <p><b>33</b> He recognized it, and said, “It is my son’s tunic. An evil animal has devoured him. Joseph is without doubt torn in pieces.”</p>
 <p><b>34</b> Jacob tore his clothes, and put sackcloth on his waist, and mourned for his son many days.</p>
 <p><b>35</b> All his sons and all his daughters rose up to comfort him, but he refused to be comforted. He said, “For I will go down to Sheol to my son, mourning.” His father wept for him.</p>
-<p><b>36</b> The Midianites sold him into Egypt to Potiphar, an officer of Pharaoh’s, the captain of the guard.</p>
+<p><b>36</b> The Midianites sold him into Egypt to Potiphar, an officer of Pharaoh’s, the captain of the guard.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 2:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When I came to you, brothers, I didn’t come with excellence of speech or of wisdom, proclaiming to you the testimony of God.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 2:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 2:1-13</h3><p><b>1</b> When I came to you, brothers, I didn’t come with excellence of speech or of wisdom, proclaiming to you the testimony of God.</p>
 <p><b>2</b> For I determined not to know anything among you except Jesus Christ and him crucified.</p>
 <p><b>3</b> I was with you in weakness, in fear, and in much trembling.</p>
 <p><b>4</b> My speech and my preaching were not in persuasive words of human wisdom, but in demonstration of the Spirit and of power,</p>
@@ -117,13 +127,13 @@
 <p><b>10</b> But to us, God revealed them through the Spirit. For the Spirit searches all things, yes, the deep things of God.</p>
 <p><b>11</b> For who among men knows the things of a man except the spirit of the man which is in him? Even so, no one knows the things of God except God’s Spirit.</p>
 <p><b>12</b> But we received not the spirit of the world, but the Spirit which is from God, that we might know the things that were freely given to us by God.</p>
-<p><b>13</b> We also speak these things, not in words which man’s wisdom teaches but which the Holy Spirit teaches, comparing spiritual things with spiritual things.</p>
+<p><b>13</b> We also speak these things, not in words which man’s wisdom teaches but which the Holy Spirit teaches, comparing spiritual things with spiritual things.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 1:29-45</h3>
-<p class="edition">World English Bible</p><p><b>29</b> Immediately, when they had come out of the synagogue, they came into the house of Simon and Andrew, with James and John.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 1:29-45</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 1:29-45</h3><p><b>29</b> Immediately, when they had come out of the synagogue, they came into the house of Simon and Andrew, with James and John.</p>
 <p><b>30</b> Now Simon’s wife’s mother lay sick with a fever, and immediately they told him about her.</p>
 <p><b>31</b> He came and took her by the hand and raised her up. The fever left her immediately, and she served them.</p>
 <p><b>32</b> At evening, when the sun had set, they brought to him all who were sick and those who were possessed by demons.</p>
@@ -139,13 +149,49 @@
 <p><b>42</b> When he had said this, immediately the leprosy departed from him and he was made clean.</p>
 <p><b>43</b> He strictly warned him and immediately sent him out,</p>
 <p><b>44</b> and said to him, “See that you say nothing to anybody, but go show yourself to the priest and offer for your cleansing the things which Moses commanded, for a testimony to them.”</p>
-<p><b>45</b> But he went out, and began to proclaim it much, and to spread about the matter, so that Jesus could no more openly enter into a city, but was outside in desert places. People came to him from everywhere.</p>
+<p><b>45</b> But he went out, and began to proclaim it much, and to spread about the matter, so that Jesus could no more openly enter into a city, but was outside in desert places. People came to him from everywhere.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

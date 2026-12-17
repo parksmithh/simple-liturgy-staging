@@ -7,26 +7,36 @@
   <title>Saturday, September 13, 2031 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2031-09-13">Saturday, September 13, 2031</time></h1>
-<p class="occasion">Week of Proper 18 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Grant us, O Lord, to trust in you with all our hearts; for, as you always resist the proud who confide in their own strength, so you never forsake those who make their boast of your mercy; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>55</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>138, 139:1-17(18-23)</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Kings 18:41-19:8</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Philippians 3:17-4:7</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 3:13-17</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2031-09-13">Sep 13, 2031</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 18 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 55"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>55</strong></a>
+<a href="#evening" aria-label="Evening Psalms 138, 139:1-17(18-23)"><span class="single">Evening Psalms</span><strong><i>☾</i>138, 139:1-17(18-23)</strong></a>
+<a href="#first" aria-label="Old Testament 1 Kings 18:41-19:8">Old Testament<strong>1 Kings 18:41-19:8</strong></a>
+<a href="#second" aria-label="New Testament Philippians 3:17-4:7">New Testament<strong>Philippians 3:17-4:7</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 3:13-17">Gospel<strong>Matthew 3:13-17</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 18</span></h2>
+
+<div class="text prayer"><p>Grant us, O Lord, to trust in you with all our hearts; for, as you always resist the proud who confide in their own strength, so you never forsake those who make their boast of your mercy; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>55</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Listen to my prayer, God. Don’t hide yourself from my supplication.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>55</span><span><i>☾</i>138, 139:1-17(18-23)</span></span><span class="one">55</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 55</h3><p><b>1</b> Listen to my prayer, God. Don’t hide yourself from my supplication.</p>
 <p><b>2</b> Attend to me, and answer me. I am restless in my complaint, and moan</p>
 <p><b>3</b> because of the voice of the enemy, because of the oppression of the wicked. For they bring suffering on me. In anger they hold a grudge against me.</p>
 <p><b>4</b> My heart is severely pained within me. The terrors of death have fallen on me.</p>
@@ -48,13 +58,13 @@
 <p><b>20</b> He raises his hands against his friends. He has violated his covenant.</p>
 <p><b>21</b> His mouth was smooth as butter, but his heart was war. His words were softer than oil, yet they were drawn swords.</p>
 <p><b>22</b> Cast your burden on the LORD and he will sustain you. He will never allow the righteous to be moved.</p>
-<p><b>23</b> But you, God, will bring them down into the pit of destruction. Bloodthirsty and deceitful men shall not live out half their days, but I will trust in you.</p>
+<p><b>23</b> But you, God, will bring them down into the pit of destruction. Bloodthirsty and deceitful men shall not live out half their days, but I will trust in you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>138, 139:1-17(18-23)</h3>
-<p class="edition">World English Bible</p><h3>Psalm 138</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>55</span><span><i>☾</i>138, 139:1-17(18-23)</span></span><span class="one">138, 139:1-17(18-23)</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 138</h3>
 <p><b>1</b> I will give you thanks with my whole heart. Before the gods, I will sing praises to you.</p>
 <p><b>2</b> I will bow down toward your holy temple, and give thanks to your Name for your loving kindness and for your truth; for you have exalted your Name and your Word above all.</p>
 <p><b>3</b> In the day that I called, you answered me. You encouraged me with strength in my soul.</p>
@@ -86,13 +96,13 @@
 <p><b>20</b> For they speak against you wickedly. Your enemies take your name in vain.</p>
 <p><b>21</b> LORD, don’t I hate those who hate you? Am I not grieved with those who rise up against you?</p>
 <p><b>22</b> I hate them with perfect hatred. They have become my enemies.</p>
-<p><b>23</b> Search me, God, and know my heart. Try me, and know my thoughts.</p>
+<p><b>23</b> Search me, God, and know my heart. Try me, and know my thoughts.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Kings 18:41-19:8</h3>
-<p class="edition">World English Bible</p><h3>1 Kings 18</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Kings 18:41-19:8</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Kings 18:41-19:8</h3><h3>1 Kings 18</h3>
 <p><b>41</b> Elijah said to Ahab, “Get up, eat and drink; for there is the sound of abundance of rain.”</p>
 <p><b>42</b> So Ahab went up to eat and to drink. Elijah went up to the top of Carmel; and he bowed himself down on the earth, and put his face between his knees.</p>
 <p><b>43</b> He said to his servant, “Go up now and look toward the sea.” He went up and looked, then said, “There is nothing.” He said, “Go again” seven times.</p>
@@ -107,13 +117,13 @@
 <p><b>5</b> He lay down and slept under a juniper tree; and behold, an angel touched him, and said to him, “Arise and eat!”</p>
 <p><b>6</b> He looked, and behold, there was at his head a cake baked on the coals, and a jar of water. He ate and drank, and lay down again.</p>
 <p><b>7</b> The LORD’s angel came again the second time, and touched him, and said, “Arise and eat, because the journey is too great for you.”</p>
-<p><b>8</b> He arose, and ate and drank, and went in the strength of that food forty days and forty nights to Horeb, God’s Mountain.</p>
+<p><b>8</b> He arose, and ate and drank, and went in the strength of that food forty days and forty nights to Horeb, God’s Mountain.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Philippians 3:17-4:7</h3>
-<p class="edition">World English Bible</p><h3>Philippians 3</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Philippians 3:17-4:7</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Philippians 3:17-4:7</h3><h3>Philippians 3</h3>
 <p><b>17</b> Brothers, be imitators together of me, and note those who walk this way, even as you have us for an example.</p>
 <p><b>18</b> For many walk, of whom I told you often, and now tell you even weeping, as the enemies of the cross of Christ,</p>
 <p><b>19</b> whose end is destruction, whose god is the belly, and whose glory is in their shame, who think about earthly things.</p>
@@ -126,23 +136,59 @@
 <p><b>4</b> Rejoice in the Lord always! Again I will say, “Rejoice!”</p>
 <p><b>5</b> Let your gentleness be known to all men. The Lord is at hand.</p>
 <p><b>6</b> In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God.</p>
-<p><b>7</b> And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.</p>
+<p><b>7</b> And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 3:13-17</h3>
-<p class="edition">World English Bible</p><p><b>13</b> Then Jesus came from Galilee to the Jordan to John, to be baptized by him.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 3:13-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 3:13-17</h3><p><b>13</b> Then Jesus came from Galilee to the Jordan to John, to be baptized by him.</p>
 <p><b>14</b> But John would have hindered him, saying, “I need to be baptized by you, and you come to me?”</p>
 <p><b>15</b> But Jesus, answering, said to him, “Allow it now, for this is the fitting way for us to fulfill all righteousness.” Then he allowed him.</p>
 <p><b>16</b> Jesus, when he was baptized, went up directly from the water: and behold, the heavens were opened to him. He saw the Spirit of God descending as a dove, and coming on him.</p>
-<p><b>17</b> Behold, a voice out of the heavens said, “This is my beloved Son, with whom I am well pleased.”</p>
+<p><b>17</b> Behold, a voice out of the heavens said, “This is my beloved Son, with whom I am well pleased.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

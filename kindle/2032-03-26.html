@@ -7,32 +7,42 @@
   <title>Friday, March 26, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-03-26">Friday, March 26, 2032</time></h1>
-<p class="occasion">Holy Week · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, we pray you graciously to behold this your family, for whom our Lord Jesus Christ was willing to be betrayed, and given into the hands of sinners, and to suffer death upon the cross; who now lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>95* &amp; 22</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>40:1-14(15-19), 54</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Lamentations 3:1-9, 19-33</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Peter 1:10-20</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 13:36-38</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2032-03-26">Mar 26, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Holy Week · Y2</p>
+<img class="icon" src="lit-06-good-friday.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 95* &amp; 22"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>95* &amp; 22</strong></a>
+<a href="#evening" aria-label="Evening Psalms 40:1-14(15-19), 54"><span class="single">Evening Psalms</span><strong><i>☾</i>40:1-14(15-19), 54</strong></a>
+<a href="#first" aria-label="Old Testament Lamentations 3:1-9, 19-33">Old Testament<strong>Lamentations 3:1-9, 19-33</strong></a>
+<a href="#second" aria-label="New Testament 1 Peter 1:10-20">New Testament<strong>1 Peter 1:10-20</strong></a>
+<a href="#gospel" aria-label="Gospel John 13:36-38">Gospel<strong>John 13:36-38</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Good Friday</span></h2>
+
+<div class="text prayer"><p>Almighty God, we pray you graciously to behold this your family, for whom our Lord Jesus Christ was willing to be betrayed, and given into the hands of sinners, and to suffer death upon the cross; who now lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>95* &amp; 22</h3>
-<p>Only the citation is available for this reading.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>95* &amp; 22</span><span><i>☾</i>40:1-14(15-19), 54</span></span><span class="one">95* &amp; 22</span></h3>
+<p class="edition"></p><div class="text" data-source="kjv"><h3 class="cite">Psalm 95* &amp; 22</h3>This passage is not in this translation.</div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>40:1-14(15-19), 54</h3>
-<p class="edition">World English Bible</p><h3>Psalm 40</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>95* &amp; 22</span><span><i>☾</i>40:1-14(15-19), 54</span></span><span class="one">40:1-14(15-19), 54</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 40</h3>
 <p><b>1</b> I waited patiently for the LORD. He turned to me, and heard my cry.</p>
 <p><b>2</b> He brought me up also out of a horrible pit, out of the miry clay. He set my feet on a rock, and gave me a firm place to stand.</p>
 <p><b>3</b> He has put a new song in my mouth, even praise to our God. Many shall see it, and fear, and shall trust in the LORD.</p>
@@ -57,13 +67,13 @@
 <p><b>4</b> Behold, God is my helper. The Lord is the one who sustains my soul.</p>
 <p><b>5</b> He will repay the evil to my enemies. Destroy them in your truth.</p>
 <p><b>6</b> With a free will offering, I will sacrifice to you. I will give thanks to your name, LORD, for it is good.</p>
-<p><b>7</b> For he has delivered me out of all trouble. My eye has seen triumph over my enemies.</p>
+<p><b>7</b> For he has delivered me out of all trouble. My eye has seen triumph over my enemies.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Lamentations 3:1-9, 19-33</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I am the man who has seen affliction by the rod of his wrath.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Lamentations 3:1-9, 19-33</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Lamentations 3:1-9, 19-33</h3><p><b>1</b> I am the man who has seen affliction by the rod of his wrath.</p>
 <p><b>2</b> He has led me and caused me to walk in darkness, and not in light.</p>
 <p><b>3</b> Surely he turns his hand against me again and again all day long.</p>
 <p><b>4</b> He has made my flesh and my skin old. He has broken my bones.</p>
@@ -86,13 +96,13 @@
 <p><b>30</b> Let him give his cheek to him who strikes him. Let him be filled full of reproach.</p>
 <p><b>31</b> For the Lord will not cast off forever.</p>
 <p><b>32</b> For though he causes grief, yet he will have compassion according to the multitude of his loving kindnesses.</p>
-<p><b>33</b> For he does not afflict willingly, nor grieve the children of men.</p>
+<p><b>33</b> For he does not afflict willingly, nor grieve the children of men.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Peter 1:10-20</h3>
-<p class="edition">World English Bible</p><p><b>10</b> Concerning this salvation, the prophets sought and searched diligently. They prophesied of the grace that would come to you,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Peter 1:10-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Peter 1:10-20</h3><p><b>10</b> Concerning this salvation, the prophets sought and searched diligently. They prophesied of the grace that would come to you,</p>
 <p><b>11</b> searching for who or what kind of time the Spirit of Christ which was in them pointed to when he predicted the sufferings of Christ and the glories that would follow them.</p>
 <p><b>12</b> To them it was revealed that they served not themselves, but you, in these things, which now have been announced to you through those who preached the Good News to you by the Holy Spirit sent out from heaven; which things angels desire to look into.</p>
 <p><b>13</b> Therefore prepare your minds for action. Be sober, and set your hope fully on the grace that will be brought to you at the revelation of Jesus Christ—</p>
@@ -102,21 +112,57 @@
 <p><b>17</b> If you call on him as Father, who without respect of persons judges according to each man’s work, pass the time of your living as foreigners here in reverent fear,</p>
 <p><b>18</b> knowing that you were redeemed, not with corruptible things like silver or gold, from the useless way of life handed down from your fathers,</p>
 <p><b>19</b> but with precious blood, as of a lamb without blemish or spot, the blood of Christ,</p>
-<p><b>20</b> who was foreknown indeed before the foundation of the world, but was revealed in this last age for your sake,</p>
+<p><b>20</b> who was foreknown indeed before the foundation of the world, but was revealed in this last age for your sake,</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 13:36-38</h3>
-<p class="edition">World English Bible</p><p><b>36</b> Simon Peter said to him, “Lord, where are you going?” Jesus answered, “Where I am going, you can’t follow now, but you will follow afterwards.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 13:36-38</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 13:36-38</h3><p><b>36</b> Simon Peter said to him, “Lord, where are you going?” Jesus answered, “Where I am going, you can’t follow now, but you will follow afterwards.”</p>
 <p><b>37</b> Peter said to him, “Lord, why can’t I follow you now? I will lay down my life for you.”</p>
-<p><b>38</b> Jesus answered him, “Will you lay down your life for me? Most certainly I tell you, the rooster won’t crow until you have denied me three times.</p>
+<p><b>38</b> Jesus answered him, “Will you lay down your life for me? Most certainly I tell you, the rooster won’t crow until you have denied me three times.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

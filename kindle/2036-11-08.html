@@ -7,26 +7,36 @@
   <title>Saturday, November 8, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-11-08">Saturday, November 8, 2036</time></h1>
-<p class="occasion">Week of Proper 26 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and merciful God, it is only by your gift that your faithful people offer you true and laudable service: Grant that we may run without stumbling to obtain your heavenly promises; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>75, 76</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>23, 27</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ecclus. 51:1-12</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 18:1-14</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 14:1-11</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2036-11-08">Nov 8, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 26 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 75, 76"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>75, 76</strong></a>
+<a href="#evening" aria-label="Evening Psalms 23, 27"><span class="single">Evening Psalms</span><strong><i>☾</i>23, 27</strong></a>
+<a href="#first" aria-label="Old Testament Ecclus. 51:1-12">Old Testament<strong>Ecclus. 51:1-12</strong></a>
+<a href="#second" aria-label="New Testament Revelation 18:1-14">New Testament<strong>Revelation 18:1-14</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 14:1-11">Gospel<strong>Luke 14:1-11</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 26</span></h2>
+
+<div class="text prayer"><p>Almighty and merciful God, it is only by your gift that your faithful people offer you true and laudable service: Grant that we may run without stumbling to obtain your heavenly promises; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>75, 76</h3>
-<p class="edition">World English Bible</p><h3>Psalm 75</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>75, 76</span><span><i>☾</i>23, 27</span></span><span class="one">75, 76</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 75</h3>
 <p><b>1</b> We give thanks to you, God. We give thanks, for your Name is near. Men tell about your wondrous works.</p>
 <p><b>2</b> When I choose the appointed time, I will judge blamelessly.</p>
 <p><b>3</b> The earth and all its inhabitants quake. I firmly hold its pillars. Selah.</p>
@@ -49,13 +59,13 @@
 <p><b>9</b> when God arose to judgment, to save all the afflicted ones of the earth. Selah.</p>
 <p><b>10</b> Surely the wrath of man praises you. The survivors of your wrath are restrained.</p>
 <p><b>11</b> Make vows to the LORD your God, and fulfill them! Let all of his neighbors bring presents to him who is to be feared.</p>
-<p><b>12</b> He will cut off the spirit of princes. He is feared by the kings of the earth.</p>
+<p><b>12</b> He will cut off the spirit of princes. He is feared by the kings of the earth.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>23, 27</h3>
-<p class="edition">World English Bible</p><h3>Psalm 23</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>75, 76</span><span><i>☾</i>23, 27</span></span><span class="one">23, 27</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 23</h3>
 <p><b>1</b> The LORD is my shepherd; I shall lack nothing.</p>
 <p><b>2</b> He makes me lie down in green pastures. He leads me beside still waters.</p>
 <p><b>3</b> He restores my soul. He guides me in the paths of righteousness for his name’s sake.</p>
@@ -76,13 +86,13 @@
 <p><b>11</b> Teach me your way, LORD. Lead me in a straight path, because of my enemies.</p>
 <p><b>12</b> Don’t deliver me over to the desire of my adversaries, for false witnesses have risen up against me, such as breathe out cruelty.</p>
 <p><b>13</b> I am still confident of this: I will see the goodness of the LORD in the land of the living.</p>
-<p><b>14</b> Wait for the LORD. Be strong, and let your heart take courage. Yes, wait for the LORD.</p>
+<p><b>14</b> Wait for the LORD. Be strong, and let your heart take courage. Yes, wait for the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ecclus. 51:1-12</h3>
-<p class="edition">King James Version</p><p><b>1</b> I will thank thee, O Lord and King, and praise thee, O God my Saviour: I do give praise unto thy name:</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ecclus. 51:1-12</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">Ecclus. 51:1-12</h3><p><b>1</b> I will thank thee, O Lord and King, and praise thee, O God my Saviour: I do give praise unto thy name:</p>
 <p><b>2</b> For thou art my defender and helper, and has preserved my body from destruction, and from the snare of the slanderous tongue, and from the lips that forge lies, and has been mine helper against mine adversaries:</p>
 <p><b>3</b> And hast delivered me, according to the multitude of thy mercies and greatness of thy name, from the teeth of them that were ready to devour me, and out of the hands of such as sought after my life, and from the manifold afflictions which I had;</p>
 <p><b>4</b> From the choking of fire on every side, and from the midst of the fire which I kindled not;</p>
@@ -93,13 +103,13 @@
 <p><b>9</b> Then lifted I up my supplications from the earth, and prayed for deliverance from death.</p>
 <p><b>10</b> I called upon the Lord, the Father of my Lord, that he would not leave me in the days of my trouble, and in the time of the proud, when there was no help.</p>
 <p><b>11</b> I will praise thy name continually, and will sing praises with thanksgiving; and so my prayer was heard:</p>
-<p><b>12</b> For thou savedst me from destruction, and deliveredst me from the evil time: therefore will I give thanks, and praise thee, and bless they name, O Lord.</p>
+<p><b>12</b> For thou savedst me from destruction, and deliveredst me from the evil time: therefore will I give thanks, and praise thee, and bless they name, O Lord.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 18:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> After these things, I saw another angel coming down out of the sky, having great authority. The earth was illuminated with his glory.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 18:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 18:1-14</h3><p><b>1</b> After these things, I saw another angel coming down out of the sky, having great authority. The earth was illuminated with his glory.</p>
 <p><b>2</b> He cried with a mighty voice, saying, “Fallen, fallen is Babylon the great, and she has become a habitation of demons, a prison of every unclean spirit, and a prison of every unclean and hated bird!</p>
 <p><b>3</b> For all the nations have drunk of the wine of the wrath of her sexual immorality, the kings of the earth committed sexual immorality with her, and the merchants of the earth grew rich from the abundance of her luxury.”</p>
 <p><b>4</b> I heard another voice from heaven, saying, “Come out of her, my people, that you have no participation in her sins, and that you don’t receive of her plagues,</p>
@@ -112,13 +122,13 @@
 <p><b>11</b> The merchants of the earth weep and mourn over her, for no one buys their merchandise any more:</p>
 <p><b>12</b> merchandise of gold, silver, precious stones, pearls, fine linen, purple, silk, scarlet, all expensive wood, every vessel of ivory, every vessel made of most precious wood, and of brass, and iron, and marble;</p>
 <p><b>13</b> and cinnamon, incense, perfume, frankincense, wine, olive oil, fine flour, wheat, cattle, sheep, horses, chariots, and people’s bodies and souls.</p>
-<p><b>14</b> The fruits which your soul lusted after have been lost to you. All things that were dainty and sumptuous have perished from you, and you will find them no more at all.</p>
+<p><b>14</b> The fruits which your soul lusted after have been lost to you. All things that were dainty and sumptuous have perished from you, and you will find them no more at all.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 14:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When he went into the house of one of the rulers of the Pharisees on a Sabbath to eat bread, they were watching him.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 14:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 14:1-11</h3><p><b>1</b> When he went into the house of one of the rulers of the Pharisees on a Sabbath to eat bread, they were watching him.</p>
 <p><b>2</b> Behold, a certain man who had dropsy was in front of him.</p>
 <p><b>3</b> Jesus, answering, spoke to the lawyers and Pharisees, saying, “Is it lawful to heal on the Sabbath?”</p>
 <p><b>4</b> But they were silent. He took him, and healed him, and let him go.</p>
@@ -128,13 +138,49 @@
 <p><b>8</b> “When you are invited by anyone to a wedding feast, don’t sit in the best seat, since perhaps someone more honorable than you might be invited by him,</p>
 <p><b>9</b> and he who invited both of you would come and tell you, ‘Make room for this person.’ Then you would begin, with shame, to take the lowest place.</p>
 <p><b>10</b> But when you are invited, go and sit in the lowest place, so that when he who invited you comes, he may tell you, ‘Friend, move up higher.’ Then you will be honored in the presence of all who sit at the table with you.</p>
-<p><b>11</b> For everyone who exalts himself will be humbled, and whoever humbles himself will be exalted.”</p>
+<p><b>11</b> For everyone who exalts himself will be humbled, and whoever humbles himself will be exalted.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

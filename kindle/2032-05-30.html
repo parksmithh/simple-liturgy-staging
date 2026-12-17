@@ -7,26 +7,36 @@
   <title>Sunday, May 30, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-05-30">Sunday, May 30, 2032</time></h1>
-<p class="occasion">Week of Proper 4 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, your never-failing providence sets in order all things both in heaven and earth: Put away from us, we entreat you, all hurtful things, and give us those things which are profitable for us; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>63:1-8(9-11), 98</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>103</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Eccles. 1:1-11</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 8:26-40</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 11:1-13</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2032-05-30">May 30, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 4 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 63:1-8(9-11), 98"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>63:1-8(9-11), 98</strong></a>
+<a href="#evening" aria-label="Evening Psalms 103"><span class="single">Evening Psalms</span><strong><i>☾</i>103</strong></a>
+<a href="#first" aria-label="Old Testament Eccles. 1:1-11">Old Testament<strong>Eccles. 1:1-11</strong></a>
+<a href="#second" aria-label="New Testament Acts 8:26-40">New Testament<strong>Acts 8:26-40</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 11:1-13">Gospel<strong>Luke 11:1-13</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 4</span></h2>
+
+<div class="text prayer"><p>O God, your never-failing providence sets in order all things both in heaven and earth: Put away from us, we entreat you, all hurtful things, and give us those things which are profitable for us; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>63:1-8(9-11), 98</h3>
-<p class="edition">World English Bible</p><h3>Psalm 63</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>63:1-8(9-11), 98</span><span><i>☾</i>103</span></span><span class="one">63:1-8(9-11), 98</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 63</h3>
 <p><b>1</b> God, you are my God. I will earnestly seek you. My soul thirsts for you. My flesh longs for you, in a dry and weary land, where there is no water.</p>
 <p><b>2</b> So I have seen you in the sanctuary, watching your power and your glory.</p>
 <p><b>3</b> Because your loving kindness is better than life, my lips shall praise you.</p>
@@ -47,13 +57,13 @@
 <p><b>6</b> With trumpets and sound of the ram’s horn, make a joyful noise before the King, the LORD.</p>
 <p><b>7</b> Let the sea roar with its fullness; the world, and those who dwell therein.</p>
 <p><b>8</b> Let the rivers clap their hands. Let the mountains sing for joy together.</p>
-<p><b>9</b> Let them sing before the LORD, for he comes to judge the earth. He will judge the world with righteousness, and the peoples with equity.</p>
+<p><b>9</b> Let them sing before the LORD, for he comes to judge the earth. He will judge the world with righteousness, and the peoples with equity.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>103</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Praise the LORD, my soul! All that is within me, praise his holy name!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>63:1-8(9-11), 98</span><span><i>☾</i>103</span></span><span class="one">103</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 103</h3><p><b>1</b> Praise the LORD, my soul! All that is within me, praise his holy name!</p>
 <p><b>2</b> Praise the LORD, my soul, and don’t forget all his benefits,</p>
 <p><b>3</b> who forgives all your sins, who heals all your diseases,</p>
 <p><b>4</b> who redeems your life from destruction, who crowns you with loving kindness and tender mercies,</p>
@@ -74,13 +84,13 @@
 <p><b>19</b> The LORD has established his throne in the heavens. His kingdom rules over all.</p>
 <p><b>20</b> Praise the LORD, you angels of his, who are mighty in strength, who fulfill his word, obeying the voice of his word.</p>
 <p><b>21</b> Praise the LORD, all you armies of his, you servants of his, who do his pleasure.</p>
-<p><b>22</b> Praise the LORD, all you works of his, in all places of his dominion. Praise the LORD, my soul!</p>
+<p><b>22</b> Praise the LORD, all you works of his, in all places of his dominion. Praise the LORD, my soul!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Eccles. 1:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The words of the Preacher, the son of David, king in Jerusalem:</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Eccles. 1:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Eccles. 1:1-11</h3><p><b>1</b> The words of the Preacher, the son of David, king in Jerusalem:</p>
 <p><b>2</b> “Vanity of vanities,” says the Preacher; “Vanity of vanities, all is vanity.”</p>
 <p><b>3</b> What does man gain from all his labor in which he labors under the sun?</p>
 <p><b>4</b> One generation goes, and another generation comes; but the earth remains forever.</p>
@@ -90,13 +100,13 @@
 <p><b>8</b> All things are full of weariness beyond uttering. The eye is not satisfied with seeing, nor the ear filled with hearing.</p>
 <p><b>9</b> That which has been is that which shall be, and that which has been done is that which shall be done; and there is no new thing under the sun.</p>
 <p><b>10</b> Is there a thing of which it may be said, “Behold, this is new”? It has been long ago, in the ages which were before us.</p>
-<p><b>11</b> There is no memory of the former; neither shall there be any memory of the latter that are to come, among those that shall come after.</p>
+<p><b>11</b> There is no memory of the former; neither shall there be any memory of the latter that are to come, among those that shall come after.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 8:26-40</h3>
-<p class="edition">World English Bible</p><p><b>26</b> Then an angel of the Lord spoke to Philip, saying, “Arise, and go toward the south to the way that goes down from Jerusalem to Gaza. This is a desert.”</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 8:26-40</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 8:26-40</h3><p><b>26</b> Then an angel of the Lord spoke to Philip, saying, “Arise, and go toward the south to the way that goes down from Jerusalem to Gaza. This is a desert.”</p>
 <p><b>27</b> He arose and went; and behold, there was a man of Ethiopia, a eunuch of great authority under Candace, queen of the Ethiopians, who was over all her treasure, who had come to Jerusalem to worship.</p>
 <p><b>28</b> He was returning and sitting in his chariot, and was reading the prophet Isaiah.</p>
 <p><b>29</b> The Spirit said to Philip, “Go near, and join yourself to this chariot.”</p>
@@ -109,13 +119,13 @@
 <p><b>36</b> As they went on the way, they came to some water; and the eunuch said, “Behold, here is water. What is keeping me from being baptized?”</p>
 <p><b>38</b> He commanded the chariot to stand still, and they both went down into the water, both Philip and the eunuch, and he baptized him.</p>
 <p><b>39</b> When they came up out of the water, the Spirit of the Lord caught Philip away, and the eunuch didn’t see him any more, for he went on his way rejoicing.</p>
-<p><b>40</b> But Philip was found at Azotus. Passing through, he preached the Good News to all the cities until he came to Caesarea.</p>
+<p><b>40</b> But Philip was found at Azotus. Passing through, he preached the Good News to all the cities until he came to Caesarea.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 11:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When he finished praying in a certain place, one of his disciples said to him, “Lord, teach us to pray, just as John also taught his disciples.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 11:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 11:1-13</h3><p><b>1</b> When he finished praying in a certain place, one of his disciples said to him, “Lord, teach us to pray, just as John also taught his disciples.”</p>
 <p><b>2</b> He said to them, “When you pray, say, ‘Our Father in heaven, may your name be kept holy. May your Kingdom come. May your will be done on earth, as it is in heaven.</p>
 <p><b>3</b> Give us day by day our daily bread.</p>
 <p><b>4</b> Forgive us our sins, for we ourselves also forgive everyone who is indebted to us. Bring us not into temptation, but deliver us from the evil one.’”</p>
@@ -127,13 +137,49 @@
 <p><b>10</b> For everyone who asks receives. He who seeks finds. To him who knocks it will be opened.</p>
 <p><b>11</b> “Which of you fathers, if your son asks for bread, will give him a stone? Or if he asks for a fish, he won’t give him a snake instead of a fish, will he?</p>
 <p><b>12</b> Or if he asks for an egg, he won’t give him a scorpion, will he?</p>
-<p><b>13</b> If you then, being evil, know how to give good gifts to your children, how much more will your heavenly Father give the Holy Spirit to those who ask him?”</p>
+<p><b>13</b> If you then, being evil, know how to give good gifts to your children, how much more will your heavenly Father give the Holy Spirit to those who ask him?”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

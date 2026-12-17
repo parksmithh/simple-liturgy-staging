@@ -7,26 +7,36 @@
   <title>Monday, December 19, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-12-19">Monday, December 19, 2033</time></h1>
-<p class="occasion">Week of 4 Advent · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Purify our conscience, Almighty God, by your daily visitation, that your Son Jesus Christ, at his coming, may find in us a mansion prepared for himself; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>61, 62</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>112, 115</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Zephaniah 3:14-20</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Titus 1:1-16</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 1:1-25</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2033-12-19">Dec 19, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 4 Advent · Y2</p>
+<img class="icon" src="lit-21-advent.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 61, 62"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>61, 62</strong></a>
+<a href="#evening" aria-label="Evening Psalms 112, 115"><span class="single">Evening Psalms</span><strong><i>☾</i>112, 115</strong></a>
+<a href="#first" aria-label="Old Testament Zephaniah 3:14-20">Old Testament<strong>Zephaniah 3:14-20</strong></a>
+<a href="#second" aria-label="New Testament Titus 1:1-16">New Testament<strong>Titus 1:1-16</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 1:1-25">Gospel<strong>Luke 1:1-25</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fourth Sunday of Advent</span></h2>
+
+<div class="text prayer"><p>Purify our conscience, Almighty God, by your daily visitation, that your Son Jesus Christ, at his coming, may find in us a mansion prepared for himself; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>61, 62</h3>
-<p class="edition">World English Bible</p><h3>Psalm 61</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>61, 62</span><span><i>☾</i>112, 115</span></span><span class="one">61, 62</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 61</h3>
 <p><b>1</b> Hear my cry, God. Listen to my prayer.</p>
 <p><b>2</b> From the end of the earth, I will call to you when my heart is overwhelmed. Lead me to the rock that is higher than I.</p>
 <p><b>3</b> For you have been a refuge for me, a strong tower from the enemy.</p>
@@ -47,13 +57,13 @@
 <p><b>9</b> Surely men of low degree are just a breath, and men of high degree are a lie. In the balances they will go up. They are together lighter than a breath.</p>
 <p><b>10</b> Don’t trust in oppression. Don’t become vain in robbery. If riches increase, don’t set your heart on them.</p>
 <p><b>11</b> God has spoken once; twice I have heard this, that power belongs to God.</p>
-<p><b>12</b> Also to you, Lord, belongs loving kindness, for you reward every man according to his work.</p>
+<p><b>12</b> Also to you, Lord, belongs loving kindness, for you reward every man according to his work.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>112, 115</h3>
-<p class="edition">World English Bible</p><h3>Psalm 112</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>61, 62</span><span><i>☾</i>112, 115</span></span><span class="one">112, 115</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 112</h3>
 <p><b>1</b> Praise the LORD! Blessed is the man who fears the LORD, who delights greatly in his commandments.</p>
 <p><b>2</b> His offspring will be mighty in the land. The generation of the upright will be blessed.</p>
 <p><b>3</b> Wealth and riches are in his house. His righteousness endures forever.</p>
@@ -82,25 +92,25 @@
 <p><b>15</b> Blessed are you by the LORD, who made heaven and earth.</p>
 <p><b>16</b> The heavens are the LORD’s heavens, but he has given the earth to the children of men.</p>
 <p><b>17</b> The dead don’t praise the LORD, nor any who go down into silence,</p>
-<p><b>18</b> but we will bless the LORD, from this time forward and forever more. Praise the LORD!</p>
+<p><b>18</b> but we will bless the LORD, from this time forward and forever more. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Zephaniah 3:14-20</h3>
-<p class="edition">World English Bible</p><p><b>14</b> Sing, daughter of Zion! Shout, Israel! Be glad and rejoice with all your heart, daughter of Jerusalem.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Zephaniah 3:14-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Zephaniah 3:14-20</h3><p><b>14</b> Sing, daughter of Zion! Shout, Israel! Be glad and rejoice with all your heart, daughter of Jerusalem.</p>
 <p><b>15</b> The LORD has taken away your judgments. He has thrown out your enemy. The King of Israel, the LORD, is among you. You will not be afraid of evil any more.</p>
 <p><b>16</b> In that day, it will be said to Jerusalem, “Don’t be afraid, Zion. Don’t let your hands be weak.”</p>
 <p><b>17</b> The LORD, your God, is among you, a mighty one who will save. He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing.</p>
 <p><b>18</b> I will remove those who grieve about the appointed feasts from you. They are a burden and a reproach to you.</p>
 <p><b>19</b> Behold, at that time I will deal with all those who afflict you; and I will save those who are lame and gather those who were driven away. I will give them praise and honor, whose shame has been in all the earth.</p>
-<p><b>20</b> At that time I will bring you in, and at that time I will gather you; for I will give you honor and praise among all the peoples of the earth when I restore your fortunes before your eyes, says the LORD.</p>
+<p><b>20</b> At that time I will bring you in, and at that time I will gather you; for I will give you honor and praise among all the peoples of the earth when I restore your fortunes before your eyes, says the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Titus 1:1-16</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Paul, a servant of God and an apostle of Jesus Christ, according to the faith of God’s chosen ones and the knowledge of the truth which is according to godliness,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Titus 1:1-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Titus 1:1-16</h3><p><b>1</b> Paul, a servant of God and an apostle of Jesus Christ, according to the faith of God’s chosen ones and the knowledge of the truth which is according to godliness,</p>
 <p><b>2</b> in hope of eternal life, which God, who can’t lie, promised before time began;</p>
 <p><b>3</b> but in his own time revealed his word in the message with which I was entrusted according to the commandment of God our Savior,</p>
 <p><b>4</b> to Titus, my true child according to a common faith: Grace, mercy, and peace from God the Father and the Lord Jesus Christ our Savior.</p>
@@ -115,13 +125,13 @@
 <p><b>13</b> This testimony is true. For this cause, reprove them sharply, that they may be sound in the faith,</p>
 <p><b>14</b> not paying attention to Jewish fables and commandments of men who turn away from the truth.</p>
 <p><b>15</b> To the pure, all things are pure, but to those who are defiled and unbelieving, nothing is pure; but both their mind and their conscience are defiled.</p>
-<p><b>16</b> They profess that they know God, but by their deeds they deny him, being abominable, disobedient, and unfit for any good work.</p>
+<p><b>16</b> They profess that they know God, but by their deeds they deny him, being abominable, disobedient, and unfit for any good work.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 1:1-25</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Since many have undertaken to set in order a narrative concerning those matters which have been fulfilled among us,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 1:1-25</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 1:1-25</h3><p><b>1</b> Since many have undertaken to set in order a narrative concerning those matters which have been fulfilled among us,</p>
 <p><b>2</b> even as those who from the beginning were eyewitnesses and servants of the word delivered them to us,</p>
 <p><b>3</b> it seemed good to me also, having traced the course of all things accurately from the first, to write to you in order, most excellent Theophilus;</p>
 <p><b>4</b> that you might know the certainty concerning the things in which you were instructed.</p>
@@ -145,13 +155,49 @@
 <p><b>22</b> When he came out, he could not speak to them. They perceived that he had seen a vision in the temple. He continued making signs to them, and remained mute.</p>
 <p><b>23</b> When the days of his service were fulfilled, he departed to his house.</p>
 <p><b>24</b> After these days Elizabeth his wife conceived, and she hid herself five months, saying,</p>
-<p><b>25</b> “Thus has the Lord done to me in the days in which he looked at me, to take away my reproach among men.”</p>
+<p><b>25</b> “Thus has the Lord done to me in the days in which he looked at me, to take away my reproach among men.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

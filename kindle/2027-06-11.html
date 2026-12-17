@@ -7,25 +7,35 @@
   <title>Friday, June 11, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-06-11">Friday, June 11, 2027</time></h1>
-<p class="occasion">St. Barnabas · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Grant, O God, that we may follow the example of your faithful servant Barnabas, who, seeking not his own renown but the well-being of your Church, gave generously of his life and substance for the relief of the poor and the spread of the Gospel; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>15, 67</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>19, 146</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ecclesiasticus 31:3-11</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 4:32-37</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span><span class="feast">St. Barnabas</span>
+<br><time datetime="2027-06-11">Jun 11, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 5 · Y1</p>
+<img class="icon" src="lit-16-st-peter-st-paul.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 15, 67"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>15, 67</strong></a>
+<a href="#evening" aria-label="Evening Psalms 19, 146"><span class="single">Evening Psalms</span><strong><i>☾</i>19, 146</strong></a>
+<a href="#first" aria-label="Old Testament Ecclesiasticus 31:3-11">Old Testament<strong>Ecclesiasticus 31:3-11</strong></a>
+<a href="#second" aria-label="New Testament Acts 4:32-37">New Testament<strong>Acts 4:32-37</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer of St. Barnabas</span></h2>
+
+<div class="text prayer"><p>Grant, O God, that we may follow the example of your faithful servant Barnabas, who, seeking not his own renown but the well-being of your Church, gave generously of his life and substance for the relief of the poor and the spread of the Gospel; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>15, 67</h3>
-<p class="edition">World English Bible</p><h3>Psalm 15</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>15, 67</span><span><i>☾</i>19, 146</span></span><span class="one">15, 67</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 15</h3>
 <p><b>1</b> LORD, who shall dwell in your sanctuary? Who shall live on your holy hill?</p>
 <p><b>2</b> He who walks blamelessly and does what is right, and speaks truth in his heart;</p>
 <p><b>3</b> he who doesn’t slander with his tongue, nor does evil to his friend, nor casts slurs against his fellow man;</p>
@@ -38,13 +48,13 @@
 <p><b>4</b> Oh let the nations be glad and sing for joy, for you will judge the peoples with equity, and govern the nations on earth. Selah.</p>
 <p><b>5</b> Let the peoples praise you, God. Let all the peoples praise you.</p>
 <p><b>6</b> The earth has yielded its increase. God, even our own God, will bless us.</p>
-<p><b>7</b> God will bless us. All the ends of the earth shall fear him.</p>
+<p><b>7</b> God will bless us. All the ends of the earth shall fear him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>19, 146</h3>
-<p class="edition">World English Bible</p><h3>Psalm 19</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>15, 67</span><span><i>☾</i>19, 146</span></span><span class="one">19, 146</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 19</h3>
 <p><b>1</b> The heavens declare the glory of God. The expanse shows his handiwork.</p>
 <p><b>2</b> Day after day they pour out speech, and night after night they display knowledge.</p>
 <p><b>3</b> There is no speech nor language where their voice is not heard.</p>
@@ -69,13 +79,13 @@
 <p><b>7</b> who executes justice for the oppressed; who gives food to the hungry. The LORD frees the prisoners.</p>
 <p><b>8</b> The LORD opens the eyes of the blind. The LORD raises up those who are bowed down. The LORD loves the righteous.</p>
 <p><b>9</b> The LORD preserves the foreigners. He upholds the fatherless and widow, but he turns the way of the wicked upside down.</p>
-<p><b>10</b> The LORD will reign forever; your God, O Zion, to all generations. Praise the LORD!</p>
+<p><b>10</b> The LORD will reign forever; your God, O Zion, to all generations. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ecclesiasticus 31:3-11</h3>
-<p class="edition">King James Version</p><p><b>3</b> The rich hath great labour in gathering riches together; and when he resteth, he is filled with his delicates.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ecclesiasticus 31:3-11</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">Ecclesiasticus 31:3-11</h3><p><b>3</b> The rich hath great labour in gathering riches together; and when he resteth, he is filled with his delicates.</p>
 <p><b>4</b> The poor laboureth in his poor estate; and when he leaveth off, he is still needy.</p>
 <p><b>5</b> He that loveth gold shall not be justified, and he that followeth corruption shall have enough thereof.</p>
 <p><b>6</b> Gold hath been the ruin of many, and their destruction was present.</p>
@@ -83,24 +93,60 @@
 <p><b>8</b> Blessed is the rich that is found without blemish, and hath not gone after gold.</p>
 <p><b>9</b> Who is he? and we will call him blessed: for wonderful things hath he done among his people.</p>
 <p><b>10</b> Who hath been tried thereby, and found perfect? then let him glory. Who might offend, and hath not offended? or done evil, and hath not done it?</p>
-<p><b>11</b> His goods shall be established, and the congregation shall declare his alms.</p>
+<p><b>11</b> His goods shall be established, and the congregation shall declare his alms.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 4:32-37</h3>
-<p class="edition">World English Bible</p><p><b>32</b> The multitude of those who believed were of one heart and soul. Not one of them claimed that anything of the things which he possessed was his own, but they had all things in common.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 4:32-37</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 4:32-37</h3><p><b>32</b> The multitude of those who believed were of one heart and soul. Not one of them claimed that anything of the things which he possessed was his own, but they had all things in common.</p>
 <p><b>33</b> With great power, the apostles gave their testimony of the resurrection of the Lord Jesus. Great grace was on them all.</p>
 <p><b>34</b> For neither was there among them any who lacked, for as many as were owners of lands or houses sold them, and brought the proceeds of the things that were sold,</p>
 <p><b>35</b> and laid them at the apostles’ feet; and distribution was made to each, according as anyone had need.</p>
 <p><b>36</b> Joses, who by the apostles was also called Barnabas (which is, being interpreted, Son of Encouragement), a Levite, a man of Cyprus by race,</p>
-<p><b>37</b> having a field, sold it and brought the money and laid it at the apostles’ feet.</p>
+<p><b>37</b> having a field, sold it and brought the money and laid it at the apostles’ feet.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

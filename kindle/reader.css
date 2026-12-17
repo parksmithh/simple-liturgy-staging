@@ -1,52 +1,140 @@
-/* Single-column print layout, also usable on early Kindle WebKit. */
+/* Simple Prayer uses the web reader's colors and local fonts. */
 body {
   margin: 0 auto;
-  padding: 0 5% 2em;
-  max-width: 32em;
-  background: white;
-  color: black;
-  font: 125%/1.5 Georgia, "Times New Roman", serif;
+  padding: 16px 3% 0;
+  max-width: 40em;
+  background: #f2efdf;
+  color: #171716;
+  font: 17px/1.25 ui-monospace, "SFMono-Regular", Consolas, monospace;
   word-wrap: break-word;
+  -webkit-text-size-adjust: 100%;
 }
-a, a:visited { color: black; }
-a:focus { outline: 2px solid; }
-p { margin: .5em 0; }
-.masthead {
-  padding: .85em 0;
-  border-bottom: 3px double;
-  font: 85%/1.5 Arial, sans-serif;
+button, a { color: inherit; font: inherit; cursor: pointer; }
+button { border: 0; padding: 0; background: transparent; -webkit-appearance: none; }
+button:focus, a:focus { outline: 1px dotted; }
+button:focus:not(:focus-visible), a:focus:not(:focus-visible) { outline: none; }
+button:active, a:active { background: #dedaca; }
+p, h1, h2, h3 { margin: 0; }
+h1, h2, .occasion, .links a, .masthead strong, #turns span { text-transform: uppercase; }
+h1 { font-size: 1em; }
+h1 a, .links a { text-decoration: none; }
+.weekday, .feast { display: inline-block; margin: 0 .6em .45em 0; padding: 1px 4px; border: 1px solid; }
+.feast { color: white; border-color: #b3181e; background: #b3181e; }
+.occasion { margin-top: .25em; }
+#office, h2, .links a, .text b, #turns button + button { color: #b3181e; }
+.menu { float: right; min-height: 44px; min-width: 44px; text-align: center; }
+.paged .menu { font-size: 0; text-decoration: none; }
+.paged .menu:before { content: "⋮"; font: bold 24px/40px Arial, sans-serif; }
+.icon { display: block; margin: 1.35em 0 1em .25em; width: 50px; height: 50px; object-fit: contain; }
+.links { margin: 1em 0; }
+.links a { display: block; padding: .65em 0; }
+.links strong { display: block; color: #171716; font-size: 1.85em; font-weight: 800; line-height: 1.14; margin-top: .1em; text-transform: none; }
+.links i, .pair i { display: inline-block; width: 1.45em; color: #b3181e; text-align: center; font: normal .82em/1 monospace; }
+.links a[href="#morning"] { padding-bottom: 0; }
+.links a[href="#evening"] { padding-top: 0; }
+.pair, .single, .by-time-of-day .both, .by-time-of-day .links i,
+.off.together .one, .reference, .off .reading .edition + .text { display: none; }
+.by-time-of-day .single, .off.together .pair, .pair > span, .off .reading .reference { display: block; }
+.by-time-of-day .links a[href="#morning"] { padding-bottom: .5em; }
+.by-time-of-day .links a[href="#evening"] { padding-top: .5em; }
+.pair { line-height: 1.22; }
+.version, .edition, #hint { font-size: .75em; letter-spacing: .03em; }
+
+.passage { margin-top: 2em; }
+h2 { font-size: 1.22em; font-weight: normal; line-height: 1.2; }
+h3 { font-size: 2.4em; font-weight: 800; line-height: 1.05; margin-top: .2em; }
+.edition { margin-top: .35em; }
+.text { margin-top: .45em; font-size: 1.36em; line-height: 1.18; }
+.text p { margin: 0 0 .72em; padding-left: 2.6em; orphans: 2; widows: 2; }
+.text b { display: inline-block; margin-left: -2.6em; width: 2em; }
+.text h3 { font-size: 1.15em; margin: 0 0 .4em; -webkit-column-break-after: avoid; break-after: avoid; }
+.text .cite { font-size: 1.76em; margin-bottom: .22em; }
+.prayer { font-size: 2.23em; font-weight: 800; line-height: 1.22; margin-top: .2em; }
+.prayer p { margin: 0; padding: 0; }
+
+/* Hide the continuous document only after the page controls are ready. */
+#turns, #hint, #settings-page, .paged .back, .paged .end, .paged .passage,
+.reading #overview, .paged .version, .reading .edition, .settings #overview { display: none; }
+.reading { padding: 16px 2% 0; }
+.paged #overview { min-height: calc(100vh - 56px); }
+.reading .current { display: block; margin: 14px 0 0; cursor: pointer; touch-action: pan-y; }
+.reading .text {
+  position: relative;
+  overflow: hidden;
+  -webkit-column-count: 1;
+  column-count: 1;
+  column-fill: auto;
 }
-.masthead strong { text-transform: uppercase; letter-spacing: .12em; }
-.masthead a { float: right; padding: .85em 0 .85em .6em; margin-top: -.85em; }
-h1 { font-size: 1.45em; line-height: 1.2; margin: .8em 0 .2em; }
-.occasion { margin: 0; font-style: italic; }
-h2 {
-  font: bold 80%/1.4 Arial, sans-serif;
-  text-transform: uppercase;
-  letter-spacing: .1em;
-  padding-top: 1.35em;
-  margin: 0 0 .4em;
+.continuous .text { overflow: visible; -webkit-column-count: auto; column-count: auto; }
+.reading #turns { display: block; height: 44px; text-align: center; }
+#turns button { width: 44px; height: 44px; vertical-align: top; font: 36px/40px Arial, sans-serif; }
+#turns button:first-child { float: left; }
+#turns button:last-child { float: right; }
+#turns button:nth-child(2) { width: auto; font: inherit; }
+#turns span { border: 1px solid; padding: 3px 14px; letter-spacing: .06em; }
+.paged #hint { display: block; height: 40px; width: 100%; text-align: center; }
+.settings #hint { display: none; }
+.settings .version { display: block; text-align: center; margin: .8em auto; }
+.masthead { padding: .6em 0 1em; }
+.masthead a { float: right; }
+.calendar a, .back, .end a { display: inline-block; min-width: 1.5em; padding: .7em .38em; text-align: center; }
+.months, .end { margin: 1em 0; border-top: 1px solid; }
+.calendar h2 { margin: .8em 0 .3em; }
+
+/* Use ordinary labels and :checked on older browsers without grid or :has. */
+.settings #settings-page { display: block; font-size: 13px; line-height: 1.45; }
+#settings-page h1, #settings-page h2 { color: inherit; font: bold 28px/1.2 Georgia, serif; text-transform: none; }
+.eyebrow { text-transform: uppercase; font-size: 11px; letter-spacing: .12em; margin-bottom: 5px; }
+.card { margin: 12px 0; padding: 12px 20px; border: 1px solid #858a83; background: #f1f0e9; }
+#open-reader-button, #settings-page a, .settings-options span {
+  display: block; text-align: center; font-weight: bold; background: #f8f7f1;
+  border: 2px solid #858a83; padding: 12px 6px;
 }
-h3 { font-size: 1.2em; margin: .5em 0 0; }
-.links { border-top: 2px solid; }
-.links a { display: block; padding: .45em 0; border-bottom: 1px solid; }
-.links a, .calendar a { text-underline-offset: .15em; }
-.links span { display: inline-block; width: 46%; font-size: .9em; }
-.passage h2 { padding-top: 1em; }
-.passage b { font-size: .75em; padding-right: .25em; }
-.edition { margin: .2em 0 1em; font-size: .85em; font-style: italic; }
-.back, .end, .calendar a {
-  display: inline-block;
-  padding: .65em .35em;
-  text-align: center;
+#open-reader-button { float: right; margin-top: 4px; padding: 10px; border-width: 1px; }
+#settings-page a { text-decoration: none; }
+.settings-options { padding: 0; border: 0; margin: 4px 0 10px; font-size: 0; min-width: 0; }
+.settings-options label { display: inline-block; font-size: 13px; width: 33.33%; cursor: pointer; vertical-align: top; }
+.settings-options span { margin: 6px 3px 0; }
+.settings-options label:first-of-type span { margin-left: 0; }
+.settings-options label:last-child span { margin-right: 0; }
+.scripture-options label { width: 100%; }
+.scripture-options span { margin-left: 0; margin-right: 0; }
+.psalm-options label { width: 50%; }
+.settings-options legend, .settings-options input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.settings-options input:checked + span { border-color: #b3181e; border-bottom-width: 6px; padding-bottom: 8px; }
+.settings-options input:focus-visible + span { outline: 2px solid; }
+.dark body, .dark .links strong { background: #171716; color: #f2efdf; }
+.dark #office, .dark h2, .dark .links a, .dark i, .dark .text b, .dark #turns button + button { color: #ff4d57; }
+.dark .settings-options input:checked + span { border-color: #ff4d57; }
+.dark .card, .dark button:active, .dark a:active { background: #303430; }
+.dark #open-reader-button, .dark #settings-page a, .dark .settings-options span { background: #202320; }
+.dark .icon { -webkit-filter: invert(1); filter: invert(1); }
+
+@media (max-width: 500px), (max-height: 700px) {
+  body { font-size: 15px; }
+  .links a { padding: .5em 0; }
+  .links strong { font-size: 1.62em; }
+  .icon { width: 42px; height: 42px; margin: 1em 0 1em .2em; }
+  h3 { font-size: 1.96em; }
+  .text { font-size: 1.23em; }
+  .text .cite { font-size: 1.59em; }
+  .prayer { font-size: 1.8em; }
+  #settings-page h1, #settings-page h2 { font-size: 22px; }
+  .card { margin: 12px 0; padding: 12px; }
+  .settings-options label, #open-reader-button { font-size: 12px; }
+  .eyebrow { font-size: 10px; }
 }
-.back { padding-left: 0; }
-.end { display: block; margin-top: 1.5em; border-top: 3px double; }
-.end a { padding: .5em; }
-.calendar a { min-width: 1.5em; }
-.months { border-bottom: 1px solid; }
-.version { font: 75%/1.5 Arial, sans-serif; text-align: center; }
-@media (max-width: 26em) {
-  .links span { display: block; width: auto; }
-  .masthead strong { letter-spacing: .05em; }
+@media (max-height: 610px) {
+  body, .reading { padding-top: 8px; }
+  .links a { padding: .38em 0; }
+  .links strong { font-size: 1.45em; }
+  .icon { width: 34px; height: 34px; margin: .5em 0 .5em .2em; }
+  .reading .current { margin-top: 4px; }
+  .prayer { font-size: 1.55em; }
+}
+@media (monochrome) {
+  body { background: white; }
+  h2, .links a, .links i, .pair i, .text b, #office, #turns button + button { color: black; }
+  .settings-options input:checked + span { border-color: black; }
+  .feast { background: black; border-color: black; }
 }

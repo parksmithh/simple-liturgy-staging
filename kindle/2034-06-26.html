@@ -7,26 +7,36 @@
   <title>Monday, June 26, 2034 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2034-06-26">Monday, June 26, 2034</time></h1>
-<p class="occasion">Week of Proper 7 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O Lord, make us have perpetual love and reverence for your holy Name, for you never fail to help and govern those whom you have set upon the sure foundation of your loving-kindness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>89:1-18</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>89:19-52</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Numbers 16:1-19</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Romans 3:21-31</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 19:13-22</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2034-06-26">Jun 26, 2034</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 7 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 89:1-18"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>89:1-18</strong></a>
+<a href="#evening" aria-label="Evening Psalms 89:19-52"><span class="single">Evening Psalms</span><strong><i>☾</i>89:19-52</strong></a>
+<a href="#first" aria-label="Old Testament Numbers 16:1-19">Old Testament<strong>Numbers 16:1-19</strong></a>
+<a href="#second" aria-label="New Testament Romans 3:21-31">New Testament<strong>Romans 3:21-31</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 19:13-22">Gospel<strong>Matthew 19:13-22</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 7</span></h2>
+
+<div class="text prayer"><p>O Lord, make us have perpetual love and reverence for your holy Name, for you never fail to help and govern those whom you have set upon the sure foundation of your loving-kindness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>89:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I will sing of the loving kindness of the LORD forever. With my mouth, I will make known your faithfulness to all generations.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>89:1-18</span><span><i>☾</i>89:19-52</span></span><span class="one">89:1-18</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 89:1-18</h3><p><b>1</b> I will sing of the loving kindness of the LORD forever. With my mouth, I will make known your faithfulness to all generations.</p>
 <p><b>2</b> I indeed declare, “Love stands firm forever. You established the heavens. Your faithfulness is in them.”</p>
 <p><b>3</b> “I have made a covenant with my chosen one, I have sworn to David, my servant,</p>
 <p><b>4</b> ‘I will establish your offspring forever, and build up your throne to all generations.’” Selah.</p>
@@ -43,13 +53,13 @@
 <p><b>15</b> Blessed are the people who learn to acclaim you. They walk in the light of your presence, LORD.</p>
 <p><b>16</b> In your name they rejoice all day. In your righteousness, they are exalted.</p>
 <p><b>17</b> For you are the glory of their strength. In your favor, our horn will be exalted.</p>
-<p><b>18</b> For our shield belongs to the LORD, our king to the Holy One of Israel.</p>
+<p><b>18</b> For our shield belongs to the LORD, our king to the Holy One of Israel.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>89:19-52</h3>
-<p class="edition">World English Bible</p><p><b>19</b> Then you spoke in vision to your saints, and said, “I have given strength to the warrior. I have exalted a young man from the people.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>89:1-18</span><span><i>☾</i>89:19-52</span></span><span class="one">89:19-52</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 89:19-52</h3><p><b>19</b> Then you spoke in vision to your saints, and said, “I have given strength to the warrior. I have exalted a young man from the people.</p>
 <p><b>20</b> I have found David, my servant. I have anointed him with my holy oil,</p>
 <p><b>21</b> with whom my hand shall be established. My arm will also strengthen him.</p>
 <p><b>22</b> No enemy will tax him. No wicked man will oppress him.</p>
@@ -82,13 +92,13 @@
 <p><b>49</b> Lord, where are your former loving kindnesses, which you swore to David in your faithfulness?</p>
 <p><b>50</b> Remember, Lord, the reproach of your servants, how I bear in my heart the taunts of all the mighty peoples,</p>
 <p><b>51</b> With which your enemies have mocked, LORD, with which they have mocked the footsteps of your anointed one.</p>
-<p><b>52</b> Blessed be the LORD forever more. Amen, and Amen.</p>
+<p><b>52</b> Blessed be the LORD forever more. Amen, and Amen.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Numbers 16:1-19</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now Korah, the son of Izhar, the son of Kohath, the son of Levi, with Dathan and Abiram, the sons of Eliab, and On, the son of Peleth, sons of Reuben, took some men.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Numbers 16:1-19</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Numbers 16:1-19</h3><p><b>1</b> Now Korah, the son of Izhar, the son of Kohath, the son of Levi, with Dathan and Abiram, the sons of Eliab, and On, the son of Peleth, sons of Reuben, took some men.</p>
 <p><b>2</b> They rose up before Moses, with some of the children of Israel, two hundred fifty princes of the congregation, called to the assembly, men of renown.</p>
 <p><b>3</b> They assembled themselves together against Moses and against Aaron, and said to them, “You take too much on yourself, since all the congregation are holy, everyone of them, and the LORD is among them! Why do you lift yourselves up above the LORD’s assembly?”</p>
 <p><b>4</b> When Moses heard it, he fell on his face.</p>
@@ -106,13 +116,13 @@
 <p><b>16</b> Moses said to Korah, “You and all your company go before the LORD, you, and they, and Aaron, tomorrow.</p>
 <p><b>17</b> Each man take his censer and put incense on it, and each man bring before the LORD his censer, two hundred fifty censers; you also, and Aaron, each with his censer.”</p>
 <p><b>18</b> They each took his censer, and put fire in it, and laid incense on it, and stood at the door of the Tent of Meeting with Moses and Aaron.</p>
-<p><b>19</b> Korah assembled all the congregation opposite them to the door of the Tent of Meeting. The LORD’s glory appeared to all the congregation.</p>
+<p><b>19</b> Korah assembled all the congregation opposite them to the door of the Tent of Meeting. The LORD’s glory appeared to all the congregation.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Romans 3:21-31</h3>
-<p class="edition">World English Bible</p><p><b>21</b> But now apart from the law, a righteousness of God has been revealed, being testified by the law and the prophets;</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Romans 3:21-31</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Romans 3:21-31</h3><p><b>21</b> But now apart from the law, a righteousness of God has been revealed, being testified by the law and the prophets;</p>
 <p><b>22</b> even the righteousness of God through faith in Jesus Christ to all and on all those who believe. For there is no distinction,</p>
 <p><b>23</b> for all have sinned, and fall short of the glory of God;</p>
 <p><b>24</b> being justified freely by his grace through the redemption that is in Christ Jesus,</p>
@@ -122,13 +132,13 @@
 <p><b>28</b> We maintain therefore that a man is justified by faith apart from the works of the law.</p>
 <p><b>29</b> Or is God the God of Jews only? Isn’t he the God of Gentiles also? Yes, of Gentiles also,</p>
 <p><b>30</b> since indeed there is one God who will justify the circumcised by faith and the uncircumcised through faith.</p>
-<p><b>31</b> Do we then nullify the law through faith? May it never be! No, we establish the law.</p>
+<p><b>31</b> Do we then nullify the law through faith? May it never be! No, we establish the law.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 19:13-22</h3>
-<p class="edition">World English Bible</p><p><b>13</b> Then little children were brought to him that he should lay his hands on them and pray; and the disciples rebuked them.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 19:13-22</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 19:13-22</h3><p><b>13</b> Then little children were brought to him that he should lay his hands on them and pray; and the disciples rebuked them.</p>
 <p><b>14</b> But Jesus said, “Allow the little children, and don’t forbid them to come to me; for the Kingdom of Heaven belongs to ones like these.”</p>
 <p><b>15</b> He laid his hands on them, and departed from there.</p>
 <p><b>16</b> Behold, one came to him and said, “Good teacher, what good thing shall I do, that I may have eternal life?”</p>
@@ -137,13 +147,49 @@
 <p><b>19</b> ‘Honor your father and your mother.’ And, ‘You shall love your neighbor as yourself.’”</p>
 <p><b>20</b> The young man said to him, “All these things I have observed from my youth. What do I still lack?”</p>
 <p><b>21</b> Jesus said to him, “If you want to be perfect, go, sell what you have, and give to the poor, and you will have treasure in heaven; and come, follow me.”</p>
-<p><b>22</b> But when the young man heard this, he went away sad, for he was one who had great possessions.</p>
+<p><b>22</b> But when the young man heard this, he went away sad, for he was one who had great possessions.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

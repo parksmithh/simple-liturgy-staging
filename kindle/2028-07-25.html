@@ -7,25 +7,35 @@
   <title>Tuesday, July 25, 2028 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2028-07-25">Tuesday, July 25, 2028</time></h1>
-<p class="occasion">St. James · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O gracious God, we remember before you today your servant and apostle James, first among the Twelve to suffer martyrdom for the Name of Jesus Christ; and we pray that you will pour out upon the leaders of your Church that spirit of self-denying service by which alone they may have true authority among your people; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>34</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>33</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Jeremiah 16:14-21</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 1:14-20</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span><span class="feast">St. James</span>
+<br><time datetime="2028-07-25">Jul 25, 2028</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 11 · Y2</p>
+<img class="icon" src="saint-20-st-james-the-apostle.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 34"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>34</strong></a>
+<a href="#evening" aria-label="Evening Psalms 33"><span class="single">Evening Psalms</span><strong><i>☾</i>33</strong></a>
+<a href="#first" aria-label="Old Testament Jeremiah 16:14-21">Old Testament<strong>Jeremiah 16:14-21</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 1:14-20">Gospel<strong>Mark 1:14-20</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer of St. James</span></h2>
+
+<div class="text prayer"><p>O gracious God, we remember before you today your servant and apostle James, first among the Twelve to suffer martyrdom for the Name of Jesus Christ; and we pray that you will pour out upon the leaders of your Church that spirit of self-denying service by which alone they may have true authority among your people; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>34</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I will bless the LORD at all times. His praise will always be in my mouth.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>34</span><span><i>☾</i>33</span></span><span class="one">34</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 34</h3><p><b>1</b> I will bless the LORD at all times. His praise will always be in my mouth.</p>
 <p><b>2</b> My soul shall boast in the LORD. The humble shall hear of it and be glad.</p>
 <p><b>3</b> Oh magnify the LORD with me. Let’s exalt his name together.</p>
 <p><b>4</b> I sought the LORD, and he answered me, and delivered me from all my fears.</p>
@@ -46,13 +56,13 @@
 <p><b>19</b> Many are the afflictions of the righteous, but the LORD delivers him out of them all.</p>
 <p><b>20</b> He protects all of his bones. Not one of them is broken.</p>
 <p><b>21</b> Evil shall kill the wicked. Those who hate the righteous shall be condemned.</p>
-<p><b>22</b> The LORD redeems the soul of his servants. None of those who take refuge in him shall be condemned.</p>
+<p><b>22</b> The LORD redeems the soul of his servants. None of those who take refuge in him shall be condemned.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>33</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Rejoice in the LORD, you righteous! Praise is fitting for the upright.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>34</span><span><i>☾</i>33</span></span><span class="one">33</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 33</h3><p><b>1</b> Rejoice in the LORD, you righteous! Praise is fitting for the upright.</p>
 <p><b>2</b> Give thanks to the LORD with the lyre. Sing praises to him with the harp of ten strings.</p>
 <p><b>3</b> Sing to him a new song. Play skillfully with a shout of joy!</p>
 <p><b>4</b> For the LORD’s word is right. All his work is done in faithfulness.</p>
@@ -73,38 +83,74 @@
 <p><b>19</b> to deliver their soul from death, to keep them alive in famine.</p>
 <p><b>20</b> Our soul has waited for the LORD. He is our help and our shield.</p>
 <p><b>21</b> For our heart rejoices in him, because we have trusted in his holy name.</p>
-<p><b>22</b> Let your loving kindness be on us, LORD, since we have hoped in you.</p>
+<p><b>22</b> Let your loving kindness be on us, LORD, since we have hoped in you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Jeremiah 16:14-21</h3>
-<p class="edition">World English Bible</p><p><b>14</b> “Therefore behold, the days come,” says the LORD, “that it will no more be said, ‘As the LORD lives, who brought up the children of Israel out of the land of Egypt;’</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Jeremiah 16:14-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Jeremiah 16:14-21</h3><p><b>14</b> “Therefore behold, the days come,” says the LORD, “that it will no more be said, ‘As the LORD lives, who brought up the children of Israel out of the land of Egypt;’</p>
 <p><b>15</b> but, ‘As the LORD lives, who brought up the children of Israel from the land of the north, and from all the countries where he had driven them.’ I will bring them again into their land that I gave to their fathers.</p>
 <p><b>16</b> “Behold, I will send for many fishermen,” says the LORD, “and they will fish them up. Afterward I will send for many hunters, and they will hunt them from every mountain, from every hill, and out of the clefts of the rocks.</p>
 <p><b>17</b> For my eyes are on all their ways. They are not hidden from my face. Their iniquity isn’t concealed from my eyes.</p>
 <p><b>18</b> First I will recompense their iniquity and their sin double, because they have polluted my land with the carcasses of their detestable things, and have filled my inheritance with their abominations.”</p>
 <p><b>19</b> LORD, my strength, my stronghold, and my refuge in the day of affliction, the nations will come to you from the ends of the earth, and will say, “Our fathers have inherited nothing but lies, vanity and things in which there is no profit.</p>
 <p><b>20</b> Should a man make to himself gods which yet are no gods?”</p>
-<p><b>21</b> “Therefore behold, I will cause them to know, this once I will cause them to know my hand and my might. Then they will know that my name is the LORD.”</p>
+<p><b>21</b> “Therefore behold, I will cause them to know, this once I will cause them to know my hand and my might. Then they will know that my name is the LORD.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 1:14-20</h3>
-<p class="edition">World English Bible</p><p><b>14</b> Now after John was taken into custody, Jesus came into Galilee, preaching the Good News of God’s Kingdom,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 1:14-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 1:14-20</h3><p><b>14</b> Now after John was taken into custody, Jesus came into Galilee, preaching the Good News of God’s Kingdom,</p>
 <p><b>15</b> and saying, “The time is fulfilled, and God’s Kingdom is at hand! Repent, and believe in the Good News.”</p>
 <p><b>16</b> Passing along by the sea of Galilee, he saw Simon and Andrew, the brother of Simon, casting a net into the sea, for they were fishermen.</p>
 <p><b>17</b> Jesus said to them, “Come after me, and I will make you into fishers for men.”</p>
 <p><b>18</b> Immediately they left their nets, and followed him.</p>
 <p><b>19</b> Going on a little further from there, he saw James the son of Zebedee, and John his brother, who were also in the boat mending the nets.</p>
-<p><b>20</b> Immediately he called them, and they left their father, Zebedee, in the boat with the hired servants, and went after him.</p>
+<p><b>20</b> Immediately he called them, and they left their father, Zebedee, in the boat with the hired servants, and went after him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

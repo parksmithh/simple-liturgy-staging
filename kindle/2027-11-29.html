@@ -7,26 +7,36 @@
   <title>Monday, November 29, 2027 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2027-11-29">Monday, November 29, 2027</time></h1>
-<p class="occasion">Week of 1 Advent · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, give us grace to cast away the works of darkness, and put on the armor of light, now in the time of this mortal life in which your Son Jesus Christ came to visit us in great humility; that in the last day, when he shall come again in his glorious majesty to judge both the living and the dead, we may rise to the life immortal; through him who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>1, 2, 3</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>4, 7</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Amos 2:6-16</strong></a>
-<a href="#second"><span>New Testament</span> <strong>2 Peter 1:1-11</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 21:1-11</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2027-11-29">Nov 29, 2027</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 1 Advent · Y2</p>
+<img class="icon" src="lit-21-advent.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 1, 2, 3"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>1, 2, 3</strong></a>
+<a href="#evening" aria-label="Evening Psalms 4, 7"><span class="single">Evening Psalms</span><strong><i>☾</i>4, 7</strong></a>
+<a href="#first" aria-label="Old Testament Amos 2:6-16">Old Testament<strong>Amos 2:6-16</strong></a>
+<a href="#second" aria-label="New Testament 2 Peter 1:1-11">New Testament<strong>2 Peter 1:1-11</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 21:1-11">Gospel<strong>Matthew 21:1-11</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for First Sunday of Advent</span></h2>
+
+<div class="text prayer"><p>Almighty God, give us grace to cast away the works of darkness, and put on the armor of light, now in the time of this mortal life in which your Son Jesus Christ came to visit us in great humility; that in the last day, when he shall come again in his glorious majesty to judge both the living and the dead, we may rise to the life immortal; through him who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>1, 2, 3</h3>
-<p class="edition">World English Bible</p><h3>Psalm 1</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>1, 2, 3</span><span><i>☾</i>4, 7</span></span><span class="one">1, 2, 3</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 1</h3>
 <p><b>1</b> Blessed is the man who doesn’t walk in the counsel of the wicked, nor stand on the path of sinners, nor sit in the seat of scoffers;</p>
 <p><b>2</b> but his delight is in the LORD’s law. On his law he meditates day and night.</p>
 <p><b>3</b> He will be like a tree planted by the streams of water, that produces its fruit in its season, whose leaf also does not wither. Whatever he does shall prosper.</p>
@@ -54,13 +64,13 @@
 <p><b>5</b> I laid myself down and slept. I awakened, for the LORD sustains me.</p>
 <p><b>6</b> I will not be afraid of tens of thousands of people who have set themselves against me on every side.</p>
 <p><b>7</b> Arise, LORD! Save me, my God! For you have struck all of my enemies on the cheek bone. You have broken the teeth of the wicked.</p>
-<p><b>8</b> Salvation belongs to the LORD. May your blessing be on your people. Selah.</p>
+<p><b>8</b> Salvation belongs to the LORD. May your blessing be on your people. Selah.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>4, 7</h3>
-<p class="edition">World English Bible</p><h3>Psalm 4</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>1, 2, 3</span><span><i>☾</i>4, 7</span></span><span class="one">4, 7</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 4</h3>
 <p><b>1</b> Answer me when I call, God of my righteousness. Give me relief from my distress. Have mercy on me, and hear my prayer.</p>
 <p><b>2</b> You sons of men, how long shall my glory be turned into dishonor? Will you love vanity and seek after falsehood? Selah.</p>
 <p><b>3</b> But know that the LORD has set apart for himself him who is godly; The LORD will hear when I call to him.</p>
@@ -86,13 +96,13 @@
 <p><b>14</b> Behold, he travails with iniquity. Yes, he has conceived mischief, and brought out falsehood.</p>
 <p><b>15</b> He has dug a hole, and has fallen into the pit which he made.</p>
 <p><b>16</b> The trouble he causes shall return to his own head. His violence shall come down on the crown of his own head.</p>
-<p><b>17</b> I will give thanks to the LORD according to his righteousness, and will sing praise to the name of the LORD Most High.</p>
+<p><b>17</b> I will give thanks to the LORD according to his righteousness, and will sing praise to the name of the LORD Most High.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Amos 2:6-16</h3>
-<p class="edition">World English Bible</p><p><b>6</b> The LORD says: “For three transgressions of Israel, yes, for four, I will not turn away its punishment, because they have sold the righteous for silver, and the needy for a pair of sandals;</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Amos 2:6-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Amos 2:6-16</h3><p><b>6</b> The LORD says: “For three transgressions of Israel, yes, for four, I will not turn away its punishment, because they have sold the righteous for silver, and the needy for a pair of sandals;</p>
 <p><b>7</b> They trample the heads of the poor into the dust of the earth and deny justice to the oppressed. A man and his father use the same maiden, to profane my holy name.</p>
 <p><b>8</b> They lay themselves down beside every altar on clothes taken in pledge. In the house of their God they drink the wine of those who have been fined.</p>
 <p><b>9</b> Yet I destroyed the Amorite before them, whose height was like the height of the cedars, and he was strong as the oaks; yet I destroyed his fruit from above, and his roots from beneath.</p>
@@ -102,13 +112,13 @@
 <p><b>13</b> Behold, I will crush you in your place, as a cart crushes that is full of grain.</p>
 <p><b>14</b> Flight will perish from the swift. The strong won’t strengthen his force. The mighty won’t deliver himself.</p>
 <p><b>15</b> He who handles the bow won’t stand. He who is swift of foot won’t escape. He who rides the horse won’t deliver himself.</p>
-<p><b>16</b> He who is courageous among the mighty will flee away naked on that day,” says the LORD.</p>
+<p><b>16</b> He who is courageous among the mighty will flee away naked on that day,” says the LORD.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>2 Peter 1:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Simon Peter, a servant and apostle of Jesus Christ, to those who have obtained a like precious faith with us in the righteousness of our God and Savior, Jesus Christ:</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">2 Peter 1:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Peter 1:1-11</h3><p><b>1</b> Simon Peter, a servant and apostle of Jesus Christ, to those who have obtained a like precious faith with us in the righteousness of our God and Savior, Jesus Christ:</p>
 <p><b>2</b> Grace to you and peace be multiplied in the knowledge of God and of Jesus our Lord,</p>
 <p><b>3</b> seeing that his divine power has granted to us all things that pertain to life and godliness, through the knowledge of him who called us by his own glory and virtue,</p>
 <p><b>4</b> by which he has granted to us his precious and exceedingly great promises; that through these you may become partakers of the divine nature, having escaped from the corruption that is in the world by lust.</p>
@@ -118,13 +128,13 @@
 <p><b>8</b> For if these things are yours and abound, they make you to not be idle or unfruitful in the knowledge of our Lord Jesus Christ.</p>
 <p><b>9</b> For he who lacks these things is blind, seeing only what is near, having forgotten the cleansing from his old sins.</p>
 <p><b>10</b> Therefore, brothers, be more diligent to make your calling and election sure. For if you do these things, you will never stumble.</p>
-<p><b>11</b> For thus you will be richly supplied with the entrance into the eternal Kingdom of our Lord and Savior, Jesus Christ.</p>
+<p><b>11</b> For thus you will be richly supplied with the entrance into the eternal Kingdom of our Lord and Savior, Jesus Christ.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 21:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When they came near to Jerusalem and came to Bethsphage, to the Mount of Olives, then Jesus sent two disciples,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 21:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 21:1-11</h3><p><b>1</b> When they came near to Jerusalem and came to Bethsphage, to the Mount of Olives, then Jesus sent two disciples,</p>
 <p><b>2</b> saying to them, “Go into the village that is opposite you, and immediately you will find a donkey tied, and a colt with her. Untie them and bring them to me.</p>
 <p><b>3</b> If anyone says anything to you, you shall say, ‘The Lord needs them,’ and immediately he will send them.”</p>
 <p><b>4</b> All this was done that it might be fulfilled which was spoken through the prophet, saying,</p>
@@ -134,13 +144,49 @@
 <p><b>8</b> A very great multitude spread their clothes on the road. Others cut branches from the trees and spread them on the road.</p>
 <p><b>9</b> The multitudes who went in front of him, and those who followed, kept shouting, “Hosanna to the son of David! Blessed is he who comes in the name of the Lord! Hosanna in the highest!”</p>
 <p><b>10</b> When he had come into Jerusalem, all the city was stirred up, saying, “Who is this?”</p>
-<p><b>11</b> The multitudes said, “This is the prophet, Jesus, from Nazareth of Galilee.”</p>
+<p><b>11</b> The multitudes said, “This is the prophet, Jesus, from Nazareth of Galilee.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

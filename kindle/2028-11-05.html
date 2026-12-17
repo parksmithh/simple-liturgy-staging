@@ -7,26 +7,36 @@
   <title>Sunday, November 5, 2028 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2028-11-05">Sunday, November 5, 2028</time></h1>
-<p class="occasion">Week of Proper 26 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and merciful God, it is only by your gift that your faithful people offer you true and laudable service: Grant that we may run without stumbling to obtain your heavenly promises; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>24, 29</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>8, 84</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ecclus. 36:1-17</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 12:27-13:13</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 18:21-35</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2028-11-05">Nov 5, 2028</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 26 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 24, 29"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>24, 29</strong></a>
+<a href="#evening" aria-label="Evening Psalms 8, 84"><span class="single">Evening Psalms</span><strong><i>☾</i>8, 84</strong></a>
+<a href="#first" aria-label="Old Testament Ecclus. 36:1-17">Old Testament<strong>Ecclus. 36:1-17</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 12:27-13:13">New Testament<strong>1 Corinthians 12:27-13:13</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 18:21-35">Gospel<strong>Matthew 18:21-35</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 26</span></h2>
+
+<div class="text prayer"><p>Almighty and merciful God, it is only by your gift that your faithful people offer you true and laudable service: Grant that we may run without stumbling to obtain your heavenly promises; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>24, 29</h3>
-<p class="edition">World English Bible</p><h3>Psalm 24</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>24, 29</span><span><i>☾</i>8, 84</span></span><span class="one">24, 29</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 24</h3>
 <p><b>1</b> The earth is the LORD’s, with its fullness; the world, and those who dwell in it.</p>
 <p><b>2</b> For he has founded it on the seas, and established it on the floods.</p>
 <p><b>3</b> Who may ascend to the LORD’s hill? Who may stand in his holy place?</p>
@@ -48,13 +58,13 @@
 <p><b>8</b> The LORD’s voice shakes the wilderness. The LORD shakes the wilderness of Kadesh.</p>
 <p><b>9</b> The LORD’s voice makes the deer calve, and strips the forests bare. In his temple everything says, “Glory!”</p>
 <p><b>10</b> The LORD sat enthroned at the Flood. Yes, the LORD sits as King forever.</p>
-<p><b>11</b> The LORD will give strength to his people. The LORD will bless his people with peace.</p>
+<p><b>11</b> The LORD will give strength to his people. The LORD will bless his people with peace.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>8, 84</h3>
-<p class="edition">World English Bible</p><h3>Psalm 8</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>24, 29</span><span><i>☾</i>8, 84</span></span><span class="one">8, 84</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 8</h3>
 <p><b>1</b> LORD, our Lord, how majestic is your name in all the earth! You have set your glory above the heavens!</p>
 <p><b>2</b> From the lips of babes and infants you have established strength, because of your adversaries, that you might silence the enemy and the avenger.</p>
 <p><b>3</b> When I consider your heavens, the work of your fingers, the moon and the stars, which you have ordained,</p>
@@ -76,13 +86,13 @@
 <p><b>9</b> Behold, God our shield, look at the face of your anointed.</p>
 <p><b>10</b> For a day in your courts is better than a thousand. I would rather be a doorkeeper in the house of my God, than to dwell in the tents of wickedness.</p>
 <p><b>11</b> For the LORD God is a sun and a shield. The LORD will give grace and glory. He withholds no good thing from those who walk blamelessly.</p>
-<p><b>12</b> LORD of Armies, blessed is the man who trusts in you.</p>
+<p><b>12</b> LORD of Armies, blessed is the man who trusts in you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ecclus. 36:1-17</h3>
-<p class="edition">King James Version</p><p><b>1</b> Have mercy upon us, O Lord God of all, and behold us:</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ecclus. 36:1-17</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">Ecclus. 36:1-17</h3><p><b>1</b> Have mercy upon us, O Lord God of all, and behold us:</p>
 <p><b>2</b> And send thy fear upon all the nations that seek not after thee.</p>
 <p><b>3</b> Lift up thy hand against the strange nations, and let them see thy power.</p>
 <p><b>4</b> As thou wast sanctified in us before them: so be thou magnified among them before us.</p>
@@ -98,13 +108,13 @@
 <p><b>14</b> Fill Sion with thine unspeakable oracles, and thy people with thy glory:</p>
 <p><b>15</b> Give testimony unto those that thou hast possessed from the beginning, and raise up prophets that have been in thy name.</p>
 <p><b>16</b> Reward them that wait for thee, and let thy prophets be found faithful.</p>
-<p><b>17</b> O Lord, hear the prayer of thy servants, according to the blessing of Aaron over thy people, that all they which dwell upon the earth may know that thou art the Lord, the eternal God.</p>
+<p><b>17</b> O Lord, hear the prayer of thy servants, according to the blessing of Aaron over thy people, that all they which dwell upon the earth may know that thou art the Lord, the eternal God.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 12:27-13:13</h3>
-<p class="edition">World English Bible</p><h3>1 Corinthians 12</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 12:27-13:13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 12:27-13:13</h3><h3>1 Corinthians 12</h3>
 <p><b>27</b> Now you are the body of Christ, and members individually.</p>
 <p><b>28</b> God has set some in the assembly: first apostles, second prophets, third teachers, then miracle workers, then gifts of healings, helps, governments, and various kinds of languages.</p>
 <p><b>29</b> Are all apostles? Are all prophets? Are all teachers? Are all miracle workers?</p>
@@ -123,13 +133,13 @@
 <p><b>10</b> but when that which is complete has come, then that which is partial will be done away with.</p>
 <p><b>11</b> When I was a child, I spoke as a child, I felt as a child, I thought as a child. Now that I have become a man, I have put away childish things.</p>
 <p><b>12</b> For now we see in a mirror, dimly, but then face to face. Now I know in part, but then I will know fully, even as I was also fully known.</p>
-<p><b>13</b> But now faith, hope, and love remain—these three. The greatest of these is love.</p>
+<p><b>13</b> But now faith, hope, and love remain—these three. The greatest of these is love.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 18:21-35</h3>
-<p class="edition">World English Bible</p><p><b>21</b> Then Peter came and said to him, “Lord, how often shall my brother sin against me, and I forgive him? Until seven times?”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 18:21-35</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 18:21-35</h3><p><b>21</b> Then Peter came and said to him, “Lord, how often shall my brother sin against me, and I forgive him? Until seven times?”</p>
 <p><b>22</b> Jesus said to him, “I don’t tell you until seven times, but, until seventy times seven.</p>
 <p><b>23</b> Therefore the Kingdom of Heaven is like a certain king who wanted to settle accounts with his servants.</p>
 <p><b>24</b> When he had begun to settle, one was brought to him who owed him ten thousand talents.</p>
@@ -143,13 +153,49 @@
 <p><b>32</b> Then his lord called him in and said to him, ‘You wicked servant! I forgave you all that debt because you begged me.</p>
 <p><b>33</b> Shouldn’t you also have had mercy on your fellow servant, even as I had mercy on you?’</p>
 <p><b>34</b> His lord was angry, and delivered him to the tormentors until he should pay all that was due to him.</p>
-<p><b>35</b> So my heavenly Father will also do to you, if you don’t each forgive your brother from your hearts for his misdeeds.”</p>
+<p><b>35</b> So my heavenly Father will also do to you, if you don’t each forgive your brother from your hearts for his misdeeds.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

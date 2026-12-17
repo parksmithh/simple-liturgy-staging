@@ -7,26 +7,36 @@
   <title>Monday, July 14, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-07-14">Monday, July 14, 2036</time></h1>
-<p class="occasion">Week of Proper 10 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O Lord, mercifully receive the prayers of your people who call upon you, and grant that they may know and understand what things they ought to do, and also may have grace and power faithfully to accomplish them; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>25</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>9, 15</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Joshua 2:1-14</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Romans 11:1-12</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 25:1-13</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2036-07-14">Jul 14, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 10 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 25"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>25</strong></a>
+<a href="#evening" aria-label="Evening Psalms 9, 15"><span class="single">Evening Psalms</span><strong><i>☾</i>9, 15</strong></a>
+<a href="#first" aria-label="Old Testament Joshua 2:1-14">Old Testament<strong>Joshua 2:1-14</strong></a>
+<a href="#second" aria-label="New Testament Romans 11:1-12">New Testament<strong>Romans 11:1-12</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 25:1-13">Gospel<strong>Matthew 25:1-13</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 10</span></h2>
+
+<div class="text prayer"><p>O Lord, mercifully receive the prayers of your people who call upon you, and grant that they may know and understand what things they ought to do, and also may have grace and power faithfully to accomplish them; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>25</h3>
-<p class="edition">World English Bible</p><p><b>1</b> To you, LORD, I lift up my soul.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>25</span><span><i>☾</i>9, 15</span></span><span class="one">25</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 25</h3><p><b>1</b> To you, LORD, I lift up my soul.</p>
 <p><b>2</b> My God, I have trusted in you. Don’t let me be shamed. Don’t let my enemies triumph over me.</p>
 <p><b>3</b> Yes, no one who waits for you will be shamed. They will be shamed who deal treacherously without cause.</p>
 <p><b>4</b> Show me your ways, LORD. Teach me your paths.</p>
@@ -47,13 +57,13 @@
 <p><b>19</b> Consider my enemies, for they are many. They hate me with cruel hatred.</p>
 <p><b>20</b> Oh keep my soul, and deliver me. Let me not be disappointed, for I take refuge in you.</p>
 <p><b>21</b> Let integrity and uprightness preserve me, for I wait for you.</p>
-<p><b>22</b> God, redeem Israel out of all his troubles.</p>
+<p><b>22</b> God, redeem Israel out of all his troubles.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>9, 15</h3>
-<p class="edition">World English Bible</p><h3>Psalm 9</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>25</span><span><i>☾</i>9, 15</span></span><span class="one">9, 15</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 9</h3>
 <p><b>1</b> I will give thanks to the LORD with my whole heart. I will tell of all your marvelous works.</p>
 <p><b>2</b> I will be glad and rejoice in you. I will sing praise to your name, O Most High.</p>
 <p><b>3</b> When my enemies turn back, they stumble and perish in your presence.</p>
@@ -79,13 +89,13 @@
 <p><b>2</b> He who walks blamelessly and does what is right, and speaks truth in his heart;</p>
 <p><b>3</b> he who doesn’t slander with his tongue, nor does evil to his friend, nor casts slurs against his fellow man;</p>
 <p><b>4</b> in whose eyes a vile man is despised, but who honors those who fear the LORD; he who keeps an oath even when it hurts, and doesn’t change;</p>
-<p><b>5</b> he who doesn’t lend out his money for usury, nor take a bribe against the innocent. He who does these things shall never be shaken.</p>
+<p><b>5</b> he who doesn’t lend out his money for usury, nor take a bribe against the innocent. He who does these things shall never be shaken.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Joshua 2:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Joshua the son of Nun secretly sent two men out of Shittim as spies, saying, “Go, view the land, including Jericho.” They went and came into the house of a prostitute whose name was Rahab, and slept there.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Joshua 2:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Joshua 2:1-14</h3><p><b>1</b> Joshua the son of Nun secretly sent two men out of Shittim as spies, saying, “Go, view the land, including Jericho.” They went and came into the house of a prostitute whose name was Rahab, and slept there.</p>
 <p><b>2</b> The king of Jericho was told, “Behold, men of the children of Israel came in here tonight to spy out the land.”</p>
 <p><b>3</b> Jericho’s king sent to Rahab, saying, “Bring out the men who have come to you, who have entered into your house; for they have come to spy out all the land.”</p>
 <p><b>4</b> The woman took the two men and hid them. Then she said, “Yes, the men came to me, but I didn’t know where they came from.</p>
@@ -98,13 +108,13 @@
 <p><b>11</b> As soon as we had heard it, our hearts melted, and there wasn’t any more spirit in any man, because of you: for the LORD your God, he is God in heaven above, and on earth beneath.</p>
 <p><b>12</b> Now therefore, please swear to me by the LORD, since I have dealt kindly with you, that you also will deal kindly with my father’s house, and give me a true sign;</p>
 <p><b>13</b> and that you will save alive my father, my mother, my brothers, and my sisters, and all that they have, and will deliver our lives from death.”</p>
-<p><b>14</b> The men said to her, “Our life for yours, if you don’t talk about this business of ours; and it shall be, when the LORD gives us the land, that we will deal kindly and truly with you.”</p>
+<p><b>14</b> The men said to her, “Our life for yours, if you don’t talk about this business of ours; and it shall be, when the LORD gives us the land, that we will deal kindly and truly with you.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Romans 11:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I ask then, did God reject his people? May it never be! For I also am an Israelite, a descendant of Abraham, of the tribe of Benjamin.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Romans 11:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Romans 11:1-12</h3><p><b>1</b> I ask then, did God reject his people? May it never be! For I also am an Israelite, a descendant of Abraham, of the tribe of Benjamin.</p>
 <p><b>2</b> God didn’t reject his people, whom he foreknew. Or don’t you know what the Scripture says about Elijah? How he pleads with God against Israel:</p>
 <p><b>3</b> “Lord, they have killed your prophets. They have broken down your altars. I am left alone, and they seek my life.”</p>
 <p><b>4</b> But how does God answer him? “I have reserved for myself seven thousand men who have not bowed the knee to Baal.”</p>
@@ -115,13 +125,13 @@
 <p><b>9</b> David says, “Let their table be made a snare, a trap, a stumbling block, and a retribution to them.</p>
 <p><b>10</b> Let their eyes be darkened, that they may not see. Always keep their backs bent.”</p>
 <p><b>11</b> I ask then, did they stumble that they might fall? May it never be! But by their fall salvation has come to the Gentiles, to provoke them to jealousy.</p>
-<p><b>12</b> Now if their fall is the riches of the world, and their loss the riches of the Gentiles, how much more their fullness!</p>
+<p><b>12</b> Now if their fall is the riches of the world, and their loss the riches of the Gentiles, how much more their fullness!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 25:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> “Then the Kingdom of Heaven will be like ten virgins who took their lamps and went out to meet the bridegroom.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 25:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 25:1-13</h3><p><b>1</b> “Then the Kingdom of Heaven will be like ten virgins who took their lamps and went out to meet the bridegroom.</p>
 <p><b>2</b> Five of them were foolish, and five were wise.</p>
 <p><b>3</b> Those who were foolish, when they took their lamps, took no oil with them,</p>
 <p><b>4</b> but the wise took oil in their vessels with their lamps.</p>
@@ -133,13 +143,49 @@
 <p><b>10</b> While they went away to buy, the bridegroom came, and those who were ready went in with him to the wedding feast, and the door was shut.</p>
 <p><b>11</b> Afterward the other virgins also came, saying, ‘Lord, Lord, open to us.’</p>
 <p><b>12</b> But he answered, ‘Most certainly I tell you, I don’t know you.’</p>
-<p><b>13</b> Watch therefore, for you don’t know the day nor the hour in which the Son of Man is coming.</p>
+<p><b>13</b> Watch therefore, for you don’t know the day nor the hour in which the Son of Man is coming.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Thursday, June 25, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-06-25">Thursday, June 25, 2026</time></h1>
-<p class="occasion">Week of Proper 7 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O Lord, make us have perpetual love and reverence for your holy Name, for you never fail to help and govern those whom you have set upon the sure foundation of your loving-kindness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>105:1-22</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>105:23-45</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Numbers 17:1-11</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Romans 5:1-11</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 20:17-28</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2026-06-25">Jun 25, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 7 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 105:1-22"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>105:1-22</strong></a>
+<a href="#evening" aria-label="Evening Psalms 105:23-45"><span class="single">Evening Psalms</span><strong><i>☾</i>105:23-45</strong></a>
+<a href="#first" aria-label="Old Testament Numbers 17:1-11">Old Testament<strong>Numbers 17:1-11</strong></a>
+<a href="#second" aria-label="New Testament Romans 5:1-11">New Testament<strong>Romans 5:1-11</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 20:17-28">Gospel<strong>Matthew 20:17-28</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 7</span></h2>
+
+<div class="text prayer"><p>O Lord, make us have perpetual love and reverence for your holy Name, for you never fail to help and govern those whom you have set upon the sure foundation of your loving-kindness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>105:1-22</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Give thanks to the LORD! Call on his name! Make his doings known among the peoples.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>105:1-22</span><span><i>☾</i>105:23-45</span></span><span class="one">105:1-22</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 105:1-22</h3><p><b>1</b> Give thanks to the LORD! Call on his name! Make his doings known among the peoples.</p>
 <p><b>2</b> Sing to him, sing praises to him! Tell of all his marvelous works.</p>
 <p><b>3</b> Glory in his holy name. Let the heart of those who seek the LORD rejoice.</p>
 <p><b>4</b> Seek the LORD and his strength. Seek his face forever more.</p>
@@ -47,13 +57,13 @@
 <p><b>19</b> until the time that his word happened, and the LORD’s word proved him true.</p>
 <p><b>20</b> The king sent and freed him, even the ruler of peoples, and let him go free.</p>
 <p><b>21</b> He made him lord of his house, and ruler of all of his possessions,</p>
-<p><b>22</b> to discipline his princes at his pleasure, and to teach his elders wisdom.</p>
+<p><b>22</b> to discipline his princes at his pleasure, and to teach his elders wisdom.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>105:23-45</h3>
-<p class="edition">World English Bible</p><p><b>23</b> Israel also came into Egypt. Jacob lived in the land of Ham.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>105:1-22</span><span><i>☾</i>105:23-45</span></span><span class="one">105:23-45</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 105:23-45</h3><p><b>23</b> Israel also came into Egypt. Jacob lived in the land of Ham.</p>
 <p><b>24</b> He increased his people greatly, and made them stronger than their adversaries.</p>
 <p><b>25</b> He turned their heart to hate his people, to conspire against his servants.</p>
 <p><b>26</b> He sent Moses, his servant, and Aaron, whom he had chosen.</p>
@@ -75,13 +85,13 @@
 <p><b>42</b> For he remembered his holy word, and Abraham, his servant.</p>
 <p><b>43</b> He brought his people out with joy, his chosen with singing.</p>
 <p><b>44</b> He gave them the lands of the nations. They took the labor of the peoples in possession,</p>
-<p><b>45</b> that they might keep his statutes, and observe his laws. Praise the LORD!</p>
+<p><b>45</b> that they might keep his statutes, and observe his laws. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Numbers 17:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The LORD spoke to Moses, saying,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Numbers 17:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Numbers 17:1-11</h3><p><b>1</b> The LORD spoke to Moses, saying,</p>
 <p><b>2</b> “Speak to the children of Israel, and take rods from them, one for each fathers’ house, of all their princes according to their fathers’ houses, twelve rods. Write each man’s name on his rod.</p>
 <p><b>3</b> You shall write Aaron’s name on Levi’s rod. There shall be one rod for each head of their fathers’ houses.</p>
 <p><b>4</b> You shall lay them up in the Tent of Meeting before the covenant, where I meet with you.</p>
@@ -91,13 +101,13 @@
 <p><b>8</b> On the next day, Moses went into the Tent of the Testimony; and behold, Aaron’s rod for the house of Levi had sprouted, budded, produced blossoms, and bore ripe almonds.</p>
 <p><b>9</b> Moses brought out all the rods from before the LORD to all the children of Israel. They looked, and each man took his rod.</p>
 <p><b>10</b> The LORD said to Moses, “Put back the rod of Aaron before the covenant, to be kept for a token against the children of rebellion; that you may make an end of their complaining against me, that they not die.”</p>
-<p><b>11</b> Moses did so. As the LORD commanded him, so he did.</p>
+<p><b>11</b> Moses did so. As the LORD commanded him, so he did.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Romans 5:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Being therefore justified by faith, we have peace with God through our Lord Jesus Christ;</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Romans 5:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Romans 5:1-11</h3><p><b>1</b> Being therefore justified by faith, we have peace with God through our Lord Jesus Christ;</p>
 <p><b>2</b> through whom we also have our access by faith into this grace in which we stand. We rejoice in hope of the glory of God.</p>
 <p><b>3</b> Not only this, but we also rejoice in our sufferings, knowing that suffering produces perseverance;</p>
 <p><b>4</b> and perseverance, proven character; and proven character, hope;</p>
@@ -107,13 +117,13 @@
 <p><b>8</b> But God commends his own love toward us, in that while we were yet sinners, Christ died for us.</p>
 <p><b>9</b> Much more then, being now justified by his blood, we will be saved from God’s wrath through him.</p>
 <p><b>10</b> For if while we were enemies, we were reconciled to God through the death of his Son, much more, being reconciled, we will be saved by his life.</p>
-<p><b>11</b> Not only so, but we also rejoice in God through our Lord Jesus Christ, through whom we have now received the reconciliation.</p>
+<p><b>11</b> Not only so, but we also rejoice in God through our Lord Jesus Christ, through whom we have now received the reconciliation.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 20:17-28</h3>
-<p class="edition">World English Bible</p><p><b>17</b> As Jesus was going up to Jerusalem, he took the twelve disciples aside, and on the way he said to them,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 20:17-28</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 20:17-28</h3><p><b>17</b> As Jesus was going up to Jerusalem, he took the twelve disciples aside, and on the way he said to them,</p>
 <p><b>18</b> “Behold, we are going up to Jerusalem, and the Son of Man will be delivered to the chief priests and scribes, and they will condemn him to death,</p>
 <p><b>19</b> and will hand him over to the Gentiles to mock, to scourge, and to crucify; and the third day he will be raised up.”</p>
 <p><b>20</b> Then the mother of the sons of Zebedee came to him with her sons, kneeling and asking a certain thing of him.</p>
@@ -124,13 +134,49 @@
 <p><b>25</b> But Jesus summoned them, and said, “You know that the rulers of the nations lord it over them, and their great ones exercise authority over them.</p>
 <p><b>26</b> It shall not be so among you; but whoever desires to become great among you shall be your servant.</p>
 <p><b>27</b> Whoever desires to be first among you shall be your bondservant,</p>
-<p><b>28</b> even as the Son of Man came not to be served, but to serve, and to give his life as a ransom for many.”</p>
+<p><b>28</b> even as the Son of Man came not to be served, but to serve, and to give his life as a ransom for many.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

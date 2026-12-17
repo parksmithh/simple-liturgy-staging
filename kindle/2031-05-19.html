@@ -7,26 +7,36 @@
   <title>Monday, May 19, 2031 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2031-05-19">Monday, May 19, 2031</time></h1>
-<p class="occasion">Week of 6 Easter · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, you have prepared for those who love you such good things as surpass our understanding: Pour into our hearts such love towards you, that we, loving you in all things and above all things, may obtain your promises, which exceed all that we can desire; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>80</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>77, [79]</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Deuteronomy 8:1-10</strong></a>
-<a href="#second"><span>New Testament</span> <strong>James 1:1-15</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 9:18-27</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2031-05-19">May 19, 2031</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 6 Easter · Y1</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 80"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>80</strong></a>
+<a href="#evening" aria-label="Evening Psalms 77, [79]"><span class="single">Evening Psalms</span><strong><i>☾</i>77, [79]</strong></a>
+<a href="#first" aria-label="Old Testament Deuteronomy 8:1-10">Old Testament<strong>Deuteronomy 8:1-10</strong></a>
+<a href="#second" aria-label="New Testament James 1:1-15">New Testament<strong>James 1:1-15</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 9:18-27">Gospel<strong>Luke 9:18-27</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Sixth Sunday of Easter</span></h2>
+
+<div class="text prayer"><p>O God, you have prepared for those who love you such good things as surpass our understanding: Pour into our hearts such love towards you, that we, loving you in all things and above all things, may obtain your promises, which exceed all that we can desire; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>80</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Hear us, Shepherd of Israel, you who lead Joseph like a flock, you who sit above the cherubim, shine out.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>80</span><span><i>☾</i>77, [79]</span></span><span class="one">80</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 80</h3><p><b>1</b> Hear us, Shepherd of Israel, you who lead Joseph like a flock, you who sit above the cherubim, shine out.</p>
 <p><b>2</b> Before Ephraim, Benjamin, and Manasseh, stir up your might! Come to save us!</p>
 <p><b>3</b> Turn us again, God. Cause your face to shine, and we will be saved.</p>
 <p><b>4</b> LORD God of Armies, how long will you be angry against the prayer of your people?</p>
@@ -44,13 +54,13 @@
 <p><b>16</b> It’s burned with fire. It’s cut down. They perish at your rebuke.</p>
 <p><b>17</b> Let your hand be on the man of your right hand, on the son of man whom you made strong for yourself.</p>
 <p><b>18</b> So we will not turn away from you. Revive us, and we will call on your name.</p>
-<p><b>19</b> Turn us again, LORD God of Armies. Cause your face to shine, and we will be saved.</p>
+<p><b>19</b> Turn us again, LORD God of Armies. Cause your face to shine, and we will be saved.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>77, [79]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 77</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>80</span><span><i>☾</i>77, [79]</span></span><span class="one">77, [79]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 77</h3>
 <p><b>1</b> My cry goes to God! Indeed, I cry to God for help, and for him to listen to me.</p>
 <p><b>2</b> In the day of my trouble I sought the Lord. My hand was stretched out in the night, and didn’t get tired. My soul refused to be comforted.</p>
 <p><b>3</b> I remember God, and I groan. I complain, and my spirit is overwhelmed. Selah.</p>
@@ -84,13 +94,13 @@
 <p><b>10</b> Why should the nations say, “Where is their God?” Let it be known among the nations, before our eyes, that vengeance for your servants’ blood is being poured out.</p>
 <p><b>11</b> Let the sighing of the prisoner come before you. According to the greatness of your power, preserve those who are sentenced to death.</p>
 <p><b>12</b> Pay back to our neighbors seven times into their bosom their reproach with which they have reproached you, Lord.</p>
-<p><b>13</b> So we, your people and sheep of your pasture, will give you thanks forever. We will praise you forever, to all generations.</p>
+<p><b>13</b> So we, your people and sheep of your pasture, will give you thanks forever. We will praise you forever, to all generations.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Deuteronomy 8:1-10</h3>
-<p class="edition">World English Bible</p><p><b>1</b> You shall observe to do all the commandments which I command you today, that you may live, and multiply, and go in and possess the land which the LORD swore to your fathers.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Deuteronomy 8:1-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Deuteronomy 8:1-10</h3><p><b>1</b> You shall observe to do all the commandments which I command you today, that you may live, and multiply, and go in and possess the land which the LORD swore to your fathers.</p>
 <p><b>2</b> You shall remember all the way which the LORD your God has led you these forty years in the wilderness, that he might humble you, to test you, to know what was in your heart, whether you would keep his commandments or not.</p>
 <p><b>3</b> He humbled you, allowed you to be hungry, and fed you with manna, which you didn’t know, neither did your fathers know, that he might teach you that man does not live by bread only, but man lives by every word that proceeds out of the LORD’s mouth.</p>
 <p><b>4</b> Your clothing didn’t grow old on you, neither did your foot swell, these forty years.</p>
@@ -99,13 +109,13 @@
 <p><b>7</b> For the LORD your God brings you into a good land, a land of brooks of water, of springs, and underground water flowing into valleys and hills;</p>
 <p><b>8</b> a land of wheat, barley, vines, fig trees, and pomegranates; a land of olive trees and honey;</p>
 <p><b>9</b> a land in which you shall eat bread without scarcity, you shall not lack anything in it; a land whose stones are iron, and out of whose hills you may dig copper.</p>
-<p><b>10</b> You shall eat and be full, and you shall bless the LORD your God for the good land which he has given you.</p>
+<p><b>10</b> You shall eat and be full, and you shall bless the LORD your God for the good land which he has given you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>James 1:1-15</h3>
-<p class="edition">World English Bible</p><p><b>1</b> James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are in the Dispersion: Greetings.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">James 1:1-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">James 1:1-15</h3><p><b>1</b> James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are in the Dispersion: Greetings.</p>
 <p><b>2</b> Count it all joy, my brothers, when you fall into various temptations,</p>
 <p><b>3</b> knowing that the testing of your faith produces endurance.</p>
 <p><b>4</b> Let endurance have its perfect work, that you may be perfect and complete, lacking in nothing.</p>
@@ -119,13 +129,13 @@
 <p><b>12</b> Blessed is a person who endures temptation, for when he has been approved, he will receive the crown of life which the Lord promised to those who love him.</p>
 <p><b>13</b> Let no man say when he is tempted, “I am tempted by God,” for God can’t be tempted by evil, and he himself tempts no one.</p>
 <p><b>14</b> But each one is tempted when he is drawn away by his own lust and enticed.</p>
-<p><b>15</b> Then the lust, when it has conceived, bears sin. The sin, when it is full grown, produces death.</p>
+<p><b>15</b> Then the lust, when it has conceived, bears sin. The sin, when it is full grown, produces death.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 9:18-27</h3>
-<p class="edition">World English Bible</p><p><b>18</b> As he was praying alone, the disciples were near him, and he asked them, “Who do the multitudes say that I am?”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 9:18-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 9:18-27</h3><p><b>18</b> As he was praying alone, the disciples were near him, and he asked them, “Who do the multitudes say that I am?”</p>
 <p><b>19</b> They answered, “‘John the Baptizer,’ but others say, ‘Elijah,’ and others, that one of the old prophets has risen again.”</p>
 <p><b>20</b> He said to them, “But who do you say that I am?” Peter answered, “The Christ of God.”</p>
 <p><b>21</b> But he warned them and commanded them to tell this to no one,</p>
@@ -134,13 +144,49 @@
 <p><b>24</b> For whoever desires to save his life will lose it, but whoever will lose his life for my sake will save it.</p>
 <p><b>25</b> For what does it profit a man if he gains the whole world, and loses or forfeits his own self?</p>
 <p><b>26</b> For whoever will be ashamed of me and of my words, of him will the Son of Man be ashamed when he comes in his glory, and the glory of the Father, and of the holy angels.</p>
-<p><b>27</b> But I tell you the truth: There are some of those who stand here who will in no way taste of death until they see God’s Kingdom.”</p>
+<p><b>27</b> But I tell you the truth: There are some of those who stand here who will in no way taste of death until they see God’s Kingdom.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

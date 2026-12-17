@@ -7,26 +7,36 @@
   <title>Saturday, October 23, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-10-23">Saturday, October 23, 2032</time></h1>
-<p class="occasion">St. James of Jerusalem · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Grant, O God, that, following the example of your servant James the Just, brother of our Lord, your Church may give itself continually to prayer and to the reconciliation of all who are at variance and enmity; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>119:145-168</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>122, 125</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Jeremiah 11:18-23</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 12:12-24</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 10:16-22</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span><span class="feast">St. James of Jerusalem</span>
+<br><time datetime="2032-10-23">Oct 23, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 24 · Y2</p>
+<img class="icon" src="lit-18-bishop.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 119:145-168"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>119:145-168</strong></a>
+<a href="#evening" aria-label="Evening Psalms 122, 125"><span class="single">Evening Psalms</span><strong><i>☾</i>122, 125</strong></a>
+<a href="#first" aria-label="Old Testament Jeremiah 11:18-23">Old Testament<strong>Jeremiah 11:18-23</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 12:12-24">New Testament<strong>Hebrews 12:12-24</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 10:16-22">Gospel<strong>Matthew 10:16-22</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer of St. James of Jerusalem</span></h2>
+
+<div class="text prayer"><p>Grant, O God, that, following the example of your servant James the Just, brother of our Lord, your Church may give itself continually to prayer and to the reconciliation of all who are at variance and enmity; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>119:145-168</h3>
-<p class="edition">World English Bible</p><p><b>145</b> I have called with my whole heart. Answer me, LORD! I will keep your statutes.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:145-168</span><span><i>☾</i>122, 125</span></span><span class="one">119:145-168</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:145-168</h3><p><b>145</b> I have called with my whole heart. Answer me, LORD! I will keep your statutes.</p>
 <p><b>146</b> I have called to you. Save me! I will obey your statutes.</p>
 <p><b>147</b> I rise before dawn and cry for help. I put my hope in your words.</p>
 <p><b>148</b> My eyes stay open through the night watches, that I might meditate on your word.</p>
@@ -49,13 +59,13 @@
 <p><b>165</b> Those who love your law have great peace. Nothing causes them to stumble.</p>
 <p><b>166</b> I have hoped for your salvation, LORD. I have done your commandments.</p>
 <p><b>167</b> My soul has observed your testimonies. I love them exceedingly.</p>
-<p><b>168</b> I have obeyed your precepts and your testimonies, for all my ways are before you.</p>
+<p><b>168</b> I have obeyed your precepts and your testimonies, for all my ways are before you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>122, 125</h3>
-<p class="edition">World English Bible</p><h3>Psalm 122</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>119:145-168</span><span><i>☾</i>122, 125</span></span><span class="one">122, 125</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 122</h3>
 <p><b>1</b> I was glad when they said to me, “Let’s go to the LORD’s house!”</p>
 <p><b>2</b> Our feet are standing within your gates, Jerusalem!</p>
 <p><b>3</b> Jerusalem is built as a city that is compact together,</p>
@@ -70,24 +80,24 @@
 <p><b>2</b> As the mountains surround Jerusalem, so the LORD surrounds his people from this time forward and forever more.</p>
 <p><b>3</b> For the scepter of wickedness won’t remain over the allotment of the righteous, so that the righteous won’t use their hands to do evil.</p>
 <p><b>4</b> Do good, LORD, to those who are good, to those who are upright in their hearts.</p>
-<p><b>5</b> But as for those who turn away to their crooked ways, the LORD will lead them away with the workers of iniquity. Peace be on Israel.</p>
+<p><b>5</b> But as for those who turn away to their crooked ways, the LORD will lead them away with the workers of iniquity. Peace be on Israel.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Jeremiah 11:18-23</h3>
-<p class="edition">World English Bible</p><p><b>18</b> The LORD gave me knowledge of it, and I knew it. Then you showed me their doings.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Jeremiah 11:18-23</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Jeremiah 11:18-23</h3><p><b>18</b> The LORD gave me knowledge of it, and I knew it. Then you showed me their doings.</p>
 <p><b>19</b> But I was like a gentle lamb that is led to the slaughter. I didn’t know that they had devised plans against me, saying, “Let’s destroy the tree with its fruit, and let’s cut him off from the land of the living, that his name may be no more remembered.”</p>
 <p><b>20</b> But, LORD of Armies, who judges righteously, who tests the heart and the mind, I will see your vengeance on them; for to you I have revealed my cause.</p>
 <p><b>21</b> “Therefore the LORD says concerning the men of Anathoth, who seek your life, saying, ‘You shall not prophesy in the LORD’s name, that you not die by our hand’—</p>
 <p><b>22</b> therefore the LORD of Armies says, ‘Behold, I will punish them. The young men will die by the sword. Their sons and their daughters will die by famine.</p>
-<p><b>23</b> There will be no remnant to them, for I will bring evil on the men of Anathoth, even the year of their visitation.’”</p>
+<p><b>23</b> There will be no remnant to them, for I will bring evil on the men of Anathoth, even the year of their visitation.’”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 12:12-24</h3>
-<p class="edition">World English Bible</p><p><b>12</b> Therefore lift up the hands that hang down and the feeble knees,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 12:12-24</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 12:12-24</h3><p><b>12</b> Therefore lift up the hands that hang down and the feeble knees,</p>
 <p><b>13</b> and make straight paths for your feet, so what is lame may not be dislocated, but rather be healed.</p>
 <p><b>14</b> Follow after peace with all men, and the sanctification without which no man will see the Lord,</p>
 <p><b>15</b> looking carefully lest there be any man who falls short of the grace of God, lest any root of bitterness springing up trouble you and many be defiled by it,</p>
@@ -99,25 +109,61 @@
 <p><b>21</b> So fearful was the appearance that Moses said, “I am terrified and trembling.”</p>
 <p><b>22</b> But you have come to Mount Zion and to the city of the living God, the heavenly Jerusalem, and to innumerable multitudes of angels,</p>
 <p><b>23</b> to the festal gathering and assembly of the firstborn who are enrolled in heaven, to God the Judge of all, to the spirits of just men made perfect,</p>
-<p><b>24</b> to Jesus, the mediator of a new covenant, and to the blood of sprinkling that speaks better than that of Abel.</p>
+<p><b>24</b> to Jesus, the mediator of a new covenant, and to the blood of sprinkling that speaks better than that of Abel.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 10:16-22</h3>
-<p class="edition">World English Bible</p><p><b>16</b> “Behold, I send you out as sheep among wolves. Therefore be wise as serpents and harmless as doves.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 10:16-22</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 10:16-22</h3><p><b>16</b> “Behold, I send you out as sheep among wolves. Therefore be wise as serpents and harmless as doves.</p>
 <p><b>17</b> But beware of men, for they will deliver you up to councils, and in their synagogues they will scourge you.</p>
 <p><b>18</b> Yes, and you will be brought before governors and kings for my sake, for a testimony to them and to the nations.</p>
 <p><b>19</b> But when they deliver you up, don’t be anxious how or what you will say, for it will be given you in that hour what you will say.</p>
 <p><b>20</b> For it is not you who speak, but the Spirit of your Father who speaks in you.</p>
 <p><b>21</b> “Brother will deliver up brother to death, and the father his child. Children will rise up against parents and cause them to be put to death.</p>
-<p><b>22</b> You will be hated by all men for my name’s sake, but he who endures to the end will be saved.</p>
+<p><b>22</b> You will be hated by all men for my name’s sake, but he who endures to the end will be saved.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

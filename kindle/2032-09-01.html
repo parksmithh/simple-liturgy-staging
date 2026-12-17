@@ -7,26 +7,36 @@
   <title>Wednesday, September 1, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-09-01">Wednesday, September 1, 2032</time></h1>
-<p class="occasion">Week of Proper 17 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Lord of all power and might, the author and giver of all good things: Graft in our hearts the love of your Name; increase in us true religion; nourish us with all goodness; and bring forth in us the fruit of good works; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>38</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>119:25-48</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Job 12:1; 14:1-22</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 12:18-25</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 8:47-59</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2032-09-01">Sep 1, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 17 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 38"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>38</strong></a>
+<a href="#evening" aria-label="Evening Psalms 119:25-48"><span class="single">Evening Psalms</span><strong><i>☾</i>119:25-48</strong></a>
+<a href="#first" aria-label="Old Testament Job 12:1; 14:1-22">Old Testament<strong>Job 12:1; 14:1-22</strong></a>
+<a href="#second" aria-label="New Testament Acts 12:18-25">New Testament<strong>Acts 12:18-25</strong></a>
+<a href="#gospel" aria-label="Gospel John 8:47-59">Gospel<strong>John 8:47-59</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 17</span></h2>
+
+<div class="text prayer"><p>Lord of all power and might, the author and giver of all good things: Graft in our hearts the love of your Name; increase in us true religion; nourish us with all goodness; and bring forth in us the fruit of good works; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>38</h3>
-<p class="edition">World English Bible</p><p><b>1</b> LORD, don’t rebuke me in your wrath, neither chasten me in your hot displeasure.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>38</span><span><i>☾</i>119:25-48</span></span><span class="one">38</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 38</h3><p><b>1</b> LORD, don’t rebuke me in your wrath, neither chasten me in your hot displeasure.</p>
 <p><b>2</b> For your arrows have pierced me, your hand presses hard on me.</p>
 <p><b>3</b> There is no soundness in my flesh because of your indignation, neither is there any health in my bones because of my sin.</p>
 <p><b>4</b> For my iniquities have gone over my head. As a heavy burden, they are too heavy for me.</p>
@@ -47,13 +57,13 @@
 <p><b>19</b> But my enemies are vigorous and many. Those who hate me without reason are numerous.</p>
 <p><b>20</b> They who give evil for good are also adversaries to me, because I follow what is good.</p>
 <p><b>21</b> Don’t forsake me, LORD. My God, don’t be far from me.</p>
-<p><b>22</b> Hurry to help me, Lord, my salvation.</p>
+<p><b>22</b> Hurry to help me, Lord, my salvation.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>119:25-48</h3>
-<p class="edition">World English Bible</p><p><b>25</b> My soul is laid low in the dust. Revive me according to your word!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>38</span><span><i>☾</i>119:25-48</span></span><span class="one">119:25-48</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:25-48</h3><p><b>25</b> My soul is laid low in the dust. Revive me according to your word!</p>
 <p><b>26</b> I declared my ways, and you answered me. Teach me your statutes.</p>
 <p><b>27</b> Let me understand the teaching of your precepts! Then I will meditate on your wondrous works.</p>
 <p><b>28</b> My soul is weary with sorrow; strengthen me according to your word.</p>
@@ -76,13 +86,13 @@
 <p><b>45</b> I will walk in liberty, for I have sought your precepts.</p>
 <p><b>46</b> I will also speak of your statutes before kings, and will not be disappointed.</p>
 <p><b>47</b> I will delight myself in your commandments, because I love them.</p>
-<p><b>48</b> I reach out my hands for your commandments, which I love. I will meditate on your statutes.</p>
+<p><b>48</b> I reach out my hands for your commandments, which I love. I will meditate on your statutes.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Job 12:1; 14:1-22</h3>
-<p class="edition">World English Bible</p><h3>Job 12</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Job 12:1; 14:1-22</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Job 12:1; 14:1-22</h3><h3>Job 12</h3>
 <p><b>1</b> Then Job answered,</p>
 <h3>Job 14</h3>
 <p><b>1</b> “Man, who is born of a woman, is of few days, and full of trouble.</p>
@@ -106,26 +116,26 @@
 <p><b>19</b> The waters wear the stones. The torrents of it wash away the dust of the earth. So you destroy the hope of man.</p>
 <p><b>20</b> You forever prevail against him, and he departs. You change his face, and send him away.</p>
 <p><b>21</b> His sons come to honor, and he doesn’t know it. They are brought low, but he doesn’t perceive it of them.</p>
-<p><b>22</b> But his flesh on him has pain, and his soul within him mourns.”</p>
+<p><b>22</b> But his flesh on him has pain, and his soul within him mourns.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 12:18-25</h3>
-<p class="edition">World English Bible</p><p><b>18</b> Now as soon as it was day, there was no small stir among the soldiers about what had become of Peter.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 12:18-25</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 12:18-25</h3><p><b>18</b> Now as soon as it was day, there was no small stir among the soldiers about what had become of Peter.</p>
 <p><b>19</b> When Herod had sought for him and didn’t find him, he examined the guards, then commanded that they should be put to death. He went down from Judea to Caesarea, and stayed there.</p>
 <p><b>20</b> Now Herod was very angry with the people of Tyre and Sidon. They came with one accord to him and, having made Blastus, the king’s personal aide, their friend, they asked for peace, because their country depended on the king’s country for food.</p>
 <p><b>21</b> On an appointed day, Herod dressed himself in royal clothing, sat on the throne, and gave a speech to them.</p>
 <p><b>22</b> The people shouted, “The voice of a god, and not of a man!”</p>
 <p><b>23</b> Immediately an angel of the Lord struck him, because he didn’t give God the glory. Then he was eaten by worms and died.</p>
 <p><b>24</b> But the word of God grew and multiplied.</p>
-<p><b>25</b> Barnabas and Saul returned to Jerusalem when they had fulfilled their service, also taking with them John who was called Mark.</p>
+<p><b>25</b> Barnabas and Saul returned to Jerusalem when they had fulfilled their service, also taking with them John who was called Mark.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 8:47-59</h3>
-<p class="edition">World English Bible</p><p><b>47</b> He who is of God hears the words of God. For this cause you don’t hear, because you are not of God.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 8:47-59</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 8:47-59</h3><p><b>47</b> He who is of God hears the words of God. For this cause you don’t hear, because you are not of God.”</p>
 <p><b>48</b> Then the Jews answered him, “Don’t we say well that you are a Samaritan, and have a demon?”</p>
 <p><b>49</b> Jesus answered, “I don’t have a demon, but I honor my Father and you dishonor me.</p>
 <p><b>50</b> But I don’t seek my own glory. There is one who seeks and judges.</p>
@@ -137,13 +147,49 @@
 <p><b>56</b> Your father Abraham rejoiced to see my day. He saw it and was glad.”</p>
 <p><b>57</b> The Jews therefore said to him, “You are not yet fifty years old! Have you seen Abraham?”</p>
 <p><b>58</b> Jesus said to them, “Most certainly, I tell you, before Abraham came into existence, I AM.”</p>
-<p><b>59</b> Therefore they took up stones to throw at him, but Jesus hid himself and went out of the temple, having gone through the middle of them, and so passed by.</p>
+<p><b>59</b> Therefore they took up stones to throw at him, but Jesus hid himself and went out of the temple, having gone through the middle of them, and so passed by.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

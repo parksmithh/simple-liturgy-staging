@@ -7,26 +7,36 @@
   <title>Sunday, February 5, 2034 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2034-02-05">Sunday, February 5, 2034</time></h1>
-<p class="occasion">Week of 5 Epiphany · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Set us free, O God, from the bondage of our sins, and give us the liberty of that abundant life which you have made known to us in your Son our Savior Jesus Christ; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>93, 96</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>34</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 24:50-67</strong></a>
-<a href="#second"><span>New Testament</span> <strong>2 Timothy 2:14-21</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 10:13-22</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2034-02-05">Feb 5, 2034</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 5 Epiphany · Y2</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 93, 96"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>93, 96</strong></a>
+<a href="#evening" aria-label="Evening Psalms 34"><span class="single">Evening Psalms</span><strong><i>☾</i>34</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 24:50-67">Old Testament<strong>Genesis 24:50-67</strong></a>
+<a href="#second" aria-label="New Testament 2 Timothy 2:14-21">New Testament<strong>2 Timothy 2:14-21</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 10:13-22">Gospel<strong>Mark 10:13-22</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fifth Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>Set us free, O God, from the bondage of our sins, and give us the liberty of that abundant life which you have made known to us in your Son our Savior Jesus Christ; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>93, 96</h3>
-<p class="edition">World English Bible</p><h3>Psalm 93</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>93, 96</span><span><i>☾</i>34</span></span><span class="one">93, 96</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 93</h3>
 <p><b>1</b> The LORD reigns! He is clothed with majesty! The LORD is armed with strength. The world also is established. It can’t be moved.</p>
 <p><b>2</b> Your throne is established from long ago. You are from everlasting.</p>
 <p><b>3</b> The floods have lifted up, LORD, the floods have lifted up their voice. The floods lift up their waves.</p>
@@ -45,13 +55,13 @@
 <p><b>10</b> Say among the nations, “The LORD reigns.” The world is also established. It can’t be moved. He will judge the peoples with equity.</p>
 <p><b>11</b> Let the heavens be glad, and let the earth rejoice. Let the sea roar, and its fullness!</p>
 <p><b>12</b> Let the field and all that is in it exult! Then all the trees of the woods shall sing for joy</p>
-<p><b>13</b> before the LORD; for he comes, for he comes to judge the earth. He will judge the world with righteousness, the peoples with his truth.</p>
+<p><b>13</b> before the LORD; for he comes, for he comes to judge the earth. He will judge the world with righteousness, the peoples with his truth.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>34</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I will bless the LORD at all times. His praise will always be in my mouth.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>93, 96</span><span><i>☾</i>34</span></span><span class="one">34</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 34</h3><p><b>1</b> I will bless the LORD at all times. His praise will always be in my mouth.</p>
 <p><b>2</b> My soul shall boast in the LORD. The humble shall hear of it and be glad.</p>
 <p><b>3</b> Oh magnify the LORD with me. Let’s exalt his name together.</p>
 <p><b>4</b> I sought the LORD, and he answered me, and delivered me from all my fears.</p>
@@ -72,13 +82,13 @@
 <p><b>19</b> Many are the afflictions of the righteous, but the LORD delivers him out of them all.</p>
 <p><b>20</b> He protects all of his bones. Not one of them is broken.</p>
 <p><b>21</b> Evil shall kill the wicked. Those who hate the righteous shall be condemned.</p>
-<p><b>22</b> The LORD redeems the soul of his servants. None of those who take refuge in him shall be condemned.</p>
+<p><b>22</b> The LORD redeems the soul of his servants. None of those who take refuge in him shall be condemned.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 24:50-67</h3>
-<p class="edition">World English Bible</p><p><b>50</b> Then Laban and Bethuel answered, “The thing proceeds from the LORD. We can’t speak to you bad or good.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 24:50-67</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 24:50-67</h3><p><b>50</b> Then Laban and Bethuel answered, “The thing proceeds from the LORD. We can’t speak to you bad or good.</p>
 <p><b>51</b> Behold, Rebekah is before you. Take her, and go, and let her be your master’s son’s wife, as the LORD has spoken.”</p>
 <p><b>52</b> When Abraham’s servant heard their words, he bowed himself down to the earth to the LORD.</p>
 <p><b>53</b> The servant brought out jewels of silver, and jewels of gold, and clothing, and gave them to Rebekah. He also gave precious things to her brother and her mother.</p>
@@ -95,26 +105,26 @@
 <p><b>64</b> Rebekah lifted up her eyes, and when she saw Isaac, she got off the camel.</p>
 <p><b>65</b> She said to the servant, “Who is the man who is walking in the field to meet us?” The servant said, “It is my master.” She took her veil, and covered herself.</p>
 <p><b>66</b> The servant told Isaac all the things that he had done.</p>
-<p><b>67</b> Isaac brought her into his mother Sarah’s tent, and took Rebekah, and she became his wife. He loved her. So Isaac was comforted after his mother’s death.</p>
+<p><b>67</b> Isaac brought her into his mother Sarah’s tent, and took Rebekah, and she became his wife. He loved her. So Isaac was comforted after his mother’s death.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>2 Timothy 2:14-21</h3>
-<p class="edition">World English Bible</p><p><b>14</b> Remind them of these things, charging them in the sight of the Lord that they don’t argue about words to no profit, to the subverting of those who hear.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">2 Timothy 2:14-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Timothy 2:14-21</h3><p><b>14</b> Remind them of these things, charging them in the sight of the Lord that they don’t argue about words to no profit, to the subverting of those who hear.</p>
 <p><b>15</b> Give diligence to present yourself approved by God, a workman who doesn’t need to be ashamed, properly handling the Word of Truth.</p>
 <p><b>16</b> But shun empty chatter, for it will go further in ungodliness,</p>
 <p><b>17</b> and those words will consume like gangrene, of whom is Hymenaeus and Philetus:</p>
 <p><b>18</b> men who have erred concerning the truth, saying that the resurrection is already past, and overthrowing the faith of some.</p>
 <p><b>19</b> However, God’s firm foundation stands, having this seal: “The Lord knows those who are his,” and, “Let every one who names the name of the Lord depart from unrighteousness.”</p>
 <p><b>20</b> Now in a large house there are not only vessels of gold and of silver, but also of wood and of clay. Some are for honor and some for dishonor.</p>
-<p><b>21</b> If anyone therefore purges himself from these, he will be a vessel for honor, sanctified, and suitable for the master’s use, prepared for every good work.</p>
+<p><b>21</b> If anyone therefore purges himself from these, he will be a vessel for honor, sanctified, and suitable for the master’s use, prepared for every good work.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 10:13-22</h3>
-<p class="edition">World English Bible</p><p><b>13</b> They were bringing to him little children, that he should touch them, but the disciples rebuked those who were bringing them.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 10:13-22</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 10:13-22</h3><p><b>13</b> They were bringing to him little children, that he should touch them, but the disciples rebuked those who were bringing them.</p>
 <p><b>14</b> But when Jesus saw it, he was moved with indignation and said to them, “Allow the little children to come to me! Don’t forbid them, for God’s Kingdom belongs to such as these.</p>
 <p><b>15</b> Most certainly I tell you, whoever will not receive God’s Kingdom like a little child, he will in no way enter into it.”</p>
 <p><b>16</b> He took them in his arms and blessed them, laying his hands on them.</p>
@@ -123,13 +133,49 @@
 <p><b>19</b> You know the commandments: ‘Do not murder,’ ‘Do not commit adultery,’ ‘Do not steal,’ ‘Do not give false testimony,’ ‘Do not defraud,’ ‘Honor your father and mother.’”</p>
 <p><b>20</b> He said to him, “Teacher, I have observed all these things from my youth.”</p>
 <p><b>21</b> Jesus looking at him loved him, and said to him, “One thing you lack. Go, sell whatever you have and give to the poor, and you will have treasure in heaven; and come, follow me, taking up the cross.”</p>
-<p><b>22</b> But his face fell at that saying, and he went away sorrowful, for he was one who had great possessions.</p>
+<p><b>22</b> But his face fell at that saying, and he went away sorrowful, for he was one who had great possessions.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

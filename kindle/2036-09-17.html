@@ -7,26 +7,36 @@
   <title>Wednesday, September 17, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-09-17">Wednesday, September 17, 2036</time></h1>
-<p class="occasion">Week of Proper 19 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, because without you we are not able to please you, mercifully grant that your Holy Spirit may in all things direct and rule our hearts; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>72</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>119:73-96</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Job 42:1-17</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 16:16-24</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 12:20-26</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2036-09-17">Sep 17, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 19 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 72"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>72</strong></a>
+<a href="#evening" aria-label="Evening Psalms 119:73-96"><span class="single">Evening Psalms</span><strong><i>☾</i>119:73-96</strong></a>
+<a href="#first" aria-label="Old Testament Job 42:1-17">Old Testament<strong>Job 42:1-17</strong></a>
+<a href="#second" aria-label="New Testament Acts 16:16-24">New Testament<strong>Acts 16:16-24</strong></a>
+<a href="#gospel" aria-label="Gospel John 12:20-26">Gospel<strong>John 12:20-26</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 19</span></h2>
+
+<div class="text prayer"><p>O God, because without you we are not able to please you, mercifully grant that your Holy Spirit may in all things direct and rule our hearts; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>72</h3>
-<p class="edition">World English Bible</p><p><b>1</b> God, give the king your justice; your righteousness to the royal son.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>72</span><span><i>☾</i>119:73-96</span></span><span class="one">72</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 72</h3><p><b>1</b> God, give the king your justice; your righteousness to the royal son.</p>
 <p><b>2</b> He will judge your people with righteousness, and your poor with justice.</p>
 <p><b>3</b> The mountains shall bring prosperity to the people. The hills bring the fruit of righteousness.</p>
 <p><b>4</b> He will judge the poor of the people. He will save the children of the needy, and will break the oppressor in pieces.</p>
@@ -45,13 +55,13 @@
 <p><b>17</b> His name endures forever. His name continues as long as the sun. Men shall be blessed by him. All nations will call him blessed.</p>
 <p><b>18</b> Praise be to the LORD God, the God of Israel, who alone does marvelous deeds.</p>
 <p><b>19</b> Blessed be his glorious name forever! Let the whole earth be filled with his glory! Amen and amen.</p>
-<p><b>20</b> This ends the prayers by David, the son of Jesse.</p>
+<p><b>20</b> This ends the prayers by David, the son of Jesse.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>119:73-96</h3>
-<p class="edition">World English Bible</p><p><b>73</b> Your hands have made me and formed me. Give me understanding, that I may learn your commandments.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>72</span><span><i>☾</i>119:73-96</span></span><span class="one">119:73-96</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:73-96</h3><p><b>73</b> Your hands have made me and formed me. Give me understanding, that I may learn your commandments.</p>
 <p><b>74</b> Those who fear you will see me and be glad, because I have put my hope in your word.</p>
 <p><b>75</b> LORD, I know that your judgments are righteous, that in faithfulness you have afflicted me.</p>
 <p><b>76</b> Please let your loving kindness be for my comfort, according to your word to your servant.</p>
@@ -74,13 +84,13 @@
 <p><b>93</b> I will never forget your precepts, for with them, you have revived me.</p>
 <p><b>94</b> I am yours. Save me, for I have sought your precepts.</p>
 <p><b>95</b> The wicked have waited for me, to destroy me. I will consider your statutes.</p>
-<p><b>96</b> I have seen a limit to all perfection, but your commands are boundless.</p>
+<p><b>96</b> I have seen a limit to all perfection, but your commands are boundless.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Job 42:1-17</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Then Job answered the LORD:</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Job 42:1-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Job 42:1-17</h3><p><b>1</b> Then Job answered the LORD:</p>
 <p><b>2</b> “I know that you can do all things, and that no purpose of yours can be restrained.</p>
 <p><b>3</b> You asked, ‘Who is this who hides counsel without knowledge?’ therefore I have uttered that which I didn’t understand, things too wonderful for me, which I didn’t know.</p>
 <p><b>4</b> You said, ‘Listen, now, and I will speak; I will question you, and you will answer me.’</p>
@@ -96,13 +106,13 @@
 <p><b>14</b> He called the name of the first, Jemimah; and the name of the second, Keziah; and the name of the third, Keren Happuch.</p>
 <p><b>15</b> In all the land were no women found so beautiful as the daughters of Job. Their father gave them an inheritance among their brothers.</p>
 <p><b>16</b> After this Job lived one hundred forty years, and saw his sons, and his sons’ sons, to four generations.</p>
-<p><b>17</b> So Job died, being old and full of days.</p>
+<p><b>17</b> So Job died, being old and full of days.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 16:16-24</h3>
-<p class="edition">World English Bible</p><p><b>16</b> As we were going to prayer, a certain girl having a spirit of divination met us, who brought her masters much gain by fortune telling.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 16:16-24</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 16:16-24</h3><p><b>16</b> As we were going to prayer, a certain girl having a spirit of divination met us, who brought her masters much gain by fortune telling.</p>
 <p><b>17</b> Following Paul and us, she cried out, “These men are servants of the Most High God, who proclaim to us a way of salvation!”</p>
 <p><b>18</b> She was doing this for many days. But Paul, becoming greatly annoyed, turned and said to the spirit, “I command you in the name of Jesus Christ to come out of her!” It came out that very hour.</p>
 <p><b>19</b> But when her masters saw that the hope of their gain was gone, they seized Paul and Silas and dragged them into the marketplace before the rulers.</p>
@@ -110,25 +120,61 @@
 <p><b>21</b> and advocate customs which it is not lawful for us to accept or to observe, being Romans.”</p>
 <p><b>22</b> The multitude rose up together against them and the magistrates tore their clothes from them, then commanded them to be beaten with rods.</p>
 <p><b>23</b> When they had laid many stripes on them, they threw them into prison, charging the jailer to keep them safely.</p>
-<p><b>24</b> Having received such a command, he threw them into the inner prison and secured their feet in the stocks.</p>
+<p><b>24</b> Having received such a command, he threw them into the inner prison and secured their feet in the stocks.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 12:20-26</h3>
-<p class="edition">World English Bible</p><p><b>20</b> Now there were certain Greeks among those who went up to worship at the feast.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 12:20-26</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 12:20-26</h3><p><b>20</b> Now there were certain Greeks among those who went up to worship at the feast.</p>
 <p><b>21</b> Therefore, these came to Philip, who was from Bethsaida of Galilee, and asked him, saying, “Sir, we want to see Jesus.”</p>
 <p><b>22</b> Philip came and told Andrew, and in turn, Andrew came with Philip, and they told Jesus.</p>
 <p><b>23</b> Jesus answered them, “The time has come for the Son of Man to be glorified.</p>
 <p><b>24</b> Most certainly I tell you, unless a grain of wheat falls into the earth and dies, it remains by itself alone. But if it dies, it bears much fruit.</p>
 <p><b>25</b> He who loves his life will lose it. He who hates his life in this world will keep it to eternal life.</p>
-<p><b>26</b> If anyone serves me, let him follow me. Where I am, there my servant will also be. If anyone serves me, the Father will honor him.</p>
+<p><b>26</b> If anyone serves me, let him follow me. Where I am, there my servant will also be. If anyone serves me, the Father will honor him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

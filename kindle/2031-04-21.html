@@ -7,26 +7,36 @@
   <title>Monday, April 21, 2031 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2031-04-21">Monday, April 21, 2031</time></h1>
-<p class="occasion">Week of 2 Easter · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, who in the Paschal mystery established the new covenant of reconciliation: Grant that all who have been reborn into the fellowship of Christ's Body may show forth in their lives what they profess by their faith; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>1, 2, 3</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>4, 7</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Daniel 1:1-21</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 John 1:1-10</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 17:1-11</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2031-04-21">Apr 21, 2031</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 2 Easter · Y1</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 1, 2, 3"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>1, 2, 3</strong></a>
+<a href="#evening" aria-label="Evening Psalms 4, 7"><span class="single">Evening Psalms</span><strong><i>☾</i>4, 7</strong></a>
+<a href="#first" aria-label="Old Testament Daniel 1:1-21">Old Testament<strong>Daniel 1:1-21</strong></a>
+<a href="#second" aria-label="New Testament 1 John 1:1-10">New Testament<strong>1 John 1:1-10</strong></a>
+<a href="#gospel" aria-label="Gospel John 17:1-11">Gospel<strong>John 17:1-11</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Second Sunday of Easter</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, who in the Paschal mystery established the new covenant of reconciliation: Grant that all who have been reborn into the fellowship of Christ's Body may show forth in their lives what they profess by their faith; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>1, 2, 3</h3>
-<p class="edition">World English Bible</p><h3>Psalm 1</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>1, 2, 3</span><span><i>☾</i>4, 7</span></span><span class="one">1, 2, 3</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 1</h3>
 <p><b>1</b> Blessed is the man who doesn’t walk in the counsel of the wicked, nor stand on the path of sinners, nor sit in the seat of scoffers;</p>
 <p><b>2</b> but his delight is in the LORD’s law. On his law he meditates day and night.</p>
 <p><b>3</b> He will be like a tree planted by the streams of water, that produces its fruit in its season, whose leaf also does not wither. Whatever he does shall prosper.</p>
@@ -54,13 +64,13 @@
 <p><b>5</b> I laid myself down and slept. I awakened, for the LORD sustains me.</p>
 <p><b>6</b> I will not be afraid of tens of thousands of people who have set themselves against me on every side.</p>
 <p><b>7</b> Arise, LORD! Save me, my God! For you have struck all of my enemies on the cheek bone. You have broken the teeth of the wicked.</p>
-<p><b>8</b> Salvation belongs to the LORD. May your blessing be on your people. Selah.</p>
+<p><b>8</b> Salvation belongs to the LORD. May your blessing be on your people. Selah.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>4, 7</h3>
-<p class="edition">World English Bible</p><h3>Psalm 4</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>1, 2, 3</span><span><i>☾</i>4, 7</span></span><span class="one">4, 7</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 4</h3>
 <p><b>1</b> Answer me when I call, God of my righteousness. Give me relief from my distress. Have mercy on me, and hear my prayer.</p>
 <p><b>2</b> You sons of men, how long shall my glory be turned into dishonor? Will you love vanity and seek after falsehood? Selah.</p>
 <p><b>3</b> But know that the LORD has set apart for himself him who is godly; The LORD will hear when I call to him.</p>
@@ -86,13 +96,13 @@
 <p><b>14</b> Behold, he travails with iniquity. Yes, he has conceived mischief, and brought out falsehood.</p>
 <p><b>15</b> He has dug a hole, and has fallen into the pit which he made.</p>
 <p><b>16</b> The trouble he causes shall return to his own head. His violence shall come down on the crown of his own head.</p>
-<p><b>17</b> I will give thanks to the LORD according to his righteousness, and will sing praise to the name of the LORD Most High.</p>
+<p><b>17</b> I will give thanks to the LORD according to his righteousness, and will sing praise to the name of the LORD Most High.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Daniel 1:1-21</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In the third year of the reign of Jehoiakim king of Judah, Nebuchadnezzar king of Babylon came to Jerusalem and besieged it.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Daniel 1:1-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Daniel 1:1-21</h3><p><b>1</b> In the third year of the reign of Jehoiakim king of Judah, Nebuchadnezzar king of Babylon came to Jerusalem and besieged it.</p>
 <p><b>2</b> The Lord gave Jehoiakim king of Judah into his hand, with some of the vessels of the house of God; and he carried them into the land of Shinar to the house of his god. He brought the vessels into the treasure house of his god.</p>
 <p><b>3</b> The king spoke to Ashpenaz, the master of his eunuchs, that he should bring in some of the children of Israel, even of the royal offspring and of the nobles:</p>
 <p><b>4</b> youths in whom was no defect, but well-favored, skillful in all wisdom, endowed with knowledge, understanding science, and who had the ability to stand in the king’s palace; and that he should teach them the learning and the language of the Chaldeans.</p>
@@ -112,13 +122,13 @@
 <p><b>18</b> At the end of the days which the king had appointed for bringing them in, the prince of the eunuchs brought them in before Nebuchadnezzar.</p>
 <p><b>19</b> The king talked with them; and among them all was found no one like Daniel, Hananiah, Mishael, and Azariah. Therefore they stood before the king.</p>
 <p><b>20</b> In every matter of wisdom and understanding concerning which the king inquired of them, he found them ten times better than all the magicians and enchanters who were in all his realm.</p>
-<p><b>21</b> Daniel continued even to the first year of King Cyrus.</p>
+<p><b>21</b> Daniel continued even to the first year of King Cyrus.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 John 1:1-10</h3>
-<p class="edition">World English Bible</p><p><b>1</b> That which was from the beginning, that which we have heard, that which we have seen with our eyes, that which we saw, and our hands touched, concerning the Word of life</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 John 1:1-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 John 1:1-10</h3><p><b>1</b> That which was from the beginning, that which we have heard, that which we have seen with our eyes, that which we saw, and our hands touched, concerning the Word of life</p>
 <p><b>2</b> (and the life was revealed, and we have seen, and testify, and declare to you the life, the eternal life, which was with the Father, and was revealed to us);</p>
 <p><b>3</b> that which we have seen and heard we declare to you, that you also may have fellowship with us. Yes, and our fellowship is with the Father and with his Son, Jesus Christ.</p>
 <p><b>4</b> And we write these things to you, that our joy may be fulfilled.</p>
@@ -127,13 +137,13 @@
 <p><b>7</b> But if we walk in the light as he is in the light, we have fellowship with one another, and the blood of Jesus Christ his Son cleanses us from all sin.</p>
 <p><b>8</b> If we say that we have no sin, we deceive ourselves, and the truth is not in us.</p>
 <p><b>9</b> If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness.</p>
-<p><b>10</b> If we say that we haven’t sinned, we make him a liar, and his word is not in us.</p>
+<p><b>10</b> If we say that we haven’t sinned, we make him a liar, and his word is not in us.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 17:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Jesus said these things, then lifting up his eyes to heaven, he said, “Father, the time has come. Glorify your Son, that your Son may also glorify you;</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 17:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 17:1-11</h3><p><b>1</b> Jesus said these things, then lifting up his eyes to heaven, he said, “Father, the time has come. Glorify your Son, that your Son may also glorify you;</p>
 <p><b>2</b> even as you gave him authority over all flesh, so he will give eternal life to all whom you have given him.</p>
 <p><b>3</b> This is eternal life, that they should know you, the only true God, and him whom you sent, Jesus Christ.</p>
 <p><b>4</b> I glorified you on the earth. I have accomplished the work which you have given me to do.</p>
@@ -143,13 +153,49 @@
 <p><b>8</b> for the words which you have given me I have given to them; and they received them, and knew for sure that I came from you. They have believed that you sent me.</p>
 <p><b>9</b> I pray for them. I don’t pray for the world, but for those whom you have given me, for they are yours.</p>
 <p><b>10</b> All things that are mine are yours, and yours are mine, and I am glorified in them.</p>
-<p><b>11</b> I am no more in the world, but these are in the world, and I am coming to you. Holy Father, keep them through your name which you have given me, that they may be one, even as we are.</p>
+<p><b>11</b> I am no more in the world, but these are in the world, and I am coming to you. Holy Father, keep them through your name which you have given me, that they may be one, even as we are.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

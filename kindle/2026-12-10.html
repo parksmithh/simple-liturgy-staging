@@ -7,26 +7,36 @@
   <title>Thursday, December 10, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-12-10">Thursday, December 10, 2026</time></h1>
-<p class="occasion">Week of 2 Advent · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Merciful God, who sent your messengers the prophets to preach repentance and prepare the way for our salvation: Give us grace to heed their warnings and forsake our sins, that we may greet with joy the coming of Jesus Christ our Redeemer; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>37:1-18</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>37:19-42</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 7:1-9</strong></a>
-<a href="#second"><span>New Testament</span> <strong>2 Thessalonians 2:1-12</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 22:1-13</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2026-12-10">Dec 10, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 2 Advent · Y1</p>
+<img class="icon" src="lit-21-advent.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 37:1-18"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>37:1-18</strong></a>
+<a href="#evening" aria-label="Evening Psalms 37:19-42"><span class="single">Evening Psalms</span><strong><i>☾</i>37:19-42</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 7:1-9">Old Testament<strong>Isaiah 7:1-9</strong></a>
+<a href="#second" aria-label="New Testament 2 Thessalonians 2:1-12">New Testament<strong>2 Thessalonians 2:1-12</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 22:1-13">Gospel<strong>Luke 22:1-13</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Second Sunday of Advent</span></h2>
+
+<div class="text prayer"><p>Merciful God, who sent your messengers the prophets to preach repentance and prepare the way for our salvation: Give us grace to heed their warnings and forsake our sins, that we may greet with joy the coming of Jesus Christ our Redeemer; who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>37:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Don’t fret because of evildoers, neither be envious against those who work unrighteousness.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>37:1-18</span><span><i>☾</i>37:19-42</span></span><span class="one">37:1-18</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 37:1-18</h3><p><b>1</b> Don’t fret because of evildoers, neither be envious against those who work unrighteousness.</p>
 <p><b>2</b> For they shall soon be cut down like the grass, and wither like the green herb.</p>
 <p><b>3</b> Trust in the LORD, and do good. Dwell in the land, and enjoy safe pasture.</p>
 <p><b>4</b> Also delight yourself in the LORD, and he will give you the desires of your heart.</p>
@@ -43,13 +53,13 @@
 <p><b>15</b> Their sword shall enter into their own heart. Their bows shall be broken.</p>
 <p><b>16</b> Better is a little that the righteous has, than the abundance of many wicked.</p>
 <p><b>17</b> For the arms of the wicked shall be broken, but the LORD upholds the righteous.</p>
-<p><b>18</b> The LORD knows the days of the perfect. Their inheritance shall be forever.</p>
+<p><b>18</b> The LORD knows the days of the perfect. Their inheritance shall be forever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>37:19-42</h3>
-<p class="edition">World English Bible</p><p><b>19</b> They shall not be disappointed in the time of evil. In the days of famine they shall be satisfied.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>37:1-18</span><span><i>☾</i>37:19-42</span></span><span class="one">37:19-42</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 37:19-42</h3><p><b>19</b> They shall not be disappointed in the time of evil. In the days of famine they shall be satisfied.</p>
 <p><b>20</b> But the wicked shall perish. The enemies of the LORD shall be like the beauty of the fields. They will vanish— vanish like smoke.</p>
 <p><b>21</b> The wicked borrow, and don’t pay back, but the righteous give generously.</p>
 <p><b>22</b> For such as are blessed by him shall inherit the land. Those who are cursed by him shall be cut off.</p>
@@ -70,13 +80,13 @@
 <p><b>37</b> Mark the perfect man, and see the upright, for there is a future for the man of peace.</p>
 <p><b>38</b> As for transgressors, they shall be destroyed together. The future of the wicked shall be cut off.</p>
 <p><b>39</b> But the salvation of the righteous is from the LORD. He is their stronghold in the time of trouble.</p>
-<p><b>40</b> The LORD helps them and rescues them. He rescues them from the wicked and saves them, because they have taken refuge in him.</p>
+<p><b>40</b> The LORD helps them and rescues them. He rescues them from the wicked and saves them, because they have taken refuge in him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 7:1-9</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In the days of Ahaz the son of Jotham, the son of Uzziah, king of Judah, Rezin the king of Syria and Pekah the son of Remaliah, king of Israel, went up to Jerusalem to war against it, but could not prevail against it.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 7:1-9</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 7:1-9</h3><p><b>1</b> In the days of Ahaz the son of Jotham, the son of Uzziah, king of Judah, Rezin the king of Syria and Pekah the son of Remaliah, king of Israel, went up to Jerusalem to war against it, but could not prevail against it.</p>
 <p><b>2</b> David’s house was told, “Syria is allied with Ephraim.” His heart trembled, and the heart of his people, as the trees of the forest tremble with the wind.</p>
 <p><b>3</b> Then the LORD said to Isaiah, “Go out now to meet Ahaz, you, and Shearjashub your son, at the end of the conduit of the upper pool, on the highway of the fuller’s field.</p>
 <p><b>4</b> Tell him, ‘Be careful, and keep calm. Don’t be afraid, neither let your heart be faint because of these two tails of smoking torches, for the fierce anger of Rezin and Syria, and of the son of Remaliah.</p>
@@ -84,13 +94,13 @@
 <p><b>6</b> “Let’s go up against Judah, and tear it apart, and let’s divide it among ourselves, and set up a king within it, even the son of Tabeel.”</p>
 <p><b>7</b> This is what the Lord GOD says: “It shall not stand, neither shall it happen.”</p>
 <p><b>8</b> For the head of Syria is Damascus, and the head of Damascus is Rezin. Within sixty-five years Ephraim shall be broken in pieces, so that it shall not be a people.</p>
-<p><b>9</b> The head of Ephraim is Samaria, and the head of Samaria is Remaliah’s son. If you will not believe, surely you shall not be established.’”</p>
+<p><b>9</b> The head of Ephraim is Samaria, and the head of Samaria is Remaliah’s son. If you will not believe, surely you shall not be established.’”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>2 Thessalonians 2:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now, brothers, concerning the coming of our Lord Jesus Christ and our gathering together to him, we ask you</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">2 Thessalonians 2:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Thessalonians 2:1-12</h3><p><b>1</b> Now, brothers, concerning the coming of our Lord Jesus Christ and our gathering together to him, we ask you</p>
 <p><b>2</b> not to be quickly shaken in your mind or troubled, either by spirit or by word or by letter as if from us, saying that the day of Christ has already come.</p>
 <p><b>3</b> Let no one deceive you in any way. For it will not be unless the rebellion comes first, and the man of sin is revealed, the son of destruction.</p>
 <p><b>4</b> He opposes and exalts himself against all that is called God or that is worshiped, so that he sits as God in the temple of God, setting himself up as God.</p>
@@ -101,13 +111,13 @@
 <p><b>9</b> even he whose coming is according to the working of Satan with all power and signs and lying wonders,</p>
 <p><b>10</b> and with all deception of wickedness for those who are being lost, because they didn’t receive the love of the truth, that they might be saved.</p>
 <p><b>11</b> Because of this, God sends them a powerful delusion, that they should believe a lie,</p>
-<p><b>12</b> that they all might be judged who didn’t believe the truth, but had pleasure in unrighteousness.</p>
+<p><b>12</b> that they all might be judged who didn’t believe the truth, but had pleasure in unrighteousness.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 22:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now the feast of unleavened bread, which is called the Passover, was approaching.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 22:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 22:1-13</h3><p><b>1</b> Now the feast of unleavened bread, which is called the Passover, was approaching.</p>
 <p><b>2</b> The chief priests and the scribes sought how they might put him to death, for they feared the people.</p>
 <p><b>3</b> Satan entered into Judas, who was also called Iscariot, who was counted with the twelve.</p>
 <p><b>4</b> He went away and talked with the chief priests and captains about how he might deliver him to them.</p>
@@ -119,13 +129,49 @@
 <p><b>10</b> He said to them, “Behold, when you have entered into the city, a man carrying a pitcher of water will meet you. Follow him into the house which he enters.</p>
 <p><b>11</b> Tell the master of the house, ‘The Teacher says to you, “Where is the guest room, where I may eat the Passover with my disciples?”’</p>
 <p><b>12</b> He will show you a large, furnished upper room. Make preparations there.”</p>
-<p><b>13</b> They went, found things as Jesus had told them, and they prepared the Passover.</p>
+<p><b>13</b> They went, found things as Jesus had told them, and they prepared the Passover.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

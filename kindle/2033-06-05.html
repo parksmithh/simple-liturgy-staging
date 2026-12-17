@@ -7,26 +7,36 @@
   <title>Sunday, June 5, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-06-05">Sunday, June 5, 2033</time></h1>
-<p class="occasion">The Day of Pentecost · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, on this day you opened the way of eternal life to every race and nation by the promised gift of your Holy Spirit: Shed abroad this gift throughout the world by the preaching of the Gospel, that it may reach to the ends of the earth; through Jesus Christ our Lord, who lives and reigns with you, in the unity of the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>118</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>145</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 11:1-9</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 2:1-13</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 14:21-29</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2033-06-05">Jun 5, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">The Day of Pentecost · Y1</p>
+<img class="icon" src="lit-10-pentecost.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 118"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>118</strong></a>
+<a href="#evening" aria-label="Evening Psalms 145"><span class="single">Evening Psalms</span><strong><i>☾</i>145</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 11:1-9">Old Testament<strong>Isaiah 11:1-9</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 2:1-13">New Testament<strong>1 Corinthians 2:1-13</strong></a>
+<a href="#gospel" aria-label="Gospel John 14:21-29">Gospel<strong>John 14:21-29</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for The Day of Pentecost: Whitsunday</span></h2>
+
+<div class="text prayer"><p>Almighty God, on this day you opened the way of eternal life to every race and nation by the promised gift of your Holy Spirit: Shed abroad this gift throughout the world by the preaching of the Gospel, that it may reach to the ends of the earth; through Jesus Christ our Lord, who lives and reigns with you, in the unity of the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>118</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>118</span><span><i>☾</i>145</span></span><span class="one">118</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 118</h3><p><b>1</b> Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
 <p><b>2</b> Let Israel now say that his loving kindness endures forever.</p>
 <p><b>3</b> Let the house of Aaron now say that his loving kindness endures forever.</p>
 <p><b>4</b> Now let those who fear the LORD say that his loving kindness endures forever.</p>
@@ -54,13 +64,13 @@
 <p><b>26</b> Blessed is he who comes in the LORD’s name! We have blessed you out of the LORD’s house.</p>
 <p><b>27</b> The LORD is God, and he has given us light. Bind the sacrifice with cords, even to the horns of the altar.</p>
 <p><b>28</b> You are my God, and I will give thanks to you. You are my God, I will exalt you.</p>
-<p><b>29</b> Oh give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
+<p><b>29</b> Oh give thanks to the LORD, for he is good, for his loving kindness endures forever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>145</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I will exalt you, my God, the King. I will praise your name forever and ever.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>118</span><span><i>☾</i>145</span></span><span class="one">145</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 145</h3><p><b>1</b> I will exalt you, my God, the King. I will praise your name forever and ever.</p>
 <p><b>2</b> Every day I will praise you. I will extol your name forever and ever.</p>
 <p><b>3</b> Great is the LORD, and greatly to be praised! His greatness is unsearchable.</p>
 <p><b>4</b> One generation will commend your works to another, and will declare your mighty acts.</p>
@@ -80,13 +90,13 @@
 <p><b>18</b> The LORD is near to all those who call on him, to all who call on him in truth.</p>
 <p><b>19</b> He will fulfill the desire of those who fear him. He also will hear their cry, and will save them.</p>
 <p><b>20</b> The LORD preserves all those who love him, but he will destroy all the wicked.</p>
-<p><b>21</b> My mouth will speak the praise of the LORD. Let all flesh bless his holy name forever and ever.</p>
+<p><b>21</b> My mouth will speak the praise of the LORD. Let all flesh bless his holy name forever and ever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 11:1-9</h3>
-<p class="edition">World English Bible</p><p><b>1</b> A shoot will come out of the stock of Jesse, and a branch out of his roots will bear fruit.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 11:1-9</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 11:1-9</h3><p><b>1</b> A shoot will come out of the stock of Jesse, and a branch out of his roots will bear fruit.</p>
 <p><b>2</b> The LORD’s Spirit will rest on him: the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the LORD.</p>
 <p><b>3</b> His delight will be in the fear of the LORD. He will not judge by the sight of his eyes, neither decide by the hearing of his ears;</p>
 <p><b>4</b> but he will judge the poor with righteousness, and decide with equity for the humble of the earth. He will strike the earth with the rod of his mouth; and with the breath of his lips he will kill the wicked.</p>
@@ -94,13 +104,13 @@
 <p><b>6</b> The wolf will live with the lamb, and the leopard will lie down with the young goat, the calf, the young lion, and the fattened calf together; and a little child will lead them.</p>
 <p><b>7</b> The cow and the bear will graze. Their young ones will lie down together. The lion will eat straw like the ox.</p>
 <p><b>8</b> The nursing child will play near a cobra’s hole, and the weaned child will put his hand on the viper’s den.</p>
-<p><b>9</b> They will not hurt nor destroy in all my holy mountain; for the earth will be full of the knowledge of the LORD, as the waters cover the sea.</p>
+<p><b>9</b> They will not hurt nor destroy in all my holy mountain; for the earth will be full of the knowledge of the LORD, as the waters cover the sea.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 2:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When I came to you, brothers, I didn’t come with excellence of speech or of wisdom, proclaiming to you the testimony of God.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 2:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 2:1-13</h3><p><b>1</b> When I came to you, brothers, I didn’t come with excellence of speech or of wisdom, proclaiming to you the testimony of God.</p>
 <p><b>2</b> For I determined not to know anything among you except Jesus Christ and him crucified.</p>
 <p><b>3</b> I was with you in weakness, in fear, and in much trembling.</p>
 <p><b>4</b> My speech and my preaching were not in persuasive words of human wisdom, but in demonstration of the Spirit and of power,</p>
@@ -112,13 +122,13 @@
 <p><b>10</b> But to us, God revealed them through the Spirit. For the Spirit searches all things, yes, the deep things of God.</p>
 <p><b>11</b> For who among men knows the things of a man except the spirit of the man which is in him? Even so, no one knows the things of God except God’s Spirit.</p>
 <p><b>12</b> But we received not the spirit of the world, but the Spirit which is from God, that we might know the things that were freely given to us by God.</p>
-<p><b>13</b> We also speak these things, not in words which man’s wisdom teaches but which the Holy Spirit teaches, comparing spiritual things with spiritual things.</p>
+<p><b>13</b> We also speak these things, not in words which man’s wisdom teaches but which the Holy Spirit teaches, comparing spiritual things with spiritual things.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 14:21-29</h3>
-<p class="edition">World English Bible</p><p><b>21</b> One who has my commandments and keeps them, that person is one who loves me. One who loves me will be loved by my Father, and I will love him, and will reveal myself to him.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 14:21-29</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 14:21-29</h3><p><b>21</b> One who has my commandments and keeps them, that person is one who loves me. One who loves me will be loved by my Father, and I will love him, and will reveal myself to him.”</p>
 <p><b>22</b> Judas (not Iscariot) said to him, “Lord, what has happened that you are about to reveal yourself to us, and not to the world?”</p>
 <p><b>23</b> Jesus answered him, “If a man loves me, he will keep my word. My Father will love him, and we will come to him and make our home with him.</p>
 <p><b>24</b> He who doesn’t love me doesn’t keep my words. The word which you hear isn’t mine, but the Father’s who sent me.</p>
@@ -126,13 +136,49 @@
 <p><b>26</b> But the Counselor, the Holy Spirit, whom the Father will send in my name, will teach you all things, and will remind you of all that I said to you.</p>
 <p><b>27</b> Peace I leave with you. My peace I give to you; not as the world gives, I give to you. Don’t let your heart be troubled, neither let it be fearful.</p>
 <p><b>28</b> You heard how I told you, ‘I am going away, and I will come back to you.’ If you loved me, you would have rejoiced because I said ‘I am going to my Father;’ for the Father is greater than I.</p>
-<p><b>29</b> Now I have told you before it happens so that when it happens, you may believe.</p>
+<p><b>29</b> Now I have told you before it happens so that when it happens, you may believe.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

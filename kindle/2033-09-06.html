@@ -7,26 +7,36 @@
   <title>Tuesday, September 6, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-09-06">Tuesday, September 6, 2033</time></h1>
-<p class="occasion">Week of Proper 18 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Grant us, O Lord, to trust in you with all our hearts; for, as you always resist the proud who confide in their own strength, so you never forsake those who make their boast of your mercy; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>45</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>47, 48</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Kings 16:23-34</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Philippians 1:12-30</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 16:1-8(9-20)</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2033-09-06">Sep 6, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 18 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 45"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>45</strong></a>
+<a href="#evening" aria-label="Evening Psalms 47, 48"><span class="single">Evening Psalms</span><strong><i>☾</i>47, 48</strong></a>
+<a href="#first" aria-label="Old Testament 1 Kings 16:23-34">Old Testament<strong>1 Kings 16:23-34</strong></a>
+<a href="#second" aria-label="New Testament Philippians 1:12-30">New Testament<strong>Philippians 1:12-30</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 16:1-8(9-20)">Gospel<strong>Mark 16:1-8(9-20)</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 18</span></h2>
+
+<div class="text prayer"><p>Grant us, O Lord, to trust in you with all our hearts; for, as you always resist the proud who confide in their own strength, so you never forsake those who make their boast of your mercy; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>45</h3>
-<p class="edition">World English Bible</p><p><b>1</b> My heart overflows with a noble theme. I recite my verses for the king. My tongue is like the pen of a skillful writer.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>45</span><span><i>☾</i>47, 48</span></span><span class="one">45</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 45</h3><p><b>1</b> My heart overflows with a noble theme. I recite my verses for the king. My tongue is like the pen of a skillful writer.</p>
 <p><b>2</b> You are the most excellent of the sons of men. Grace has anointed your lips, therefore God has blessed you forever.</p>
 <p><b>3</b> Strap your sword on your thigh, O mighty one, in your splendor and your majesty.</p>
 <p><b>4</b> In your majesty ride on victoriously on behalf of truth, humility, and righteousness. Let your right hand display awesome deeds.</p>
@@ -42,13 +52,13 @@
 <p><b>14</b> She shall be led to the king in embroidered work. The virgins, her companions who follow her, shall be brought to you.</p>
 <p><b>15</b> With gladness and rejoicing they shall be led. They shall enter into the king’s palace.</p>
 <p><b>16</b> Your sons will take the place of your fathers. You shall make them princes in all the earth.</p>
-<p><b>17</b> I will make your name to be remembered in all generations. Therefore the peoples shall give you thanks forever and ever.</p>
+<p><b>17</b> I will make your name to be remembered in all generations. Therefore the peoples shall give you thanks forever and ever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>47, 48</h3>
-<p class="edition">World English Bible</p><h3>Psalm 47</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>45</span><span><i>☾</i>47, 48</span></span><span class="one">47, 48</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 47</h3>
 <p><b>1</b> Oh clap your hands, all you nations. Shout to God with the voice of triumph!</p>
 <p><b>2</b> For the LORD Most High is awesome. He is a great King over all the earth.</p>
 <p><b>3</b> He subdues nations under us, and peoples under our feet.</p>
@@ -72,13 +82,13 @@
 <p><b>11</b> Let Mount Zion be glad! Let the daughters of Judah rejoice because of your judgments.</p>
 <p><b>12</b> Walk about Zion, and go around her. Number its towers.</p>
 <p><b>13</b> Notice her bulwarks. Consider her palaces, that you may tell it to the next generation.</p>
-<p><b>14</b> For this God is our God forever and ever. He will be our guide even to death.</p>
+<p><b>14</b> For this God is our God forever and ever. He will be our guide even to death.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Kings 16:23-34</h3>
-<p class="edition">World English Bible</p><p><b>23</b> In the thirty-first year of Asa king of Judah, Omri began to reign over Israel for twelve years. He reigned six years in Tirzah.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Kings 16:23-34</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Kings 16:23-34</h3><p><b>23</b> In the thirty-first year of Asa king of Judah, Omri began to reign over Israel for twelve years. He reigned six years in Tirzah.</p>
 <p><b>24</b> He bought the hill Samaria of Shemer for two talents of silver; and he built on the hill, and called the name of the city which he built, Samaria, after the name of Shemer, the owner of the hill.</p>
 <p><b>25</b> Omri did that which was evil in the LORD’s sight, and dealt wickedly above all who were before him.</p>
 <p><b>26</b> For he walked in all the way of Jeroboam the son of Nebat, and in his sins with which he made Israel to sin, to provoke the LORD, the God of Israel, to anger with their vanities.</p>
@@ -89,13 +99,13 @@
 <p><b>31</b> As if it had been a light thing for him to walk in the sins of Jeroboam the son of Nebat, he took as wife Jezebel the daughter of Ethbaal king of the Sidonians, and went and served Baal and worshiped him.</p>
 <p><b>32</b> He raised up an altar for Baal in the house of Baal, which he had built in Samaria.</p>
 <p><b>33</b> Ahab made the Asherah; and Ahab did more yet to provoke the LORD, the God of Israel, to anger than all the kings of Israel who were before him.</p>
-<p><b>34</b> In his days Hiel the Bethelite built Jericho. He laid its foundation with the loss of Abiram his firstborn, and set up its gates with the loss of his youngest son Segub, according to the LORD’s word, which he spoke by Joshua the son of Nun.</p>
+<p><b>34</b> In his days Hiel the Bethelite built Jericho. He laid its foundation with the loss of Abiram his firstborn, and set up its gates with the loss of his youngest son Segub, according to the LORD’s word, which he spoke by Joshua the son of Nun.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Philippians 1:12-30</h3>
-<p class="edition">World English Bible</p><p><b>12</b> Now I desire to have you know, brothers, that the things which happened to me have turned out rather to the progress of the Good News,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Philippians 1:12-30</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Philippians 1:12-30</h3><p><b>12</b> Now I desire to have you know, brothers, that the things which happened to me have turned out rather to the progress of the Good News,</p>
 <p><b>13</b> so that it became evident to the whole palace guard, and to all the rest, that my bonds are in Christ,</p>
 <p><b>14</b> and that most of the brothers in the Lord, being confident through my bonds, are more abundantly bold to speak the word of God without fear.</p>
 <p><b>15</b> Some indeed preach Christ even out of envy and strife, and some also out of good will.</p>
@@ -113,13 +123,13 @@
 <p><b>27</b> Only let your way of life be worthy of the Good News of Christ, that whether I come and see you or am absent, I may hear of your state, that you stand firm in one spirit, with one soul striving for the faith of the Good News;</p>
 <p><b>28</b> and in nothing frightened by the adversaries, which is for them a proof of destruction, but to you of salvation, and that from God.</p>
 <p><b>29</b> Because it has been granted to you on behalf of Christ, not only to believe in him, but also to suffer on his behalf,</p>
-<p><b>30</b> having the same conflict which you saw in me and now hear is in me.</p>
+<p><b>30</b> having the same conflict which you saw in me and now hear is in me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 16:1-8(9-20)</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When the Sabbath was past, Mary Magdalene, and Mary the mother of James, and Salome bought spices, that they might come and anoint him.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 16:1-8(9-20)</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 16:1-8(9-20)</h3><p><b>1</b> When the Sabbath was past, Mary Magdalene, and Mary the mother of James, and Salome bought spices, that they might come and anoint him.</p>
 <p><b>2</b> Very early on the first day of the week, they came to the tomb when the sun had risen.</p>
 <p><b>3</b> They were saying among themselves, “Who will roll away the stone from the door of the tomb for us?”</p>
 <p><b>4</b> for it was very big. Looking up, they saw that the stone was rolled back.</p>
@@ -138,13 +148,49 @@
 <p><b>17</b> These signs will accompany those who believe: in my name they will cast out demons; they will speak with new languages;</p>
 <p><b>18</b> they will take up serpents; and if they drink any deadly thing, it will in no way hurt them; they will lay hands on the sick, and they will recover.”</p>
 <p><b>19</b> So then the Lord, after he had spoken to them, was received up into heaven and sat down at the right hand of God.</p>
-<p><b>20</b> They went out and preached everywhere, the Lord working with them and confirming the word by the signs that followed. Amen.</p>
+<p><b>20</b> They went out and preached everywhere, the Lord working with them and confirming the word by the signs that followed. Amen.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

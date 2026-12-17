@@ -7,26 +7,36 @@
   <title>Monday, November 12, 2035 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2035-11-12">Monday, November 12, 2035</time></h1>
-<p class="occasion">Week of Proper 27 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, whose blessed Son came into the world that he might destroy the works of the devil and make us children of God and heirs of eternal life: Grant that, having this hope, we may purify ourselves as he is pure; that, when he comes again with power and great glory, we may be made like him in his eternal and glorious kingdom; where he lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>80</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>77, [79]</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Nehemiah 9:1-15(16-25)</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 18:1-8</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 15:1-20</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2035-11-12">Nov 12, 2035</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 27 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 80"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>80</strong></a>
+<a href="#evening" aria-label="Evening Psalms 77, [79]"><span class="single">Evening Psalms</span><strong><i>☾</i>77, [79]</strong></a>
+<a href="#first" aria-label="Old Testament Nehemiah 9:1-15(16-25)">Old Testament<strong>Nehemiah 9:1-15(16-25)</strong></a>
+<a href="#second" aria-label="New Testament Revelation 18:1-8">New Testament<strong>Revelation 18:1-8</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 15:1-20">Gospel<strong>Matthew 15:1-20</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 27</span></h2>
+
+<div class="text prayer"><p>O God, whose blessed Son came into the world that he might destroy the works of the devil and make us children of God and heirs of eternal life: Grant that, having this hope, we may purify ourselves as he is pure; that, when he comes again with power and great glory, we may be made like him in his eternal and glorious kingdom; where he lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>80</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Hear us, Shepherd of Israel, you who lead Joseph like a flock, you who sit above the cherubim, shine out.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>80</span><span><i>☾</i>77, [79]</span></span><span class="one">80</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 80</h3><p><b>1</b> Hear us, Shepherd of Israel, you who lead Joseph like a flock, you who sit above the cherubim, shine out.</p>
 <p><b>2</b> Before Ephraim, Benjamin, and Manasseh, stir up your might! Come to save us!</p>
 <p><b>3</b> Turn us again, God. Cause your face to shine, and we will be saved.</p>
 <p><b>4</b> LORD God of Armies, how long will you be angry against the prayer of your people?</p>
@@ -44,13 +54,13 @@
 <p><b>16</b> It’s burned with fire. It’s cut down. They perish at your rebuke.</p>
 <p><b>17</b> Let your hand be on the man of your right hand, on the son of man whom you made strong for yourself.</p>
 <p><b>18</b> So we will not turn away from you. Revive us, and we will call on your name.</p>
-<p><b>19</b> Turn us again, LORD God of Armies. Cause your face to shine, and we will be saved.</p>
+<p><b>19</b> Turn us again, LORD God of Armies. Cause your face to shine, and we will be saved.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>77, [79]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 77</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>80</span><span><i>☾</i>77, [79]</span></span><span class="one">77, [79]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 77</h3>
 <p><b>1</b> My cry goes to God! Indeed, I cry to God for help, and for him to listen to me.</p>
 <p><b>2</b> In the day of my trouble I sought the Lord. My hand was stretched out in the night, and didn’t get tired. My soul refused to be comforted.</p>
 <p><b>3</b> I remember God, and I groan. I complain, and my spirit is overwhelmed. Selah.</p>
@@ -84,13 +94,13 @@
 <p><b>10</b> Why should the nations say, “Where is their God?” Let it be known among the nations, before our eyes, that vengeance for your servants’ blood is being poured out.</p>
 <p><b>11</b> Let the sighing of the prisoner come before you. According to the greatness of your power, preserve those who are sentenced to death.</p>
 <p><b>12</b> Pay back to our neighbors seven times into their bosom their reproach with which they have reproached you, Lord.</p>
-<p><b>13</b> So we, your people and sheep of your pasture, will give you thanks forever. We will praise you forever, to all generations.</p>
+<p><b>13</b> So we, your people and sheep of your pasture, will give you thanks forever. We will praise you forever, to all generations.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Nehemiah 9:1-15(16-25)</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now in the twenty-fourth day of this month the children of Israel were assembled with fasting, with sackcloth, and dirt on them.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Nehemiah 9:1-15(16-25)</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Nehemiah 9:1-15(16-25)</h3><p><b>1</b> Now in the twenty-fourth day of this month the children of Israel were assembled with fasting, with sackcloth, and dirt on them.</p>
 <p><b>2</b> The offspring of Israel separated themselves from all foreigners and stood and confessed their sins and the iniquities of their fathers.</p>
 <p><b>3</b> They stood up in their place, and read in the book of the law of the LORD their God a fourth part of the day; and a fourth part they confessed and worshiped the LORD their God.</p>
 <p><b>4</b> Then Jeshua, Bani, Kadmiel, Shebaniah, Bunni, Sherebiah, Bani, and Chenani of the Levites stood up on the stairs, and cried with a loud voice to the LORD their God.</p>
@@ -114,26 +124,26 @@
 <p><b>22</b> Moreover you gave them kingdoms and peoples, which you allotted according to their portions. So they possessed the land of Sihon, even the land of the king of Heshbon, and the land of Og king of Bashan.</p>
 <p><b>23</b> You also multiplied their children as the stars of the sky, and brought them into the land concerning which you said to their fathers that they should go in to possess it.</p>
 <p><b>24</b> “So the children went in and possessed the land; and you subdued before them the inhabitants of the land, the Canaanites, and gave them into their hands, with their kings and the peoples of the land, that they might do with them as they pleased.</p>
-<p><b>25</b> They took fortified cities and a rich land, and possessed houses full of all good things, cisterns dug out, vineyards, olive groves, and fruit trees in abundance. So they ate, were filled, became fat, and delighted themselves in your great goodness.</p>
+<p><b>25</b> They took fortified cities and a rich land, and possessed houses full of all good things, cisterns dug out, vineyards, olive groves, and fruit trees in abundance. So they ate, were filled, became fat, and delighted themselves in your great goodness.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 18:1-8</h3>
-<p class="edition">World English Bible</p><p><b>1</b> After these things, I saw another angel coming down out of the sky, having great authority. The earth was illuminated with his glory.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 18:1-8</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 18:1-8</h3><p><b>1</b> After these things, I saw another angel coming down out of the sky, having great authority. The earth was illuminated with his glory.</p>
 <p><b>2</b> He cried with a mighty voice, saying, “Fallen, fallen is Babylon the great, and she has become a habitation of demons, a prison of every unclean spirit, and a prison of every unclean and hated bird!</p>
 <p><b>3</b> For all the nations have drunk of the wine of the wrath of her sexual immorality, the kings of the earth committed sexual immorality with her, and the merchants of the earth grew rich from the abundance of her luxury.”</p>
 <p><b>4</b> I heard another voice from heaven, saying, “Come out of her, my people, that you have no participation in her sins, and that you don’t receive of her plagues,</p>
 <p><b>5</b> for her sins have reached to the sky, and God has remembered her iniquities.</p>
 <p><b>6</b> Return to her just as she returned, and repay her double as she did, and according to her works. In the cup which she mixed, mix to her double.</p>
 <p><b>7</b> However much she glorified herself and grew wanton, so much give her of torment and mourning. For she says in her heart, ‘I sit a queen, and am no widow, and will in no way see mourning.’</p>
-<p><b>8</b> Therefore in one day her plagues will come: death, mourning, and famine; and she will be utterly burned with fire, for the Lord God who has judged her is strong.</p>
+<p><b>8</b> Therefore in one day her plagues will come: death, mourning, and famine; and she will be utterly burned with fire, for the Lord God who has judged her is strong.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 15:1-20</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Then Pharisees and scribes came to Jesus from Jerusalem, saying,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 15:1-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 15:1-20</h3><p><b>1</b> Then Pharisees and scribes came to Jesus from Jerusalem, saying,</p>
 <p><b>2</b> “Why do your disciples disobey the tradition of the elders? For they don’t wash their hands when they eat bread.”</p>
 <p><b>3</b> He answered them, “Why do you also disobey the commandment of God because of your tradition?</p>
 <p><b>4</b> For God commanded, ‘Honor your father and your mother,’ and, ‘He who speaks evil of father or mother, let him be put to death.’</p>
@@ -152,13 +162,49 @@
 <p><b>17</b> Don’t you understand that whatever goes into the mouth passes into the belly and then out of the body?</p>
 <p><b>18</b> But the things which proceed out of the mouth come out of the heart, and they defile the man.</p>
 <p><b>19</b> For out of the heart come evil thoughts, murders, adulteries, sexual sins, thefts, false testimony, and blasphemies.</p>
-<p><b>20</b> These are the things which defile the man; but to eat with unwashed hands doesn’t defile the man.”</p>
+<p><b>20</b> These are the things which defile the man; but to eat with unwashed hands doesn’t defile the man.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

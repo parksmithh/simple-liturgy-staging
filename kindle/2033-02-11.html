@@ -7,26 +7,36 @@
   <title>Friday, February 11, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-02-11">Friday, February 11, 2033</time></h1>
-<p class="occasion">Week of 5 Epiphany · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Set us free, O God, from the bondage of our sins, and give us the liberty of that abundant life which you have made known to us in your Son our Savior Jesus Christ; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>88</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>91, 92</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 61:1-9</strong></a>
-<a href="#second"><span>New Testament</span> <strong>2 Timothy 3:1-17</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 10:32-45</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2033-02-11">Feb 11, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 5 Epiphany · Y1</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 88"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>88</strong></a>
+<a href="#evening" aria-label="Evening Psalms 91, 92"><span class="single">Evening Psalms</span><strong><i>☾</i>91, 92</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 61:1-9">Old Testament<strong>Isaiah 61:1-9</strong></a>
+<a href="#second" aria-label="New Testament 2 Timothy 3:1-17">New Testament<strong>2 Timothy 3:1-17</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 10:32-45">Gospel<strong>Mark 10:32-45</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fifth Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>Set us free, O God, from the bondage of our sins, and give us the liberty of that abundant life which you have made known to us in your Son our Savior Jesus Christ; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>88</h3>
-<p class="edition">World English Bible</p><p><b>1</b> LORD, the God of my salvation, I have cried day and night before you.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>88</span><span><i>☾</i>91, 92</span></span><span class="one">88</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 88</h3><p><b>1</b> LORD, the God of my salvation, I have cried day and night before you.</p>
 <p><b>2</b> Let my prayer enter into your presence. Turn your ear to my cry.</p>
 <p><b>3</b> For my soul is full of troubles. My life draws near to Sheol.</p>
 <p><b>4</b> I am counted among those who go down into the pit. I am like a man who has no help,</p>
@@ -43,13 +53,13 @@
 <p><b>15</b> I am afflicted and ready to die from my youth up. While I suffer your terrors, I am distracted.</p>
 <p><b>16</b> Your fierce wrath has gone over me. Your terrors have cut me off.</p>
 <p><b>17</b> They came around me like water all day long. They completely engulfed me.</p>
-<p><b>18</b> You have put lover and friend far from me, and my friends into darkness.</p>
+<p><b>18</b> You have put lover and friend far from me, and my friends into darkness.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>91, 92</h3>
-<p class="edition">World English Bible</p><h3>Psalm 91</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>88</span><span><i>☾</i>91, 92</span></span><span class="one">91, 92</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 91</h3>
 <p><b>1</b> He who dwells in the secret place of the Most High will rest in the shadow of the Almighty.</p>
 <p><b>2</b> I will say of the LORD, “He is my refuge and my fortress; my God, in whom I trust.”</p>
 <p><b>3</b> For he will deliver you from the snare of the fowler, and from the deadly pestilence.</p>
@@ -81,13 +91,13 @@
 <p><b>12</b> The righteous shall flourish like the palm tree. He will grow like a cedar in Lebanon.</p>
 <p><b>13</b> They are planted in the LORD’s house. They will flourish in our God’s courts.</p>
 <p><b>14</b> They will still produce fruit in old age. They will be full of sap and green,</p>
-<p><b>15</b> to show that the LORD is upright. He is my rock, and there is no unrighteousness in him.</p>
+<p><b>15</b> to show that the LORD is upright. He is my rock, and there is no unrighteousness in him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 61:1-9</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The Lord GOD’s Spirit is on me, because the LORD has anointed me to preach good news to the humble. He has sent me to bind up the broken hearted, to proclaim liberty to the captives and release to those who are bound,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 61:1-9</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 61:1-9</h3><p><b>1</b> The Lord GOD’s Spirit is on me, because the LORD has anointed me to preach good news to the humble. He has sent me to bind up the broken hearted, to proclaim liberty to the captives and release to those who are bound,</p>
 <p><b>2</b> to proclaim the year of the LORD’s favor and the day of vengeance of our God, to comfort all who mourn,</p>
 <p><b>3</b> to provide for those who mourn in Zion, to give to them a garland for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness, that they may be called trees of righteousness, the planting of the LORD, that he may be glorified.</p>
 <p><b>4</b> They will rebuild the old ruins. They will raise up the former devastated places. They will repair the ruined cities that have been devastated for many generations.</p>
@@ -95,13 +105,13 @@
 <p><b>6</b> But you will be called the LORD’s priests. Men will call you the servants of our God. You will eat the wealth of the nations. You will boast in their glory.</p>
 <p><b>7</b> Instead of your shame you will have double. Instead of dishonor, they will rejoice in their portion. Therefore in their land they will possess double. Everlasting joy will be to them.</p>
 <p><b>8</b> “For I, the LORD, love justice. I hate robbery and iniquity. I will give them their reward in truth and I will make an everlasting covenant with them.</p>
-<p><b>9</b> Their offspring will be known among the nations, and their offspring among the peoples. All who see them will acknowledge them, that they are the offspring which the LORD has blessed.”</p>
+<p><b>9</b> Their offspring will be known among the nations, and their offspring among the peoples. All who see them will acknowledge them, that they are the offspring which the LORD has blessed.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>2 Timothy 3:1-17</h3>
-<p class="edition">World English Bible</p><p><b>1</b> But know this: that in the last days, grievous times will come.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">2 Timothy 3:1-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Timothy 3:1-17</h3><p><b>1</b> But know this: that in the last days, grievous times will come.</p>
 <p><b>2</b> For men will be lovers of self, lovers of money, boastful, arrogant, blasphemers, disobedient to parents, unthankful, unholy,</p>
 <p><b>3</b> without natural affection, unforgiving, slanderers, without self-control, fierce, not lovers of good,</p>
 <p><b>4</b> traitors, headstrong, conceited, lovers of pleasure rather than lovers of God,</p>
@@ -117,13 +127,13 @@
 <p><b>14</b> But you remain in the things which you have learned and have been assured of, knowing from whom you have learned them.</p>
 <p><b>15</b> From infancy, you have known the holy Scriptures which are able to make you wise for salvation through faith which is in Christ Jesus.</p>
 <p><b>16</b> Every Scripture is God-breathed and profitable for teaching, for reproof, for correction, and for instruction in righteousness,</p>
-<p><b>17</b> that each person who belongs to God may be complete, thoroughly equipped for every good work.</p>
+<p><b>17</b> that each person who belongs to God may be complete, thoroughly equipped for every good work.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 10:32-45</h3>
-<p class="edition">World English Bible</p><p><b>32</b> They were on the way, going up to Jerusalem; and Jesus was going in front of them, and they were amazed; and those who followed were afraid. He again took the twelve, and began to tell them the things that were going to happen to him.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 10:32-45</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 10:32-45</h3><p><b>32</b> They were on the way, going up to Jerusalem; and Jesus was going in front of them, and they were amazed; and those who followed were afraid. He again took the twelve, and began to tell them the things that were going to happen to him.</p>
 <p><b>33</b> “Behold, we are going up to Jerusalem. The Son of Man will be delivered to the chief priests and the scribes. They will condemn him to death, and will deliver him to the Gentiles.</p>
 <p><b>34</b> They will mock him, spit on him, scourge him, and kill him. On the third day he will rise again.”</p>
 <p><b>35</b> James and John, the sons of Zebedee, came near to him, saying, “Teacher, we want you to do for us whatever we will ask.”</p>
@@ -136,13 +146,49 @@
 <p><b>42</b> Jesus summoned them and said to them, “You know that they who are recognized as rulers over the nations lord it over them, and their great ones exercise authority over them.</p>
 <p><b>43</b> But it shall not be so among you, but whoever wants to become great among you shall be your servant.</p>
 <p><b>44</b> Whoever of you wants to become first among you shall be bondservant of all.</p>
-<p><b>45</b> For the Son of Man also came not to be served but to serve, and to give his life as a ransom for many.”</p>
+<p><b>45</b> For the Son of Man also came not to be served but to serve, and to give his life as a ransom for many.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

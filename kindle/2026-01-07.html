@@ -7,26 +7,36 @@
   <title>Wednesday, January 7, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-01-07">Wednesday, January 7, 2026</time></h1>
-<p class="occasion">The Epiphany and Following · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, by the leading of a star you manifested your only Son to the Peoples of the earth: Lead us, who know you now by faith, to your presence, where we may see your glory face to face; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>103</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>114, 115</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Deuteronomy 8:1-3</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Colossians 1:1-14</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 6:30-33, 48-51</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2026-01-07">Jan 7, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">The Epiphany and Following · Y2</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 103"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>103</strong></a>
+<a href="#evening" aria-label="Evening Psalms 114, 115"><span class="single">Evening Psalms</span><strong><i>☾</i>114, 115</strong></a>
+<a href="#first" aria-label="Old Testament Deuteronomy 8:1-3">Old Testament<strong>Deuteronomy 8:1-3</strong></a>
+<a href="#second" aria-label="New Testament Colossians 1:1-14">New Testament<strong>Colossians 1:1-14</strong></a>
+<a href="#gospel" aria-label="Gospel John 6:30-33, 48-51">Gospel<strong>John 6:30-33, 48-51</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for The Epiphany</span></h2>
+
+<div class="text prayer"><p>O God, by the leading of a star you manifested your only Son to the Peoples of the earth: Lead us, who know you now by faith, to your presence, where we may see your glory face to face; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>103</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Praise the LORD, my soul! All that is within me, praise his holy name!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>103</span><span><i>☾</i>114, 115</span></span><span class="one">103</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 103</h3><p><b>1</b> Praise the LORD, my soul! All that is within me, praise his holy name!</p>
 <p><b>2</b> Praise the LORD, my soul, and don’t forget all his benefits,</p>
 <p><b>3</b> who forgives all your sins, who heals all your diseases,</p>
 <p><b>4</b> who redeems your life from destruction, who crowns you with loving kindness and tender mercies,</p>
@@ -47,13 +57,13 @@
 <p><b>19</b> The LORD has established his throne in the heavens. His kingdom rules over all.</p>
 <p><b>20</b> Praise the LORD, you angels of his, who are mighty in strength, who fulfill his word, obeying the voice of his word.</p>
 <p><b>21</b> Praise the LORD, all you armies of his, you servants of his, who do his pleasure.</p>
-<p><b>22</b> Praise the LORD, all you works of his, in all places of his dominion. Praise the LORD, my soul!</p>
+<p><b>22</b> Praise the LORD, all you works of his, in all places of his dominion. Praise the LORD, my soul!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>114, 115</h3>
-<p class="edition">World English Bible</p><h3>Psalm 114</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>103</span><span><i>☾</i>114, 115</span></span><span class="one">114, 115</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 114</h3>
 <p><b>1</b> When Israel went out of Egypt, the house of Jacob from a people of foreign language,</p>
 <p><b>2</b> Judah became his sanctuary, Israel his dominion.</p>
 <p><b>3</b> The sea saw it, and fled. The Jordan was driven back.</p>
@@ -80,21 +90,21 @@
 <p><b>15</b> Blessed are you by the LORD, who made heaven and earth.</p>
 <p><b>16</b> The heavens are the LORD’s heavens, but he has given the earth to the children of men.</p>
 <p><b>17</b> The dead don’t praise the LORD, nor any who go down into silence,</p>
-<p><b>18</b> but we will bless the LORD, from this time forward and forever more. Praise the LORD!</p>
+<p><b>18</b> but we will bless the LORD, from this time forward and forever more. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Deuteronomy 8:1-3</h3>
-<p class="edition">World English Bible</p><p><b>1</b> You shall observe to do all the commandments which I command you today, that you may live, and multiply, and go in and possess the land which the LORD swore to your fathers.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Deuteronomy 8:1-3</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Deuteronomy 8:1-3</h3><p><b>1</b> You shall observe to do all the commandments which I command you today, that you may live, and multiply, and go in and possess the land which the LORD swore to your fathers.</p>
 <p><b>2</b> You shall remember all the way which the LORD your God has led you these forty years in the wilderness, that he might humble you, to test you, to know what was in your heart, whether you would keep his commandments or not.</p>
-<p><b>3</b> He humbled you, allowed you to be hungry, and fed you with manna, which you didn’t know, neither did your fathers know, that he might teach you that man does not live by bread only, but man lives by every word that proceeds out of the LORD’s mouth.</p>
+<p><b>3</b> He humbled you, allowed you to be hungry, and fed you with manna, which you didn’t know, neither did your fathers know, that he might teach you that man does not live by bread only, but man lives by every word that proceeds out of the LORD’s mouth.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Colossians 1:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Paul, an apostle of Christ Jesus through the will of God, and Timothy our brother,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Colossians 1:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Colossians 1:1-14</h3><p><b>1</b> Paul, an apostle of Christ Jesus through the will of God, and Timothy our brother,</p>
 <p><b>2</b> to the saints and faithful brothers in Christ at Colossae: Grace to you and peace from God our Father and the Lord Jesus Christ.</p>
 <p><b>3</b> We give thanks to God the Father of our Lord Jesus Christ, praying always for you,</p>
 <p><b>4</b> having heard of your faith in Christ Jesus and of the love which you have toward all the saints,</p>
@@ -107,26 +117,62 @@
 <p><b>11</b> strengthened with all power, according to the might of his glory, for all endurance and perseverance with joy,</p>
 <p><b>12</b> giving thanks to the Father, who made us fit to be partakers of the inheritance of the saints in light,</p>
 <p><b>13</b> who delivered us out of the power of darkness, and translated us into the Kingdom of the Son of his love,</p>
-<p><b>14</b> in whom we have our redemption, the forgiveness of our sins.</p>
+<p><b>14</b> in whom we have our redemption, the forgiveness of our sins.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 6:30-33, 48-51</h3>
-<p class="edition">World English Bible</p><p><b>30</b> They said therefore to him, “What then do you do for a sign, that we may see and believe you? What work do you do?</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 6:30-33, 48-51</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 6:30-33, 48-51</h3><p><b>30</b> They said therefore to him, “What then do you do for a sign, that we may see and believe you? What work do you do?</p>
 <p><b>31</b> Our fathers ate the manna in the wilderness. As it is written, ‘He gave them bread out of heaven to eat.’”</p>
 <p><b>32</b> Jesus therefore said to them, “Most certainly, I tell you, it wasn’t Moses who gave you the bread out of heaven, but my Father gives you the true bread out of heaven.</p>
 <p><b>33</b> For the bread of God is that which comes down out of heaven and gives life to the world.”</p>
 <p><b>48</b> I am the bread of life.</p>
 <p><b>49</b> Your fathers ate the manna in the wilderness and they died.</p>
 <p><b>50</b> This is the bread which comes down out of heaven, that anyone may eat of it and not die.</p>
-<p><b>51</b> I am the living bread which came down out of heaven. If anyone eats of this bread, he will live forever. Yes, the bread which I will give for the life of the world is my flesh.”</p>
+<p><b>51</b> I am the living bread which came down out of heaven. If anyone eats of this bread, he will live forever. Yes, the bread which I will give for the life of the world is my flesh.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

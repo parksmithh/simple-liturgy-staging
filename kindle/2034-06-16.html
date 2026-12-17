@@ -7,26 +7,36 @@
   <title>Friday, June 16, 2034 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2034-06-16">Friday, June 16, 2034</time></h1>
-<p class="occasion">Week of Proper 5 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, from whom all good proceeds: Grant that by your inspiration we may think those things that are right, and by your merciful guiding may do them; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>69:1-23(24-30)31-38</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>73</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Eccles. 11:9-12:14</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Galatians 5:25-6:10</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 16:21-28</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2034-06-16">Jun 16, 2034</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 5 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 69:1-23(24-30)31-38"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>69:1-23(24-30)31-38</strong></a>
+<a href="#evening" aria-label="Evening Psalms 73"><span class="single">Evening Psalms</span><strong><i>☾</i>73</strong></a>
+<a href="#first" aria-label="Old Testament Eccles. 11:9-12:14">Old Testament<strong>Eccles. 11:9-12:14</strong></a>
+<a href="#second" aria-label="New Testament Galatians 5:25-6:10">New Testament<strong>Galatians 5:25-6:10</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 16:21-28">Gospel<strong>Matthew 16:21-28</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 5</span></h2>
+
+<div class="text prayer"><p>O God, from whom all good proceeds: Grant that by your inspiration we may think those things that are right, and by your merciful guiding may do them; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>69:1-23(24-30)31-38</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Save me, God, for the waters have come up to my neck!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>69:1-23(24-30)31-38</span><span><i>☾</i>73</span></span><span class="one">69:1-23(24-30)31-38</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 69:1-23(24-30)31-38</h3><p><b>1</b> Save me, God, for the waters have come up to my neck!</p>
 <p><b>2</b> I sink in deep mire, where there is no foothold. I have come into deep waters, where the floods overflow me.</p>
 <p><b>3</b> I am weary with my crying. My throat is dry. My eyes fail looking for my God.</p>
 <p><b>4</b> Those who hate me without a cause are more than the hairs of my head. Those who want to cut me off, being my enemies wrongfully, are mighty. I have to restore what I didn’t take away.</p>
@@ -61,13 +71,13 @@
 <p><b>33</b> For the LORD hears the needy, and doesn’t despise his captive people.</p>
 <p><b>34</b> Let heaven and earth praise him; the seas, and everything that moves therein!</p>
 <p><b>35</b> For God will save Zion, and build the cities of Judah. They shall settle there, and own it.</p>
-<p><b>36</b> The children also of his servants shall inherit it. Those who love his name shall dwell therein.</p>
+<p><b>36</b> The children also of his servants shall inherit it. Those who love his name shall dwell therein.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>73</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Surely God is good to Israel, to those who are pure in heart.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>69:1-23(24-30)31-38</span><span><i>☾</i>73</span></span><span class="one">73</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 73</h3><p><b>1</b> Surely God is good to Israel, to those who are pure in heart.</p>
 <p><b>2</b> But as for me, my feet were almost gone. My steps had nearly slipped.</p>
 <p><b>3</b> For I was envious of the arrogant, when I saw the prosperity of the wicked.</p>
 <p><b>4</b> For there are no struggles in their death, but their strength is firm.</p>
@@ -94,13 +104,13 @@
 <p><b>25</b> Whom do I have in heaven? There is no one on earth whom I desire besides you.</p>
 <p><b>26</b> My flesh and my heart fails, but God is the strength of my heart and my portion forever.</p>
 <p><b>27</b> For, behold, those who are far from you shall perish. You have destroyed all those who are unfaithful to you.</p>
-<p><b>28</b> But it is good for me to come close to God. I have made the Lord GOD my refuge, that I may tell of all your works.</p>
+<p><b>28</b> But it is good for me to come close to God. I have made the Lord GOD my refuge, that I may tell of all your works.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Eccles. 11:9-12:14</h3>
-<p class="edition">World English Bible</p><h3>Ecclesiastes 11</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Eccles. 11:9-12:14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Eccles. 11:9-12:14</h3><h3>Ecclesiastes 11</h3>
 <p><b>9</b> Rejoice, young man, in your youth, and let your heart cheer you in the days of your youth, and walk in the ways of your heart, and in the sight of your eyes; but know that for all these things God will bring you into judgment.</p>
 <p><b>10</b> Therefore remove sorrow from your heart, and put away evil from your flesh; for youth and the dawn of life are vanity.</p>
 <h3>Ecclesiastes 12</h3>
@@ -117,13 +127,13 @@
 <p><b>11</b> The words of the wise are like goads; and like nails well fastened are words from the masters of assemblies, which are given from one shepherd.</p>
 <p><b>12</b> Furthermore, my son, be admonished: of making many books there is no end; and much study is a weariness of the flesh.</p>
 <p><b>13</b> This is the end of the matter. All has been heard. Fear God and keep his commandments; for this is the whole duty of man.</p>
-<p><b>14</b> For God will bring every work into judgment, with every hidden thing, whether it is good, or whether it is evil.</p>
+<p><b>14</b> For God will bring every work into judgment, with every hidden thing, whether it is good, or whether it is evil.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Galatians 5:25-6:10</h3>
-<p class="edition">World English Bible</p><h3>Galatians 5</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Galatians 5:25-6:10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Galatians 5:25-6:10</h3><h3>Galatians 5</h3>
 <p><b>25</b> If we live by the Spirit, let’s also walk by the Spirit.</p>
 <p><b>26</b> Let’s not become conceited, provoking one another, and envying one another.</p>
 <h3>Galatians 6</h3>
@@ -136,26 +146,62 @@
 <p><b>7</b> Don’t be deceived. God is not mocked, for whatever a man sows, that he will also reap.</p>
 <p><b>8</b> For he who sows to his own flesh will from the flesh reap corruption. But he who sows to the Spirit will from the Spirit reap eternal life.</p>
 <p><b>9</b> Let’s not be weary in doing good, for we will reap in due season if we don’t give up.</p>
-<p><b>10</b> So then, as we have opportunity, let’s do what is good toward all men, and especially toward those who are of the household of the faith.</p>
+<p><b>10</b> So then, as we have opportunity, let’s do what is good toward all men, and especially toward those who are of the household of the faith.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 16:21-28</h3>
-<p class="edition">World English Bible</p><p><b>21</b> From that time, Jesus began to show his disciples that he must go to Jerusalem and suffer many things from the elders, chief priests, and scribes, and be killed, and the third day be raised up.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 16:21-28</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 16:21-28</h3><p><b>21</b> From that time, Jesus began to show his disciples that he must go to Jerusalem and suffer many things from the elders, chief priests, and scribes, and be killed, and the third day be raised up.</p>
 <p><b>22</b> Peter took him aside and began to rebuke him, saying, “Far be it from you, Lord! This will never be done to you.”</p>
 <p><b>23</b> But he turned and said to Peter, “Get behind me, Satan! You are a stumbling block to me, for you are not setting your mind on the things of God, but on the things of men.”</p>
 <p><b>24</b> Then Jesus said to his disciples, “If anyone desires to come after me, let him deny himself, take up his cross, and follow me.</p>
 <p><b>25</b> For whoever desires to save his life will lose it, and whoever will lose his life for my sake will find it.</p>
 <p><b>26</b> For what will it profit a man if he gains the whole world and forfeits his life? Or what will a man give in exchange for his life?</p>
 <p><b>27</b> For the Son of Man will come in the glory of his Father with his angels, and then he will give to everyone according to his deeds.</p>
-<p><b>28</b> Most certainly I tell you, there are some standing here who will in no way taste of death until they see the Son of Man coming in his Kingdom.”</p>
+<p><b>28</b> Most certainly I tell you, there are some standing here who will in no way taste of death until they see the Son of Man coming in his Kingdom.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

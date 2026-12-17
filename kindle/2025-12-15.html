@@ -7,26 +7,36 @@
   <title>Monday, December 15, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-12-15">Monday, December 15, 2025</time></h1>
-<p class="occasion">Week of 3 Advent · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Stir up your power, O Lord, and with great might come among us; and, because we are sorely hindered by our sins, let your bountiful grace and mercy speedily help and deliver us; through Jesus Christ our Lord, to whom, with you and the Holy Spirit, be honor and glory, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>41, 52</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>44</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Zechariah 1:7-17</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 3:7-13</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 24:15-31</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2025-12-15">Dec 15, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 3 Advent · Y2</p>
+<img class="icon" src="lit-21-advent.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 41, 52"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>41, 52</strong></a>
+<a href="#evening" aria-label="Evening Psalms 44"><span class="single">Evening Psalms</span><strong><i>☾</i>44</strong></a>
+<a href="#first" aria-label="Old Testament Zechariah 1:7-17">Old Testament<strong>Zechariah 1:7-17</strong></a>
+<a href="#second" aria-label="New Testament Revelation 3:7-13">New Testament<strong>Revelation 3:7-13</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 24:15-31">Gospel<strong>Matthew 24:15-31</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Third Sunday of Advent</span></h2>
+
+<div class="text prayer"><p>Stir up your power, O Lord, and with great might come among us; and, because we are sorely hindered by our sins, let your bountiful grace and mercy speedily help and deliver us; through Jesus Christ our Lord, to whom, with you and the Holy Spirit, be honor and glory, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>41, 52</h3>
-<p class="edition">World English Bible</p><h3>Psalm 41</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>41, 52</span><span><i>☾</i>44</span></span><span class="one">41, 52</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 41</h3>
 <p><b>1</b> Blessed is he who considers the poor. The LORD will deliver him in the day of evil.</p>
 <p><b>2</b> The LORD will preserve him, and keep him alive. He shall be blessed on the earth, and he will not surrender him to the will of his enemies.</p>
 <p><b>3</b> The LORD will sustain him on his sickbed, and restore him from his bed of illness.</p>
@@ -49,13 +59,13 @@
 <p><b>6</b> The righteous also will see it, and fear, and laugh at him, saying,</p>
 <p><b>7</b> “Behold, this is the man who didn’t make God his strength, but trusted in the abundance of his riches, and strengthened himself in his wickedness.”</p>
 <p><b>8</b> But as for me, I am like a green olive tree in God’s house. I trust in God’s loving kindness forever and ever.</p>
-<p><b>9</b> I will give you thanks forever, because you have done it. I will hope in your name, for it is good, in the presence of your saints.</p>
+<p><b>9</b> I will give you thanks forever, because you have done it. I will hope in your name, for it is good, in the presence of your saints.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>44</h3>
-<p class="edition">World English Bible</p><p><b>1</b> We have heard with our ears, God; our fathers have told us what work you did in their days, in the days of old.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>41, 52</span><span><i>☾</i>44</span></span><span class="one">44</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 44</h3><p><b>1</b> We have heard with our ears, God; our fathers have told us what work you did in their days, in the days of old.</p>
 <p><b>2</b> You drove out the nations with your hand, but you planted them. You afflicted the peoples, but you spread them abroad.</p>
 <p><b>3</b> For they didn’t get the land in possession by their own sword, neither did their own arm save them; but your right hand, your arm, and the light of your face, because you were favorable to them.</p>
 <p><b>4</b> God, you are my King. Command victories for Jacob!</p>
@@ -80,13 +90,13 @@
 <p><b>23</b> Wake up! Why do you sleep, Lord? Arise! Don’t reject us forever.</p>
 <p><b>24</b> Why do you hide your face, and forget our affliction and our oppression?</p>
 <p><b>25</b> For our soul is bowed down to the dust. Our body clings to the earth.</p>
-<p><b>26</b> Rise up to help us. Redeem us for your loving kindness’ sake.</p>
+<p><b>26</b> Rise up to help us. Redeem us for your loving kindness’ sake.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Zechariah 1:7-17</h3>
-<p class="edition">World English Bible</p><p><b>7</b> On the twenty-fourth day of the eleventh month, which is the month Shebat, in the second year of Darius, the LORD’s word came to the prophet Zechariah the son of Berechiah, the son of Iddo, saying,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Zechariah 1:7-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Zechariah 1:7-17</h3><p><b>7</b> On the twenty-fourth day of the eleventh month, which is the month Shebat, in the second year of Darius, the LORD’s word came to the prophet Zechariah the son of Berechiah, the son of Iddo, saying,</p>
 <p><b>8</b> “I had a vision in the night, and behold, a man riding on a red horse, and he stood among the myrtle trees that were in a ravine; and behind him there were red, brown, and white horses.</p>
 <p><b>9</b> Then I asked, ‘My lord, what are these?’” The angel who talked with me said to me, “I will show you what these are.”</p>
 <p><b>10</b> The man who stood among the myrtle trees answered, “They are the ones the LORD has sent to go back and forth through the earth.”</p>
@@ -96,25 +106,25 @@
 <p><b>14</b> So the angel who talked with me said to me, “Proclaim, saying, ‘The LORD of Armies says: “I am jealous for Jerusalem and for Zion with a great jealousy.</p>
 <p><b>15</b> I am very angry with the nations that are at ease; for I was but a little displeased, but they added to the calamity.”</p>
 <p><b>16</b> Therefore the LORD says: “I have returned to Jerusalem with mercy. My house shall be built in it,” says the LORD of Armies, “and a line shall be stretched out over Jerusalem.”’</p>
-<p><b>17</b> “Proclaim further, saying, ‘The LORD of Armies says: “My cities will again overflow with prosperity, and the LORD will again comfort Zion, and will again choose Jerusalem.”’”</p>
+<p><b>17</b> “Proclaim further, saying, ‘The LORD of Armies says: “My cities will again overflow with prosperity, and the LORD will again comfort Zion, and will again choose Jerusalem.”’”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 3:7-13</h3>
-<p class="edition">World English Bible</p><p><b>7</b> “To the angel of the assembly in Philadelphia write: “He who is holy, he who is true, he who has the key of David, he who opens and no one can shut, and who shuts and no one opens, says these things:</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 3:7-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 3:7-13</h3><p><b>7</b> “To the angel of the assembly in Philadelphia write: “He who is holy, he who is true, he who has the key of David, he who opens and no one can shut, and who shuts and no one opens, says these things:</p>
 <p><b>8</b> “I know your works (behold, I have set before you an open door, which no one can shut), that you have a little power, and kept my word, and didn’t deny my name.</p>
 <p><b>9</b> Behold, I make some of the synagogue of Satan, of those who say they are Jews, and they are not, but lie—behold, I will make them to come and worship before your feet, and to know that I have loved you.</p>
 <p><b>10</b> Because you kept my command to endure, I also will keep you from the hour of testing which is to come on the whole world, to test those who dwell on the earth.</p>
 <p><b>11</b> I am coming quickly! Hold firmly that which you have, so that no one takes your crown.</p>
 <p><b>12</b> He who overcomes, I will make him a pillar in the temple of my God, and he will go out from there no more. I will write on him the name of my God and the name of the city of my God, the new Jerusalem, which comes down out of heaven from my God, and my own new name.</p>
-<p><b>13</b> He who has an ear, let him hear what the Spirit says to the assemblies.</p>
+<p><b>13</b> He who has an ear, let him hear what the Spirit says to the assemblies.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 24:15-31</h3>
-<p class="edition">World English Bible</p><p><b>15</b> “When, therefore, you see the abomination of desolation, which was spoken of through Daniel the prophet, standing in the holy place (let the reader understand),</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 24:15-31</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 24:15-31</h3><p><b>15</b> “When, therefore, you see the abomination of desolation, which was spoken of through Daniel the prophet, standing in the holy place (let the reader understand),</p>
 <p><b>16</b> then let those who are in Judea flee to the mountains.</p>
 <p><b>17</b> Let him who is on the housetop not go down to take out the things that are in his house.</p>
 <p><b>18</b> Let him who is in the field not return back to get his clothes.</p>
@@ -130,13 +140,49 @@
 <p><b>28</b> For wherever the carcass is, that is where the vultures gather together.</p>
 <p><b>29</b> “But immediately after the suffering of those days, the sun will be darkened, the moon will not give its light, the stars will fall from the sky, and the powers of the heavens will be shaken;</p>
 <p><b>30</b> and then the sign of the Son of Man will appear in the sky. Then all the tribes of the earth will mourn, and they will see the Son of Man coming on the clouds of the sky with power and great glory.</p>
-<p><b>31</b> He will send out his angels with a great sound of a trumpet, and they will gather together his chosen ones from the four winds, from one end of the sky to the other.</p>
+<p><b>31</b> He will send out his angels with a great sound of a trumpet, and they will gather together his chosen ones from the four winds, from one end of the sky to the other.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

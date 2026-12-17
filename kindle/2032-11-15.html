@@ -7,26 +7,36 @@
   <title>Monday, November 15, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-11-15">Monday, November 15, 2032</time></h1>
-<p class="occasion">Week of Proper 28 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Blessed Lord, who caused all holy Scriptures to be written for our learning: Grant us so to hear them, read, mark, learn, and inwardly digest them, that we may embrace and ever hold fast the blessed hope of everlasting life, which you have given us in our Savior Jesus Christ; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>89:1-18</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>89:19-52</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Habakkuk 2:1-4, 9-20</strong></a>
-<a href="#second"><span>New Testament</span> <strong>James 2:14-26</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 16:19-31</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2032-11-15">Nov 15, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 28 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 89:1-18"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>89:1-18</strong></a>
+<a href="#evening" aria-label="Evening Psalms 89:19-52"><span class="single">Evening Psalms</span><strong><i>☾</i>89:19-52</strong></a>
+<a href="#first" aria-label="Old Testament Habakkuk 2:1-4, 9-20">Old Testament<strong>Habakkuk 2:1-4, 9-20</strong></a>
+<a href="#second" aria-label="New Testament James 2:14-26">New Testament<strong>James 2:14-26</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 16:19-31">Gospel<strong>Luke 16:19-31</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 28</span></h2>
+
+<div class="text prayer"><p>Blessed Lord, who caused all holy Scriptures to be written for our learning: Grant us so to hear them, read, mark, learn, and inwardly digest them, that we may embrace and ever hold fast the blessed hope of everlasting life, which you have given us in our Savior Jesus Christ; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>89:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I will sing of the loving kindness of the LORD forever. With my mouth, I will make known your faithfulness to all generations.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>89:1-18</span><span><i>☾</i>89:19-52</span></span><span class="one">89:1-18</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 89:1-18</h3><p><b>1</b> I will sing of the loving kindness of the LORD forever. With my mouth, I will make known your faithfulness to all generations.</p>
 <p><b>2</b> I indeed declare, “Love stands firm forever. You established the heavens. Your faithfulness is in them.”</p>
 <p><b>3</b> “I have made a covenant with my chosen one, I have sworn to David, my servant,</p>
 <p><b>4</b> ‘I will establish your offspring forever, and build up your throne to all generations.’” Selah.</p>
@@ -43,13 +53,13 @@
 <p><b>15</b> Blessed are the people who learn to acclaim you. They walk in the light of your presence, LORD.</p>
 <p><b>16</b> In your name they rejoice all day. In your righteousness, they are exalted.</p>
 <p><b>17</b> For you are the glory of their strength. In your favor, our horn will be exalted.</p>
-<p><b>18</b> For our shield belongs to the LORD, our king to the Holy One of Israel.</p>
+<p><b>18</b> For our shield belongs to the LORD, our king to the Holy One of Israel.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>89:19-52</h3>
-<p class="edition">World English Bible</p><p><b>19</b> Then you spoke in vision to your saints, and said, “I have given strength to the warrior. I have exalted a young man from the people.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>89:1-18</span><span><i>☾</i>89:19-52</span></span><span class="one">89:19-52</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 89:19-52</h3><p><b>19</b> Then you spoke in vision to your saints, and said, “I have given strength to the warrior. I have exalted a young man from the people.</p>
 <p><b>20</b> I have found David, my servant. I have anointed him with my holy oil,</p>
 <p><b>21</b> with whom my hand shall be established. My arm will also strengthen him.</p>
 <p><b>22</b> No enemy will tax him. No wicked man will oppress him.</p>
@@ -82,13 +92,13 @@
 <p><b>49</b> Lord, where are your former loving kindnesses, which you swore to David in your faithfulness?</p>
 <p><b>50</b> Remember, Lord, the reproach of your servants, how I bear in my heart the taunts of all the mighty peoples,</p>
 <p><b>51</b> With which your enemies have mocked, LORD, with which they have mocked the footsteps of your anointed one.</p>
-<p><b>52</b> Blessed be the LORD forever more. Amen, and Amen.</p>
+<p><b>52</b> Blessed be the LORD forever more. Amen, and Amen.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Habakkuk 2:1-4, 9-20</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I will stand at my watch and set myself on the ramparts, and will look out to see what he will say to me, and what I will answer concerning my complaint.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Habakkuk 2:1-4, 9-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Habakkuk 2:1-4, 9-20</h3><p><b>1</b> I will stand at my watch and set myself on the ramparts, and will look out to see what he will say to me, and what I will answer concerning my complaint.</p>
 <p><b>2</b> The LORD answered me, “Write the vision, and make it plain on tablets, that he who runs may read it.</p>
 <p><b>3</b> For the vision is yet for the appointed time, and it hurries toward the end, and won’t prove false. Though it takes time, wait for it, because it will surely come. It won’t delay.</p>
 <p><b>4</b> Behold, his soul is puffed up. It is not upright in him, but the righteous will live by his faith.</p>
@@ -103,13 +113,13 @@
 <p><b>17</b> For the violence done to Lebanon will overwhelm you, and the destruction of the animals will terrify you, because of men’s blood and for the violence done to the land, to every city and to those who dwell in them.</p>
 <p><b>18</b> “What value does the engraved image have, that its maker has engraved it; the molten image, even the teacher of lies, that he who fashions its form trusts in it, to make mute idols?</p>
 <p><b>19</b> Woe to him who says to the wood, ‘Awake!’ or to the mute stone, ‘Arise!’ Shall this teach? Behold, it is overlaid with gold and silver, and there is no breath at all within it.</p>
-<p><b>20</b> But the LORD is in his holy temple. Let all the earth be silent before him!”</p>
+<p><b>20</b> But the LORD is in his holy temple. Let all the earth be silent before him!”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>James 2:14-26</h3>
-<p class="edition">World English Bible</p><p><b>14</b> What good is it, my brothers, if a man says he has faith, but has no works? Can faith save him?</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">James 2:14-26</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">James 2:14-26</h3><p><b>14</b> What good is it, my brothers, if a man says he has faith, but has no works? Can faith save him?</p>
 <p><b>15</b> And if a brother or sister is naked and in lack of daily food,</p>
 <p><b>16</b> and one of you tells them, “Go in peace. Be warmed and filled;” yet you didn’t give them the things the body needs, what good is it?</p>
 <p><b>17</b> Even so faith, if it has no works, is dead in itself.</p>
@@ -121,13 +131,13 @@
 <p><b>23</b> So the Scripture was fulfilled which says, “Abraham believed God, and it was accounted to him as righteousness,” and he was called the friend of God.</p>
 <p><b>24</b> You see then that by works a man is justified, and not only by faith.</p>
 <p><b>25</b> In the same way, wasn’t Rahab the prostitute also justified by works when she received the messengers and sent them out another way?</p>
-<p><b>26</b> For as the body apart from the spirit is dead, even so faith apart from works is dead.</p>
+<p><b>26</b> For as the body apart from the spirit is dead, even so faith apart from works is dead.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 16:19-31</h3>
-<p class="edition">World English Bible</p><p><b>19</b> “Now there was a certain rich man, and he was clothed in purple and fine linen, living in luxury every day.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 16:19-31</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 16:19-31</h3><p><b>19</b> “Now there was a certain rich man, and he was clothed in purple and fine linen, living in luxury every day.</p>
 <p><b>20</b> A certain beggar, named Lazarus, was taken to his gate, full of sores,</p>
 <p><b>21</b> and desiring to be fed with the crumbs that fell from the rich man’s table. Yes, even the dogs came and licked his sores.</p>
 <p><b>22</b> The beggar died, and he was carried away by the angels to Abraham’s bosom. The rich man also died and was buried.</p>
@@ -139,13 +149,49 @@
 <p><b>28</b> for I have five brothers—that he may testify to them, so they won’t also come into this place of torment.’</p>
 <p><b>29</b> “But Abraham said to him, ‘They have Moses and the prophets. Let them listen to them.’</p>
 <p><b>30</b> “He said, ‘No, father Abraham, but if one goes to them from the dead, they will repent.’</p>
-<p><b>31</b> “He said to him, ‘If they don’t listen to Moses and the prophets, neither will they be persuaded if one rises from the dead.’”</p>
+<p><b>31</b> “He said to him, ‘If they don’t listen to Moses and the prophets, neither will they be persuaded if one rises from the dead.’”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

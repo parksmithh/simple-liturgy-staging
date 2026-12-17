@@ -7,26 +7,36 @@
   <title>Monday, January 31, 2028 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2028-01-31">Monday, January 31, 2028</time></h1>
-<p class="occasion">Week of 4 Epiphany · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, you govern all things both in heaven and on earth: Mercifully hear the supplications of your people, and in our time grant us your peace; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>56, 57, [58]</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>64, 65</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 19:1-17(18-23)24-29</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 11:1-12</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 6:27-40</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2028-01-31">Jan 31, 2028</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 4 Epiphany · Y2</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 56, 57, [58]"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>56, 57, [58]</strong></a>
+<a href="#evening" aria-label="Evening Psalms 64, 65"><span class="single">Evening Psalms</span><strong><i>☾</i>64, 65</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 19:1-17(18-23)24-29">Old Testament<strong>Genesis 19:1-17(18-23)24-29</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 11:1-12">New Testament<strong>Hebrews 11:1-12</strong></a>
+<a href="#gospel" aria-label="Gospel John 6:27-40">Gospel<strong>John 6:27-40</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fourth Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, you govern all things both in heaven and on earth: Mercifully hear the supplications of your people, and in our time grant us your peace; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>56, 57, [58]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 56</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>56, 57, [58]</span><span><i>☾</i>64, 65</span></span><span class="one">56, 57, [58]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 56</h3>
 <p><b>1</b> Be merciful to me, God, for man wants to swallow me up. All day long, he attacks and oppresses me.</p>
 <p><b>2</b> My enemies want to swallow me up all day long, for they are many who fight proudly against me.</p>
 <p><b>3</b> When I am afraid, I will put my trust in you.</p>
@@ -63,13 +73,13 @@
 <p><b>8</b> Let them be like a snail which melts and passes away, like the stillborn child, who has not seen the sun.</p>
 <p><b>9</b> Before your pots can feel the heat of the thorns, he will sweep away the green and the burning alike.</p>
 <p><b>10</b> The righteous shall rejoice when he sees the vengeance. He shall wash his feet in the blood of the wicked,</p>
-<p><b>11</b> so that men shall say, “Most certainly there is a reward for the righteous. Most certainly there is a God who judges the earth.”</p>
+<p><b>11</b> so that men shall say, “Most certainly there is a reward for the righteous. Most certainly there is a God who judges the earth.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>64, 65</h3>
-<p class="edition">World English Bible</p><h3>Psalm 64</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>56, 57, [58]</span><span><i>☾</i>64, 65</span></span><span class="one">64, 65</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 64</h3>
 <p><b>1</b> Hear my voice, God, in my complaint. Preserve my life from fear of the enemy.</p>
 <p><b>2</b> Hide me from the conspiracy of the wicked, from the noisy crowd of the ones doing evil;</p>
 <p><b>3</b> who sharpen their tongue like a sword, and aim their arrows, deadly words,</p>
@@ -93,13 +103,13 @@
 <p><b>10</b> You drench its furrows. You level its ridges. You soften it with showers. You bless it with a crop.</p>
 <p><b>11</b> You crown the year with your bounty. Your carts overflow with abundance.</p>
 <p><b>12</b> The wilderness grasslands overflow. The hills are clothed with gladness.</p>
-<p><b>13</b> The pastures are covered with flocks. The valleys also are clothed with grain. They shout for joy! They also sing.</p>
+<p><b>13</b> The pastures are covered with flocks. The valleys also are clothed with grain. They shout for joy! They also sing.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 19:1-17(18-23)24-29</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The two angels came to Sodom at evening. Lot sat in the gate of Sodom. Lot saw them, and rose up to meet them. He bowed himself with his face to the earth,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 19:1-17(18-23)24-29</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 19:1-17(18-23)24-29</h3><p><b>1</b> The two angels came to Sodom at evening. Lot sat in the gate of Sodom. Lot saw them, and rose up to meet them. He bowed himself with his face to the earth,</p>
 <p><b>2</b> and he said, “See now, my lords, please come into your servant’s house, stay all night, wash your feet, and you can rise up early, and go on your way.” They said, “No, but we will stay in the street all night.”</p>
 <p><b>3</b> He urged them greatly, and they came in with him, and entered into his house. He made them a feast, and baked unleavened bread, and they ate.</p>
 <p><b>4</b> But before they lay down, the men of the city, the men of Sodom, surrounded the house, both young and old, all the people from every quarter.</p>
@@ -127,13 +137,13 @@
 <p><b>26</b> But Lot’s wife looked back from behind him, and she became a pillar of salt.</p>
 <p><b>27</b> Abraham went up early in the morning to the place where he had stood before the LORD.</p>
 <p><b>28</b> He looked toward Sodom and Gomorrah, and toward all the land of the plain, and saw that the smoke of the land went up as the smoke of a furnace.</p>
-<p><b>29</b> When God destroyed the cities of the plain, God remembered Abraham, and sent Lot out of the middle of the overthrow, when he overthrew the cities in which Lot lived.</p>
+<p><b>29</b> When God destroyed the cities of the plain, God remembered Abraham, and sent Lot out of the middle of the overthrow, when he overthrew the cities in which Lot lived.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 11:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now faith is assurance of things hoped for, proof of things not seen.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 11:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 11:1-12</h3><p><b>1</b> Now faith is assurance of things hoped for, proof of things not seen.</p>
 <p><b>2</b> For by this, the elders obtained approval.</p>
 <p><b>3</b> By faith we understand that the universe has been framed by the word of God, so that what is seen has not been made out of things which are visible.</p>
 <p><b>4</b> By faith Abel offered to God a more excellent sacrifice than Cain, through which he had testimony given to him that he was righteous, God testifying with respect to his gifts; and through it he, being dead, still speaks.</p>
@@ -144,13 +154,13 @@
 <p><b>9</b> By faith he lived as an alien in the land of promise, as in a land not his own, dwelling in tents with Isaac and Jacob, the heirs with him of the same promise.</p>
 <p><b>10</b> For he was looking for the city which has foundations, whose builder and maker is God.</p>
 <p><b>11</b> By faith even Sarah herself received power to conceive, and she bore a child when she was past age, since she counted him faithful who had promised.</p>
-<p><b>12</b> Therefore as many as the stars of the sky in multitude, and as innumerable as the sand which is by the sea shore, were fathered by one man, and him as good as dead.</p>
+<p><b>12</b> Therefore as many as the stars of the sky in multitude, and as innumerable as the sand which is by the sea shore, were fathered by one man, and him as good as dead.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 6:27-40</h3>
-<p class="edition">World English Bible</p><p><b>27</b> Don’t work for the food which perishes, but for the food which remains to eternal life, which the Son of Man will give to you. For God the Father has sealed him.”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 6:27-40</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 6:27-40</h3><p><b>27</b> Don’t work for the food which perishes, but for the food which remains to eternal life, which the Son of Man will give to you. For God the Father has sealed him.”</p>
 <p><b>28</b> They said therefore to him, “What must we do, that we may work the works of God?”</p>
 <p><b>29</b> Jesus answered them, “This is the work of God, that you believe in him whom he has sent.”</p>
 <p><b>30</b> They said therefore to him, “What then do you do for a sign, that we may see and believe you? What work do you do?</p>
@@ -163,13 +173,49 @@
 <p><b>37</b> All those whom the Father gives me will come to me. He who comes to me I will in no way throw out.</p>
 <p><b>38</b> For I have come down from heaven, not to do my own will, but the will of him who sent me.</p>
 <p><b>39</b> This is the will of my Father who sent me, that of all he has given to me I should lose nothing, but should raise him up at the last day.</p>
-<p><b>40</b> This is the will of the one who sent me, that everyone who sees the Son and believes in him should have eternal life; and I will raise him up at the last day.”</p>
+<p><b>40</b> This is the will of the one who sent me, that everyone who sees the Son and believes in him should have eternal life; and I will raise him up at the last day.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

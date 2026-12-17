@@ -7,26 +7,36 @@
   <title>Saturday, September 27, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-09-27">Saturday, September 27, 2025</time></h1>
-<p class="occasion">Week of Proper 20 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Grant us, Lord, not to be anxious about earthly things, but to love things heavenly; and even now, while we are placed among things that are passing away, to hold fast to those that shall endure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>87, 90</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>136</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>2 Kings 11:1-20a</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 7:10-24</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 6:19-24</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2025-09-27">Sep 27, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 20 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 87, 90"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>87, 90</strong></a>
+<a href="#evening" aria-label="Evening Psalms 136"><span class="single">Evening Psalms</span><strong><i>☾</i>136</strong></a>
+<a href="#first" aria-label="Old Testament 2 Kings 11:1-20a">Old Testament<strong>2 Kings 11:1-20a</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 7:10-24">New Testament<strong>1 Corinthians 7:10-24</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 6:19-24">Gospel<strong>Matthew 6:19-24</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 20</span></h2>
+
+<div class="text prayer"><p>Grant us, Lord, not to be anxious about earthly things, but to love things heavenly; and even now, while we are placed among things that are passing away, to hold fast to those that shall endure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>87, 90</h3>
-<p class="edition">World English Bible</p><h3>Psalm 87</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>87, 90</span><span><i>☾</i>136</span></span><span class="one">87, 90</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 87</h3>
 <p><b>1</b> His foundation is in the holy mountains.</p>
 <p><b>2</b> The LORD loves the gates of Zion more than all the dwellings of Jacob.</p>
 <p><b>3</b> Glorious things are spoken about you, city of God. Selah.</p>
@@ -51,13 +61,13 @@
 <p><b>14</b> Satisfy us in the morning with your loving kindness, that we may rejoice and be glad all our days.</p>
 <p><b>15</b> Make us glad for as many days as you have afflicted us, for as many years as we have seen evil.</p>
 <p><b>16</b> Let your work appear to your servants, your glory to their children.</p>
-<p><b>17</b> Let the favor of the Lord our God be on us. Establish the work of our hands for us. Yes, establish the work of our hands.</p>
+<p><b>17</b> Let the favor of the Lord our God be on us. Establish the work of our hands for us. Yes, establish the work of our hands.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>136</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>87, 90</span><span><i>☾</i>136</span></span><span class="one">136</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 136</h3><p><b>1</b> Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
 <p><b>2</b> Give thanks to the God of gods, for his loving kindness endures forever.</p>
 <p><b>3</b> Give thanks to the Lord of lords, for his loving kindness endures forever;</p>
 <p><b>4</b> to him who alone does great wonders, for his loving kindness endures forever;</p>
@@ -82,13 +92,13 @@
 <p><b>23</b> who remembered us in our low estate, for his loving kindness endures forever;</p>
 <p><b>24</b> and has delivered us from our adversaries, for his loving kindness endures forever;</p>
 <p><b>25</b> who gives food to every creature, for his loving kindness endures forever.</p>
-<p><b>26</b> Oh give thanks to the God of heaven, for his loving kindness endures forever.</p>
+<p><b>26</b> Oh give thanks to the God of heaven, for his loving kindness endures forever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>2 Kings 11:1-20a</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now when Athaliah the mother of Ahaziah saw that her son was dead, she arose and destroyed all the royal offspring.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">2 Kings 11:1-20a</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Kings 11:1-20a</h3><p><b>1</b> Now when Athaliah the mother of Ahaziah saw that her son was dead, she arose and destroyed all the royal offspring.</p>
 <p><b>2</b> But Jehosheba, the daughter of King Joram, sister of Ahaziah, took Joash the son of Ahaziah, and stole him away from among the king’s sons who were slain, even him and his nurse, and put them in the bedroom; and they hid him from Athaliah, so that he was not slain.</p>
 <p><b>3</b> He was with her hidden in the LORD’s house six years while Athaliah reigned over the land.</p>
 <p><b>4</b> In the seventh year Jehoiada sent and fetched the captains over hundreds of the Carites and of the guard, and brought them to him into the LORD’s house; and he made a covenant with them, and made a covenant with them in the LORD’s house, and showed them the king’s son.</p>
@@ -107,13 +117,13 @@
 <p><b>17</b> Jehoiada made a covenant between the LORD and the king and the people, that they should be the LORD’s people; also between the king and the people.</p>
 <p><b>18</b> All the people of the land went to the house of Baal, and broke it down. They broke his altars and his images in pieces thoroughly, and killed Mattan the priest of Baal before the altars. The priest appointed officers over the LORD’s house.</p>
 <p><b>19</b> He took the captains over hundreds, and the Carites, and the guard, and all the people of the land; and they brought down the king from the LORD’s house, and came by the way of the gate of the guard to the king’s house. He sat on the throne of the kings.</p>
-<p><b>20</b> So all the people of the land rejoiced, and the city was quiet. They had slain Athaliah with the sword at the king’s house.</p>
+<p><b>20</b> So all the people of the land rejoiced, and the city was quiet. They had slain Athaliah with the sword at the king’s house.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 7:10-24</h3>
-<p class="edition">World English Bible</p><p><b>10</b> But to the married I command—not I, but the Lord—that the wife not leave her husband</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 7:10-24</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 7:10-24</h3><p><b>10</b> But to the married I command—not I, but the Lord—that the wife not leave her husband</p>
 <p><b>11</b> (but if she departs, let her remain unmarried, or else be reconciled to her husband), and that the husband not leave his wife.</p>
 <p><b>12</b> But to the rest I—not the Lord—say, if any brother has an unbelieving wife, and she is content to live with him, let him not leave her.</p>
 <p><b>13</b> The woman who has an unbelieving husband, and he is content to live with her, let her not leave her husband.</p>
@@ -127,24 +137,60 @@
 <p><b>21</b> Were you called being a bondservant? Don’t let that bother you, but if you get an opportunity to become free, use it.</p>
 <p><b>22</b> For he who was called in the Lord being a bondservant is the Lord’s free man. Likewise he who was called being free is Christ’s bondservant.</p>
 <p><b>23</b> You were bought with a price. Don’t become bondservants of men.</p>
-<p><b>24</b> Brothers, let each man, in whatever condition he was called, stay in that condition with God.</p>
+<p><b>24</b> Brothers, let each man, in whatever condition he was called, stay in that condition with God.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 6:19-24</h3>
-<p class="edition">World English Bible</p><p><b>19</b> “Don’t lay up treasures for yourselves on the earth, where moth and rust consume, and where thieves break through and steal;</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 6:19-24</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 6:19-24</h3><p><b>19</b> “Don’t lay up treasures for yourselves on the earth, where moth and rust consume, and where thieves break through and steal;</p>
 <p><b>20</b> but lay up for yourselves treasures in heaven, where neither moth nor rust consume, and where thieves don’t break through and steal;</p>
 <p><b>21</b> for where your treasure is, there your heart will be also.</p>
 <p><b>22</b> “The lamp of the body is the eye. If therefore your eye is sound, your whole body will be full of light.</p>
 <p><b>23</b> But if your eye is evil, your whole body will be full of darkness. If therefore the light that is in you is darkness, how great is the darkness!</p>
-<p><b>24</b> “No one can serve two masters, for either he will hate the one and love the other, or else he will be devoted to one and despise the other. You can’t serve both God and Mammon.</p>
+<p><b>24</b> “No one can serve two masters, for either he will hate the one and love the other, or else he will be devoted to one and despise the other. You can’t serve both God and Mammon.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

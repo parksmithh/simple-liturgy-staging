@@ -7,26 +7,36 @@
   <title>Sunday, February 23, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-02-23">Sunday, February 23, 2025</time></h1>
-<p class="occasion">Week of 7 Epiphany · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O Lord, you have taught us that without love whatever we do is worth nothing; Send your Holy Spirit and pour into our hearts your greatest gift, which is love, the true bond of peace and of all virtue, without which whoever lives is accounted dead before you. Grant this for the sake of your only Son Jesus Christ, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>118</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>145</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 66:7-14</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 John 3:4-10</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 10:7-16</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2025-02-23">Feb 23, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 7 Epiphany · Y1</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 118"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>118</strong></a>
+<a href="#evening" aria-label="Evening Psalms 145"><span class="single">Evening Psalms</span><strong><i>☾</i>145</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 66:7-14">Old Testament<strong>Isaiah 66:7-14</strong></a>
+<a href="#second" aria-label="New Testament 1 John 3:4-10">New Testament<strong>1 John 3:4-10</strong></a>
+<a href="#gospel" aria-label="Gospel John 10:7-16">Gospel<strong>John 10:7-16</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Seventh Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>O Lord, you have taught us that without love whatever we do is worth nothing; Send your Holy Spirit and pour into our hearts your greatest gift, which is love, the true bond of peace and of all virtue, without which whoever lives is accounted dead before you. Grant this for the sake of your only Son Jesus Christ, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>118</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>118</span><span><i>☾</i>145</span></span><span class="one">118</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 118</h3><p><b>1</b> Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
 <p><b>2</b> Let Israel now say that his loving kindness endures forever.</p>
 <p><b>3</b> Let the house of Aaron now say that his loving kindness endures forever.</p>
 <p><b>4</b> Now let those who fear the LORD say that his loving kindness endures forever.</p>
@@ -54,13 +64,13 @@
 <p><b>26</b> Blessed is he who comes in the LORD’s name! We have blessed you out of the LORD’s house.</p>
 <p><b>27</b> The LORD is God, and he has given us light. Bind the sacrifice with cords, even to the horns of the altar.</p>
 <p><b>28</b> You are my God, and I will give thanks to you. You are my God, I will exalt you.</p>
-<p><b>29</b> Oh give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
+<p><b>29</b> Oh give thanks to the LORD, for he is good, for his loving kindness endures forever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>145</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I will exalt you, my God, the King. I will praise your name forever and ever.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>118</span><span><i>☾</i>145</span></span><span class="one">145</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 145</h3><p><b>1</b> I will exalt you, my God, the King. I will praise your name forever and ever.</p>
 <p><b>2</b> Every day I will praise you. I will extol your name forever and ever.</p>
 <p><b>3</b> Great is the LORD, and greatly to be praised! His greatness is unsearchable.</p>
 <p><b>4</b> One generation will commend your works to another, and will declare your mighty acts.</p>
@@ -80,38 +90,38 @@
 <p><b>18</b> The LORD is near to all those who call on him, to all who call on him in truth.</p>
 <p><b>19</b> He will fulfill the desire of those who fear him. He also will hear their cry, and will save them.</p>
 <p><b>20</b> The LORD preserves all those who love him, but he will destroy all the wicked.</p>
-<p><b>21</b> My mouth will speak the praise of the LORD. Let all flesh bless his holy name forever and ever.</p>
+<p><b>21</b> My mouth will speak the praise of the LORD. Let all flesh bless his holy name forever and ever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 66:7-14</h3>
-<p class="edition">World English Bible</p><p><b>7</b> “Before she travailed, she gave birth. Before her pain came, she delivered a son.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 66:7-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 66:7-14</h3><p><b>7</b> “Before she travailed, she gave birth. Before her pain came, she delivered a son.</p>
 <p><b>8</b> Who has heard of such a thing? Who has seen such things? Shall a land be born in one day? Shall a nation be born at once? For as soon as Zion travailed, she gave birth to her children.</p>
 <p><b>9</b> Shall I bring to the birth, and not cause to be delivered?” says the LORD. “Shall I who cause to give birth shut the womb?” says your God.</p>
 <p><b>10</b> “Rejoice with Jerusalem, and be glad for her, all you who love her. Rejoice for joy with her, all you who mourn over her;</p>
 <p><b>11</b> that you may nurse and be satisfied at the comforting breasts; that you may drink deeply, and be delighted with the abundance of her glory.”</p>
 <p><b>12</b> For the LORD says, “Behold, I will extend peace to her like a river, and the glory of the nations like an overflowing stream, and you will nurse. You will be carried on her side, and will be dandled on her knees.</p>
 <p><b>13</b> As one whom his mother comforts, so I will comfort you. You will be comforted in Jerusalem.”</p>
-<p><b>14</b> You will see it, and your heart shall rejoice, and your bones will flourish like the tender grass. The LORD’s hand will be known among his servants; and he will have indignation against his enemies.</p>
+<p><b>14</b> You will see it, and your heart shall rejoice, and your bones will flourish like the tender grass. The LORD’s hand will be known among his servants; and he will have indignation against his enemies.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 John 3:4-10</h3>
-<p class="edition">World English Bible</p><p><b>4</b> Everyone who sins also commits lawlessness. Sin is lawlessness.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 John 3:4-10</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 John 3:4-10</h3><p><b>4</b> Everyone who sins also commits lawlessness. Sin is lawlessness.</p>
 <p><b>5</b> You know that he was revealed to take away our sins, and no sin is in him.</p>
 <p><b>6</b> Whoever remains in him doesn’t sin. Whoever sins hasn’t seen him and doesn’t know him.</p>
 <p><b>7</b> Little children, let no one lead you astray. He who does righteousness is righteous, even as he is righteous.</p>
 <p><b>8</b> He who sins is of the devil, for the devil has been sinning from the beginning. To this end the Son of God was revealed: that he might destroy the works of the devil.</p>
 <p><b>9</b> Whoever is born of God doesn’t commit sin, because his seed remains in him, and he can’t sin, because he is born of God.</p>
-<p><b>10</b> In this the children of God are revealed, and the children of the devil. Whoever doesn’t do righteousness is not of God, neither is he who doesn’t love his brother.</p>
+<p><b>10</b> In this the children of God are revealed, and the children of the devil. Whoever doesn’t do righteousness is not of God, neither is he who doesn’t love his brother.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 10:7-16</h3>
-<p class="edition">World English Bible</p><p><b>7</b> Jesus therefore said to them again, “Most certainly, I tell you, I am the sheep’s door.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 10:7-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 10:7-16</h3><p><b>7</b> Jesus therefore said to them again, “Most certainly, I tell you, I am the sheep’s door.</p>
 <p><b>8</b> All who came before me are thieves and robbers, but the sheep didn’t listen to them.</p>
 <p><b>9</b> I am the door. If anyone enters in by me, he will be saved, and will go in and go out and will find pasture.</p>
 <p><b>10</b> The thief only comes to steal, kill, and destroy. I came that they may have life, and may have it abundantly.</p>
@@ -120,13 +130,49 @@
 <p><b>13</b> The hired hand flees because he is a hired hand and doesn’t care for the sheep.</p>
 <p><b>14</b> I am the good shepherd. I know my own, and I’m known by my own;</p>
 <p><b>15</b> even as the Father knows me, and I know the Father. I lay down my life for the sheep.</p>
-<p><b>16</b> I have other sheep which are not of this fold. I must bring them also, and they will hear my voice. They will become one flock with one shepherd.</p>
+<p><b>16</b> I have other sheep which are not of this fold. I must bring them also, and they will hear my voice. They will become one flock with one shepherd.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

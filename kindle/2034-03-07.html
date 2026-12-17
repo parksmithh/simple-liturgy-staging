@@ -7,26 +7,36 @@
   <title>Tuesday, March 7, 2034 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2034-03-07">Tuesday, March 7, 2034</time></h1>
-<p class="occasion">Week of 2 Lent · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, whose glory it is always to have mercy: Be gracious to all who have gone astray from your ways, and bring them again with penitent hearts and steadfast faith to embrace and hold fast the unchangeable truth of your Word, Jesus Christ your Son; who with you and the Holy Spirit lives and reigns, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>61, 62</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>68:1-20(21-23)24-36</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 42:1-17</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 5:1-8</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 3:19b-35</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2034-03-07">Mar 7, 2034</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 2 Lent · Y2</p>
+<img class="icon" src="lit-37-prayer.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 61, 62"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>61, 62</strong></a>
+<a href="#evening" aria-label="Evening Psalms 68:1-20(21-23)24-36"><span class="single">Evening Psalms</span><strong><i>☾</i>68:1-20(21-23)24-36</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 42:1-17">Old Testament<strong>Genesis 42:1-17</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 5:1-8">New Testament<strong>1 Corinthians 5:1-8</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 3:19b-35">Gospel<strong>Mark 3:19b-35</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Second Sunday in Lent</span></h2>
+
+<div class="text prayer"><p>O God, whose glory it is always to have mercy: Be gracious to all who have gone astray from your ways, and bring them again with penitent hearts and steadfast faith to embrace and hold fast the unchangeable truth of your Word, Jesus Christ your Son; who with you and the Holy Spirit lives and reigns, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>61, 62</h3>
-<p class="edition">World English Bible</p><h3>Psalm 61</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>61, 62</span><span><i>☾</i>68:1-20(21-23)24-36</span></span><span class="one">61, 62</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 61</h3>
 <p><b>1</b> Hear my cry, God. Listen to my prayer.</p>
 <p><b>2</b> From the end of the earth, I will call to you when my heart is overwhelmed. Lead me to the rock that is higher than I.</p>
 <p><b>3</b> For you have been a refuge for me, a strong tower from the enemy.</p>
@@ -47,13 +57,13 @@
 <p><b>9</b> Surely men of low degree are just a breath, and men of high degree are a lie. In the balances they will go up. They are together lighter than a breath.</p>
 <p><b>10</b> Don’t trust in oppression. Don’t become vain in robbery. If riches increase, don’t set your heart on them.</p>
 <p><b>11</b> God has spoken once; twice I have heard this, that power belongs to God.</p>
-<p><b>12</b> Also to you, Lord, belongs loving kindness, for you reward every man according to his work.</p>
+<p><b>12</b> Also to you, Lord, belongs loving kindness, for you reward every man according to his work.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>68:1-20(21-23)24-36</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Let God arise! Let his enemies be scattered! Let them who hate him also flee before him.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>61, 62</span><span><i>☾</i>68:1-20(21-23)24-36</span></span><span class="one">68:1-20(21-23)24-36</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 68:1-20(21-23)24-36</h3><p><b>1</b> Let God arise! Let his enemies be scattered! Let them who hate him also flee before him.</p>
 <p><b>2</b> As smoke is driven away, so drive them away. As wax melts before the fire, so let the wicked perish at the presence of God.</p>
 <p><b>3</b> But let the righteous be glad. Let them rejoice before God. Yes, let them rejoice with gladness.</p>
 <p><b>4</b> Sing to God! Sing praises to his name! Extol him who rides on the clouds: to the LORD, his name! Rejoice before him!</p>
@@ -87,13 +97,13 @@
 <p><b>32</b> Sing to God, you kingdoms of the earth! Sing praises to the Lord—Selah—</p>
 <p><b>33</b> to him who rides on the heaven of heavens, which are of old; behold, he utters his voice, a mighty voice.</p>
 <p><b>34</b> Ascribe strength to God! His excellency is over Israel, his strength is in the skies.</p>
-<p><b>35</b> You are awesome, God, in your sanctuaries. The God of Israel gives strength and power to his people. Praise be to God!</p>
+<p><b>35</b> You are awesome, God, in your sanctuaries. The God of Israel gives strength and power to his people. Praise be to God!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 42:1-17</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now Jacob saw that there was grain in Egypt, and Jacob said to his sons, “Why do you look at one another?”</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 42:1-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 42:1-17</h3><p><b>1</b> Now Jacob saw that there was grain in Egypt, and Jacob said to his sons, “Why do you look at one another?”</p>
 <p><b>2</b> He said, “Behold, I have heard that there is grain in Egypt. Go down there, and buy for us from there, so that we may live, and not die.”</p>
 <p><b>3</b> Joseph’s ten brothers went down to buy grain from Egypt.</p>
 <p><b>4</b> But Jacob didn’t send Benjamin, Joseph’s brother, with his brothers; for he said, “Lest perhaps harm happen to him.”</p>
@@ -109,26 +119,26 @@
 <p><b>14</b> Joseph said to them, “It is like I told you, saying, ‘You are spies!’</p>
 <p><b>15</b> By this you shall be tested. By the life of Pharaoh, you shall not go out from here, unless your youngest brother comes here.</p>
 <p><b>16</b> Send one of you, and let him get your brother, and you shall be bound, that your words may be tested, whether there is truth in you, or else by the life of Pharaoh surely you are spies.”</p>
-<p><b>17</b> He put them all together into custody for three days.</p>
+<p><b>17</b> He put them all together into custody for three days.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 5:1-8</h3>
-<p class="edition">World English Bible</p><p><b>1</b> It is actually reported that there is sexual immorality among you, and such sexual immorality as is not even named among the Gentiles, that one has his father’s wife.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 5:1-8</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 5:1-8</h3><p><b>1</b> It is actually reported that there is sexual immorality among you, and such sexual immorality as is not even named among the Gentiles, that one has his father’s wife.</p>
 <p><b>2</b> You are arrogant, and didn’t mourn instead, that he who had done this deed might be removed from among you.</p>
 <p><b>3</b> For I most certainly, as being absent in body but present in spirit, have already, as though I were present, judged him who has done this thing.</p>
 <p><b>4</b> In the name of our Lord Jesus Christ, when you are gathered together with my spirit with the power of our Lord Jesus Christ,</p>
 <p><b>5</b> you are to deliver such a one to Satan for the destruction of the flesh, that the spirit may be saved in the day of the Lord Jesus.</p>
 <p><b>6</b> Your boasting is not good. Don’t you know that a little yeast leavens the whole lump?</p>
 <p><b>7</b> Purge out the old yeast, that you may be a new lump, even as you are unleavened. For indeed Christ, our Passover, has been sacrificed in our place.</p>
-<p><b>8</b> Therefore let’s keep the feast, not with old yeast, neither with the yeast of malice and wickedness, but with the unleavened bread of sincerity and truth.</p>
+<p><b>8</b> Therefore let’s keep the feast, not with old yeast, neither with the yeast of malice and wickedness, but with the unleavened bread of sincerity and truth.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 3:19b-35</h3>
-<p class="edition">World English Bible</p><p><b>19</b> and Judas Iscariot, who also betrayed him. Then he came into a house.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 3:19b-35</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 3:19b-35</h3><p><b>19</b> and Judas Iscariot, who also betrayed him. Then he came into a house.</p>
 <p><b>20</b> The multitude came together again, so that they could not so much as eat bread.</p>
 <p><b>21</b> When his friends heard it, they went out to seize him; for they said, “He is insane.”</p>
 <p><b>22</b> The scribes who came down from Jerusalem said, “He has Beelzebul,” and, “By the prince of the demons he casts out the demons.”</p>
@@ -144,13 +154,49 @@
 <p><b>32</b> A multitude was sitting around him, and they told him, “Behold, your mother, your brothers, and your sisters are outside looking for you.”</p>
 <p><b>33</b> He answered them, “Who are my mother and my brothers?”</p>
 <p><b>34</b> Looking around at those who sat around him, he said, “Behold, my mother and my brothers!</p>
-<p><b>35</b> For whoever does the will of God is my brother, my sister, and mother.”</p>
+<p><b>35</b> For whoever does the will of God is my brother, my sister, and mother.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

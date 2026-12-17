@@ -7,26 +7,36 @@
   <title>Saturday, June 5, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-06-05">Saturday, June 5, 2032</time></h1>
-<p class="occasion">Week of Proper 4 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, your never-failing providence sets in order all things both in heaven and earth: Put away from us, we entreat you, all hurtful things, and give us those things which are profitable for us; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>55</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>138, 139:1-17(18-23)</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Eccles. 5:8-20</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Galatians 3:23-4:11</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 15:1-20</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2032-06-05">Jun 5, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 4 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 55"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>55</strong></a>
+<a href="#evening" aria-label="Evening Psalms 138, 139:1-17(18-23)"><span class="single">Evening Psalms</span><strong><i>☾</i>138, 139:1-17(18-23)</strong></a>
+<a href="#first" aria-label="Old Testament Eccles. 5:8-20">Old Testament<strong>Eccles. 5:8-20</strong></a>
+<a href="#second" aria-label="New Testament Galatians 3:23-4:11">New Testament<strong>Galatians 3:23-4:11</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 15:1-20">Gospel<strong>Matthew 15:1-20</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 4</span></h2>
+
+<div class="text prayer"><p>O God, your never-failing providence sets in order all things both in heaven and earth: Put away from us, we entreat you, all hurtful things, and give us those things which are profitable for us; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>55</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Listen to my prayer, God. Don’t hide yourself from my supplication.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>55</span><span><i>☾</i>138, 139:1-17(18-23)</span></span><span class="one">55</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 55</h3><p><b>1</b> Listen to my prayer, God. Don’t hide yourself from my supplication.</p>
 <p><b>2</b> Attend to me, and answer me. I am restless in my complaint, and moan</p>
 <p><b>3</b> because of the voice of the enemy, because of the oppression of the wicked. For they bring suffering on me. In anger they hold a grudge against me.</p>
 <p><b>4</b> My heart is severely pained within me. The terrors of death have fallen on me.</p>
@@ -48,13 +58,13 @@
 <p><b>20</b> He raises his hands against his friends. He has violated his covenant.</p>
 <p><b>21</b> His mouth was smooth as butter, but his heart was war. His words were softer than oil, yet they were drawn swords.</p>
 <p><b>22</b> Cast your burden on the LORD and he will sustain you. He will never allow the righteous to be moved.</p>
-<p><b>23</b> But you, God, will bring them down into the pit of destruction. Bloodthirsty and deceitful men shall not live out half their days, but I will trust in you.</p>
+<p><b>23</b> But you, God, will bring them down into the pit of destruction. Bloodthirsty and deceitful men shall not live out half their days, but I will trust in you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>138, 139:1-17(18-23)</h3>
-<p class="edition">World English Bible</p><h3>Psalm 138</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>55</span><span><i>☾</i>138, 139:1-17(18-23)</span></span><span class="one">138, 139:1-17(18-23)</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 138</h3>
 <p><b>1</b> I will give you thanks with my whole heart. Before the gods, I will sing praises to you.</p>
 <p><b>2</b> I will bow down toward your holy temple, and give thanks to your Name for your loving kindness and for your truth; for you have exalted your Name and your Word above all.</p>
 <p><b>3</b> In the day that I called, you answered me. You encouraged me with strength in my soul.</p>
@@ -86,13 +96,13 @@
 <p><b>20</b> For they speak against you wickedly. Your enemies take your name in vain.</p>
 <p><b>21</b> LORD, don’t I hate those who hate you? Am I not grieved with those who rise up against you?</p>
 <p><b>22</b> I hate them with perfect hatred. They have become my enemies.</p>
-<p><b>23</b> Search me, God, and know my heart. Try me, and know my thoughts.</p>
+<p><b>23</b> Search me, God, and know my heart. Try me, and know my thoughts.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Eccles. 5:8-20</h3>
-<p class="edition">World English Bible</p><p><b>8</b> If you see the oppression of the poor, and the violent taking away of justice and righteousness in a district, don’t marvel at the matter, for one official is eyed by a higher one, and there are officials over them.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Eccles. 5:8-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Eccles. 5:8-20</h3><p><b>8</b> If you see the oppression of the poor, and the violent taking away of justice and righteousness in a district, don’t marvel at the matter, for one official is eyed by a higher one, and there are officials over them.</p>
 <p><b>9</b> Moreover the profit of the earth is for all. The king profits from the field.</p>
 <p><b>10</b> He who loves silver shall not be satisfied with silver, nor he who loves abundance, with increase. This also is vanity.</p>
 <p><b>11</b> When goods increase, those who eat them are increased; and what advantage is there to its owner, except to feast on them with his eyes?</p>
@@ -104,13 +114,13 @@
 <p><b>17</b> All his days he also eats in darkness, he is frustrated, and has sickness and wrath.</p>
 <p><b>18</b> Behold, that which I have seen to be good and proper is for one to eat and to drink, and to enjoy good in all his labor, in which he labors under the sun, all the days of his life which God has given him; for this is his portion.</p>
 <p><b>19</b> Every man also to whom God has given riches and wealth, and has given him power to eat of it, and to take his portion, and to rejoice in his labor—this is the gift of God.</p>
-<p><b>20</b> For he shall not often reflect on the days of his life, because God occupies him with the joy of his heart.</p>
+<p><b>20</b> For he shall not often reflect on the days of his life, because God occupies him with the joy of his heart.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Galatians 3:23-4:11</h3>
-<p class="edition">World English Bible</p><h3>Galatians 3</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Galatians 3:23-4:11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Galatians 3:23-4:11</h3><h3>Galatians 3</h3>
 <p><b>23</b> But before faith came, we were kept in custody under the law, confined for the faith which should afterwards be revealed.</p>
 <p><b>24</b> So that the law has become our tutor to bring us to Christ, that we might be justified by faith.</p>
 <p><b>25</b> But now that faith has come, we are no longer under a tutor.</p>
@@ -129,13 +139,13 @@
 <p><b>8</b> However at that time, not knowing God, you were in bondage to those who by nature are not gods.</p>
 <p><b>9</b> But now that you have come to know God, or rather to be known by God, why do you turn back again to the weak and miserable elemental principles, to which you desire to be in bondage all over again?</p>
 <p><b>10</b> You observe days, months, seasons, and years.</p>
-<p><b>11</b> I am afraid for you, that I might have wasted my labor for you.</p>
+<p><b>11</b> I am afraid for you, that I might have wasted my labor for you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 15:1-20</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Then Pharisees and scribes came to Jesus from Jerusalem, saying,</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 15:1-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 15:1-20</h3><p><b>1</b> Then Pharisees and scribes came to Jesus from Jerusalem, saying,</p>
 <p><b>2</b> “Why do your disciples disobey the tradition of the elders? For they don’t wash their hands when they eat bread.”</p>
 <p><b>3</b> He answered them, “Why do you also disobey the commandment of God because of your tradition?</p>
 <p><b>4</b> For God commanded, ‘Honor your father and your mother,’ and, ‘He who speaks evil of father or mother, let him be put to death.’</p>
@@ -154,13 +164,49 @@
 <p><b>17</b> Don’t you understand that whatever goes into the mouth passes into the belly and then out of the body?</p>
 <p><b>18</b> But the things which proceed out of the mouth come out of the heart, and they defile the man.</p>
 <p><b>19</b> For out of the heart come evil thoughts, murders, adulteries, sexual sins, thefts, false testimony, and blasphemies.</p>
-<p><b>20</b> These are the things which defile the man; but to eat with unwashed hands doesn’t defile the man.”</p>
+<p><b>20</b> These are the things which defile the man; but to eat with unwashed hands doesn’t defile the man.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

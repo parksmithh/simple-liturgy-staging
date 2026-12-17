@@ -7,26 +7,36 @@
   <title>Wednesday, April 16, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-04-16">Wednesday, April 16, 2036</time></h1>
-<p class="occasion">Easter Week · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, whose blessed Son made himself known to his disciples in the breaking of bread: Open the eyes of our faith, that we may behold him in all his redeeming work; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>97, 99</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>115</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Exodus 12:40-51</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 15:(29)30-41</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 28:1-16</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2036-04-16">Apr 16, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Easter Week · Y2</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 97, 99"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>97, 99</strong></a>
+<a href="#evening" aria-label="Evening Psalms 115"><span class="single">Evening Psalms</span><strong><i>☾</i>115</strong></a>
+<a href="#first" aria-label="Old Testament Exodus 12:40-51">Old Testament<strong>Exodus 12:40-51</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 15:(29)30-41">New Testament<strong>1 Corinthians 15:(29)30-41</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 28:1-16">Gospel<strong>Matthew 28:1-16</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Wednesday in Easter Week</span></h2>
+
+<div class="text prayer"><p>O God, whose blessed Son made himself known to his disciples in the breaking of bread: Open the eyes of our faith, that we may behold him in all his redeeming work; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>97, 99</h3>
-<p class="edition">World English Bible</p><h3>Psalm 97</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>97, 99</span><span><i>☾</i>115</span></span><span class="one">97, 99</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 97</h3>
 <p><b>1</b> The LORD reigns! Let the earth rejoice! Let the multitude of islands be glad!</p>
 <p><b>2</b> Clouds and darkness are around him. Righteousness and justice are the foundation of his throne.</p>
 <p><b>3</b> A fire goes before him, and burns up his adversaries on every side.</p>
@@ -48,13 +58,13 @@
 <p><b>6</b> Moses and Aaron were among his priests, Samuel was among those who call on his name. They called on the LORD, and he answered them.</p>
 <p><b>7</b> He spoke to them in the pillar of cloud. They kept his testimonies, the statute that he gave them.</p>
 <p><b>8</b> You answered them, LORD our God. You are a God who forgave them, although you took vengeance for their doings.</p>
-<p><b>9</b> Exalt the LORD, our God. Worship at his holy hill, for the LORD, our God, is holy!</p>
+<p><b>9</b> Exalt the LORD, our God. Worship at his holy hill, for the LORD, our God, is holy!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>115</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Not to us, LORD, not to us, but to your name give glory, for your loving kindness, and for your truth’s sake.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>97, 99</span><span><i>☾</i>115</span></span><span class="one">115</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 115</h3><p><b>1</b> Not to us, LORD, not to us, but to your name give glory, for your loving kindness, and for your truth’s sake.</p>
 <p><b>2</b> Why should the nations say, “Where is their God, now?”</p>
 <p><b>3</b> But our God is in the heavens. He does whatever he pleases.</p>
 <p><b>4</b> Their idols are silver and gold, the work of men’s hands.</p>
@@ -71,13 +81,13 @@
 <p><b>15</b> Blessed are you by the LORD, who made heaven and earth.</p>
 <p><b>16</b> The heavens are the LORD’s heavens, but he has given the earth to the children of men.</p>
 <p><b>17</b> The dead don’t praise the LORD, nor any who go down into silence,</p>
-<p><b>18</b> but we will bless the LORD, from this time forward and forever more. Praise the LORD!</p>
+<p><b>18</b> but we will bless the LORD, from this time forward and forever more. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Exodus 12:40-51</h3>
-<p class="edition">World English Bible</p><p><b>40</b> Now the time that the children of Israel lived in Egypt was four hundred thirty years.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Exodus 12:40-51</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Exodus 12:40-51</h3><p><b>40</b> Now the time that the children of Israel lived in Egypt was four hundred thirty years.</p>
 <p><b>41</b> At the end of four hundred thirty years, to the day, all of the LORD’s armies went out from the land of Egypt.</p>
 <p><b>42</b> It is a night to be much observed to the LORD for bringing them out from the land of Egypt. This is that night of the LORD, to be much observed by all the children of Israel throughout their generations.</p>
 <p><b>43</b> The LORD said to Moses and Aaron, “This is the ordinance of the Passover. No foreigner shall eat of it,</p>
@@ -88,13 +98,13 @@
 <p><b>48</b> When a stranger lives as a foreigner with you, and would like to keep the Passover to the LORD, let all his males be circumcised, and then let him come near and keep it. He shall be as one who is born in the land; but no uncircumcised person shall eat of it.</p>
 <p><b>49</b> One law shall be to him who is born at home, and to the stranger who lives as a foreigner among you.”</p>
 <p><b>50</b> All the children of Israel did so. As the LORD commanded Moses and Aaron, so they did.</p>
-<p><b>51</b> That same day, the LORD brought the children of Israel out of the land of Egypt by their armies.</p>
+<p><b>51</b> That same day, the LORD brought the children of Israel out of the land of Egypt by their armies.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 15:(29)30-41</h3>
-<p class="edition">World English Bible</p><p><b>29</b> Or else what will they do who are baptized for the dead? If the dead aren’t raised at all, why then are they baptized for the dead?</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 15:(29)30-41</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 15:(29)30-41</h3><p><b>29</b> Or else what will they do who are baptized for the dead? If the dead aren’t raised at all, why then are they baptized for the dead?</p>
 <p><b>30</b> Why do we also stand in jeopardy every hour?</p>
 <p><b>31</b> I affirm, by the boasting in you which I have in Christ Jesus our Lord, I die daily.</p>
 <p><b>32</b> If I fought with animals at Ephesus for human purposes, what does it profit me? If the dead are not raised, then “let’s eat and drink, for tomorrow we die.”</p>
@@ -106,13 +116,13 @@
 <p><b>38</b> But God gives it a body even as it pleased him, and to each seed a body of its own.</p>
 <p><b>39</b> All flesh is not the same flesh, but there is one flesh of men, another flesh of animals, another of fish, and another of birds.</p>
 <p><b>40</b> There are also celestial bodies and terrestrial bodies; but the glory of the celestial differs from that of the terrestrial.</p>
-<p><b>41</b> There is one glory of the sun, another glory of the moon, and another glory of the stars; for one star differs from another star in glory.</p>
+<p><b>41</b> There is one glory of the sun, another glory of the moon, and another glory of the stars; for one star differs from another star in glory.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 28:1-16</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now after the Sabbath, as it began to dawn on the first day of the week, Mary Magdalene and the other Mary came to see the tomb.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 28:1-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 28:1-16</h3><p><b>1</b> Now after the Sabbath, as it began to dawn on the first day of the week, Mary Magdalene and the other Mary came to see the tomb.</p>
 <p><b>2</b> Behold, there was a great earthquake, for an angel of the Lord descended from the sky and came and rolled away the stone from the door and sat on it.</p>
 <p><b>3</b> His appearance was like lightning, and his clothing white as snow.</p>
 <p><b>4</b> For fear of him, the guards shook, and became like dead men.</p>
@@ -127,13 +137,49 @@
 <p><b>13</b> saying, “Say that his disciples came by night and stole him away while we slept.</p>
 <p><b>14</b> If this comes to the governor’s ears, we will persuade him and make you free of worry.”</p>
 <p><b>15</b> So they took the money and did as they were told. This saying was spread abroad among the Jews, and continues until today.</p>
-<p><b>16</b> But the eleven disciples went into Galilee, to the mountain where Jesus had sent them.</p>
+<p><b>16</b> But the eleven disciples went into Galilee, to the mountain where Jesus had sent them.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

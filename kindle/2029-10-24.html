@@ -7,26 +7,36 @@
   <title>Wednesday, October 24, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-10-24">Wednesday, October 24, 2029</time></h1>
-<p class="occasion">Week of Proper 24 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, in Christ you have revealed your glory among the nations: Preserve the works of your mercy, that your Church throughout the world may persevere with steadfast faith in the confession of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>38</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>119:25-48</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Lamentations 2:8-15</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 15:51-58</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 12:1-14</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2029-10-24">Oct 24, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 24 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 38"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>38</strong></a>
+<a href="#evening" aria-label="Evening Psalms 119:25-48"><span class="single">Evening Psalms</span><strong><i>☾</i>119:25-48</strong></a>
+<a href="#first" aria-label="Old Testament Lamentations 2:8-15">Old Testament<strong>Lamentations 2:8-15</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 15:51-58">New Testament<strong>1 Corinthians 15:51-58</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 12:1-14">Gospel<strong>Matthew 12:1-14</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 24</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, in Christ you have revealed your glory among the nations: Preserve the works of your mercy, that your Church throughout the world may persevere with steadfast faith in the confession of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>38</h3>
-<p class="edition">World English Bible</p><p><b>1</b> LORD, don’t rebuke me in your wrath, neither chasten me in your hot displeasure.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>38</span><span><i>☾</i>119:25-48</span></span><span class="one">38</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 38</h3><p><b>1</b> LORD, don’t rebuke me in your wrath, neither chasten me in your hot displeasure.</p>
 <p><b>2</b> For your arrows have pierced me, your hand presses hard on me.</p>
 <p><b>3</b> There is no soundness in my flesh because of your indignation, neither is there any health in my bones because of my sin.</p>
 <p><b>4</b> For my iniquities have gone over my head. As a heavy burden, they are too heavy for me.</p>
@@ -47,13 +57,13 @@
 <p><b>19</b> But my enemies are vigorous and many. Those who hate me without reason are numerous.</p>
 <p><b>20</b> They who give evil for good are also adversaries to me, because I follow what is good.</p>
 <p><b>21</b> Don’t forsake me, LORD. My God, don’t be far from me.</p>
-<p><b>22</b> Hurry to help me, Lord, my salvation.</p>
+<p><b>22</b> Hurry to help me, Lord, my salvation.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>119:25-48</h3>
-<p class="edition">World English Bible</p><p><b>25</b> My soul is laid low in the dust. Revive me according to your word!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>38</span><span><i>☾</i>119:25-48</span></span><span class="one">119:25-48</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:25-48</h3><p><b>25</b> My soul is laid low in the dust. Revive me according to your word!</p>
 <p><b>26</b> I declared my ways, and you answered me. Teach me your statutes.</p>
 <p><b>27</b> Let me understand the teaching of your precepts! Then I will meditate on your wondrous works.</p>
 <p><b>28</b> My soul is weary with sorrow; strengthen me according to your word.</p>
@@ -76,39 +86,39 @@
 <p><b>45</b> I will walk in liberty, for I have sought your precepts.</p>
 <p><b>46</b> I will also speak of your statutes before kings, and will not be disappointed.</p>
 <p><b>47</b> I will delight myself in your commandments, because I love them.</p>
-<p><b>48</b> I reach out my hands for your commandments, which I love. I will meditate on your statutes.</p>
+<p><b>48</b> I reach out my hands for your commandments, which I love. I will meditate on your statutes.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Lamentations 2:8-15</h3>
-<p class="edition">World English Bible</p><p><b>8</b> The LORD has purposed to destroy the wall of the daughter of Zion. He has stretched out the line. He has not withdrawn his hand from destroying; He has made the rampart and wall lament. They languish together.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Lamentations 2:8-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Lamentations 2:8-15</h3><p><b>8</b> The LORD has purposed to destroy the wall of the daughter of Zion. He has stretched out the line. He has not withdrawn his hand from destroying; He has made the rampart and wall lament. They languish together.</p>
 <p><b>9</b> Her gates have sunk into the ground. He has destroyed and broken her bars. Her king and her princes are among the nations where the law is not. Yes, her prophets find no vision from the LORD.</p>
 <p><b>10</b> The elders of the daughter of Zion sit on the ground. They keep silence. They have cast up dust on their heads. They have clothed themselves with sackcloth. The virgins of Jerusalem hang down their heads to the ground.</p>
 <p><b>11</b> My eyes fail with tears. My heart is troubled. My bile is poured on the earth, because of the destruction of the daughter of my people, because the young children and the infants swoon in the streets of the city.</p>
 <p><b>12</b> They ask their mothers, “Where is grain and wine?” when they swoon as the wounded in the streets of the city, when their soul is poured out into their mothers’ bosom.</p>
 <p><b>13</b> What shall I testify to you? What shall I liken to you, daughter of Jerusalem? What shall I compare to you, that I may comfort you, virgin daughter of Zion? For your breach is as big as the sea. Who can heal you?</p>
 <p><b>14</b> Your prophets have seen false and foolish visions for you. They have not uncovered your iniquity, to reverse your captivity, but have seen for you false revelations and causes of banishment.</p>
-<p><b>15</b> All that pass by clap their hands at you. They hiss and wag their head at the daughter of Jerusalem, saying, “Is this the city that men called ‘The perfection of beauty, the joy of the whole earth’?”</p>
+<p><b>15</b> All that pass by clap their hands at you. They hiss and wag their head at the daughter of Jerusalem, saying, “Is this the city that men called ‘The perfection of beauty, the joy of the whole earth’?”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 15:51-58</h3>
-<p class="edition">World English Bible</p><p><b>51</b> Behold, I tell you a mystery. We will not all sleep, but we will all be changed,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 15:51-58</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 15:51-58</h3><p><b>51</b> Behold, I tell you a mystery. We will not all sleep, but we will all be changed,</p>
 <p><b>52</b> in a moment, in the twinkling of an eye, at the last trumpet. For the trumpet will sound and the dead will be raised incorruptible, and we will be changed.</p>
 <p><b>53</b> For this perishable body must become imperishable, and this mortal must put on immortality.</p>
 <p><b>54</b> But when this perishable body will have become imperishable, and this mortal will have put on immortality, then what is written will happen: “Death is swallowed up in victory.”</p>
 <p><b>55</b> “Death, where is your sting? Hades, where is your victory?”</p>
 <p><b>56</b> The sting of death is sin, and the power of sin is the law.</p>
 <p><b>57</b> But thanks be to God, who gives us the victory through our Lord Jesus Christ.</p>
-<p><b>58</b> Therefore, my beloved brothers, be steadfast, immovable, always abounding in the Lord’s work, because you know that your labor is not in vain in the Lord.</p>
+<p><b>58</b> Therefore, my beloved brothers, be steadfast, immovable, always abounding in the Lord’s work, because you know that your labor is not in vain in the Lord.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 12:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> At that time, Jesus went on the Sabbath day through the grain fields. His disciples were hungry and began to pluck heads of grain and to eat.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 12:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 12:1-14</h3><p><b>1</b> At that time, Jesus went on the Sabbath day through the grain fields. His disciples were hungry and began to pluck heads of grain and to eat.</p>
 <p><b>2</b> But the Pharisees, when they saw it, said to him, “Behold, your disciples do what is not lawful to do on the Sabbath.”</p>
 <p><b>3</b> But he said to them, “Haven’t you read what David did when he was hungry, and those who were with him:</p>
 <p><b>4</b> how he entered into God’s house and ate the show bread, which was not lawful for him to eat, nor for those who were with him, but only for the priests?</p>
@@ -121,13 +131,49 @@
 <p><b>11</b> He said to them, “What man is there among you who has one sheep, and if this one falls into a pit on the Sabbath day, won’t he grab on to it and lift it out?</p>
 <p><b>12</b> Of how much more value then is a man than a sheep! Therefore it is lawful to do good on the Sabbath day.”</p>
 <p><b>13</b> Then he told the man, “Stretch out your hand.” He stretched it out; and it was restored whole, just like the other.</p>
-<p><b>14</b> But the Pharisees went out and conspired against him, how they might destroy him.</p>
+<p><b>14</b> But the Pharisees went out and conspired against him, how they might destroy him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

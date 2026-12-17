@@ -7,26 +7,36 @@
   <title>Thursday, February 21, 2036 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2036-02-21">Thursday, February 21, 2036</time></h1>
-<p class="occasion">Week of 6 Epiphany · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>O God, the strength of all who put their trust in you: Mercifully accept our prayers; and because in our weakness we can do nothing good without you, give us the help of your grace, that in keeping your commandments we may please you both in will and deed; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>105:1-22</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>105:23-45</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 32:3-21</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 John 2:18-29</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 10:19-30</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2036-02-21">Feb 21, 2036</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 6 Epiphany · Y2</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 105:1-22"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>105:1-22</strong></a>
+<a href="#evening" aria-label="Evening Psalms 105:23-45"><span class="single">Evening Psalms</span><strong><i>☾</i>105:23-45</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 32:3-21">Old Testament<strong>Genesis 32:3-21</strong></a>
+<a href="#second" aria-label="New Testament 1 John 2:18-29">New Testament<strong>1 John 2:18-29</strong></a>
+<a href="#gospel" aria-label="Gospel John 10:19-30">Gospel<strong>John 10:19-30</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Sixth Sunday after the Epiphany</span></h2>
+
+<div class="text prayer"><p>O God, the strength of all who put their trust in you: Mercifully accept our prayers; and because in our weakness we can do nothing good without you, give us the help of your grace, that in keeping your commandments we may please you both in will and deed; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>105:1-22</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Give thanks to the LORD! Call on his name! Make his doings known among the peoples.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>105:1-22</span><span><i>☾</i>105:23-45</span></span><span class="one">105:1-22</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 105:1-22</h3><p><b>1</b> Give thanks to the LORD! Call on his name! Make his doings known among the peoples.</p>
 <p><b>2</b> Sing to him, sing praises to him! Tell of all his marvelous works.</p>
 <p><b>3</b> Glory in his holy name. Let the heart of those who seek the LORD rejoice.</p>
 <p><b>4</b> Seek the LORD and his strength. Seek his face forever more.</p>
@@ -47,13 +57,13 @@
 <p><b>19</b> until the time that his word happened, and the LORD’s word proved him true.</p>
 <p><b>20</b> The king sent and freed him, even the ruler of peoples, and let him go free.</p>
 <p><b>21</b> He made him lord of his house, and ruler of all of his possessions,</p>
-<p><b>22</b> to discipline his princes at his pleasure, and to teach his elders wisdom.</p>
+<p><b>22</b> to discipline his princes at his pleasure, and to teach his elders wisdom.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>105:23-45</h3>
-<p class="edition">World English Bible</p><p><b>23</b> Israel also came into Egypt. Jacob lived in the land of Ham.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>105:1-22</span><span><i>☾</i>105:23-45</span></span><span class="one">105:23-45</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 105:23-45</h3><p><b>23</b> Israel also came into Egypt. Jacob lived in the land of Ham.</p>
 <p><b>24</b> He increased his people greatly, and made them stronger than their adversaries.</p>
 <p><b>25</b> He turned their heart to hate his people, to conspire against his servants.</p>
 <p><b>26</b> He sent Moses, his servant, and Aaron, whom he had chosen.</p>
@@ -75,13 +85,13 @@
 <p><b>42</b> For he remembered his holy word, and Abraham, his servant.</p>
 <p><b>43</b> He brought his people out with joy, his chosen with singing.</p>
 <p><b>44</b> He gave them the lands of the nations. They took the labor of the peoples in possession,</p>
-<p><b>45</b> that they might keep his statutes, and observe his laws. Praise the LORD!</p>
+<p><b>45</b> that they might keep his statutes, and observe his laws. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 32:3-21</h3>
-<p class="edition">World English Bible</p><p><b>3</b> Jacob sent messengers in front of him to Esau, his brother, to the land of Seir, the field of Edom.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 32:3-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 32:3-21</h3><p><b>3</b> Jacob sent messengers in front of him to Esau, his brother, to the land of Seir, the field of Edom.</p>
 <p><b>4</b> He commanded them, saying, “This is what you shall tell my lord, Esau: ‘This is what your servant, Jacob, says. I have lived as a foreigner with Laban, and stayed until now.</p>
 <p><b>5</b> I have cattle, donkeys, flocks, male servants, and female servants. I have sent to tell my lord, that I may find favor in your sight.’”</p>
 <p><b>6</b> The messengers returned to Jacob, saying, “We came to your brother Esau. He is coming to meet you, and four hundred men are with him.”</p>
@@ -99,13 +109,13 @@
 <p><b>18</b> Then you shall say, ‘They are your servant, Jacob’s. It is a present sent to my lord, Esau. Behold, he also is behind us.’”</p>
 <p><b>19</b> He commanded also the second, and the third, and all that followed the herds, saying, “This is how you shall speak to Esau, when you find him.</p>
 <p><b>20</b> You shall say, ‘Not only that, but behold, your servant, Jacob, is behind us.’” For, he said, “I will appease him with the present that goes before me, and afterward I will see his face. Perhaps he will accept me.”</p>
-<p><b>21</b> So the present passed over before him, and he himself stayed that night in the camp.</p>
+<p><b>21</b> So the present passed over before him, and he himself stayed that night in the camp.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 John 2:18-29</h3>
-<p class="edition">World English Bible</p><p><b>18</b> Little children, these are the end times, and as you heard that the Antichrist is coming, even now many antichrists have arisen. By this we know that it is the final hour.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 John 2:18-29</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 John 2:18-29</h3><p><b>18</b> Little children, these are the end times, and as you heard that the Antichrist is coming, even now many antichrists have arisen. By this we know that it is the final hour.</p>
 <p><b>19</b> They went out from us, but they didn’t belong to us; for if they had belonged to us, they would have continued with us. But they left, that they might be revealed that none of them belong to us.</p>
 <p><b>20</b> You have an anointing from the Holy One, and you all have knowledge.</p>
 <p><b>21</b> I have not written to you because you don’t know the truth, but because you know it, and because no lie is of the truth.</p>
@@ -116,13 +126,13 @@
 <p><b>26</b> These things I have written to you concerning those who would lead you astray.</p>
 <p><b>27</b> As for you, the anointing which you received from him remains in you, and you don’t need for anyone to teach you. But as his anointing teaches you concerning all things, and is true, and is no lie, and even as it taught you, you will remain in him.</p>
 <p><b>28</b> Now, little children, remain in him, that when he appears, we may have boldness and not be ashamed before him at his coming.</p>
-<p><b>29</b> If you know that he is righteous, you know that everyone who practices righteousness has been born of him.</p>
+<p><b>29</b> If you know that he is righteous, you know that everyone who practices righteousness has been born of him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 10:19-30</h3>
-<p class="edition">World English Bible</p><p><b>19</b> Therefore a division arose again among the Jews because of these words.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 10:19-30</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 10:19-30</h3><p><b>19</b> Therefore a division arose again among the Jews because of these words.</p>
 <p><b>20</b> Many of them said, “He has a demon and is insane! Why do you listen to him?”</p>
 <p><b>21</b> Others said, “These are not the sayings of one possessed by a demon. It isn’t possible for a demon to open the eyes of the blind, is it?”</p>
 <p><b>22</b> It was the Feast of the Dedication at Jerusalem.</p>
@@ -133,13 +143,49 @@
 <p><b>27</b> My sheep hear my voice, and I know them, and they follow me.</p>
 <p><b>28</b> I give eternal life to them. They will never perish, and no one will snatch them out of my hand.</p>
 <p><b>29</b> My Father who has given them to me is greater than all. No one is able to snatch them out of my Father’s hand.</p>
-<p><b>30</b> I and the Father are one.”</p>
+<p><b>30</b> I and the Father are one.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

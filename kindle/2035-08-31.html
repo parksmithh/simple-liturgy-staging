@@ -7,26 +7,36 @@
   <title>Friday, August 31, 2035 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2035-08-31">Friday, August 31, 2035</time></h1>
-<p class="occasion">Week of Proper 16 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Grant, O merciful God, that your Church, being gathered together in unity by your Holy Spirit, may show forth your power among all peoples, to the glory of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>16, 17</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>22</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Kings 5:1-6:1, 7</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 28:1-16</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 14:27-42</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2035-08-31">Aug 31, 2035</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 16 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 16, 17"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>16, 17</strong></a>
+<a href="#evening" aria-label="Evening Psalms 22"><span class="single">Evening Psalms</span><strong><i>☾</i>22</strong></a>
+<a href="#first" aria-label="Old Testament 1 Kings 5:1-6:1, 7">Old Testament<strong>1 Kings 5:1-6:1, 7</strong></a>
+<a href="#second" aria-label="New Testament Acts 28:1-16">New Testament<strong>Acts 28:1-16</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 14:27-42">Gospel<strong>Mark 14:27-42</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 16</span></h2>
+
+<div class="text prayer"><p>Grant, O merciful God, that your Church, being gathered together in unity by your Holy Spirit, may show forth your power among all peoples, to the glory of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>16, 17</h3>
-<p class="edition">World English Bible</p><h3>Psalm 16</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>16, 17</span><span><i>☾</i>22</span></span><span class="one">16, 17</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 16</h3>
 <p><b>1</b> Preserve me, God, for I take refuge in you.</p>
 <p><b>2</b> My soul, you have said to the LORD, “You are my Lord. Apart from you I have no good thing.”</p>
 <p><b>3</b> As for the saints who are on the earth, they are the excellent ones in whom is all my delight.</p>
@@ -53,13 +63,13 @@
 <p><b>12</b> He is like a lion that is greedy of his prey, as it were a young lion lurking in secret places.</p>
 <p><b>13</b> Arise, LORD, confront him. Cast him down. Deliver my soul from the wicked by your sword,</p>
 <p><b>14</b> from men by your hand, LORD, from men of the world, whose portion is in this life. You fill the belly of your cherished ones. Your sons have plenty, and they store up wealth for their children.</p>
-<p><b>15</b> As for me, I shall see your face in righteousness. I shall be satisfied, when I awake, with seeing your form.</p>
+<p><b>15</b> As for me, I shall see your face in righteousness. I shall be satisfied, when I awake, with seeing your form.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>22</h3>
-<p class="edition">World English Bible</p><p><b>1</b> My God, my God, why have you forsaken me? Why are you so far from helping me, and from the words of my groaning?</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>16, 17</span><span><i>☾</i>22</span></span><span class="one">22</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 22</h3><p><b>1</b> My God, my God, why have you forsaken me? Why are you so far from helping me, and from the words of my groaning?</p>
 <p><b>2</b> My God, I cry in the daytime, but you don’t answer; in the night season, and am not silent.</p>
 <p><b>3</b> But you are holy, you who inhabit the praises of Israel.</p>
 <p><b>4</b> Our fathers trusted in you. They trusted, and you delivered them.</p>
@@ -89,13 +99,13 @@
 <p><b>28</b> For the kingdom is the LORD’s. He is the ruler over the nations.</p>
 <p><b>29</b> All the rich ones of the earth shall eat and worship. All those who go down to the dust shall bow before him, even he who can’t keep his soul alive.</p>
 <p><b>30</b> Posterity shall serve him. Future generations shall be told about the Lord.</p>
-<p><b>31</b> They shall come and shall declare his righteousness to a people that shall be born, for he has done it.</p>
+<p><b>31</b> They shall come and shall declare his righteousness to a people that shall be born, for he has done it.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Kings 5:1-6:1, 7</h3>
-<p class="edition">World English Bible</p><h3>1 Kings 5</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Kings 5:1-6:1, 7</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Kings 5:1-6:1, 7</h3><h3>1 Kings 5</h3>
 <p><b>1</b> Hiram king of Tyre sent his servants to Solomon, for he had heard that they had anointed him king in the place of his father, and Hiram had always loved David.</p>
 <p><b>2</b> Solomon sent to Hiram, saying,</p>
 <p><b>3</b> “You know that David my father could not build a house for the name of the LORD his God because of the wars which were around him on every side, until the LORD put his enemies under the soles of his feet.</p>
@@ -116,13 +126,13 @@
 <p><b>18</b> Solomon’s builders and Hiram’s builders and the Gebalites cut them, and prepared the timber and the stones to build the house.</p>
 <h3>1 Kings 6</h3>
 <p><b>1</b> In the four hundred and eightieth year after the children of Israel had come out of the land of Egypt, in the fourth year of Solomon’s reign over Israel, in the month Ziv, which is the second month, he began to build the LORD’s house.</p>
-<p><b>7</b> The house, when it was under construction, was built of stone prepared at the quarry; and no hammer or ax or any tool of iron was heard in the house while it was under construction.</p>
+<p><b>7</b> The house, when it was under construction, was built of stone prepared at the quarry; and no hammer or ax or any tool of iron was heard in the house while it was under construction.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 28:1-16</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When we had escaped, then they learned that the island was called Malta.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 28:1-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 28:1-16</h3><p><b>1</b> When we had escaped, then they learned that the island was called Malta.</p>
 <p><b>2</b> The natives showed us uncommon kindness; for they kindled a fire and received us all, because of the present rain and because of the cold.</p>
 <p><b>3</b> But when Paul had gathered a bundle of sticks and laid them on the fire, a viper came out because of the heat and fastened on his hand.</p>
 <p><b>4</b> When the natives saw the creature hanging from his hand, they said to one another, “No doubt this man is a murderer, whom, though he has escaped from the sea, yet Justice has not allowed to live.”</p>
@@ -137,13 +147,13 @@
 <p><b>13</b> From there we circled around and arrived at Rhegium. After one day, a south wind sprang up, and on the second day we came to Puteoli,</p>
 <p><b>14</b> where we found brothers, and were entreated to stay with them for seven days. So we came to Rome.</p>
 <p><b>15</b> From there the brothers, when they heard of us, came to meet us as far as The Market of Appius and The Three Taverns. When Paul saw them, he thanked God and took courage.</p>
-<p><b>16</b> When we entered into Rome, the centurion delivered the prisoners to the captain of the guard, but Paul was allowed to stay by himself with the soldier who guarded him.</p>
+<p><b>16</b> When we entered into Rome, the centurion delivered the prisoners to the captain of the guard, but Paul was allowed to stay by himself with the soldier who guarded him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 14:27-42</h3>
-<p class="edition">World English Bible</p><p><b>27</b> Jesus said to them, “All of you will be made to stumble because of me tonight, for it is written, ‘I will strike the shepherd, and the sheep will be scattered.’</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 14:27-42</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 14:27-42</h3><p><b>27</b> Jesus said to them, “All of you will be made to stumble because of me tonight, for it is written, ‘I will strike the shepherd, and the sheep will be scattered.’</p>
 <p><b>28</b> However, after I am raised up, I will go before you into Galilee.”</p>
 <p><b>29</b> But Peter said to him, “Although all will be offended, yet I will not.”</p>
 <p><b>30</b> Jesus said to him, “Most certainly I tell you that you today, even this night, before the rooster crows twice, you will deny me three times.”</p>
@@ -158,13 +168,49 @@
 <p><b>39</b> Again he went away and prayed, saying the same words.</p>
 <p><b>40</b> Again he returned and found them sleeping, for their eyes were very heavy; and they didn’t know what to answer him.</p>
 <p><b>41</b> He came the third time and said to them, “Sleep on now, and take your rest. It is enough. The hour has come. Behold, the Son of Man is betrayed into the hands of sinners.</p>
-<p><b>42</b> Arise! Let’s get going. Behold, he who betrays me is at hand.”</p>
+<p><b>42</b> Arise! Let’s get going. Behold, he who betrays me is at hand.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

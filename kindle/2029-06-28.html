@@ -7,26 +7,36 @@
   <title>Thursday, June 28, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-06-28">Thursday, June 28, 2029</time></h1>
-<p class="occasion">Week of Proper 7 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O Lord, make us have perpetual love and reverence for your holy Name, for you never fail to help and govern those whom you have set upon the sure foundation of your loving-kindness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>105:1-22</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>105:23-45</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Samuel 8:1-22</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 6:15-7:16</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 22:24-30</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2029-06-28">Jun 28, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 7 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 105:1-22"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>105:1-22</strong></a>
+<a href="#evening" aria-label="Evening Psalms 105:23-45"><span class="single">Evening Psalms</span><strong><i>☾</i>105:23-45</strong></a>
+<a href="#first" aria-label="Old Testament 1 Samuel 8:1-22">Old Testament<strong>1 Samuel 8:1-22</strong></a>
+<a href="#second" aria-label="New Testament Acts 6:15-7:16">New Testament<strong>Acts 6:15-7:16</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 22:24-30">Gospel<strong>Luke 22:24-30</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 7</span></h2>
+
+<div class="text prayer"><p>O Lord, make us have perpetual love and reverence for your holy Name, for you never fail to help and govern those whom you have set upon the sure foundation of your loving-kindness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>105:1-22</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Give thanks to the LORD! Call on his name! Make his doings known among the peoples.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>105:1-22</span><span><i>☾</i>105:23-45</span></span><span class="one">105:1-22</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 105:1-22</h3><p><b>1</b> Give thanks to the LORD! Call on his name! Make his doings known among the peoples.</p>
 <p><b>2</b> Sing to him, sing praises to him! Tell of all his marvelous works.</p>
 <p><b>3</b> Glory in his holy name. Let the heart of those who seek the LORD rejoice.</p>
 <p><b>4</b> Seek the LORD and his strength. Seek his face forever more.</p>
@@ -47,13 +57,13 @@
 <p><b>19</b> until the time that his word happened, and the LORD’s word proved him true.</p>
 <p><b>20</b> The king sent and freed him, even the ruler of peoples, and let him go free.</p>
 <p><b>21</b> He made him lord of his house, and ruler of all of his possessions,</p>
-<p><b>22</b> to discipline his princes at his pleasure, and to teach his elders wisdom.</p>
+<p><b>22</b> to discipline his princes at his pleasure, and to teach his elders wisdom.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>105:23-45</h3>
-<p class="edition">World English Bible</p><p><b>23</b> Israel also came into Egypt. Jacob lived in the land of Ham.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>105:1-22</span><span><i>☾</i>105:23-45</span></span><span class="one">105:23-45</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 105:23-45</h3><p><b>23</b> Israel also came into Egypt. Jacob lived in the land of Ham.</p>
 <p><b>24</b> He increased his people greatly, and made them stronger than their adversaries.</p>
 <p><b>25</b> He turned their heart to hate his people, to conspire against his servants.</p>
 <p><b>26</b> He sent Moses, his servant, and Aaron, whom he had chosen.</p>
@@ -75,13 +85,13 @@
 <p><b>42</b> For he remembered his holy word, and Abraham, his servant.</p>
 <p><b>43</b> He brought his people out with joy, his chosen with singing.</p>
 <p><b>44</b> He gave them the lands of the nations. They took the labor of the peoples in possession,</p>
-<p><b>45</b> that they might keep his statutes, and observe his laws. Praise the LORD!</p>
+<p><b>45</b> that they might keep his statutes, and observe his laws. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Samuel 8:1-22</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When Samuel was old, he made his sons judges over Israel.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Samuel 8:1-22</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Samuel 8:1-22</h3><p><b>1</b> When Samuel was old, he made his sons judges over Israel.</p>
 <p><b>2</b> Now the name of his firstborn was Joel, and the name of his second, Abijah. They were judges in Beersheba.</p>
 <p><b>3</b> His sons didn’t walk in his ways, but turned away after dishonest gain, took bribes, and perverted justice.</p>
 <p><b>4</b> Then all the elders of Israel gathered themselves together and came to Samuel to Ramah.</p>
@@ -102,13 +112,13 @@
 <p><b>19</b> But the people refused to listen to the voice of Samuel; and they said, “No, but we will have a king over us,</p>
 <p><b>20</b> that we also may be like all the nations; and that our king may judge us, and go out before us, and fight our battles.”</p>
 <p><b>21</b> Samuel heard all the words of the people, and he rehearsed them in the ears of the LORD.</p>
-<p><b>22</b> The LORD said to Samuel, “Listen to their voice, and make them a king.” Samuel said to the men of Israel, “Everyone go to your own city.”</p>
+<p><b>22</b> The LORD said to Samuel, “Listen to their voice, and make them a king.” Samuel said to the men of Israel, “Everyone go to your own city.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 6:15-7:16</h3>
-<p class="edition">World English Bible</p><h3>Acts 6</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 6:15-7:16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 6:15-7:16</h3><h3>Acts 6</h3>
 <p><b>15</b> All who sat in the council, fastening their eyes on him, saw his face like it was the face of an angel.</p>
 <h3>Acts 7</h3>
 <p><b>1</b> The high priest said, “Are these things so?”</p>
@@ -126,25 +136,61 @@
 <p><b>13</b> On the second time Joseph was made known to his brothers, and Joseph’s family was revealed to Pharaoh.</p>
 <p><b>14</b> Joseph sent and summoned Jacob his father and all his relatives, seventy-five souls.</p>
 <p><b>15</b> Jacob went down into Egypt and he died, himself and our fathers;</p>
-<p><b>16</b> and they were brought back to Shechem and laid in the tomb that Abraham bought for a price in silver from the children of Hamor of Shechem.</p>
+<p><b>16</b> and they were brought back to Shechem and laid in the tomb that Abraham bought for a price in silver from the children of Hamor of Shechem.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 22:24-30</h3>
-<p class="edition">World English Bible</p><p><b>24</b> A dispute also arose among them, which of them was considered to be greatest.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 22:24-30</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 22:24-30</h3><p><b>24</b> A dispute also arose among them, which of them was considered to be greatest.</p>
 <p><b>25</b> He said to them, “The kings of the nations lord it over them, and those who have authority over them are called ‘benefactors.’</p>
 <p><b>26</b> But not so with you. Rather, the one who is greater among you, let him become as the younger, and one who is governing, as one who serves.</p>
 <p><b>27</b> For who is greater, one who sits at the table, or one who serves? Isn’t it he who sits at the table? But I am among you as one who serves.</p>
 <p><b>28</b> “But you are those who have continued with me in my trials.</p>
 <p><b>29</b> I confer on you a kingdom, even as my Father conferred on me,</p>
-<p><b>30</b> that you may eat and drink at my table in my Kingdom. You will sit on thrones, judging the twelve tribes of Israel.”</p>
+<p><b>30</b> that you may eat and drink at my table in my Kingdom. You will sit on thrones, judging the twelve tribes of Israel.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

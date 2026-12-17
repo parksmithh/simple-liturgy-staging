@@ -7,26 +7,36 @@
   <title>Saturday, September 29, 2035 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2035-09-29">Saturday, September 29, 2035</time></h1>
-<p class="occasion">St. Michael and All Angels · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Everlasting God, you have ordained and constituted in a wonderful order the ministries of angels and mortals: Mercifully grant that, as your holy angels always serve and worship you in heaven, so by your appointment they may help and defend us here on earth; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>8, 148</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>34, 150, or 104</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Job 38:1-7</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 1:1-14</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 13:21-27</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span><span class="feast">St. Michael and All Angels</span>
+<br><time datetime="2035-09-29">Sep 29, 2035</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 20 · Y1</p>
+<img class="icon" src="lit-20-all-angels.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 8, 148"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>8, 148</strong></a>
+<a href="#evening" aria-label="Evening Psalms 34, 150, or 104"><span class="single">Evening Psalms</span><strong><i>☾</i>34, 150, or 104</strong></a>
+<a href="#first" aria-label="Old Testament Job 38:1-7">Old Testament<strong>Job 38:1-7</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 1:1-14">New Testament<strong>Hebrews 1:1-14</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 13:21-27">Gospel<strong>Mark 13:21-27</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer of St. Michael and All Angels</span></h2>
+
+<div class="text prayer"><p>Everlasting God, you have ordained and constituted in a wonderful order the ministries of angels and mortals: Mercifully grant that, as your holy angels always serve and worship you in heaven, so by your appointment they may help and defend us here on earth; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>8, 148</h3>
-<p class="edition">World English Bible</p><h3>Psalm 8</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>8, 148</span><span><i>☾</i>34, 150, or 104</span></span><span class="one">8, 148</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 8</h3>
 <p><b>1</b> LORD, our Lord, how majestic is your name in all the earth! You have set your glory above the heavens!</p>
 <p><b>2</b> From the lips of babes and infants you have established strength, because of your adversaries, that you might silence the enemy and the avenger.</p>
 <p><b>3</b> When I consider your heavens, the work of your fingers, the moon and the stars, which you have ordained,</p>
@@ -50,13 +60,13 @@
 <p><b>11</b> kings of the earth and all peoples, princes and all judges of the earth,</p>
 <p><b>12</b> both young men and maidens, old men and children.</p>
 <p><b>13</b> Let them praise the LORD’s name, for his name alone is exalted. His glory is above the earth and the heavens.</p>
-<p><b>14</b> He has lifted up the horn of his people, the praise of all his saints, even of the children of Israel, a people near to him. Praise the LORD!</p>
+<p><b>14</b> He has lifted up the horn of his people, the praise of all his saints, even of the children of Israel, a people near to him. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>34, 150, or 104</h3>
-<p class="edition">World English Bible</p><h3>Psalm 34</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>8, 148</span><span><i>☾</i>34, 150, or 104</span></span><span class="one">34, 150, or 104</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 34</h3>
 <p><b>1</b> I will bless the LORD at all times. His praise will always be in my mouth.</p>
 <p><b>2</b> My soul shall boast in the LORD. The humble shall hear of it and be glad.</p>
 <p><b>3</b> Oh magnify the LORD with me. Let’s exalt his name together.</p>
@@ -85,25 +95,25 @@
 <p><b>3</b> Praise him with the sounding of the trumpet! Praise him with harp and lyre!</p>
 <p><b>4</b> Praise him with tambourine and dancing! Praise him with stringed instruments and flute!</p>
 <p><b>5</b> Praise him with loud cymbals! Praise him with resounding cymbals!</p>
-<p><b>6</b> Let everything that has breath praise the LORD! Praise the LORD!</p>
+<p><b>6</b> Let everything that has breath praise the LORD! Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Job 38:1-7</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Then the LORD answered Job out of the whirlwind,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Job 38:1-7</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Job 38:1-7</h3><p><b>1</b> Then the LORD answered Job out of the whirlwind,</p>
 <p><b>2</b> “Who is this who darkens counsel by words without knowledge?</p>
 <p><b>3</b> Brace yourself like a man, for I will question you, then you answer me!</p>
 <p><b>4</b> “Where were you when I laid the foundations of the earth? Declare, if you have understanding.</p>
 <p><b>5</b> Who determined its measures, if you know? Or who stretched the line on it?</p>
 <p><b>6</b> What were its foundations fastened on? Or who laid its cornerstone,</p>
-<p><b>7</b> when the morning stars sang together, and all the sons of God shouted for joy?</p>
+<p><b>7</b> when the morning stars sang together, and all the sons of God shouted for joy?</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 1:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> God, having in the past spoken to the fathers through the prophets at many times and in various ways,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 1:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 1:1-14</h3><p><b>1</b> God, having in the past spoken to the fathers through the prophets at many times and in various ways,</p>
 <p><b>2</b> has at the end of these days spoken to us by his Son, whom he appointed heir of all things, through whom also he made the worlds.</p>
 <p><b>3</b> His Son is the radiance of his glory, the very image of his substance, and upholding all things by the word of his power, who, when he had by himself purified us of our sins, sat down on the right hand of the Majesty on high,</p>
 <p><b>4</b> having become as much better than the angels as the more excellent name he has inherited is better than theirs.</p>
@@ -116,25 +126,61 @@
 <p><b>11</b> They will perish, but you continue. They all will grow old like a garment does.</p>
 <p><b>12</b> You will roll them up like a mantle, and they will be changed; but you are the same. Your years won’t fail.”</p>
 <p><b>13</b> But which of the angels has he told at any time, “Sit at my right hand, until I make your enemies the footstool of your feet?”</p>
-<p><b>14</b> Aren’t they all serving spirits, sent out to do service for the sake of those who will inherit salvation?</p>
+<p><b>14</b> Aren’t they all serving spirits, sent out to do service for the sake of those who will inherit salvation?</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 13:21-27</h3>
-<p class="edition">World English Bible</p><p><b>21</b> Then if anyone tells you, ‘Look, here is the Christ!’ or, ‘Look, there!’ don’t believe it.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 13:21-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 13:21-27</h3><p><b>21</b> Then if anyone tells you, ‘Look, here is the Christ!’ or, ‘Look, there!’ don’t believe it.</p>
 <p><b>22</b> For false christs and false prophets will arise and will show signs and wonders, that they may lead astray, if possible, even the chosen ones.</p>
 <p><b>23</b> But you watch. “Behold, I have told you all things beforehand.</p>
 <p><b>24</b> But in those days, after that oppression, the sun will be darkened, the moon will not give its light,</p>
 <p><b>25</b> the stars will be falling from the sky, and the powers that are in the heavens will be shaken.</p>
 <p><b>26</b> Then they will see the Son of Man coming in clouds with great power and glory.</p>
-<p><b>27</b> Then he will send out his angels, and will gather together his chosen ones from the four winds, from the ends of the earth to the ends of the sky.</p>
+<p><b>27</b> Then he will send out his angels, and will gather together his chosen ones from the four winds, from the ends of the earth to the ends of the sky.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

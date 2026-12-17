@@ -7,25 +7,35 @@
   <title>Saturday, May 12, 2035 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2035-05-12">Saturday, May 12, 2035</time></h1>
-<p class="occasion">Week of 7 Easter · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, the King of glory, you have exalted your only Son Jesus Christ with great triumph to your kingdom in heaven: Do not leave us comfortless, but send us your Holy Spirit to strengthen us, and exalt us to that place where our Savior Christ has gone before; who lives and reigns with you and the Holy Spirit, one God, in glory everlasting. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>107:33-43, 108:1-6(7-13)</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ezekiel 43:1-12</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 9:1-14</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 11:14-23</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2035-05-12">May 12, 2035</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 7 Easter · Y1</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 107:33-43, 108:1-6(7-13)"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>107:33-43, 108:1-6(7-13)</strong></a>
+<a href="#first" aria-label="Old Testament Ezekiel 43:1-12">Old Testament<strong>Ezekiel 43:1-12</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 9:1-14">New Testament<strong>Hebrews 9:1-14</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 11:14-23">Gospel<strong>Luke 11:14-23</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Seventh Sunday of Easter: The Sunday after Ascension Day</span></h2>
+
+<div class="text prayer"><p>O God, the King of glory, you have exalted your only Son Jesus Christ with great triumph to your kingdom in heaven: Do not leave us comfortless, but send us your Holy Spirit to strengthen us, and exalt us to that place where our Savior Christ has gone before; who lives and reigns with you and the Holy Spirit, one God, in glory everlasting. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>107:33-43, 108:1-6(7-13)</h3>
-<p class="edition">World English Bible</p><h3>Psalm 107</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>107:33-43, 108:1-6(7-13)</span></span><span class="one">107:33-43, 108:1-6(7-13)</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 107</h3>
 <p><b>33</b> He turns rivers into a desert, water springs into a thirsty ground,</p>
 <p><b>34</b> and a fruitful land into a salt waste, for the wickedness of those who dwell in it.</p>
 <p><b>35</b> He turns a desert into a pool of water, and a dry land into water springs.</p>
@@ -50,13 +60,13 @@
 <p><b>10</b> Who will bring me into the fortified city? Who will lead me to Edom?</p>
 <p><b>11</b> Haven’t you rejected us, God? You don’t go out, God, with our armies.</p>
 <p><b>12</b> Give us help against the enemy, for the help of man is vain.</p>
-<p><b>13</b> Through God, we will do valiantly, for it is he who will tread down our enemies.</p>
+<p><b>13</b> Through God, we will do valiantly, for it is he who will tread down our enemies.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ezekiel 43:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Afterward he brought me to the gate, even the gate that looks toward the east.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ezekiel 43:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ezekiel 43:1-12</h3><p><b>1</b> Afterward he brought me to the gate, even the gate that looks toward the east.</p>
 <p><b>2</b> Behold, the glory of the God of Israel came from the way of the east. His voice was like the sound of many waters; and the earth was illuminated with his glory.</p>
 <p><b>3</b> It was like the appearance of the vision which I saw, even according to the vision that I saw when I came to destroy the city; and the visions were like the vision that I saw by the river Chebar; and I fell on my face.</p>
 <p><b>4</b> The LORD’s glory came into the house by the way of the gate which faces toward the east.</p>
@@ -67,13 +77,13 @@
 <p><b>9</b> Now let them put away their prostitution, and the dead bodies of their kings far from me. Then I will dwell among them forever.</p>
 <p><b>10</b> “You, son of man, show the house to the house of Israel, that they may be ashamed of their iniquities; and let them measure the pattern.</p>
 <p><b>11</b> If they are ashamed of all that they have done, make known to them the form of the house, its fashion, its exits, its entrances, its structure, all its ordinances, all its forms, and all its laws; and write it in their sight, that they may keep the whole form of it, and all its ordinances, and do them.</p>
-<p><b>12</b> “This is the law of the house. On the top of the mountain the whole limit around it shall be most holy. Behold, this is the law of the house.</p>
+<p><b>12</b> “This is the law of the house. On the top of the mountain the whole limit around it shall be most holy. Behold, this is the law of the house.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 9:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now indeed even the first covenant had ordinances of divine service and an earthly sanctuary.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 9:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 9:1-14</h3><p><b>1</b> Now indeed even the first covenant had ordinances of divine service and an earthly sanctuary.</p>
 <p><b>2</b> For a tabernacle was prepared. In the first part were the lamp stand, the table, and the show bread, which is called the Holy Place.</p>
 <p><b>3</b> After the second veil was the tabernacle which is called the Holy of Holies,</p>
 <p><b>4</b> having a golden altar of incense and the ark of the covenant overlaid on all sides with gold, in which was a golden pot holding the manna, Aaron’s rod that budded, and the tablets of the covenant;</p>
@@ -86,13 +96,13 @@
 <p><b>11</b> But Christ having come as a high priest of the coming good things, through the greater and more perfect tabernacle, not made with hands, that is to say, not of this creation,</p>
 <p><b>12</b> nor yet through the blood of goats and calves, but through his own blood, entered in once for all into the Holy Place, having obtained eternal redemption.</p>
 <p><b>13</b> For if the blood of goats and bulls, and the ashes of a heifer sprinkling those who have been defiled, sanctify to the cleanness of the flesh,</p>
-<p><b>14</b> how much more will the blood of Christ, who through the eternal Spirit offered himself without defect to God, cleanse your conscience from dead works to serve the living God?</p>
+<p><b>14</b> how much more will the blood of Christ, who through the eternal Spirit offered himself without defect to God, cleanse your conscience from dead works to serve the living God?</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 11:14-23</h3>
-<p class="edition">World English Bible</p><p><b>14</b> He was casting out a demon, and it was mute. When the demon had gone out, the mute man spoke; and the multitudes marveled.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 11:14-23</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 11:14-23</h3><p><b>14</b> He was casting out a demon, and it was mute. When the demon had gone out, the mute man spoke; and the multitudes marveled.</p>
 <p><b>15</b> But some of them said, “He casts out demons by Beelzebul, the prince of the demons.”</p>
 <p><b>16</b> Others, testing him, sought from him a sign from heaven.</p>
 <p><b>17</b> But he, knowing their thoughts, said to them, “Every kingdom divided against itself is brought to desolation. A house divided against itself falls.</p>
@@ -101,13 +111,49 @@
 <p><b>20</b> But if I by God’s finger cast out demons, then God’s Kingdom has come to you.</p>
 <p><b>21</b> “When the strong man, fully armed, guards his own dwelling, his goods are safe.</p>
 <p><b>22</b> But when someone stronger attacks him and overcomes him, he takes from him his whole armor in which he trusted, and divides his plunder.</p>
-<p><b>23</b> “He who is not with me is against me. He who doesn’t gather with me scatters.</p>
+<p><b>23</b> “He who is not with me is against me. He who doesn’t gather with me scatters.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

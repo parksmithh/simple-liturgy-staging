@@ -7,26 +7,36 @@
   <title>Monday, August 1, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-08-01">Monday, August 1, 2033</time></h1>
-<p class="occasion">Week of Proper 13 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Let your continual mercy, O Lord, cleanse and defend your Church; and, because it cannot continue in safety without your help, protect and govern it always by your goodness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>80</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>77, [79]</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>2 Samuel 7:1-17</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 18:1-11</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 8:11-21</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2033-08-01">Aug 1, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 13 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 80"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>80</strong></a>
+<a href="#evening" aria-label="Evening Psalms 77, [79]"><span class="single">Evening Psalms</span><strong><i>☾</i>77, [79]</strong></a>
+<a href="#first" aria-label="Old Testament 2 Samuel 7:1-17">Old Testament<strong>2 Samuel 7:1-17</strong></a>
+<a href="#second" aria-label="New Testament Acts 18:1-11">New Testament<strong>Acts 18:1-11</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 8:11-21">Gospel<strong>Mark 8:11-21</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 13</span></h2>
+
+<div class="text prayer"><p>Let your continual mercy, O Lord, cleanse and defend your Church; and, because it cannot continue in safety without your help, protect and govern it always by your goodness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>80</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Hear us, Shepherd of Israel, you who lead Joseph like a flock, you who sit above the cherubim, shine out.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>80</span><span><i>☾</i>77, [79]</span></span><span class="one">80</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 80</h3><p><b>1</b> Hear us, Shepherd of Israel, you who lead Joseph like a flock, you who sit above the cherubim, shine out.</p>
 <p><b>2</b> Before Ephraim, Benjamin, and Manasseh, stir up your might! Come to save us!</p>
 <p><b>3</b> Turn us again, God. Cause your face to shine, and we will be saved.</p>
 <p><b>4</b> LORD God of Armies, how long will you be angry against the prayer of your people?</p>
@@ -44,13 +54,13 @@
 <p><b>16</b> It’s burned with fire. It’s cut down. They perish at your rebuke.</p>
 <p><b>17</b> Let your hand be on the man of your right hand, on the son of man whom you made strong for yourself.</p>
 <p><b>18</b> So we will not turn away from you. Revive us, and we will call on your name.</p>
-<p><b>19</b> Turn us again, LORD God of Armies. Cause your face to shine, and we will be saved.</p>
+<p><b>19</b> Turn us again, LORD God of Armies. Cause your face to shine, and we will be saved.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>77, [79]</h3>
-<p class="edition">World English Bible</p><h3>Psalm 77</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>80</span><span><i>☾</i>77, [79]</span></span><span class="one">77, [79]</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 77</h3>
 <p><b>1</b> My cry goes to God! Indeed, I cry to God for help, and for him to listen to me.</p>
 <p><b>2</b> In the day of my trouble I sought the Lord. My hand was stretched out in the night, and didn’t get tired. My soul refused to be comforted.</p>
 <p><b>3</b> I remember God, and I groan. I complain, and my spirit is overwhelmed. Selah.</p>
@@ -84,13 +94,13 @@
 <p><b>10</b> Why should the nations say, “Where is their God?” Let it be known among the nations, before our eyes, that vengeance for your servants’ blood is being poured out.</p>
 <p><b>11</b> Let the sighing of the prisoner come before you. According to the greatness of your power, preserve those who are sentenced to death.</p>
 <p><b>12</b> Pay back to our neighbors seven times into their bosom their reproach with which they have reproached you, Lord.</p>
-<p><b>13</b> So we, your people and sheep of your pasture, will give you thanks forever. We will praise you forever, to all generations.</p>
+<p><b>13</b> So we, your people and sheep of your pasture, will give you thanks forever. We will praise you forever, to all generations.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>2 Samuel 7:1-17</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When the king lived in his house, and the LORD had given him rest from all his enemies all around,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">2 Samuel 7:1-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Samuel 7:1-17</h3><p><b>1</b> When the king lived in his house, and the LORD had given him rest from all his enemies all around,</p>
 <p><b>2</b> the king said to Nathan the prophet, “See now, I dwell in a house of cedar, but God’s ark dwells within curtains.”</p>
 <p><b>3</b> Nathan said to the king, “Go, do all that is in your heart, for the LORD is with you.”</p>
 <p><b>4</b> That same night, the LORD’s word came to Nathan, saying,</p>
@@ -106,13 +116,13 @@
 <p><b>14</b> I will be his father, and he will be my son. If he commits iniquity, I will chasten him with the rod of men and with the stripes of the children of men;</p>
 <p><b>15</b> but my loving kindness will not depart from him, as I took it from Saul, whom I put away before you.</p>
 <p><b>16</b> Your house and your kingdom will be made sure forever before you. Your throne will be established forever.”’”</p>
-<p><b>17</b> Nathan spoke to David all these words, and according to all this vision.</p>
+<p><b>17</b> Nathan spoke to David all these words, and according to all this vision.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 18:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> After these things Paul departed from Athens and came to Corinth.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 18:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 18:1-11</h3><p><b>1</b> After these things Paul departed from Athens and came to Corinth.</p>
 <p><b>2</b> He found a certain Jew named Aquila, a man of Pontus by race, who had recently come from Italy with his wife Priscilla, because Claudius had commanded all the Jews to depart from Rome. He came to them,</p>
 <p><b>3</b> and because he practiced the same trade, he lived with them and worked, for by trade they were tent makers.</p>
 <p><b>4</b> He reasoned in the synagogue every Sabbath and persuaded Jews and Greeks.</p>
@@ -122,13 +132,13 @@
 <p><b>8</b> Crispus, the ruler of the synagogue, believed in the Lord with all his house. Many of the Corinthians, when they heard, believed and were baptized.</p>
 <p><b>9</b> The Lord said to Paul in the night by a vision, “Don’t be afraid, but speak and don’t be silent;</p>
 <p><b>10</b> for I am with you, and no one will attack you to harm you, for I have many people in this city.”</p>
-<p><b>11</b> He lived there a year and six months, teaching the word of God among them.</p>
+<p><b>11</b> He lived there a year and six months, teaching the word of God among them.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 8:11-21</h3>
-<p class="edition">World English Bible</p><p><b>11</b> The Pharisees came out and began to question him, seeking from him a sign from heaven and testing him.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 8:11-21</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 8:11-21</h3><p><b>11</b> The Pharisees came out and began to question him, seeking from him a sign from heaven and testing him.</p>
 <p><b>12</b> He sighed deeply in his spirit and said, “Why does this generation seek a sign? Most certainly I tell you, no sign will be given to this generation.”</p>
 <p><b>13</b> He left them, and again entering into the boat, departed to the other side.</p>
 <p><b>14</b> They forgot to take bread; and they didn’t have more than one loaf in the boat with them.</p>
@@ -138,13 +148,49 @@
 <p><b>18</b> Having eyes, don’t you see? Having ears, don’t you hear? Don’t you remember?</p>
 <p><b>19</b> When I broke the five loaves among the five thousand, how many baskets full of broken pieces did you take up?” They told him, “Twelve.”</p>
 <p><b>20</b> “When the seven loaves fed the four thousand, how many baskets full of broken pieces did you take up?” They told him, “Seven.”</p>
-<p><b>21</b> He asked them, “Don’t you understand yet?”</p>
+<p><b>21</b> He asked them, “Don’t you understand yet?”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

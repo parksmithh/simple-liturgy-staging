@@ -7,26 +7,36 @@
   <title>Tuesday, May 5, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-05-05">Tuesday, May 5, 2026</time></h1>
-<p class="occasion">Week of 5 Easter · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, whom truly to know is everlasting life: Grant us so perfectly to know your Son Jesus Christ to be the way, the truth, and the life, that we may steadfastly follow his steps in the way that leads to eternal life; through Jesus Christ your Son our Lord, who lives and reigns with you, in the unity of the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>61, 62</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>68:1-20(21-23)24-36</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Leviticus 16:20-34</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Thessalonians 5:1-11</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 6:7-15</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2026-05-05">May 5, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 5 Easter · Y2</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 61, 62"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>61, 62</strong></a>
+<a href="#evening" aria-label="Evening Psalms 68:1-20(21-23)24-36"><span class="single">Evening Psalms</span><strong><i>☾</i>68:1-20(21-23)24-36</strong></a>
+<a href="#first" aria-label="Old Testament Leviticus 16:20-34">Old Testament<strong>Leviticus 16:20-34</strong></a>
+<a href="#second" aria-label="New Testament 1 Thessalonians 5:1-11">New Testament<strong>1 Thessalonians 5:1-11</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 6:7-15">Gospel<strong>Matthew 6:7-15</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fifth Sunday of Easter</span></h2>
+
+<div class="text prayer"><p>Almighty God, whom truly to know is everlasting life: Grant us so perfectly to know your Son Jesus Christ to be the way, the truth, and the life, that we may steadfastly follow his steps in the way that leads to eternal life; through Jesus Christ your Son our Lord, who lives and reigns with you, in the unity of the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>61, 62</h3>
-<p class="edition">World English Bible</p><h3>Psalm 61</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>61, 62</span><span><i>☾</i>68:1-20(21-23)24-36</span></span><span class="one">61, 62</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 61</h3>
 <p><b>1</b> Hear my cry, God. Listen to my prayer.</p>
 <p><b>2</b> From the end of the earth, I will call to you when my heart is overwhelmed. Lead me to the rock that is higher than I.</p>
 <p><b>3</b> For you have been a refuge for me, a strong tower from the enemy.</p>
@@ -47,13 +57,13 @@
 <p><b>9</b> Surely men of low degree are just a breath, and men of high degree are a lie. In the balances they will go up. They are together lighter than a breath.</p>
 <p><b>10</b> Don’t trust in oppression. Don’t become vain in robbery. If riches increase, don’t set your heart on them.</p>
 <p><b>11</b> God has spoken once; twice I have heard this, that power belongs to God.</p>
-<p><b>12</b> Also to you, Lord, belongs loving kindness, for you reward every man according to his work.</p>
+<p><b>12</b> Also to you, Lord, belongs loving kindness, for you reward every man according to his work.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>68:1-20(21-23)24-36</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Let God arise! Let his enemies be scattered! Let them who hate him also flee before him.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>61, 62</span><span><i>☾</i>68:1-20(21-23)24-36</span></span><span class="one">68:1-20(21-23)24-36</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 68:1-20(21-23)24-36</h3><p><b>1</b> Let God arise! Let his enemies be scattered! Let them who hate him also flee before him.</p>
 <p><b>2</b> As smoke is driven away, so drive them away. As wax melts before the fire, so let the wicked perish at the presence of God.</p>
 <p><b>3</b> But let the righteous be glad. Let them rejoice before God. Yes, let them rejoice with gladness.</p>
 <p><b>4</b> Sing to God! Sing praises to his name! Extol him who rides on the clouds: to the LORD, his name! Rejoice before him!</p>
@@ -87,13 +97,13 @@
 <p><b>32</b> Sing to God, you kingdoms of the earth! Sing praises to the Lord—Selah—</p>
 <p><b>33</b> to him who rides on the heaven of heavens, which are of old; behold, he utters his voice, a mighty voice.</p>
 <p><b>34</b> Ascribe strength to God! His excellency is over Israel, his strength is in the skies.</p>
-<p><b>35</b> You are awesome, God, in your sanctuaries. The God of Israel gives strength and power to his people. Praise be to God!</p>
+<p><b>35</b> You are awesome, God, in your sanctuaries. The God of Israel gives strength and power to his people. Praise be to God!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Leviticus 16:20-34</h3>
-<p class="edition">World English Bible</p><p><b>20</b> “When he has finished atoning for the Holy Place, the Tent of Meeting, and the altar, he shall present the live goat.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Leviticus 16:20-34</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Leviticus 16:20-34</h3><p><b>20</b> “When he has finished atoning for the Holy Place, the Tent of Meeting, and the altar, he shall present the live goat.</p>
 <p><b>21</b> Aaron shall lay both his hands on the head of the live goat, and confess over him all the iniquities of the children of Israel, and all their transgressions, even all their sins; and he shall put them on the head of the goat, and shall send him away into the wilderness by the hand of a man who is ready.</p>
 <p><b>22</b> The goat shall carry all their iniquities on himself to a solitary land, and he shall release the goat in the wilderness.</p>
 <p><b>23</b> “Aaron shall come into the Tent of Meeting, and shall take off the linen garments which he put on when he went into the Holy Place, and shall leave them there.</p>
@@ -107,13 +117,13 @@
 <p><b>31</b> It is a Sabbath of solemn rest to you, and you shall afflict your souls. It is a statute forever.</p>
 <p><b>32</b> The priest, who is anointed and who is consecrated to be priest in his father’s place, shall make the atonement, and shall put on the linen garments, even the holy garments.</p>
 <p><b>33</b> Then he shall make atonement for the Holy Sanctuary; and he shall make atonement for the Tent of Meeting and for the altar; and he shall make atonement for the priests and for all the people of the assembly.</p>
-<p><b>34</b> “This shall be an everlasting statute for you, to make atonement for the children of Israel once in the year because of all their sins.” It was done as the LORD commanded Moses.</p>
+<p><b>34</b> “This shall be an everlasting statute for you, to make atonement for the children of Israel once in the year because of all their sins.” It was done as the LORD commanded Moses.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Thessalonians 5:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> But concerning the times and the seasons, brothers, you have no need that anything be written to you.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Thessalonians 5:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Thessalonians 5:1-11</h3><p><b>1</b> But concerning the times and the seasons, brothers, you have no need that anything be written to you.</p>
 <p><b>2</b> For you yourselves know well that the day of the Lord comes like a thief in the night.</p>
 <p><b>3</b> For when they are saying, “Peace and safety,” then sudden destruction will come on them, like birth pains on a pregnant woman. Then they will in no way escape.</p>
 <p><b>4</b> But you, brothers, aren’t in darkness, that the day should overtake you like a thief.</p>
@@ -123,13 +133,13 @@
 <p><b>8</b> But since we belong to the day, let’s be sober, putting on the breastplate of faith and love, and for a helmet, the hope of salvation.</p>
 <p><b>9</b> For God didn’t appoint us to wrath, but to the obtaining of salvation through our Lord Jesus Christ,</p>
 <p><b>10</b> who died for us, that, whether we wake or sleep, we should live together with him.</p>
-<p><b>11</b> Therefore exhort one another, and build each other up, even as you also do.</p>
+<p><b>11</b> Therefore exhort one another, and build each other up, even as you also do.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 6:7-15</h3>
-<p class="edition">World English Bible</p><p><b>7</b> In praying, don’t use vain repetitions as the Gentiles do; for they think that they will be heard for their much speaking.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 6:7-15</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 6:7-15</h3><p><b>7</b> In praying, don’t use vain repetitions as the Gentiles do; for they think that they will be heard for their much speaking.</p>
 <p><b>8</b> Therefore don’t be like them, for your Father knows what things you need before you ask him.</p>
 <p><b>9</b> Pray like this: “‘Our Father in heaven, may your name be kept holy.</p>
 <p><b>10</b> Let your Kingdom come. Let your will be done on earth as it is in heaven.</p>
@@ -137,13 +147,49 @@
 <p><b>12</b> Forgive us our debts, as we also forgive our debtors.</p>
 <p><b>13</b> Bring us not into temptation, but deliver us from the evil one. For yours is the Kingdom, the power, and the glory forever. Amen.’</p>
 <p><b>14</b> “For if you forgive men their trespasses, your heavenly Father will also forgive you.</p>
-<p><b>15</b> But if you don’t forgive men their trespasses, neither will your Father forgive your trespasses.</p>
+<p><b>15</b> But if you don’t forgive men their trespasses, neither will your Father forgive your trespasses.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

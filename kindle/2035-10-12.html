@@ -7,26 +7,36 @@
   <title>Friday, October 12, 2035 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2035-10-12">Friday, October 12, 2035</time></h1>
-<p class="occasion">Week of Proper 22 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, you are always more ready to hear than we to pray, and to give more than we either desire or deserve: Pour upon us the abundance of your mercy, forgiving us those things of which our conscience is afraid, and giving us those good things for which we are not worthy to ask, except through the merits and mediation of Jesus Christ our Savior; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>140, 142</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>141, 143:1-11(12)</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>2 Kings 23:36-24:17</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 12:12-26</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 9:27-34</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2035-10-12">Oct 12, 2035</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 22 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 140, 142"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>140, 142</strong></a>
+<a href="#evening" aria-label="Evening Psalms 141, 143:1-11(12)"><span class="single">Evening Psalms</span><strong><i>☾</i>141, 143:1-11(12)</strong></a>
+<a href="#first" aria-label="Old Testament 2 Kings 23:36-24:17">Old Testament<strong>2 Kings 23:36-24:17</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 12:12-26">New Testament<strong>1 Corinthians 12:12-26</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 9:27-34">Gospel<strong>Matthew 9:27-34</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 22</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, you are always more ready to hear than we to pray, and to give more than we either desire or deserve: Pour upon us the abundance of your mercy, forgiving us those things of which our conscience is afraid, and giving us those good things for which we are not worthy to ask, except through the merits and mediation of Jesus Christ our Savior; who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>140, 142</h3>
-<p class="edition">World English Bible</p><h3>Psalm 140</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>140, 142</span><span><i>☾</i>141, 143:1-11(12)</span></span><span class="one">140, 142</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 140</h3>
 <p><b>1</b> Deliver me, LORD, from evil men. Preserve me from violent men:</p>
 <p><b>2</b> those who devise mischief in their hearts. They continually gather themselves together for war.</p>
 <p><b>3</b> They have sharpened their tongues like a serpent. Viper’s poison is under their lips. Selah.</p>
@@ -47,13 +57,13 @@
 <p><b>4</b> Look on my right, and see; for there is no one who is concerned for me. Refuge has fled from me. No one cares for my soul.</p>
 <p><b>5</b> I cried to you, LORD. I said, “You are my refuge, my portion in the land of the living.”</p>
 <p><b>6</b> Listen to my cry, for I am in desperate need. Deliver me from my persecutors, for they are too strong for me.</p>
-<p><b>7</b> Bring my soul out of prison, that I may give thanks to your name. The righteous will surround me, for you will be good to me.</p>
+<p><b>7</b> Bring my soul out of prison, that I may give thanks to your name. The righteous will surround me, for you will be good to me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>141, 143:1-11(12)</h3>
-<p class="edition">World English Bible</p><h3>Psalm 141</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>140, 142</span><span><i>☾</i>141, 143:1-11(12)</span></span><span class="one">141, 143:1-11(12)</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 141</h3>
 <p><b>1</b> LORD, I have called on you. Come to me quickly! Listen to my voice when I call to you.</p>
 <p><b>2</b> Let my prayer be set before you like incense; the lifting up of my hands like the evening sacrifice.</p>
 <p><b>3</b> Set a watch, LORD, before my mouth. Keep the door of my lips.</p>
@@ -76,13 +86,13 @@
 <p><b>9</b> Deliver me, LORD, from my enemies. I flee to you to hide me.</p>
 <p><b>10</b> Teach me to do your will, for you are my God. Your Spirit is good. Lead me in the land of uprightness.</p>
 <p><b>11</b> Revive me, LORD, for your name’s sake. In your righteousness, bring my soul out of trouble.</p>
-<p><b>12</b> In your loving kindness, cut off my enemies, and destroy all those who afflict my soul, for I am your servant.</p>
+<p><b>12</b> In your loving kindness, cut off my enemies, and destroy all those who afflict my soul, for I am your servant.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>2 Kings 23:36-24:17</h3>
-<p class="edition">World English Bible</p><h3>2 Kings 23</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">2 Kings 23:36-24:17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Kings 23:36-24:17</h3><h3>2 Kings 23</h3>
 <p><b>36</b> Jehoiakim was twenty-five years old when he began to reign, and he reigned eleven years in Jerusalem. His mother’s name was Zebidah the daughter of Pedaiah of Rumah.</p>
 <p><b>37</b> He did that which was evil in the LORD’s sight, according to all that his fathers had done.</p>
 <h3>2 Kings 24</h3>
@@ -102,13 +112,13 @@
 <p><b>14</b> He carried away all Jerusalem, and all the princes, and all the mighty men of valor, even ten thousand captives, and all the craftsmen and the smiths. No one remained except the poorest people of the land.</p>
 <p><b>15</b> He carried away Jehoiachin to Babylon, with the king’s mother, the king’s wives, his officers, and the chief men of the land. He carried them into captivity from Jerusalem to Babylon.</p>
 <p><b>16</b> All the men of might, even seven thousand, and the craftsmen and the smiths one thousand, all of them strong and fit for war, even them the king of Babylon brought captive to Babylon.</p>
-<p><b>17</b> The king of Babylon made Mattaniah, Jehoiachin’s father’s brother, king in his place, and changed his name to Zedekiah.</p>
+<p><b>17</b> The king of Babylon made Mattaniah, Jehoiachin’s father’s brother, king in his place, and changed his name to Zedekiah.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 12:12-26</h3>
-<p class="edition">World English Bible</p><p><b>12</b> For as the body is one and has many members, and all the members of the body, being many, are one body; so also is Christ.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 12:12-26</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 12:12-26</h3><p><b>12</b> For as the body is one and has many members, and all the members of the body, being many, are one body; so also is Christ.</p>
 <p><b>13</b> For in one Spirit we were all baptized into one body, whether Jews or Greeks, whether bond or free; and were all given to drink into one Spirit.</p>
 <p><b>14</b> For the body is not one member, but many.</p>
 <p><b>15</b> If the foot would say, “Because I’m not the hand, I’m not part of the body,” it is not therefore not part of the body.</p>
@@ -122,26 +132,62 @@
 <p><b>23</b> Those parts of the body which we think to be less honorable, on those we bestow more abundant honor; and our unpresentable parts have more abundant modesty,</p>
 <p><b>24</b> while our presentable parts have no such need. But God composed the body together, giving more abundant honor to the inferior part,</p>
 <p><b>25</b> that there should be no division in the body, but that the members should have the same care for one another.</p>
-<p><b>26</b> When one member suffers, all the members suffer with it. When one member is honored, all the members rejoice with it.</p>
+<p><b>26</b> When one member suffers, all the members suffer with it. When one member is honored, all the members rejoice with it.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 9:27-34</h3>
-<p class="edition">World English Bible</p><p><b>27</b> As Jesus passed by from there, two blind men followed him, calling out and saying, “Have mercy on us, son of David!”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 9:27-34</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 9:27-34</h3><p><b>27</b> As Jesus passed by from there, two blind men followed him, calling out and saying, “Have mercy on us, son of David!”</p>
 <p><b>28</b> When he had come into the house, the blind men came to him. Jesus said to them, “Do you believe that I am able to do this?” They told him, “Yes, Lord.”</p>
 <p><b>29</b> Then he touched their eyes, saying, “According to your faith be it done to you.”</p>
 <p><b>30</b> Then their eyes were opened. Jesus strictly commanded them, saying, “See that no one knows about this.”</p>
 <p><b>31</b> But they went out and spread abroad his fame in all that land.</p>
 <p><b>32</b> As they went out, behold, a mute man who was demon possessed was brought to him.</p>
 <p><b>33</b> When the demon was cast out, the mute man spoke. The multitudes marveled, saying, “Nothing like this has ever been seen in Israel!”</p>
-<p><b>34</b> But the Pharisees said, “By the prince of the demons, he casts out demons.”</p>
+<p><b>34</b> But the Pharisees said, “By the prince of the demons, he casts out demons.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

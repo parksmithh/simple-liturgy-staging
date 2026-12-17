@@ -7,26 +7,36 @@
   <title>Sunday, October 17, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-10-17">Sunday, October 17, 2032</time></h1>
-<p class="occasion">Week of Proper 24 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, in Christ you have revealed your glory among the nations: Preserve the works of your mercy, that your Church throughout the world may persevere with steadfast faith in the confession of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>148, 149, 150</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>114, 115</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ecclus. 4:1-10</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 10:1-13</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 16:13-20</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2032-10-17">Oct 17, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 24 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 148, 149, 150"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>148, 149, 150</strong></a>
+<a href="#evening" aria-label="Evening Psalms 114, 115"><span class="single">Evening Psalms</span><strong><i>☾</i>114, 115</strong></a>
+<a href="#first" aria-label="Old Testament Ecclus. 4:1-10">Old Testament<strong>Ecclus. 4:1-10</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 10:1-13">New Testament<strong>1 Corinthians 10:1-13</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 16:13-20">Gospel<strong>Matthew 16:13-20</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 24</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, in Christ you have revealed your glory among the nations: Preserve the works of your mercy, that your Church throughout the world may persevere with steadfast faith in the confession of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>148, 149, 150</h3>
-<p class="edition">World English Bible</p><h3>Psalm 148</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>148, 149, 150</span><span><i>☾</i>114, 115</span></span><span class="one">148, 149, 150</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 148</h3>
 <p><b>1</b> Praise the LORD! Praise the LORD from the heavens! Praise him in the heights!</p>
 <p><b>2</b> Praise him, all his angels! Praise him, all his army!</p>
 <p><b>3</b> Praise him, sun and moon! Praise him, all you shining stars!</p>
@@ -57,13 +67,13 @@
 <p><b>3</b> Praise him with the sounding of the trumpet! Praise him with harp and lyre!</p>
 <p><b>4</b> Praise him with tambourine and dancing! Praise him with stringed instruments and flute!</p>
 <p><b>5</b> Praise him with loud cymbals! Praise him with resounding cymbals!</p>
-<p><b>6</b> Let everything that has breath praise the LORD! Praise the LORD!</p>
+<p><b>6</b> Let everything that has breath praise the LORD! Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>114, 115</h3>
-<p class="edition">World English Bible</p><h3>Psalm 114</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>148, 149, 150</span><span><i>☾</i>114, 115</span></span><span class="one">114, 115</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 114</h3>
 <p><b>1</b> When Israel went out of Egypt, the house of Jacob from a people of foreign language,</p>
 <p><b>2</b> Judah became his sanctuary, Israel his dominion.</p>
 <p><b>3</b> The sea saw it, and fled. The Jordan was driven back.</p>
@@ -90,13 +100,13 @@
 <p><b>15</b> Blessed are you by the LORD, who made heaven and earth.</p>
 <p><b>16</b> The heavens are the LORD’s heavens, but he has given the earth to the children of men.</p>
 <p><b>17</b> The dead don’t praise the LORD, nor any who go down into silence,</p>
-<p><b>18</b> but we will bless the LORD, from this time forward and forever more. Praise the LORD!</p>
+<p><b>18</b> but we will bless the LORD, from this time forward and forever more. Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ecclus. 4:1-10</h3>
-<p class="edition">King James Version</p><p><b>1</b> My son, defraud not the poor of his living, and make not the needy eyes to wait long.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ecclus. 4:1-10</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">Ecclus. 4:1-10</h3><p><b>1</b> My son, defraud not the poor of his living, and make not the needy eyes to wait long.</p>
 <p><b>2</b> Make not an hungry soul sorrowful; neither provoke a man in his distress.</p>
 <p><b>3</b> Add not more trouble to an heart that is vexed; and defer not to give to him that is in need.</p>
 <p><b>4</b> Reject not the supplication of the afflicted; neither turn away thy face from a poor man.</p>
@@ -105,13 +115,13 @@
 <p><b>7</b> Get thyself the love of the congregation, and bow thy head to a great man.</p>
 <p><b>8</b> Let it not grieve thee to bow down thine ear to the poor, and give him a friendly answer with meekness.</p>
 <p><b>9</b> Deliver him that suffereth wrong from the hand of the oppressor; and be not fainthearted when thou sittest in judgment.</p>
-<p><b>10</b> Be as a father unto the fatherless, and instead of an husband unto their mother: so shalt thou be as the son of the most High, and he shall love thee more than thy mother doth.</p>
+<p><b>10</b> Be as a father unto the fatherless, and instead of an husband unto their mother: so shalt thou be as the son of the most High, and he shall love thee more than thy mother doth.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 10:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now I would not have you ignorant, brothers, that our fathers were all under the cloud, and all passed through the sea;</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 10:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 10:1-13</h3><p><b>1</b> Now I would not have you ignorant, brothers, that our fathers were all under the cloud, and all passed through the sea;</p>
 <p><b>2</b> and were all baptized into Moses in the cloud and in the sea;</p>
 <p><b>3</b> and all ate the same spiritual food;</p>
 <p><b>4</b> and all drank the same spiritual drink. For they drank of a spiritual rock that followed them, and the rock was Christ.</p>
@@ -123,26 +133,62 @@
 <p><b>10</b> Don’t grumble, as some of them also grumbled, and perished by the destroyer.</p>
 <p><b>11</b> Now all these things happened to them by way of example, and they were written for our admonition, on whom the ends of the ages have come.</p>
 <p><b>12</b> Therefore let him who thinks he stands be careful that he doesn’t fall.</p>
-<p><b>13</b> No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it.</p>
+<p><b>13</b> No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 16:13-20</h3>
-<p class="edition">World English Bible</p><p><b>13</b> Now when Jesus came into the parts of Caesarea Philippi, he asked his disciples, saying, “Who do men say that I, the Son of Man, am?”</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 16:13-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 16:13-20</h3><p><b>13</b> Now when Jesus came into the parts of Caesarea Philippi, he asked his disciples, saying, “Who do men say that I, the Son of Man, am?”</p>
 <p><b>14</b> They said, “Some say John the Baptizer, some, Elijah, and others, Jeremiah or one of the prophets.”</p>
 <p><b>15</b> He said to them, “But who do you say that I am?”</p>
 <p><b>16</b> Simon Peter answered, “You are the Christ, the Son of the living God.”</p>
 <p><b>17</b> Jesus answered him, “Blessed are you, Simon Bar Jonah, for flesh and blood has not revealed this to you, but my Father who is in heaven.</p>
 <p><b>18</b> I also tell you that you are Peter, and on this rock I will build my assembly, and the gates of Hades will not prevail against it.</p>
 <p><b>19</b> I will give to you the keys of the Kingdom of Heaven, and whatever you bind on earth will have been bound in heaven; and whatever you release on earth will have been released in heaven.”</p>
-<p><b>20</b> Then he commanded the disciples that they should tell no one that he was Jesus the Christ.</p>
+<p><b>20</b> Then he commanded the disciples that they should tell no one that he was Jesus the Christ.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

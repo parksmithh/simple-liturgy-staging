@@ -7,26 +7,36 @@
   <title>Saturday, June 25, 2033 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2033-06-25">Saturday, June 25, 2033</time></h1>
-<p class="occasion">Week of Proper 7 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O Lord, make us have perpetual love and reverence for your holy Name, for you never fail to help and govern those whom you have set upon the sure foundation of your loving-kindness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>107:33-43, 108:1-6(7-13)</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>33</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Samuel 9:15-10:1</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 7:30-43</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 22:39-51</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2033-06-25">Jun 25, 2033</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 7 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 107:33-43, 108:1-6(7-13)"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>107:33-43, 108:1-6(7-13)</strong></a>
+<a href="#evening" aria-label="Evening Psalms 33"><span class="single">Evening Psalms</span><strong><i>☾</i>33</strong></a>
+<a href="#first" aria-label="Old Testament 1 Samuel 9:15-10:1">Old Testament<strong>1 Samuel 9:15-10:1</strong></a>
+<a href="#second" aria-label="New Testament Acts 7:30-43">New Testament<strong>Acts 7:30-43</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 22:39-51">Gospel<strong>Luke 22:39-51</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 7</span></h2>
+
+<div class="text prayer"><p>O Lord, make us have perpetual love and reverence for your holy Name, for you never fail to help and govern those whom you have set upon the sure foundation of your loving-kindness; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>107:33-43, 108:1-6(7-13)</h3>
-<p class="edition">World English Bible</p><h3>Psalm 107</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>107:33-43, 108:1-6(7-13)</span><span><i>☾</i>33</span></span><span class="one">107:33-43, 108:1-6(7-13)</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 107</h3>
 <p><b>33</b> He turns rivers into a desert, water springs into a thirsty ground,</p>
 <p><b>34</b> and a fruitful land into a salt waste, for the wickedness of those who dwell in it.</p>
 <p><b>35</b> He turns a desert into a pool of water, and a dry land into water springs.</p>
@@ -51,13 +61,13 @@
 <p><b>10</b> Who will bring me into the fortified city? Who will lead me to Edom?</p>
 <p><b>11</b> Haven’t you rejected us, God? You don’t go out, God, with our armies.</p>
 <p><b>12</b> Give us help against the enemy, for the help of man is vain.</p>
-<p><b>13</b> Through God, we will do valiantly, for it is he who will tread down our enemies.</p>
+<p><b>13</b> Through God, we will do valiantly, for it is he who will tread down our enemies.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>33</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Rejoice in the LORD, you righteous! Praise is fitting for the upright.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>107:33-43, 108:1-6(7-13)</span><span><i>☾</i>33</span></span><span class="one">33</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 33</h3><p><b>1</b> Rejoice in the LORD, you righteous! Praise is fitting for the upright.</p>
 <p><b>2</b> Give thanks to the LORD with the lyre. Sing praises to him with the harp of ten strings.</p>
 <p><b>3</b> Sing to him a new song. Play skillfully with a shout of joy!</p>
 <p><b>4</b> For the LORD’s word is right. All his work is done in faithfulness.</p>
@@ -78,13 +88,13 @@
 <p><b>19</b> to deliver their soul from death, to keep them alive in famine.</p>
 <p><b>20</b> Our soul has waited for the LORD. He is our help and our shield.</p>
 <p><b>21</b> For our heart rejoices in him, because we have trusted in his holy name.</p>
-<p><b>22</b> Let your loving kindness be on us, LORD, since we have hoped in you.</p>
+<p><b>22</b> Let your loving kindness be on us, LORD, since we have hoped in you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Samuel 9:15-10:1</h3>
-<p class="edition">World English Bible</p><h3>1 Samuel 9</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Samuel 9:15-10:1</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Samuel 9:15-10:1</h3><h3>1 Samuel 9</h3>
 <p><b>15</b> Now the LORD had revealed to Samuel a day before Saul came, saying,</p>
 <p><b>16</b> “Tomorrow about this time I will send you a man out of the land of Benjamin, and you shall anoint him to be prince over my people Israel. He will save my people out of the hand of the Philistines; for I have looked upon my people, because their cry has come to me.”</p>
 <p><b>17</b> When Samuel saw Saul, the LORD said to him, “Behold, the man of whom I spoke to you! He will have authority over my people.”</p>
@@ -99,13 +109,13 @@
 <p><b>26</b> They arose early; and about daybreak, Samuel called to Saul on the housetop, saying, “Get up, that I may send you away.” Saul arose, and they both went outside, he and Samuel, together.</p>
 <p><b>27</b> As they were going down at the end of the city, Samuel said to Saul, “Tell the servant to go on ahead of us.” He went ahead, then Samuel said, “But stand still first, that I may cause you to hear God’s message.”</p>
 <h3>1 Samuel 10</h3>
-<p><b>1</b> Then Samuel took the vial of oil and poured it on his head, then kissed him and said, “Hasn’t the LORD anointed you to be prince over his inheritance?</p>
+<p><b>1</b> Then Samuel took the vial of oil and poured it on his head, then kissed him and said, “Hasn’t the LORD anointed you to be prince over his inheritance?</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 7:30-43</h3>
-<p class="edition">World English Bible</p><p><b>30</b> “When forty years were fulfilled, an angel of the Lord appeared to him in the wilderness of Mount Sinai, in a flame of fire in a bush.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 7:30-43</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 7:30-43</h3><p><b>30</b> “When forty years were fulfilled, an angel of the Lord appeared to him in the wilderness of Mount Sinai, in a flame of fire in a bush.</p>
 <p><b>31</b> When Moses saw it, he wondered at the sight. As he came close to see, the voice of the Lord came to him,</p>
 <p><b>32</b> ‘I am the God of your fathers: the God of Abraham, the God of Isaac, and the God of Jacob.’ Moses trembled and dared not look.</p>
 <p><b>33</b> The Lord said to him, ‘Take off your sandals, for the place where you stand is holy ground.</p>
@@ -118,13 +128,13 @@
 <p><b>40</b> saying to Aaron, ‘Make us gods that will go before us, for as for this Moses who led us out of the land of Egypt, we don’t know what has become of him.’</p>
 <p><b>41</b> They made a calf in those days, and brought a sacrifice to the idol, and rejoiced in the works of their hands.</p>
 <p><b>42</b> But God turned away and gave them up to serve the army of the sky, as it is written in the book of the prophets, ‘Did you offer to me slain animals and sacrifices forty years in the wilderness, O house of Israel?</p>
-<p><b>43</b> You took up the tabernacle of Moloch, the star of your god Rephan, the figures which you made to worship, so I will carry you away beyond Babylon.’</p>
+<p><b>43</b> You took up the tabernacle of Moloch, the star of your god Rephan, the figures which you made to worship, so I will carry you away beyond Babylon.’</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 22:39-51</h3>
-<p class="edition">World English Bible</p><p><b>39</b> He came out and went, as his custom was, to the Mount of Olives. His disciples also followed him.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 22:39-51</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 22:39-51</h3><p><b>39</b> He came out and went, as his custom was, to the Mount of Olives. His disciples also followed him.</p>
 <p><b>40</b> When he was at the place, he said to them, “Pray that you don’t enter into temptation.”</p>
 <p><b>41</b> He was withdrawn from them about a stone’s throw, and he knelt down and prayed,</p>
 <p><b>42</b> saying, “Father, if you are willing, remove this cup from me. Nevertheless, not my will, but yours, be done.”</p>
@@ -136,13 +146,49 @@
 <p><b>48</b> But Jesus said to him, “Judas, do you betray the Son of Man with a kiss?”</p>
 <p><b>49</b> When those who were around him saw what was about to happen, they said to him, “Lord, shall we strike with the sword?”</p>
 <p><b>50</b> A certain one of them struck the servant of the high priest, and cut off his right ear.</p>
-<p><b>51</b> But Jesus answered, “Let me at least do this”—and he touched his ear and healed him.</p>
+<p><b>51</b> But Jesus answered, “Let me at least do this”—and he touched his ear and healed him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

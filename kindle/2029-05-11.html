@@ -7,26 +7,36 @@
   <title>Friday, May 11, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-05-11">Friday, May 11, 2029</time></h1>
-<p class="occasion">Week of 6 Easter · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, you have prepared for those who love you such good things as surpass our understanding: Pour into our hearts such love towards you, that we, loving you in all things and above all things, may obtain your promises, which exceed all that we can desire; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>85, 86</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>91, 92</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ezekiel 1:28-3:3</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 4:14-5:6</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 9:28-36</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2029-05-11">May 11, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 6 Easter · Y1</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 85, 86"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>85, 86</strong></a>
+<a href="#evening" aria-label="Evening Psalms 91, 92"><span class="single">Evening Psalms</span><strong><i>☾</i>91, 92</strong></a>
+<a href="#first" aria-label="Old Testament Ezekiel 1:28-3:3">Old Testament<strong>Ezekiel 1:28-3:3</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 4:14-5:6">New Testament<strong>Hebrews 4:14-5:6</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 9:28-36">Gospel<strong>Luke 9:28-36</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Sixth Sunday of Easter</span></h2>
+
+<div class="text prayer"><p>O God, you have prepared for those who love you such good things as surpass our understanding: Pour into our hearts such love towards you, that we, loving you in all things and above all things, may obtain your promises, which exceed all that we can desire; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>85, 86</h3>
-<p class="edition">World English Bible</p><h3>Psalm 85</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>85, 86</span><span><i>☾</i>91, 92</span></span><span class="one">85, 86</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 85</h3>
 <p><b>1</b> LORD, you have been favorable to your land. You have restored the fortunes of Jacob.</p>
 <p><b>2</b> You have forgiven the iniquity of your people. You have covered all their sin. Selah.</p>
 <p><b>3</b> You have taken away all your wrath. You have turned from the fierceness of your anger.</p>
@@ -57,13 +67,13 @@
 <p><b>14</b> God, the proud have risen up against me. A company of violent men have sought after my soul, and they don’t hold regard for you before them.</p>
 <p><b>15</b> But you, Lord, are a merciful and gracious God, slow to anger, and abundant in loving kindness and truth.</p>
 <p><b>16</b> Turn to me, and have mercy on me! Give your strength to your servant. Save the son of your servant.</p>
-<p><b>17</b> Show me a sign of your goodness, that those who hate me may see it, and be shamed, because you, LORD, have helped me, and comforted me.</p>
+<p><b>17</b> Show me a sign of your goodness, that those who hate me may see it, and be shamed, because you, LORD, have helped me, and comforted me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>91, 92</h3>
-<p class="edition">World English Bible</p><h3>Psalm 91</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>85, 86</span><span><i>☾</i>91, 92</span></span><span class="one">91, 92</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 91</h3>
 <p><b>1</b> He who dwells in the secret place of the Most High will rest in the shadow of the Almighty.</p>
 <p><b>2</b> I will say of the LORD, “He is my refuge and my fortress; my God, in whom I trust.”</p>
 <p><b>3</b> For he will deliver you from the snare of the fowler, and from the deadly pestilence.</p>
@@ -95,13 +105,13 @@
 <p><b>12</b> The righteous shall flourish like the palm tree. He will grow like a cedar in Lebanon.</p>
 <p><b>13</b> They are planted in the LORD’s house. They will flourish in our God’s courts.</p>
 <p><b>14</b> They will still produce fruit in old age. They will be full of sap and green,</p>
-<p><b>15</b> to show that the LORD is upright. He is my rock, and there is no unrighteousness in him.</p>
+<p><b>15</b> to show that the LORD is upright. He is my rock, and there is no unrighteousness in him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ezekiel 1:28-3:3</h3>
-<p class="edition">World English Bible</p><h3>Ezekiel 1</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ezekiel 1:28-3:3</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ezekiel 1:28-3:3</h3><h3>Ezekiel 1</h3>
 <p><b>28</b> As the appearance of the rainbow that is in the cloud in the day of rain, so was the appearance of the brightness all around. This was the appearance of the likeness of the LORD’s glory. When I saw it, I fell on my face, and I heard a voice of one that spoke.</p>
 <h3>Ezekiel 2</h3>
 <p><b>1</b> He said to me, “Son of man, stand on your feet, and I will speak with you.”</p>
@@ -117,13 +127,13 @@
 <h3>Ezekiel 3</h3>
 <p><b>1</b> He said to me, “Son of man, eat what you find. Eat this scroll, and go, speak to the house of Israel.”</p>
 <p><b>2</b> So I opened my mouth, and he caused me to eat the scroll.</p>
-<p><b>3</b> He said to me, “Son of man, eat this scroll that I give you and fill your belly and your bowels with it.” Then I ate it. It was as sweet as honey in my mouth.</p>
+<p><b>3</b> He said to me, “Son of man, eat this scroll that I give you and fill your belly and your bowels with it.” Then I ate it. It was as sweet as honey in my mouth.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 4:14-5:6</h3>
-<p class="edition">World English Bible</p><h3>Hebrews 4</h3>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 4:14-5:6</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 4:14-5:6</h3><h3>Hebrews 4</h3>
 <p><b>14</b> Having then a great high priest who has passed through the heavens, Jesus, the Son of God, let’s hold tightly to our confession.</p>
 <p><b>15</b> For we don’t have a high priest who can’t be touched with the feeling of our infirmities, but one who has been in all points tempted like we are, yet without sin.</p>
 <p><b>16</b> Let’s therefore draw near with boldness to the throne of grace, that we may receive mercy and may find grace for help in time of need.</p>
@@ -133,13 +143,13 @@
 <p><b>3</b> Because of this, he must offer sacrifices for sins for the people, as well as for himself.</p>
 <p><b>4</b> Nobody takes this honor on himself, but he is called by God, just like Aaron was.</p>
 <p><b>5</b> So also Christ didn’t glorify himself to be made a high priest, but it was he who said to him, “You are my Son. Today I have become your father.”</p>
-<p><b>6</b> As he says also in another place, “You are a priest forever, after the order of Melchizedek.”</p>
+<p><b>6</b> As he says also in another place, “You are a priest forever, after the order of Melchizedek.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 9:28-36</h3>
-<p class="edition">World English Bible</p><p><b>28</b> About eight days after these sayings, he took with him Peter, John, and James, and went up onto the mountain to pray.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 9:28-36</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 9:28-36</h3><p><b>28</b> About eight days after these sayings, he took with him Peter, John, and James, and went up onto the mountain to pray.</p>
 <p><b>29</b> As he was praying, the appearance of his face was altered, and his clothing became white and dazzling.</p>
 <p><b>30</b> Behold, two men were talking with him, who were Moses and Elijah,</p>
 <p><b>31</b> who appeared in glory and spoke of his departure, which he was about to accomplish at Jerusalem.</p>
@@ -147,13 +157,49 @@
 <p><b>33</b> As they were parting from him, Peter said to Jesus, “Master, it is good for us to be here. Let’s make three tents: one for you, one for Moses, and one for Elijah,” not knowing what he said.</p>
 <p><b>34</b> While he said these things, a cloud came and overshadowed them, and they were afraid as they entered into the cloud.</p>
 <p><b>35</b> A voice came out of the cloud, saying, “This is my beloved Son. Listen to him!”</p>
-<p><b>36</b> When the voice came, Jesus was found alone. They were silent, and told no one in those days any of the things which they had seen.</p>
+<p><b>36</b> When the voice came, Jesus was found alone. They were silent, and told no one in those days any of the things which they had seen.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

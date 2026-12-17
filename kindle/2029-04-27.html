@@ -7,26 +7,36 @@
   <title>Friday, April 27, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-04-27">Friday, April 27, 2029</time></h1>
-<p class="occasion">Week of 4 Easter · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, whose Son Jesus is the good shepherd of your people; Grant that when we hear his voice we may know him who calls us each by name, and follow where he leads; who, with you and the Holy Spirit, lives and reigns, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>40, 54</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>51</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Wisdom 6:12-23</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Colossians 3:1-11</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 7:1-17</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2029-04-27">Apr 27, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 4 Easter · Y1</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 40, 54"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>40, 54</strong></a>
+<a href="#evening" aria-label="Evening Psalms 51"><span class="single">Evening Psalms</span><strong><i>☾</i>51</strong></a>
+<a href="#first" aria-label="Old Testament Wisdom 6:12-23">Old Testament<strong>Wisdom 6:12-23</strong></a>
+<a href="#second" aria-label="New Testament Colossians 3:1-11">New Testament<strong>Colossians 3:1-11</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 7:1-17">Gospel<strong>Luke 7:1-17</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fourth Sunday of Easter</span></h2>
+
+<div class="text prayer"><p>O God, whose Son Jesus is the good shepherd of your people; Grant that when we hear his voice we may know him who calls us each by name, and follow where he leads; who, with you and the Holy Spirit, lives and reigns, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>40, 54</h3>
-<p class="edition">World English Bible</p><h3>Psalm 40</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>40, 54</span><span><i>☾</i>51</span></span><span class="one">40, 54</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 40</h3>
 <p><b>1</b> I waited patiently for the LORD. He turned to me, and heard my cry.</p>
 <p><b>2</b> He brought me up also out of a horrible pit, out of the miry clay. He set my feet on a rock, and gave me a firm place to stand.</p>
 <p><b>3</b> He has put a new song in my mouth, even praise to our God. Many shall see it, and fear, and shall trust in the LORD.</p>
@@ -51,13 +61,13 @@
 <p><b>4</b> Behold, God is my helper. The Lord is the one who sustains my soul.</p>
 <p><b>5</b> He will repay the evil to my enemies. Destroy them in your truth.</p>
 <p><b>6</b> With a free will offering, I will sacrifice to you. I will give thanks to your name, LORD, for it is good.</p>
-<p><b>7</b> For he has delivered me out of all trouble. My eye has seen triumph over my enemies.</p>
+<p><b>7</b> For he has delivered me out of all trouble. My eye has seen triumph over my enemies.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>51</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>40, 54</span><span><i>☾</i>51</span></span><span class="one">51</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 51</h3><p><b>1</b> Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions.</p>
 <p><b>2</b> Wash me thoroughly from my iniquity. Cleanse me from my sin.</p>
 <p><b>3</b> For I know my transgressions. My sin is constantly before me.</p>
 <p><b>4</b> Against you, and you only, I have sinned, and done that which is evil in your sight, so you may be proved right when you speak, and justified when you judge.</p>
@@ -75,13 +85,13 @@
 <p><b>16</b> For you don’t delight in sacrifice, or else I would give it. You have no pleasure in burnt offering.</p>
 <p><b>17</b> The sacrifices of God are a broken spirit. O God, you will not despise a broken and contrite heart.</p>
 <p><b>18</b> Do well in your good pleasure to Zion. Build the walls of Jerusalem.</p>
-<p><b>19</b> Then you will delight in the sacrifices of righteousness, in burnt offerings and in whole burnt offerings. Then they will offer bulls on your altar.</p>
+<p><b>19</b> Then you will delight in the sacrifices of righteousness, in burnt offerings and in whole burnt offerings. Then they will offer bulls on your altar.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Wisdom 6:12-23</h3>
-<p class="edition">King James Version</p><p><b>12</b> Wisdom is glorious, and never fadeth away: yea, she is easily seen of them that love her, and found of such as seek her.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Wisdom 6:12-23</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">Wisdom 6:12-23</h3><p><b>12</b> Wisdom is glorious, and never fadeth away: yea, she is easily seen of them that love her, and found of such as seek her.</p>
 <p><b>13</b> She preventeth them that desire her, in making herself first known unto them.</p>
 <p><b>14</b> Whoso seeketh her early shall have no great travail: for he shall find her sitting at his doors.</p>
 <p><b>15</b> To think therefore upon her is perfection of wisdom: and whoso watcheth for her shall quickly be without care.</p>
@@ -92,13 +102,13 @@
 <p><b>20</b> Therefore the desire of wisdom bringeth to a kingdom.</p>
 <p><b>21</b> If your delight be then in thrones and sceptres, O ye kings of the people, honour wisdom, that ye may reign for evermore.</p>
 <p><b>22</b> As for wisdom, what she is, and how she came up, I will tell you, and will not hide mysteries from you: but will seek her out from the beginning of her nativity, and bring the knowledge of her into light, and will not pass over the truth.</p>
-<p><b>23</b> Neither will I go with consuming envy; for such a man shall have no fellowship with wisdom.</p>
+<p><b>23</b> Neither will I go with consuming envy; for such a man shall have no fellowship with wisdom.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Colossians 3:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> If then you were raised together with Christ, seek the things that are above, where Christ is, seated on the right hand of God.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Colossians 3:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Colossians 3:1-11</h3><p><b>1</b> If then you were raised together with Christ, seek the things that are above, where Christ is, seated on the right hand of God.</p>
 <p><b>2</b> Set your mind on the things that are above, not on the things that are on the earth.</p>
 <p><b>3</b> For you died, and your life is hidden with Christ in God.</p>
 <p><b>4</b> When Christ, our life, is revealed, then you will also be revealed with him in glory.</p>
@@ -108,13 +118,13 @@
 <p><b>8</b> but now you must put them all away: anger, wrath, malice, slander, and shameful speaking out of your mouth.</p>
 <p><b>9</b> Don’t lie to one another, seeing that you have put off the old man with his doings,</p>
 <p><b>10</b> and have put on the new man, who is being renewed in knowledge after the image of his Creator,</p>
-<p><b>11</b> where there can’t be Greek and Jew, circumcision and uncircumcision, barbarian, Scythian, bondservant, or free person; but Christ is all, and in all.</p>
+<p><b>11</b> where there can’t be Greek and Jew, circumcision and uncircumcision, barbarian, Scythian, bondservant, or free person; but Christ is all, and in all.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 7:1-17</h3>
-<p class="edition">World English Bible</p><p><b>1</b> After he had finished speaking in the hearing of the people, he entered into Capernaum.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 7:1-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 7:1-17</h3><p><b>1</b> After he had finished speaking in the hearing of the people, he entered into Capernaum.</p>
 <p><b>2</b> A certain centurion’s servant, who was dear to him, was sick and at the point of death.</p>
 <p><b>3</b> When he heard about Jesus, he sent to him elders of the Jews, asking him to come and save his servant.</p>
 <p><b>4</b> When they came to Jesus, they begged him earnestly, saying, “He is worthy for you to do this for him,</p>
@@ -130,13 +140,49 @@
 <p><b>14</b> He came near and touched the coffin, and the bearers stood still. He said, “Young man, I tell you, arise!”</p>
 <p><b>15</b> He who was dead sat up and began to speak. Then he gave him to his mother.</p>
 <p><b>16</b> Fear took hold of all, and they glorified God, saying, “A great prophet has arisen among us!” and, “God has visited his people!”</p>
-<p><b>17</b> This report went out concerning him in the whole of Judea and in all the surrounding region.</p>
+<p><b>17</b> This report went out concerning him in the whole of Judea and in all the surrounding region.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

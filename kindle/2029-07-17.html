@@ -7,26 +7,36 @@
   <title>Tuesday, July 17, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-07-17">Tuesday, July 17, 2029</time></h1>
-<p class="occasion">Week of Proper 10 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O Lord, mercifully receive the prayers of your people who call upon you, and grant that they may know and understand what things they ought to do, and also may have grace and power faithfully to accomplish them; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>26, 28</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>36, 39</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>1 Samuel 19:1-18</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Acts 12:1-17</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 2:1-12</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Tue</span>
+<br><time datetime="2029-07-17">Jul 17, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 10 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 26, 28"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>26, 28</strong></a>
+<a href="#evening" aria-label="Evening Psalms 36, 39"><span class="single">Evening Psalms</span><strong><i>☾</i>36, 39</strong></a>
+<a href="#first" aria-label="Old Testament 1 Samuel 19:1-18">Old Testament<strong>1 Samuel 19:1-18</strong></a>
+<a href="#second" aria-label="New Testament Acts 12:1-17">New Testament<strong>Acts 12:1-17</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 2:1-12">Gospel<strong>Mark 2:1-12</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 10</span></h2>
+
+<div class="text prayer"><p>O Lord, mercifully receive the prayers of your people who call upon you, and grant that they may know and understand what things they ought to do, and also may have grace and power faithfully to accomplish them; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>26, 28</h3>
-<p class="edition">World English Bible</p><h3>Psalm 26</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>26, 28</span><span><i>☾</i>36, 39</span></span><span class="one">26, 28</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 26</h3>
 <p><b>1</b> Judge me, LORD, for I have walked in my integrity. I have trusted also in the LORD without wavering.</p>
 <p><b>2</b> Examine me, LORD, and prove me. Try my heart and my mind.</p>
 <p><b>3</b> For your loving kindness is before my eyes. I have walked in your truth.</p>
@@ -48,13 +58,13 @@
 <p><b>6</b> Blessed be the LORD, because he has heard the voice of my petitions.</p>
 <p><b>7</b> The LORD is my strength and my shield. My heart has trusted in him, and I am helped. Therefore my heart greatly rejoices. With my song I will thank him.</p>
 <p><b>8</b> The LORD is their strength. He is a stronghold of salvation to his anointed.</p>
-<p><b>9</b> Save your people, and bless your inheritance. Be their shepherd also, and bear them up forever.</p>
+<p><b>9</b> Save your people, and bless your inheritance. Be their shepherd also, and bear them up forever.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>36, 39</h3>
-<p class="edition">World English Bible</p><h3>Psalm 36</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>26, 28</span><span><i>☾</i>36, 39</span></span><span class="one">36, 39</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 36</h3>
 <p><b>1</b> A revelation is within my heart about the disobedience of the wicked: There is no fear of God before his eyes.</p>
 <p><b>2</b> For he flatters himself in his own eyes, too much to detect and hate his sin.</p>
 <p><b>3</b> The words of his mouth are iniquity and deceit. He has ceased to be wise and to do good.</p>
@@ -80,13 +90,13 @@
 <p><b>10</b> Remove your scourge away from me. I am overcome by the blow of your hand.</p>
 <p><b>11</b> When you rebuke and correct man for iniquity, you consume his wealth like a moth. Surely every man is but a breath.” Selah.</p>
 <p><b>12</b> “Hear my prayer, LORD, and give ear to my cry. Don’t be silent at my tears. For I am a stranger with you, a foreigner, as all my fathers were.</p>
-<p><b>13</b> Oh spare me, that I may recover strength, before I go away and exist no more.”</p>
+<p><b>13</b> Oh spare me, that I may recover strength, before I go away and exist no more.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>1 Samuel 19:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Saul spoke to Jonathan his son and to all his servants, that they should kill David. But Jonathan, Saul’s son, greatly delighted in David.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">1 Samuel 19:1-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Samuel 19:1-18</h3><p><b>1</b> Saul spoke to Jonathan his son and to all his servants, that they should kill David. But Jonathan, Saul’s son, greatly delighted in David.</p>
 <p><b>2</b> Jonathan told David, saying, “Saul my father seeks to kill you. Now therefore, please take care of yourself in the morning, live in a secret place, and hide yourself.</p>
 <p><b>3</b> I will go out and stand beside my father in the field where you are, and I will talk with my father about you; and if I see anything, I will tell you.”</p>
 <p><b>4</b> Jonathan spoke good of David to Saul his father, and said to him, “Don’t let the king sin against his servant, against David; because he has not sinned against you, and because his works have been very good toward you;</p>
@@ -103,13 +113,13 @@
 <p><b>15</b> Saul sent the messengers to see David, saying, “Bring him up to me in the bed, that I may kill him.”</p>
 <p><b>16</b> When the messengers came in, behold, the teraphim was in the bed, with the pillow of goats’ hair at its head.</p>
 <p><b>17</b> Saul said to Michal, “Why have you deceived me like this and let my enemy go, so that he has escaped?” Michal answered Saul, “He said to me, ‘Let me go! Why should I kill you?’”</p>
-<p><b>18</b> Now David fled and escaped, and came to Samuel at Ramah, and told him all that Saul had done to him. He and Samuel went and lived in Naioth.</p>
+<p><b>18</b> Now David fled and escaped, and came to Samuel at Ramah, and told him all that Saul had done to him. He and Samuel went and lived in Naioth.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Acts 12:1-17</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now about that time, King Herod stretched out his hands to oppress some of the assembly.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Acts 12:1-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Acts 12:1-17</h3><p><b>1</b> Now about that time, King Herod stretched out his hands to oppress some of the assembly.</p>
 <p><b>2</b> He killed James, the brother of John, with the sword.</p>
 <p><b>3</b> When he saw that it pleased the Jews, he proceeded to seize Peter also. This was during the days of unleavened bread.</p>
 <p><b>4</b> When he had arrested him, he put him in prison and delivered him to four squads of four soldiers each to guard him, intending to bring him out to the people after the Passover.</p>
@@ -125,13 +135,13 @@
 <p><b>14</b> When she recognized Peter’s voice, she didn’t open the gate for joy, but ran in and reported that Peter was standing in front of the gate.</p>
 <p><b>15</b> They said to her, “You are crazy!” But she insisted that it was so. They said, “It is his angel.”</p>
 <p><b>16</b> But Peter continued knocking. When they had opened, they saw him and were amazed.</p>
-<p><b>17</b> But he, beckoning to them with his hand to be silent, declared to them how the Lord had brought him out of the prison. He said, “Tell these things to James and to the brothers.” Then he departed and went to another place.</p>
+<p><b>17</b> But he, beckoning to them with his hand to be silent, declared to them how the Lord had brought him out of the prison. He said, “Tell these things to James and to the brothers.” Then he departed and went to another place.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 2:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When he entered again into Capernaum after some days, it was heard that he was at home.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 2:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 2:1-12</h3><p><b>1</b> When he entered again into Capernaum after some days, it was heard that he was at home.</p>
 <p><b>2</b> Immediately many were gathered together, so that there was no more room, not even around the door; and he spoke the word to them.</p>
 <p><b>3</b> Four people came, carrying a paralytic to him.</p>
 <p><b>4</b> When they could not come near to him for the crowd, they removed the roof where he was. When they had broken it up, they let down the mat that the paralytic was lying on.</p>
@@ -142,13 +152,49 @@
 <p><b>9</b> Which is easier, to tell the paralytic, ‘Your sins are forgiven;’ or to say, ‘Arise, and take up your bed, and walk’?</p>
 <p><b>10</b> But that you may know that the Son of Man has authority on earth to forgive sins”—he said to the paralytic—</p>
 <p><b>11</b> “I tell you, arise, take up your mat, and go to your house.”</p>
-<p><b>12</b> He arose, and immediately took up the mat and went out in front of them all, so that they were all amazed and glorified God, saying, “We never saw anything like this!”</p>
+<p><b>12</b> He arose, and immediately took up the mat and went out in front of them all, so that they were all amazed and glorified God, saying, “We never saw anything like this!”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

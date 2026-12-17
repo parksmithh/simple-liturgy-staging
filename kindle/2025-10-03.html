@@ -7,26 +7,36 @@
   <title>Friday, October 3, 2025 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2025-10-03">Friday, October 3, 2025</time></h1>
-<p class="occasion">Week of Proper 21 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, you declare your almighty power chiefly in showing mercy and pity: Grant us the fullness of your grace, that we, running to obtain your promises, may become partakers of your heavenly treasure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>102</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>107:1-32</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>2 Kings 19:1-20</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 9:16-27</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 8:1-17</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2025-10-03">Oct 3, 2025</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 21 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 102"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>102</strong></a>
+<a href="#evening" aria-label="Evening Psalms 107:1-32"><span class="single">Evening Psalms</span><strong><i>☾</i>107:1-32</strong></a>
+<a href="#first" aria-label="Old Testament 2 Kings 19:1-20">Old Testament<strong>2 Kings 19:1-20</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 9:16-27">New Testament<strong>1 Corinthians 9:16-27</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 8:1-17">Gospel<strong>Matthew 8:1-17</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 21</span></h2>
+
+<div class="text prayer"><p>O God, you declare your almighty power chiefly in showing mercy and pity: Grant us the fullness of your grace, that we, running to obtain your promises, may become partakers of your heavenly treasure; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>102</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Hear my prayer, LORD! Let my cry come to you.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>102</span><span><i>☾</i>107:1-32</span></span><span class="one">102</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 102</h3><p><b>1</b> Hear my prayer, LORD! Let my cry come to you.</p>
 <p><b>2</b> Don’t hide your face from me in the day of my distress. Turn your ear to me. Answer me quickly in the day when I call.</p>
 <p><b>3</b> For my days consume away like smoke. My bones are burned as a torch.</p>
 <p><b>4</b> My heart is blighted like grass, and withered, for I forget to eat my bread.</p>
@@ -53,13 +63,13 @@
 <p><b>25</b> Of old, you laid the foundation of the earth. The heavens are the work of your hands.</p>
 <p><b>26</b> They will perish, but you will endure. Yes, all of them will wear out like a garment. You will change them like a cloak, and they will be changed.</p>
 <p><b>27</b> But you are the same. Your years will have no end.</p>
-<p><b>28</b> The children of your servants will continue. Their offspring will be established before you.”</p>
+<p><b>28</b> The children of your servants will continue. Their offspring will be established before you.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>107:1-32</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>102</span><span><i>☾</i>107:1-32</span></span><span class="one">107:1-32</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 107:1-32</h3><p><b>1</b> Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
 <p><b>2</b> Let the redeemed by the LORD say so, whom he has redeemed from the hand of the adversary,</p>
 <p><b>3</b> and gathered out of the lands, from the east and from the west, from the north and from the south.</p>
 <p><b>4</b> They wandered in the wilderness in a desert way. They found no city to live in.</p>
@@ -90,13 +100,13 @@
 <p><b>29</b> He makes the storm a calm, so that its waves are still.</p>
 <p><b>30</b> Then they are glad because it is calm, so he brings them to their desired haven.</p>
 <p><b>31</b> Let them praise the LORD for his loving kindness, for his wonderful deeds for the children of men!</p>
-<p><b>32</b> Let them exalt him also in the assembly of the people, and praise him in the seat of the elders.</p>
+<p><b>32</b> Let them exalt him also in the assembly of the people, and praise him in the seat of the elders.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>2 Kings 19:1-20</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When King Hezekiah heard it, he tore his clothes, covered himself with sackcloth, and went into the LORD’s house.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">2 Kings 19:1-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Kings 19:1-20</h3><p><b>1</b> When King Hezekiah heard it, he tore his clothes, covered himself with sackcloth, and went into the LORD’s house.</p>
 <p><b>2</b> He sent Eliakim, who was over the household, Shebna the scribe, and the elders of the priests, covered with sackcloth, to Isaiah the prophet the son of Amoz.</p>
 <p><b>3</b> They said to him, “Hezekiah says, ‘Today is a day of trouble, of rebuke, and of rejection; for the children have come to the point of birth, and there is no strength to deliver them.</p>
 <p><b>4</b> It may be the LORD your God will hear all the words of Rabshakeh, whom the king of Assyria his master has sent to defy the living God, and will rebuke the words which the LORD your God has heard. Therefore lift up your prayer for the remnant that is left.’”</p>
@@ -115,13 +125,13 @@
 <p><b>17</b> Truly, LORD, the kings of Assyria have laid waste the nations and their lands,</p>
 <p><b>18</b> and have cast their gods into the fire; for they were no gods, but the work of men’s hands, wood and stone. Therefore they have destroyed them.</p>
 <p><b>19</b> Now therefore, LORD our God, save us, I beg you, out of his hand, that all the kingdoms of the earth may know that you, LORD, are God alone.”</p>
-<p><b>20</b> Then Isaiah the son of Amoz sent to Hezekiah, saying, “The LORD, the God of Israel, says ‘You have prayed to me against Sennacherib king of Assyria, and I have heard you.</p>
+<p><b>20</b> Then Isaiah the son of Amoz sent to Hezekiah, saying, “The LORD, the God of Israel, says ‘You have prayed to me against Sennacherib king of Assyria, and I have heard you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 9:16-27</h3>
-<p class="edition">World English Bible</p><p><b>16</b> For if I preach the Good News, I have nothing to boast about, for necessity is laid on me; but woe is to me if I don’t preach the Good News.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 9:16-27</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 9:16-27</h3><p><b>16</b> For if I preach the Good News, I have nothing to boast about, for necessity is laid on me; but woe is to me if I don’t preach the Good News.</p>
 <p><b>17</b> For if I do this of my own will, I have a reward. But if not of my own will, I have a stewardship entrusted to me.</p>
 <p><b>18</b> What then is my reward? That when I preach the Good News, I may present the Good News of Christ without charge, so as not to abuse my authority in the Good News.</p>
 <p><b>19</b> For though I was free from all, I brought myself under bondage to all, that I might gain the more.</p>
@@ -132,13 +142,13 @@
 <p><b>24</b> Don’t you know that those who run in a race all run, but one receives the prize? Run like that, so that you may win.</p>
 <p><b>25</b> Every man who strives in the games exercises self-control in all things. Now they do it to receive a corruptible crown, but we an incorruptible.</p>
 <p><b>26</b> I therefore run like that, not aimlessly. I fight like that, not beating the air,</p>
-<p><b>27</b> but I beat my body and bring it into submission, lest by any means, after I have preached to others, I myself should be disqualified.</p>
+<p><b>27</b> but I beat my body and bring it into submission, lest by any means, after I have preached to others, I myself should be disqualified.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 8:1-17</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When he came down from the mountain, great multitudes followed him.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 8:1-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 8:1-17</h3><p><b>1</b> When he came down from the mountain, great multitudes followed him.</p>
 <p><b>2</b> Behold, a leper came to him and worshiped him, saying, “Lord, if you want to, you can make me clean.”</p>
 <p><b>3</b> Jesus stretched out his hand and touched him, saying, “I want to. Be made clean.” Immediately his leprosy was cleansed.</p>
 <p><b>4</b> Jesus said to him, “See that you tell nobody; but go, show yourself to the priest, and offer the gift that Moses commanded, as a testimony to them.”</p>
@@ -154,13 +164,49 @@
 <p><b>14</b> When Jesus came into Peter’s house, he saw his wife’s mother lying sick with a fever.</p>
 <p><b>15</b> He touched her hand, and the fever left her. So she got up and served him.</p>
 <p><b>16</b> When evening came, they brought to him many possessed with demons. He cast out the spirits with a word, and healed all who were sick,</p>
-<p><b>17</b> that it might be fulfilled which was spoken through Isaiah the prophet, saying, “He took our infirmities and bore our diseases.”</p>
+<p><b>17</b> that it might be fulfilled which was spoken through Isaiah the prophet, saying, “He took our infirmities and bore our diseases.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

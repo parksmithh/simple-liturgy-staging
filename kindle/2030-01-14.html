@@ -7,26 +7,36 @@
   <title>Monday, January 14, 2030 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2030-01-14">Monday, January 14, 2030</time></h1>
-<p class="occasion">Week of 1 Epiphany · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Father in heaven, who at the baptism of Jesus in the River Jordan proclaimed him your beloved Son and anointed him with the Holy Spirit: Grant that all who are baptized into his Name may keep the covenant they have made, and boldly confess him as Lord and Savior; who with you and the Holy Spirit lives and reigns, one God, in glory everlasting. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>1, 2, 3</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>4, 7</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Genesis 2:4-9(10-15)16-25</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Hebrews 1:1-14</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>John 1:1-18</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2030-01-14">Jan 14, 2030</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 1 Epiphany · Y2</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 1, 2, 3"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>1, 2, 3</strong></a>
+<a href="#evening" aria-label="Evening Psalms 4, 7"><span class="single">Evening Psalms</span><strong><i>☾</i>4, 7</strong></a>
+<a href="#first" aria-label="Old Testament Genesis 2:4-9(10-15)16-25">Old Testament<strong>Genesis 2:4-9(10-15)16-25</strong></a>
+<a href="#second" aria-label="New Testament Hebrews 1:1-14">New Testament<strong>Hebrews 1:1-14</strong></a>
+<a href="#gospel" aria-label="Gospel John 1:1-18">Gospel<strong>John 1:1-18</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for First Sunday after the Epiphany: The Baptism of our Lord</span></h2>
+
+<div class="text prayer"><p>Father in heaven, who at the baptism of Jesus in the River Jordan proclaimed him your beloved Son and anointed him with the Holy Spirit: Grant that all who are baptized into his Name may keep the covenant they have made, and boldly confess him as Lord and Savior; who with you and the Holy Spirit lives and reigns, one God, in glory everlasting. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>1, 2, 3</h3>
-<p class="edition">World English Bible</p><h3>Psalm 1</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>1, 2, 3</span><span><i>☾</i>4, 7</span></span><span class="one">1, 2, 3</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 1</h3>
 <p><b>1</b> Blessed is the man who doesn’t walk in the counsel of the wicked, nor stand on the path of sinners, nor sit in the seat of scoffers;</p>
 <p><b>2</b> but his delight is in the LORD’s law. On his law he meditates day and night.</p>
 <p><b>3</b> He will be like a tree planted by the streams of water, that produces its fruit in its season, whose leaf also does not wither. Whatever he does shall prosper.</p>
@@ -54,13 +64,13 @@
 <p><b>5</b> I laid myself down and slept. I awakened, for the LORD sustains me.</p>
 <p><b>6</b> I will not be afraid of tens of thousands of people who have set themselves against me on every side.</p>
 <p><b>7</b> Arise, LORD! Save me, my God! For you have struck all of my enemies on the cheek bone. You have broken the teeth of the wicked.</p>
-<p><b>8</b> Salvation belongs to the LORD. May your blessing be on your people. Selah.</p>
+<p><b>8</b> Salvation belongs to the LORD. May your blessing be on your people. Selah.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>4, 7</h3>
-<p class="edition">World English Bible</p><h3>Psalm 4</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>1, 2, 3</span><span><i>☾</i>4, 7</span></span><span class="one">4, 7</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 4</h3>
 <p><b>1</b> Answer me when I call, God of my righteousness. Give me relief from my distress. Have mercy on me, and hear my prayer.</p>
 <p><b>2</b> You sons of men, how long shall my glory be turned into dishonor? Will you love vanity and seek after falsehood? Selah.</p>
 <p><b>3</b> But know that the LORD has set apart for himself him who is godly; The LORD will hear when I call to him.</p>
@@ -86,13 +96,13 @@
 <p><b>14</b> Behold, he travails with iniquity. Yes, he has conceived mischief, and brought out falsehood.</p>
 <p><b>15</b> He has dug a hole, and has fallen into the pit which he made.</p>
 <p><b>16</b> The trouble he causes shall return to his own head. His violence shall come down on the crown of his own head.</p>
-<p><b>17</b> I will give thanks to the LORD according to his righteousness, and will sing praise to the name of the LORD Most High.</p>
+<p><b>17</b> I will give thanks to the LORD according to his righteousness, and will sing praise to the name of the LORD Most High.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Genesis 2:4-9(10-15)16-25</h3>
-<p class="edition">World English Bible</p><p><b>4</b> This is the history of the generations of the heavens and of the earth when they were created, in the day that the LORD God made the earth and the heavens.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Genesis 2:4-9(10-15)16-25</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Genesis 2:4-9(10-15)16-25</h3><p><b>4</b> This is the history of the generations of the heavens and of the earth when they were created, in the day that the LORD God made the earth and the heavens.</p>
 <p><b>5</b> No plant of the field was yet on the earth, and no herb of the field had yet sprung up; for the LORD God had not caused it to rain on the earth. There was not a man to till the ground,</p>
 <p><b>6</b> but a mist went up from the earth, and watered the whole surface of the ground.</p>
 <p><b>7</b> The LORD God formed man from the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.</p>
@@ -113,13 +123,13 @@
 <p><b>22</b> The LORD God made a woman from the rib which he had taken from the man, and brought her to the man.</p>
 <p><b>23</b> The man said, “This is now bone of my bones, and flesh of my flesh. She will be called ‘woman,’ because she was taken out of Man.”</p>
 <p><b>24</b> Therefore a man will leave his father and his mother, and will join with his wife, and they will be one flesh.</p>
-<p><b>25</b> The man and his wife were both naked, and they were not ashamed.</p>
+<p><b>25</b> The man and his wife were both naked, and they were not ashamed.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Hebrews 1:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> God, having in the past spoken to the fathers through the prophets at many times and in various ways,</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Hebrews 1:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Hebrews 1:1-14</h3><p><b>1</b> God, having in the past spoken to the fathers through the prophets at many times and in various ways,</p>
 <p><b>2</b> has at the end of these days spoken to us by his Son, whom he appointed heir of all things, through whom also he made the worlds.</p>
 <p><b>3</b> His Son is the radiance of his glory, the very image of his substance, and upholding all things by the word of his power, who, when he had by himself purified us of our sins, sat down on the right hand of the Majesty on high,</p>
 <p><b>4</b> having become as much better than the angels as the more excellent name he has inherited is better than theirs.</p>
@@ -132,13 +142,13 @@
 <p><b>11</b> They will perish, but you continue. They all will grow old like a garment does.</p>
 <p><b>12</b> You will roll them up like a mantle, and they will be changed; but you are the same. Your years won’t fail.”</p>
 <p><b>13</b> But which of the angels has he told at any time, “Sit at my right hand, until I make your enemies the footstool of your feet?”</p>
-<p><b>14</b> Aren’t they all serving spirits, sent out to do service for the sake of those who will inherit salvation?</p>
+<p><b>14</b> Aren’t they all serving spirits, sent out to do service for the sake of those who will inherit salvation?</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>John 1:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> In the beginning was the Word, and the Word was with God, and the Word was God.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">John 1:1-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">John 1:1-18</h3><p><b>1</b> In the beginning was the Word, and the Word was with God, and the Word was God.</p>
 <p><b>2</b> The same was in the beginning with God.</p>
 <p><b>3</b> All things were made through him. Without him, nothing was made that has been made.</p>
 <p><b>4</b> In him was life, and the life was the light of men.</p>
@@ -155,13 +165,49 @@
 <p><b>15</b> John testified about him. He cried out, saying, “This was he of whom I said, ‘He who comes after me has surpassed me, for he was before me.’”</p>
 <p><b>16</b> From his fullness we all received grace upon grace.</p>
 <p><b>17</b> For the law was given through Moses. Grace and truth were realized through Jesus Christ.</p>
-<p><b>18</b> No one has seen God at any time. The only born Son, who is in the bosom of the Father, has declared him.</p>
+<p><b>18</b> No one has seen God at any time. The only born Son, who is in the bosom of the Father, has declared him.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

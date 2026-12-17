@@ -7,26 +7,36 @@
   <title>Thursday, January 11, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-01-11">Thursday, January 11, 2029</time></h1>
-<p class="occasion">Week of 1 Epiphany · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Father in heaven, who at the baptism of Jesus in the River Jordan proclaimed him your beloved Son and anointed him with the Holy Spirit: Grant that all who are baptized into his Name may keep the covenant they have made, and boldly confess him as Lord and Savior; who with you and the Holy Spirit lives and reigns, one God, in glory everlasting. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>18:1-20</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>18:21-50</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Isaiah 41:17-29</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Ephesians 2:11-22</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 2:1-12</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Thu</span>
+<br><time datetime="2029-01-11">Jan 11, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 1 Epiphany · Y1</p>
+<img class="icon" src="lit-26-epiphany-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 18:1-20"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>18:1-20</strong></a>
+<a href="#evening" aria-label="Evening Psalms 18:21-50"><span class="single">Evening Psalms</span><strong><i>☾</i>18:21-50</strong></a>
+<a href="#first" aria-label="Old Testament Isaiah 41:17-29">Old Testament<strong>Isaiah 41:17-29</strong></a>
+<a href="#second" aria-label="New Testament Ephesians 2:11-22">New Testament<strong>Ephesians 2:11-22</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 2:1-12">Gospel<strong>Mark 2:1-12</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for First Sunday after the Epiphany: The Baptism of our Lord</span></h2>
+
+<div class="text prayer"><p>Father in heaven, who at the baptism of Jesus in the River Jordan proclaimed him your beloved Son and anointed him with the Holy Spirit: Grant that all who are baptized into his Name may keep the covenant they have made, and boldly confess him as Lord and Savior; who with you and the Holy Spirit lives and reigns, one God, in glory everlasting. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>18:1-20</h3>
-<p class="edition">World English Bible</p><p><b>1</b> I love you, LORD, my strength.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>18:1-20</span><span><i>☾</i>18:21-50</span></span><span class="one">18:1-20</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 18:1-20</h3><p><b>1</b> I love you, LORD, my strength.</p>
 <p><b>2</b> The LORD is my rock, my fortress, and my deliverer; my God, my rock, in whom I take refuge; my shield, and the horn of my salvation, my high tower.</p>
 <p><b>3</b> I call on the LORD, who is worthy to be praised; and I am saved from my enemies.</p>
 <p><b>4</b> The cords of death surrounded me. The floods of ungodliness made me afraid.</p>
@@ -45,13 +55,13 @@
 <p><b>17</b> He delivered me from my strong enemy, from those who hated me; for they were too mighty for me.</p>
 <p><b>18</b> They came on me in the day of my calamity, but the LORD was my support.</p>
 <p><b>19</b> He brought me out also into a large place. He delivered me, because he delighted in me.</p>
-<p><b>20</b> The LORD has rewarded me according to my righteousness. According to the cleanness of my hands, he has recompensed me.</p>
+<p><b>20</b> The LORD has rewarded me according to my righteousness. According to the cleanness of my hands, he has recompensed me.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>18:21-50</h3>
-<p class="edition">World English Bible</p><p><b>21</b> For I have kept the ways of the LORD, and have not wickedly departed from my God.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>18:1-20</span><span><i>☾</i>18:21-50</span></span><span class="one">18:21-50</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 18:21-50</h3><p><b>21</b> For I have kept the ways of the LORD, and have not wickedly departed from my God.</p>
 <p><b>22</b> For all his ordinances were before me. I didn’t put away his statutes from me.</p>
 <p><b>23</b> I was also blameless with him. I kept myself from my iniquity.</p>
 <p><b>24</b> Therefore the LORD has rewarded me according to my righteousness, according to the cleanness of my hands in his eyesight.</p>
@@ -80,13 +90,13 @@
 <p><b>47</b> even the God who executes vengeance for me, and subdues peoples under me.</p>
 <p><b>48</b> He rescues me from my enemies. Yes, you lift me up above those who rise up against me. You deliver me from the violent man.</p>
 <p><b>49</b> Therefore I will give thanks to you, LORD, among the nations, and will sing praises to your name.</p>
-<p><b>50</b> He gives great deliverance to his king, and shows loving kindness to his anointed, to David and to his offspring, forever more.</p>
+<p><b>50</b> He gives great deliverance to his king, and shows loving kindness to his anointed, to David and to his offspring, forever more.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Isaiah 41:17-29</h3>
-<p class="edition">World English Bible</p><p><b>17</b> The poor and needy seek water, and there is none. Their tongue fails for thirst. I, the LORD, will answer them. I, the God of Israel, will not forsake them.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Isaiah 41:17-29</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Isaiah 41:17-29</h3><p><b>17</b> The poor and needy seek water, and there is none. Their tongue fails for thirst. I, the LORD, will answer them. I, the God of Israel, will not forsake them.</p>
 <p><b>18</b> I will open rivers on the bare heights, and springs in the middle of the valleys. I will make the wilderness a pool of water, and the dry land springs of water.</p>
 <p><b>19</b> I will put cedar, acacia, myrtle, and oil trees in the wilderness. I will set cypress trees, pine, and box trees together in the desert;</p>
 <p><b>20</b> that they may see, know, consider, and understand together, that the LORD’s hand has done this, and the Holy One of Israel has created it.</p>
@@ -98,13 +108,13 @@
 <p><b>26</b> Who has declared it from the beginning, that we may know? and before, that we may say, ‘He is right’? Surely, there is no one who declares. Surely, there is no one who shows. Surely, there is no one who hears your words.</p>
 <p><b>27</b> I am the first to say to Zion, ‘Behold, look at them;’ and I will give one who brings good news to Jerusalem.</p>
 <p><b>28</b> When I look, there is no man, even among them there is no counselor who, when I ask, can answer a word.</p>
-<p><b>29</b> Behold, all of their deeds are vanity and nothing. Their molten images are wind and confusion.</p>
+<p><b>29</b> Behold, all of their deeds are vanity and nothing. Their molten images are wind and confusion.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Ephesians 2:11-22</h3>
-<p class="edition">World English Bible</p><p><b>11</b> Therefore remember that once you, the Gentiles in the flesh, who are called “uncircumcision” by that which is called “circumcision” (in the flesh, made by hands),</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Ephesians 2:11-22</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Ephesians 2:11-22</h3><p><b>11</b> Therefore remember that once you, the Gentiles in the flesh, who are called “uncircumcision” by that which is called “circumcision” (in the flesh, made by hands),</p>
 <p><b>12</b> that you were at that time separate from Christ, alienated from the commonwealth of Israel, and strangers from the covenants of the promise, having no hope and without God in the world.</p>
 <p><b>13</b> But now in Christ Jesus you who once were far off are made near in the blood of Christ.</p>
 <p><b>14</b> For he is our peace, who made both one, and broke down the middle wall of separation,</p>
@@ -115,13 +125,13 @@
 <p><b>19</b> So then you are no longer strangers and foreigners, but you are fellow citizens with the saints and of the household of God,</p>
 <p><b>20</b> being built on the foundation of the apostles and prophets, Christ Jesus himself being the chief cornerstone;</p>
 <p><b>21</b> in whom the whole building, fitted together, grows into a holy temple in the Lord;</p>
-<p><b>22</b> in whom you also are built together for a habitation of God in the Spirit.</p>
+<p><b>22</b> in whom you also are built together for a habitation of God in the Spirit.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 2:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> When he entered again into Capernaum after some days, it was heard that he was at home.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 2:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 2:1-12</h3><p><b>1</b> When he entered again into Capernaum after some days, it was heard that he was at home.</p>
 <p><b>2</b> Immediately many were gathered together, so that there was no more room, not even around the door; and he spoke the word to them.</p>
 <p><b>3</b> Four people came, carrying a paralytic to him.</p>
 <p><b>4</b> When they could not come near to him for the crowd, they removed the roof where he was. When they had broken it up, they let down the mat that the paralytic was lying on.</p>
@@ -132,13 +142,49 @@
 <p><b>9</b> Which is easier, to tell the paralytic, ‘Your sins are forgiven;’ or to say, ‘Arise, and take up your bed, and walk’?</p>
 <p><b>10</b> But that you may know that the Son of Man has authority on earth to forgive sins”—he said to the paralytic—</p>
 <p><b>11</b> “I tell you, arise, take up your mat, and go to your house.”</p>
-<p><b>12</b> He arose, and immediately took up the mat and went out in front of them all, so that they were all amazed and glorified God, saying, “We never saw anything like this!”</p>
+<p><b>12</b> He arose, and immediately took up the mat and went out in front of them all, so that they were all amazed and glorified God, saying, “We never saw anything like this!”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

@@ -7,26 +7,36 @@
   <title>Saturday, October 30, 2032 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2032-10-30">Saturday, October 30, 2032</time></h1>
-<p class="occasion">Week of Proper 25 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, increase in us the gifts of faith, hope, and charity; and, that we may obtain what you promise, make us love what you command; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>55</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>138, 139:1-17(18-23)</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Ecclus. 35:1-17</strong></a>
-<a href="#second"><span>New Testament</span> <strong>Revelation 13:11-18</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Luke 12:32-48</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sat</span>
+<br><time datetime="2032-10-30">Oct 30, 2032</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 25 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 55"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>55</strong></a>
+<a href="#evening" aria-label="Evening Psalms 138, 139:1-17(18-23)"><span class="single">Evening Psalms</span><strong><i>☾</i>138, 139:1-17(18-23)</strong></a>
+<a href="#first" aria-label="Old Testament Ecclus. 35:1-17">Old Testament<strong>Ecclus. 35:1-17</strong></a>
+<a href="#second" aria-label="New Testament Revelation 13:11-18">New Testament<strong>Revelation 13:11-18</strong></a>
+<a href="#gospel" aria-label="Gospel Luke 12:32-48">Gospel<strong>Luke 12:32-48</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 25</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, increase in us the gifts of faith, hope, and charity; and, that we may obtain what you promise, make us love what you command; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>55</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Listen to my prayer, God. Don’t hide yourself from my supplication.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>55</span><span><i>☾</i>138, 139:1-17(18-23)</span></span><span class="one">55</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 55</h3><p><b>1</b> Listen to my prayer, God. Don’t hide yourself from my supplication.</p>
 <p><b>2</b> Attend to me, and answer me. I am restless in my complaint, and moan</p>
 <p><b>3</b> because of the voice of the enemy, because of the oppression of the wicked. For they bring suffering on me. In anger they hold a grudge against me.</p>
 <p><b>4</b> My heart is severely pained within me. The terrors of death have fallen on me.</p>
@@ -48,13 +58,13 @@
 <p><b>20</b> He raises his hands against his friends. He has violated his covenant.</p>
 <p><b>21</b> His mouth was smooth as butter, but his heart was war. His words were softer than oil, yet they were drawn swords.</p>
 <p><b>22</b> Cast your burden on the LORD and he will sustain you. He will never allow the righteous to be moved.</p>
-<p><b>23</b> But you, God, will bring them down into the pit of destruction. Bloodthirsty and deceitful men shall not live out half their days, but I will trust in you.</p>
+<p><b>23</b> But you, God, will bring them down into the pit of destruction. Bloodthirsty and deceitful men shall not live out half their days, but I will trust in you.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>138, 139:1-17(18-23)</h3>
-<p class="edition">World English Bible</p><h3>Psalm 138</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>55</span><span><i>☾</i>138, 139:1-17(18-23)</span></span><span class="one">138, 139:1-17(18-23)</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 138</h3>
 <p><b>1</b> I will give you thanks with my whole heart. Before the gods, I will sing praises to you.</p>
 <p><b>2</b> I will bow down toward your holy temple, and give thanks to your Name for your loving kindness and for your truth; for you have exalted your Name and your Word above all.</p>
 <p><b>3</b> In the day that I called, you answered me. You encouraged me with strength in my soul.</p>
@@ -86,13 +96,13 @@
 <p><b>20</b> For they speak against you wickedly. Your enemies take your name in vain.</p>
 <p><b>21</b> LORD, don’t I hate those who hate you? Am I not grieved with those who rise up against you?</p>
 <p><b>22</b> I hate them with perfect hatred. They have become my enemies.</p>
-<p><b>23</b> Search me, God, and know my heart. Try me, and know my thoughts.</p>
+<p><b>23</b> Search me, God, and know my heart. Try me, and know my thoughts.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Ecclus. 35:1-17</h3>
-<p class="edition">King James Version</p><p><b>1</b> He that keepeth the law bringeth offerings enough: he that taketh heed to the commandment offereth a peace offering.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Ecclus. 35:1-17</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">Ecclus. 35:1-17</h3><p><b>1</b> He that keepeth the law bringeth offerings enough: he that taketh heed to the commandment offereth a peace offering.</p>
 <p><b>2</b> He that requiteth a goodturn offereth fine flour; and he that giveth alms sacrificeth praise.</p>
 <p><b>3</b> To depart from wickedness is a thing pleasing to the Lord; and to forsake unrighteousness is a propitiation.</p>
 <p><b>4</b> Thou shalt not appear empty before the Lord.</p>
@@ -108,26 +118,26 @@
 <p><b>14</b> He will not despise the supplication of the fatherless; nor the widow, when she poureth out her complaint.</p>
 <p><b>15</b> Do not the tears run down the widow’s cheeks? and is not her cry against him that causeth them to fall?</p>
 <p><b>16</b> He that serveth the Lord shall be accepted with favour, and his prayer shall reach unto the clouds.</p>
-<p><b>17</b> The prayer of the humble pierceth the clouds: and till it come nigh, he will not be comforted; and will not depart, till the most High shall behold to judge righteously, and execute judgment.</p>
+<p><b>17</b> The prayer of the humble pierceth the clouds: and till it come nigh, he will not be comforted; and will not depart, till the most High shall behold to judge righteously, and execute judgment.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>Revelation 13:11-18</h3>
-<p class="edition">World English Bible</p><p><b>11</b> I saw another beast coming up out of the earth. He had two horns like a lamb and it spoke like a dragon.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">Revelation 13:11-18</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Revelation 13:11-18</h3><p><b>11</b> I saw another beast coming up out of the earth. He had two horns like a lamb and it spoke like a dragon.</p>
 <p><b>12</b> He exercises all the authority of the first beast in his presence. He makes the earth and those who dwell in it to worship the first beast, whose fatal wound was healed.</p>
 <p><b>13</b> He performs great signs, even making fire come down out of the sky to the earth in the sight of people.</p>
 <p><b>14</b> He deceives my own people who dwell on the earth because of the signs he was granted to do in front of the beast, saying to those who dwell on the earth that they should make an image to the beast who had the sword wound and lived.</p>
 <p><b>15</b> It was given to him to give breath to the image of the beast, that the image of the beast should both speak, and cause as many as wouldn’t worship the image of the beast to be killed.</p>
 <p><b>16</b> He causes all, the small and the great, the rich and the poor, and the free and the slave, to be given marks on their right hands or on their foreheads;</p>
 <p><b>17</b> and that no one would be able to buy or to sell unless he has that mark, which is the name of the beast or the number of his name.</p>
-<p><b>18</b> Here is wisdom. He who has understanding, let him calculate the number of the beast, for it is the number of a man. His number is six hundred sixty-six.</p>
+<p><b>18</b> Here is wisdom. He who has understanding, let him calculate the number of the beast, for it is the number of a man. His number is six hundred sixty-six.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Luke 12:32-48</h3>
-<p class="edition">World English Bible</p><p><b>32</b> “Don’t be afraid, little flock, for it is your Father’s good pleasure to give you the Kingdom.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Luke 12:32-48</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Luke 12:32-48</h3><p><b>32</b> “Don’t be afraid, little flock, for it is your Father’s good pleasure to give you the Kingdom.</p>
 <p><b>33</b> Sell what you have and give gifts to the needy. Make for yourselves purses which don’t grow old, a treasure in the heavens that doesn’t fail, where no thief approaches and no moth destroys.</p>
 <p><b>34</b> For where your treasure is, there will your heart be also.</p>
 <p><b>35</b> “Let your waist be dressed and your lamps burning.</p>
@@ -143,13 +153,49 @@
 <p><b>45</b> But if that servant says in his heart, ‘My lord delays his coming,’ and begins to beat the menservants and the maidservants, and to eat and drink and to be drunken,</p>
 <p><b>46</b> then the lord of that servant will come in a day when he isn’t expecting him and in an hour that he doesn’t know, and will cut him in two, and place his portion with the unfaithful.</p>
 <p><b>47</b> That servant who knew his lord’s will, and didn’t prepare nor do what he wanted, will be beaten with many stripes,</p>
-<p><b>48</b> but he who didn’t know, and did things worthy of stripes, will be beaten with few stripes. To whomever much is given, of him will much be required; and to whom much was entrusted, of him more will be asked.</p>
+<p><b>48</b> but he who didn’t know, and did things worthy of stripes, will be beaten with few stripes. To whomever much is given, of him will much be required; and to whom much was entrusted, of him more will be asked.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

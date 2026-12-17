@@ -7,26 +7,36 @@
   <title>Friday, May 12, 2034 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2034-05-12">Friday, May 12, 2034</time></h1>
-<p class="occasion">Week of 5 Easter · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Almighty God, whom truly to know is everlasting life: Grant us so perfectly to know your Son Jesus Christ to be the way, the truth, and the life, that we may steadfastly follow his steps in the way that leads to eternal life; through Jesus Christ your Son our Lord, who lives and reigns with you, in the unity of the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>106:1-18</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>106:19-48</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Leviticus 23:1-22</strong></a>
-<a href="#second"><span>New Testament</span> <strong>2 Thessalonians 2:1-17</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 7:1-12</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Fri</span>
+<br><time datetime="2034-05-12">May 12, 2034</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 5 Easter · Y2</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 106:1-18"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>106:1-18</strong></a>
+<a href="#evening" aria-label="Evening Psalms 106:19-48"><span class="single">Evening Psalms</span><strong><i>☾</i>106:19-48</strong></a>
+<a href="#first" aria-label="Old Testament Leviticus 23:1-22">Old Testament<strong>Leviticus 23:1-22</strong></a>
+<a href="#second" aria-label="New Testament 2 Thessalonians 2:1-17">New Testament<strong>2 Thessalonians 2:1-17</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 7:1-12">Gospel<strong>Matthew 7:1-12</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fifth Sunday of Easter</span></h2>
+
+<div class="text prayer"><p>Almighty God, whom truly to know is everlasting life: Grant us so perfectly to know your Son Jesus Christ to be the way, the truth, and the life, that we may steadfastly follow his steps in the way that leads to eternal life; through Jesus Christ your Son our Lord, who lives and reigns with you, in the unity of the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>106:1-18</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Praise the LORD! Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>106:1-18</span><span><i>☾</i>106:19-48</span></span><span class="one">106:1-18</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 106:1-18</h3><p><b>1</b> Praise the LORD! Give thanks to the LORD, for he is good, for his loving kindness endures forever.</p>
 <p><b>2</b> Who can utter the mighty acts of the LORD, or fully declare all his praise?</p>
 <p><b>3</b> Blessed are those who keep justice. Blessed is one who does what is right at all times.</p>
 <p><b>4</b> Remember me, LORD, with the favor that you show to your people. Visit me with your salvation,</p>
@@ -43,13 +53,13 @@
 <p><b>15</b> He gave them their request, but sent leanness into their soul.</p>
 <p><b>16</b> They envied Moses also in the camp, and Aaron, the LORD’s saint.</p>
 <p><b>17</b> The earth opened and swallowed up Dathan, and covered the company of Abiram.</p>
-<p><b>18</b> A fire was kindled in their company. The flame burned up the wicked.</p>
+<p><b>18</b> A fire was kindled in their company. The flame burned up the wicked.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>106:19-48</h3>
-<p class="edition">World English Bible</p><p><b>19</b> They made a calf in Horeb, and worshiped a molten image.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>106:1-18</span><span><i>☾</i>106:19-48</span></span><span class="one">106:19-48</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 106:19-48</h3><p><b>19</b> They made a calf in Horeb, and worshiped a molten image.</p>
 <p><b>20</b> Thus they exchanged their glory for an image of a bull that eats grass.</p>
 <p><b>21</b> They forgot God, their Savior, who had done great things in Egypt,</p>
 <p><b>22</b> wondrous works in the land of Ham, and awesome things by the Red Sea.</p>
@@ -78,13 +88,13 @@
 <p><b>45</b> He remembered for them his covenant, and repented according to the multitude of his loving kindnesses.</p>
 <p><b>46</b> He made them also to be pitied by all those who carried them captive.</p>
 <p><b>47</b> Save us, LORD, our God, gather us from among the nations, to give thanks to your holy name, to triumph in your praise!</p>
-<p><b>48</b> Blessed be the LORD, the God of Israel, from everlasting even to everlasting! Let all the people say, “Amen.” Praise the LORD!</p>
+<p><b>48</b> Blessed be the LORD, the God of Israel, from everlasting even to everlasting! Let all the people say, “Amen.” Praise the LORD!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Leviticus 23:1-22</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The LORD spoke to Moses, saying,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Leviticus 23:1-22</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Leviticus 23:1-22</h3><p><b>1</b> The LORD spoke to Moses, saying,</p>
 <p><b>2</b> “Speak to the children of Israel, and tell them, ‘The set feasts of the LORD, which you shall proclaim to be holy convocations, even these are my set feasts.</p>
 <p><b>3</b> “‘Six days shall work be done, but on the seventh day is a Sabbath of solemn rest, a holy convocation; you shall do no kind of work. It is a Sabbath to the LORD in all your dwellings.</p>
 <p><b>4</b> “‘These are the set feasts of the LORD, even holy convocations, which you shall proclaim in their appointed season.</p>
@@ -105,13 +115,13 @@
 <p><b>19</b> You shall offer one male goat for a sin offering, and two male lambs a year old for a sacrifice of peace offerings.</p>
 <p><b>20</b> The priest shall wave them with the bread of the first fruits for a wave offering before the LORD, with the two lambs. They shall be holy to the LORD for the priest.</p>
 <p><b>21</b> You shall make proclamation on the same day that there shall be a holy convocation to you. You shall do no regular work. This is a statute forever in all your dwellings throughout your generations.</p>
-<p><b>22</b> “‘When you reap the harvest of your land, you must not wholly reap into the corners of your field. You must not gather the gleanings of your harvest. You must leave them for the poor and for the foreigner. I am the LORD your God.’”</p>
+<p><b>22</b> “‘When you reap the harvest of your land, you must not wholly reap into the corners of your field. You must not gather the gleanings of your harvest. You must leave them for the poor and for the foreigner. I am the LORD your God.’”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>2 Thessalonians 2:1-17</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Now, brothers, concerning the coming of our Lord Jesus Christ and our gathering together to him, we ask you</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">2 Thessalonians 2:1-17</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Thessalonians 2:1-17</h3><p><b>1</b> Now, brothers, concerning the coming of our Lord Jesus Christ and our gathering together to him, we ask you</p>
 <p><b>2</b> not to be quickly shaken in your mind or troubled, either by spirit or by word or by letter as if from us, saying that the day of Christ has already come.</p>
 <p><b>3</b> Let no one deceive you in any way. For it will not be unless the rebellion comes first, and the man of sin is revealed, the son of destruction.</p>
 <p><b>4</b> He opposes and exalts himself against all that is called God or that is worshiped, so that he sits as God in the temple of God, setting himself up as God.</p>
@@ -127,13 +137,13 @@
 <p><b>14</b> to which he called you through our Good News, for the obtaining of the glory of our Lord Jesus Christ.</p>
 <p><b>15</b> So then, brothers, stand firm and hold the traditions which you were taught by us, whether by word or by letter.</p>
 <p><b>16</b> Now our Lord Jesus Christ himself, and God our Father, who loved us and gave us eternal comfort and good hope through grace,</p>
-<p><b>17</b> comfort your hearts and establish you in every good work and word.</p>
+<p><b>17</b> comfort your hearts and establish you in every good work and word.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 7:1-12</h3>
-<p class="edition">World English Bible</p><p><b>1</b> “Don’t judge, so that you won’t be judged.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 7:1-12</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 7:1-12</h3><p><b>1</b> “Don’t judge, so that you won’t be judged.</p>
 <p><b>2</b> For with whatever judgment you judge, you will be judged; and with whatever measure you measure, it will be measured to you.</p>
 <p><b>3</b> Why do you see the speck that is in your brother’s eye, but don’t consider the beam that is in your own eye?</p>
 <p><b>4</b> Or how will you tell your brother, ‘Let me remove the speck from your eye,’ and behold, the beam is in your own eye?</p>
@@ -144,13 +154,49 @@
 <p><b>9</b> Or who is there among you who, if his son asks him for bread, will give him a stone?</p>
 <p><b>10</b> Or if he asks for a fish, who will give him a serpent?</p>
 <p><b>11</b> If you then, being evil, know how to give good gifts to your children, how much more will your Father who is in heaven give good things to those who ask him!</p>
-<p><b>12</b> Therefore, whatever you desire for men to do to you, you shall also do to them; for this is the law and the prophets.</p>
+<p><b>12</b> Therefore, whatever you desire for men to do to you, you shall also do to them; for this is the law and the prophets.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

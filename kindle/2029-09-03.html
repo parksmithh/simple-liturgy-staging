@@ -7,26 +7,36 @@
   <title>Monday, September 3, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-09-03">Monday, September 3, 2029</time></h1>
-<p class="occasion">Week of Proper 17 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Lord of all power and might, the author and giver of all good things: Graft in our hearts the love of your Name; increase in us true religion; nourish us with all goodness; and bring forth in us the fruit of good works; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>25</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>9, 15</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>2 Chronicles 6:32-7:7</strong></a>
-<a href="#second"><span>New Testament</span> <strong>James 2:1-13</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Mark 14:53-65</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2029-09-03">Sep 3, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 17 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 25"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>25</strong></a>
+<a href="#evening" aria-label="Evening Psalms 9, 15"><span class="single">Evening Psalms</span><strong><i>☾</i>9, 15</strong></a>
+<a href="#first" aria-label="Old Testament 2 Chronicles 6:32-7:7">Old Testament<strong>2 Chronicles 6:32-7:7</strong></a>
+<a href="#second" aria-label="New Testament James 2:1-13">New Testament<strong>James 2:1-13</strong></a>
+<a href="#gospel" aria-label="Gospel Mark 14:53-65">Gospel<strong>Mark 14:53-65</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 17</span></h2>
+
+<div class="text prayer"><p>Lord of all power and might, the author and giver of all good things: Graft in our hearts the love of your Name; increase in us true religion; nourish us with all goodness; and bring forth in us the fruit of good works; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>25</h3>
-<p class="edition">World English Bible</p><p><b>1</b> To you, LORD, I lift up my soul.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>25</span><span><i>☾</i>9, 15</span></span><span class="one">25</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 25</h3><p><b>1</b> To you, LORD, I lift up my soul.</p>
 <p><b>2</b> My God, I have trusted in you. Don’t let me be shamed. Don’t let my enemies triumph over me.</p>
 <p><b>3</b> Yes, no one who waits for you will be shamed. They will be shamed who deal treacherously without cause.</p>
 <p><b>4</b> Show me your ways, LORD. Teach me your paths.</p>
@@ -47,13 +57,13 @@
 <p><b>19</b> Consider my enemies, for they are many. They hate me with cruel hatred.</p>
 <p><b>20</b> Oh keep my soul, and deliver me. Let me not be disappointed, for I take refuge in you.</p>
 <p><b>21</b> Let integrity and uprightness preserve me, for I wait for you.</p>
-<p><b>22</b> God, redeem Israel out of all his troubles.</p>
+<p><b>22</b> God, redeem Israel out of all his troubles.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>9, 15</h3>
-<p class="edition">World English Bible</p><h3>Psalm 9</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>25</span><span><i>☾</i>9, 15</span></span><span class="one">9, 15</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 9</h3>
 <p><b>1</b> I will give thanks to the LORD with my whole heart. I will tell of all your marvelous works.</p>
 <p><b>2</b> I will be glad and rejoice in you. I will sing praise to your name, O Most High.</p>
 <p><b>3</b> When my enemies turn back, they stumble and perish in your presence.</p>
@@ -79,13 +89,13 @@
 <p><b>2</b> He who walks blamelessly and does what is right, and speaks truth in his heart;</p>
 <p><b>3</b> he who doesn’t slander with his tongue, nor does evil to his friend, nor casts slurs against his fellow man;</p>
 <p><b>4</b> in whose eyes a vile man is despised, but who honors those who fear the LORD; he who keeps an oath even when it hurts, and doesn’t change;</p>
-<p><b>5</b> he who doesn’t lend out his money for usury, nor take a bribe against the innocent. He who does these things shall never be shaken.</p>
+<p><b>5</b> he who doesn’t lend out his money for usury, nor take a bribe against the innocent. He who does these things shall never be shaken.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>2 Chronicles 6:32-7:7</h3>
-<p class="edition">World English Bible</p><h3>2 Chronicles 6</h3>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">2 Chronicles 6:32-7:7</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">2 Chronicles 6:32-7:7</h3><h3>2 Chronicles 6</h3>
 <p><b>32</b> “Moreover, concerning the foreigner, who is not of your people Israel, when he comes from a far country for your great name’s sake and your mighty hand and your outstretched arm, when they come and pray toward this house,</p>
 <p><b>33</b> then hear from heaven, even from your dwelling place, and do according to all that the foreigner calls to you for; that all the peoples of the earth may know your name and fear you, as do your people Israel, and that they may know that this house which I have built is called by your name.</p>
 <p><b>34</b> “If your people go out to battle against their enemies, by whatever way you send them, and they pray to you toward this city which you have chosen, and the house which I have built for your name;</p>
@@ -104,13 +114,13 @@
 <p><b>4</b> Then the king and all the people offered sacrifices before the LORD.</p>
 <p><b>5</b> King Solomon offered a sacrifice of twenty-two thousand head of cattle and a hundred twenty thousand sheep. So the king and all the people dedicated God’s house.</p>
 <p><b>6</b> The priests stood, according to their positions; the Levites also with instruments of music of the LORD, which David the king had made to give thanks to the LORD, when David praised by their ministry, saying “For his loving kindness endures forever.” The priests sounded trumpets before them; and all Israel stood.</p>
-<p><b>7</b> Moreover Solomon made the middle of the court that was before the LORD’s house holy; for there he offered the burnt offerings and the fat of the peace offerings, because the bronze altar which Solomon had made was not able to receive the burnt offering, the meal offering, and the fat.</p>
+<p><b>7</b> Moreover Solomon made the middle of the court that was before the LORD’s house holy; for there he offered the burnt offerings and the fat of the peace offerings, because the bronze altar which Solomon had made was not able to receive the burnt offering, the meal offering, and the fat.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>James 2:1-13</h3>
-<p class="edition">World English Bible</p><p><b>1</b> My brothers, don’t hold the faith of our glorious Lord Jesus Christ with partiality.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">James 2:1-13</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">James 2:1-13</h3><p><b>1</b> My brothers, don’t hold the faith of our glorious Lord Jesus Christ with partiality.</p>
 <p><b>2</b> For if a man with a gold ring, in fine clothing, comes into your synagogue, and a poor man in filthy clothing also comes in,</p>
 <p><b>3</b> and you pay special attention to him who wears the fine clothing and say, “Sit here in a good place;” and you tell the poor man, “Stand there,” or “Sit by my footstool”</p>
 <p><b>4</b> haven’t you shown partiality among yourselves, and become judges with evil thoughts?</p>
@@ -122,13 +132,13 @@
 <p><b>10</b> For whoever keeps the whole law, and yet stumbles in one point, he has become guilty of all.</p>
 <p><b>11</b> For he who said, “Do not commit adultery,” also said, “Do not commit murder.” Now if you do not commit adultery but do murder, you have become a transgressor of the law.</p>
 <p><b>12</b> So speak and so do as men who are to be judged by the law of freedom.</p>
-<p><b>13</b> For judgment is without mercy to him who has shown no mercy. Mercy triumphs over judgment.</p>
+<p><b>13</b> For judgment is without mercy to him who has shown no mercy. Mercy triumphs over judgment.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Mark 14:53-65</h3>
-<p class="edition">World English Bible</p><p><b>53</b> They led Jesus away to the high priest. All the chief priests, the elders, and the scribes came together with him.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Mark 14:53-65</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Mark 14:53-65</h3><p><b>53</b> They led Jesus away to the high priest. All the chief priests, the elders, and the scribes came together with him.</p>
 <p><b>54</b> Peter had followed him from a distance, until he came into the court of the high priest. He was sitting with the officers, and warming himself in the light of the fire.</p>
 <p><b>55</b> Now the chief priests and the whole council sought witnesses against Jesus to put him to death, and found none.</p>
 <p><b>56</b> For many gave false testimony against him, and their testimony didn’t agree with each other.</p>
@@ -140,13 +150,49 @@
 <p><b>62</b> Jesus said, “I am. You will see the Son of Man sitting at the right hand of Power, and coming with the clouds of the sky.”</p>
 <p><b>63</b> The high priest tore his clothes and said, “What further need have we of witnesses?</p>
 <p><b>64</b> You have heard the blasphemy! What do you think?” They all condemned him to be worthy of death.</p>
-<p><b>65</b> Some began to spit on him, and to cover his face, and to beat him with fists, and to tell him, “Prophesy!” The officers struck him with the palms of their hands.</p>
+<p><b>65</b> Some began to spit on him, and to cover his face, and to beat him with fists, and to tell him, “Prophesy!” The officers struck him with the palms of their hands.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

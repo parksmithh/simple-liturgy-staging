@@ -7,26 +7,36 @@
   <title>Monday, October 22, 2029 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2029-10-22">Monday, October 22, 2029</time></h1>
-<p class="occasion">Week of Proper 24 · Year One</p>
-<h2>Opening Prayer</h2>
-<p>Almighty and everlasting God, in Christ you have revealed your glory among the nations: Preserve the works of your mercy, that your Church throughout the world may persevere with steadfast faith in the confession of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>25</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>9, 15</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Jeremiah 44:1-14</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Corinthians 15:30-41</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 11:16-24</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Mon</span>
+<br><time datetime="2029-10-22">Oct 22, 2029</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 24 · Y1</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 25"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>25</strong></a>
+<a href="#evening" aria-label="Evening Psalms 9, 15"><span class="single">Evening Psalms</span><strong><i>☾</i>9, 15</strong></a>
+<a href="#first" aria-label="Old Testament Jeremiah 44:1-14">Old Testament<strong>Jeremiah 44:1-14</strong></a>
+<a href="#second" aria-label="New Testament 1 Corinthians 15:30-41">New Testament<strong>1 Corinthians 15:30-41</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 11:16-24">Gospel<strong>Matthew 11:16-24</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 24</span></h2>
+
+<div class="text prayer"><p>Almighty and everlasting God, in Christ you have revealed your glory among the nations: Preserve the works of your mercy, that your Church throughout the world may persevere with steadfast faith in the confession of your Name; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>25</h3>
-<p class="edition">World English Bible</p><p><b>1</b> To you, LORD, I lift up my soul.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>25</span><span><i>☾</i>9, 15</span></span><span class="one">25</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 25</h3><p><b>1</b> To you, LORD, I lift up my soul.</p>
 <p><b>2</b> My God, I have trusted in you. Don’t let me be shamed. Don’t let my enemies triumph over me.</p>
 <p><b>3</b> Yes, no one who waits for you will be shamed. They will be shamed who deal treacherously without cause.</p>
 <p><b>4</b> Show me your ways, LORD. Teach me your paths.</p>
@@ -47,13 +57,13 @@
 <p><b>19</b> Consider my enemies, for they are many. They hate me with cruel hatred.</p>
 <p><b>20</b> Oh keep my soul, and deliver me. Let me not be disappointed, for I take refuge in you.</p>
 <p><b>21</b> Let integrity and uprightness preserve me, for I wait for you.</p>
-<p><b>22</b> God, redeem Israel out of all his troubles.</p>
+<p><b>22</b> God, redeem Israel out of all his troubles.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>9, 15</h3>
-<p class="edition">World English Bible</p><h3>Psalm 9</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>25</span><span><i>☾</i>9, 15</span></span><span class="one">9, 15</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 9</h3>
 <p><b>1</b> I will give thanks to the LORD with my whole heart. I will tell of all your marvelous works.</p>
 <p><b>2</b> I will be glad and rejoice in you. I will sing praise to your name, O Most High.</p>
 <p><b>3</b> When my enemies turn back, they stumble and perish in your presence.</p>
@@ -79,13 +89,13 @@
 <p><b>2</b> He who walks blamelessly and does what is right, and speaks truth in his heart;</p>
 <p><b>3</b> he who doesn’t slander with his tongue, nor does evil to his friend, nor casts slurs against his fellow man;</p>
 <p><b>4</b> in whose eyes a vile man is despised, but who honors those who fear the LORD; he who keeps an oath even when it hurts, and doesn’t change;</p>
-<p><b>5</b> he who doesn’t lend out his money for usury, nor take a bribe against the innocent. He who does these things shall never be shaken.</p>
+<p><b>5</b> he who doesn’t lend out his money for usury, nor take a bribe against the innocent. He who does these things shall never be shaken.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Jeremiah 44:1-14</h3>
-<p class="edition">World English Bible</p><p><b>1</b> The word that came to Jeremiah concerning all the Jews who lived in the land of Egypt, who lived at Migdol, and at Tahpanhes, and at Memphis, and in the country of Pathros, saying,</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Jeremiah 44:1-14</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Jeremiah 44:1-14</h3><p><b>1</b> The word that came to Jeremiah concerning all the Jews who lived in the land of Egypt, who lived at Migdol, and at Tahpanhes, and at Memphis, and in the country of Pathros, saying,</p>
 <p><b>2</b> “The LORD of Armies, the God of Israel, says: ‘You have seen all the evil that I have brought on Jerusalem, and on all the cities of Judah. Behold, today they are a desolation, and no man dwells in them,</p>
 <p><b>3</b> because of their wickedness which they have committed to provoke me to anger, in that they went to burn incense, to serve other gods that they didn’t know, neither they, nor you, nor your fathers.</p>
 <p><b>4</b> However I sent to you all my servants the prophets, rising up early and sending them, saying, “Oh, don’t do this abominable thing that I hate.”</p>
@@ -98,13 +108,13 @@
 <p><b>11</b> “Therefore the LORD of Armies, the God of Israel, says: ‘Behold, I will set my face against you for evil, even to cut off all Judah.</p>
 <p><b>12</b> I will take the remnant of Judah that have set their faces to go into the land of Egypt to live there, and they will all be consumed. They will fall in the land of Egypt. They will be consumed by the sword and by the famine. They will die, from the least even to the greatest, by the sword and by the famine. They will be an object of horror, an astonishment, a curse, and a reproach.</p>
 <p><b>13</b> For I will punish those who dwell in the land of Egypt, as I have punished Jerusalem, by the sword, by the famine, and by the pestilence;</p>
-<p><b>14</b> so that none of the remnant of Judah, who have gone into the land of Egypt to live there, will escape or be left to return into the land of Judah, to which they have a desire to return to dwell there; for no one will return except those who will escape.’”</p>
+<p><b>14</b> so that none of the remnant of Judah, who have gone into the land of Egypt to live there, will escape or be left to return into the land of Judah, to which they have a desire to return to dwell there; for no one will return except those who will escape.’”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Corinthians 15:30-41</h3>
-<p class="edition">World English Bible</p><p><b>30</b> Why do we also stand in jeopardy every hour?</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Corinthians 15:30-41</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Corinthians 15:30-41</h3><p><b>30</b> Why do we also stand in jeopardy every hour?</p>
 <p><b>31</b> I affirm, by the boasting in you which I have in Christ Jesus our Lord, I die daily.</p>
 <p><b>32</b> If I fought with animals at Ephesus for human purposes, what does it profit me? If the dead are not raised, then “let’s eat and drink, for tomorrow we die.”</p>
 <p><b>33</b> Don’t be deceived! “Evil companionships corrupt good morals.”</p>
@@ -115,13 +125,13 @@
 <p><b>38</b> But God gives it a body even as it pleased him, and to each seed a body of its own.</p>
 <p><b>39</b> All flesh is not the same flesh, but there is one flesh of men, another flesh of animals, another of fish, and another of birds.</p>
 <p><b>40</b> There are also celestial bodies and terrestrial bodies; but the glory of the celestial differs from that of the terrestrial.</p>
-<p><b>41</b> There is one glory of the sun, another glory of the moon, and another glory of the stars; for one star differs from another star in glory.</p>
+<p><b>41</b> There is one glory of the sun, another glory of the moon, and another glory of the stars; for one star differs from another star in glory.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 11:16-24</h3>
-<p class="edition">World English Bible</p><p><b>16</b> “But to what shall I compare this generation? It is like children sitting in the marketplaces, who call to their companions</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 11:16-24</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 11:16-24</h3><p><b>16</b> “But to what shall I compare this generation? It is like children sitting in the marketplaces, who call to their companions</p>
 <p><b>17</b> and say, ‘We played the flute for you, and you didn’t dance. We mourned for you, and you didn’t lament.’</p>
 <p><b>18</b> For John came neither eating nor drinking, and they say, ‘He has a demon.’</p>
 <p><b>19</b> The Son of Man came eating and drinking, and they say, ‘Behold, a gluttonous man and a drunkard, a friend of tax collectors and sinners!’ But wisdom is justified by her children.”</p>
@@ -129,13 +139,49 @@
 <p><b>21</b> “Woe to you, Chorazin! Woe to you, Bethsaida! For if the mighty works had been done in Tyre and Sidon which were done in you, they would have repented long ago in sackcloth and ashes.</p>
 <p><b>22</b> But I tell you, it will be more tolerable for Tyre and Sidon on the day of judgment than for you.</p>
 <p><b>23</b> You, Capernaum, who are exalted to heaven, you will go down to Hades. For if the mighty works had been done in Sodom which were done in you, it would have remained until today.</p>
-<p><b>24</b> But I tell you that it will be more tolerable for the land of Sodom on the day of judgment, than for you.”</p>
+<p><b>24</b> But I tell you that it will be more tolerable for the land of Sodom on the day of judgment, than for you.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

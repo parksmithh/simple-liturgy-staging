@@ -7,26 +7,36 @@
   <title>Sunday, May 4, 2031 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2031-05-04">Sunday, May 4, 2031</time></h1>
-<p class="occasion">Week of 4 Easter · Year One</p>
-<h2>Opening Prayer</h2>
-<p>O God, whose Son Jesus is the good shepherd of your people; Grant that when we hear his voice we may know him who calls us each by name, and follow where he leads; who, with you and the Holy Spirit, lives and reigns, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>63:1-8(9-11), 98</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>103</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Wisdom 1:1-15</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Peter 5:1-11</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 7:15-29</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Sun</span>
+<br><time datetime="2031-05-04">May 4, 2031</time><span id="office"></span></a></h1>
+<p class="occasion">Week of 4 Easter · Y1</p>
+<img class="icon" src="lit-09-easter-season.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 63:1-8(9-11), 98"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>63:1-8(9-11), 98</strong></a>
+<a href="#evening" aria-label="Evening Psalms 103"><span class="single">Evening Psalms</span><strong><i>☾</i>103</strong></a>
+<a href="#first" aria-label="Old Testament Wisdom 1:1-15">Old Testament<strong>Wisdom 1:1-15</strong></a>
+<a href="#second" aria-label="New Testament 1 Peter 5:1-11">New Testament<strong>1 Peter 5:1-11</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 7:15-29">Gospel<strong>Matthew 7:15-29</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Fourth Sunday of Easter</span></h2>
+
+<div class="text prayer"><p>O God, whose Son Jesus is the good shepherd of your people; Grant that when we hear his voice we may know him who calls us each by name, and follow where he leads; who, with you and the Holy Spirit, lives and reigns, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>63:1-8(9-11), 98</h3>
-<p class="edition">World English Bible</p><h3>Psalm 63</h3>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>63:1-8(9-11), 98</span><span><i>☾</i>103</span></span><span class="one">63:1-8(9-11), 98</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3>Psalm 63</h3>
 <p><b>1</b> God, you are my God. I will earnestly seek you. My soul thirsts for you. My flesh longs for you, in a dry and weary land, where there is no water.</p>
 <p><b>2</b> So I have seen you in the sanctuary, watching your power and your glory.</p>
 <p><b>3</b> Because your loving kindness is better than life, my lips shall praise you.</p>
@@ -47,13 +57,13 @@
 <p><b>6</b> With trumpets and sound of the ram’s horn, make a joyful noise before the King, the LORD.</p>
 <p><b>7</b> Let the sea roar with its fullness; the world, and those who dwell therein.</p>
 <p><b>8</b> Let the rivers clap their hands. Let the mountains sing for joy together.</p>
-<p><b>9</b> Let them sing before the LORD, for he comes to judge the earth. He will judge the world with righteousness, and the peoples with equity.</p>
+<p><b>9</b> Let them sing before the LORD, for he comes to judge the earth. He will judge the world with righteousness, and the peoples with equity.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>103</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Praise the LORD, my soul! All that is within me, praise his holy name!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>63:1-8(9-11), 98</span><span><i>☾</i>103</span></span><span class="one">103</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 103</h3><p><b>1</b> Praise the LORD, my soul! All that is within me, praise his holy name!</p>
 <p><b>2</b> Praise the LORD, my soul, and don’t forget all his benefits,</p>
 <p><b>3</b> who forgives all your sins, who heals all your diseases,</p>
 <p><b>4</b> who redeems your life from destruction, who crowns you with loving kindness and tender mercies,</p>
@@ -74,13 +84,13 @@
 <p><b>19</b> The LORD has established his throne in the heavens. His kingdom rules over all.</p>
 <p><b>20</b> Praise the LORD, you angels of his, who are mighty in strength, who fulfill his word, obeying the voice of his word.</p>
 <p><b>21</b> Praise the LORD, all you armies of his, you servants of his, who do his pleasure.</p>
-<p><b>22</b> Praise the LORD, all you works of his, in all places of his dominion. Praise the LORD, my soul!</p>
+<p><b>22</b> Praise the LORD, all you works of his, in all places of his dominion. Praise the LORD, my soul!</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Wisdom 1:1-15</h3>
-<p class="edition">King James Version</p><p><b>1</b> Love righteousness, ye that be judges of the earth: think of the Lord with a good (heart,) and in simplicity of heart seek him.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Wisdom 1:1-15</h3>
+<p class="edition">King James Version</p><div class="text" data-source="kjv"><h3 class="cite">Wisdom 1:1-15</h3><p><b>1</b> Love righteousness, ye that be judges of the earth: think of the Lord with a good (heart,) and in simplicity of heart seek him.</p>
 <p><b>2</b> For he will be found of them that tempt him not; and sheweth himself unto such as do not distrust him.</p>
 <p><b>3</b> For froward thoughts separate from God: and his power, when it is tried, reproveth the unwise.</p>
 <p><b>4</b> For into a malicious soul wisdom shall not enter; nor dwell in the body that is subject unto sin.</p>
@@ -94,13 +104,13 @@
 <p><b>12</b> Seek not death in the error of your life: and pull not upon yourselves destruction with the works of your hands.</p>
 <p><b>13</b> For God made not death: neither hath he pleasure in the destruction of the living.</p>
 <p><b>14</b> For he created all things, that they might have their being: and the generations of the world were healthful; and there is no poison of destruction in them, nor the kingdom of death upon the earth:</p>
-<p><b>15</b> (For righteousness is immortal:)</p>
+<p><b>15</b> (For righteousness is immortal:)</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Peter 5:1-11</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Therefore I exhort the elders among you, as a fellow elder and a witness of the sufferings of Christ, and who will also share in the glory that will be revealed:</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Peter 5:1-11</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Peter 5:1-11</h3><p><b>1</b> Therefore I exhort the elders among you, as a fellow elder and a witness of the sufferings of Christ, and who will also share in the glory that will be revealed:</p>
 <p><b>2</b> shepherd the flock of God which is among you, exercising the oversight, not under compulsion, but voluntarily; not for dishonest gain, but willingly;</p>
 <p><b>3</b> not as lording it over those entrusted to you, but making yourselves examples to the flock.</p>
 <p><b>4</b> When the chief Shepherd is revealed, you will receive the crown of glory that doesn’t fade away.</p>
@@ -110,13 +120,13 @@
 <p><b>8</b> Be sober and self-controlled. Be watchful. Your adversary, the devil, walks around like a roaring lion, seeking whom he may devour.</p>
 <p><b>9</b> Withstand him steadfast in your faith, knowing that your brothers who are in the world are undergoing the same sufferings.</p>
 <p><b>10</b> But may the God of all grace, who called you to his eternal glory by Christ Jesus, after you have suffered a little while, perfect, establish, strengthen, and settle you.</p>
-<p><b>11</b> To him be the glory and the power forever and ever. Amen.</p>
+<p><b>11</b> To him be the glory and the power forever and ever. Amen.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 7:15-29</h3>
-<p class="edition">World English Bible</p><p><b>15</b> “Beware of false prophets, who come to you in sheep’s clothing, but inwardly are ravening wolves.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 7:15-29</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 7:15-29</h3><p><b>15</b> “Beware of false prophets, who come to you in sheep’s clothing, but inwardly are ravening wolves.</p>
 <p><b>16</b> By their fruits you will know them. Do you gather grapes from thorns or figs from thistles?</p>
 <p><b>17</b> Even so, every good tree produces good fruit, but the corrupt tree produces evil fruit.</p>
 <p><b>18</b> A good tree can’t produce evil fruit, neither can a corrupt tree produce good fruit.</p>
@@ -130,13 +140,49 @@
 <p><b>26</b> Everyone who hears these words of mine and doesn’t do them will be like a foolish man who built his house on the sand.</p>
 <p><b>27</b> The rain came down, the floods came, and the winds blew and beat on that house; and it fell—and its fall was great.”</p>
 <p><b>28</b> When Jesus had finished saying these things, the multitudes were astonished at his teaching,</p>
-<p><b>29</b> for he taught them with authority, and not like the scribes.</p>
+<p><b>29</b> for he taught them with authority, and not like the scribes.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>

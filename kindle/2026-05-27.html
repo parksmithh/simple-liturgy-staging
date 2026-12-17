@@ -7,26 +7,36 @@
   <title>Wednesday, May 27, 2026 · Simple Liturgy</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="reader.css">
+  <script defer src="today.js"></script>
 </head>
 <body>
-<div class="masthead" id="top"><a href="./?calendar">Calendar</a><strong>Simple Liturgy</strong></div>
-<h1><time datetime="2026-05-27">Wednesday, May 27, 2026</time></h1>
-<p class="occasion">Week of Proper 3 · Year Two</p>
-<h2>Opening Prayer</h2>
-<p>Grant, O Lord, that the course of this world may be peaceably governed by your providence; and that your Church may joyfully serve you in confidence and serenity; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p>
-<h2 id="readings">Readings</h2>
-<div class="links">
-<a href="#morning"><span>Morning Psalms</span> <strong>38</strong></a>
-<a href="#evening"><span>Evening Psalms</span> <strong>119:25-48</strong></a>
-<a href="#first"><span>Old Testament</span> <strong>Proverbs 17:1-20</strong></a>
-<a href="#second"><span>New Testament</span> <strong>1 Timothy 3:1-16</strong></a>
-<a href="#gospel"><span>Gospel</span> <strong>Matthew 12:43-50</strong></a>
-<a href="#closing">The Lord’s Prayer &amp; Gloria</a>
+<div id="overview">
+<a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
+<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">Wed</span>
+<br><time datetime="2026-05-27">May 27, 2026</time><span id="office"></span></a></h1>
+<p class="occasion">Week of Proper 3 · Y2</p>
+<img class="icon" src="lit-12-ordinary-time.png" alt="">
+<div id="readings" class="links">
+<a href="#opening" aria-label="Opening Prayer">Opening Prayer</a>
+<a href="#morning" aria-label="Morning Psalms 38"><span class="single">Morning Psalms</span><span class="both">Psalms</span><strong><i>☀</i>38</strong></a>
+<a href="#evening" aria-label="Evening Psalms 119:25-48"><span class="single">Evening Psalms</span><strong><i>☾</i>119:25-48</strong></a>
+<a href="#first" aria-label="Old Testament Proverbs 17:1-20">Old Testament<strong>Proverbs 17:1-20</strong></a>
+<a href="#second" aria-label="New Testament 1 Timothy 3:1-16">New Testament<strong>1 Timothy 3:1-16</strong></a>
+<a href="#gospel" aria-label="Gospel Matthew 12:43-50">Gospel<strong>Matthew 12:43-50</strong></a>
+<a href="#closing" aria-label="The Lord’s Prayer">The Lord’s Prayer</a>
+<a href="#gloria" aria-label="Gloria">Gloria</a>
+</div>
+</div>
+<div class="passage" id="opening">
+<h2><span>Prayer for Proper 3</span></h2>
+
+<div class="text prayer"><p>Grant, O Lord, that the course of this world may be peaceably governed by your providence; and that your Church may joyfully serve you in confidence and serenity; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="morning">
-<h2>Morning Psalms</h2>
-<h3>38</h3>
-<p class="edition">World English Bible</p><p><b>1</b> LORD, don’t rebuke me in your wrath, neither chasten me in your hot displeasure.</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Morning Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>38</span><span><i>☾</i>119:25-48</span></span><span class="one">38</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 38</h3><p><b>1</b> LORD, don’t rebuke me in your wrath, neither chasten me in your hot displeasure.</p>
 <p><b>2</b> For your arrows have pierced me, your hand presses hard on me.</p>
 <p><b>3</b> There is no soundness in my flesh because of your indignation, neither is there any health in my bones because of my sin.</p>
 <p><b>4</b> For my iniquities have gone over my head. As a heavy burden, they are too heavy for me.</p>
@@ -47,13 +57,13 @@
 <p><b>19</b> But my enemies are vigorous and many. Those who hate me without reason are numerous.</p>
 <p><b>20</b> They who give evil for good are also adversaries to me, because I follow what is good.</p>
 <p><b>21</b> Don’t forsake me, LORD. My God, don’t be far from me.</p>
-<p><b>22</b> Hurry to help me, Lord, my salvation.</p>
+<p><b>22</b> Hurry to help me, Lord, my salvation.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="evening">
-<h2>Evening Psalms</h2>
-<h3>119:25-48</h3>
-<p class="edition">World English Bible</p><p><b>25</b> My soul is laid low in the dust. Revive me according to your word!</p>
+<h2><span><span class="pair">Psalms</span><span class="one">Evening Psalms</span></span></h2>
+<h3 class="reference"><span class="pair"><span><i>☀</i>38</span><span><i>☾</i>119:25-48</span></span><span class="one">119:25-48</span></h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Psalm 119:25-48</h3><p><b>25</b> My soul is laid low in the dust. Revive me according to your word!</p>
 <p><b>26</b> I declared my ways, and you answered me. Teach me your statutes.</p>
 <p><b>27</b> Let me understand the teaching of your precepts! Then I will meditate on your wondrous works.</p>
 <p><b>28</b> My soul is weary with sorrow; strengthen me according to your word.</p>
@@ -76,13 +86,13 @@
 <p><b>45</b> I will walk in liberty, for I have sought your precepts.</p>
 <p><b>46</b> I will also speak of your statutes before kings, and will not be disappointed.</p>
 <p><b>47</b> I will delight myself in your commandments, because I love them.</p>
-<p><b>48</b> I reach out my hands for your commandments, which I love. I will meditate on your statutes.</p>
+<p><b>48</b> I reach out my hands for your commandments, which I love. I will meditate on your statutes.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="first">
-<h2>Old Testament</h2>
-<h3>Proverbs 17:1-20</h3>
-<p class="edition">World English Bible</p><p><b>1</b> Better is a dry morsel with quietness, than a house full of feasting with strife.</p>
+<h2><span>Old Testament</span></h2>
+<h3 class="reference">Proverbs 17:1-20</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Proverbs 17:1-20</h3><p><b>1</b> Better is a dry morsel with quietness, than a house full of feasting with strife.</p>
 <p><b>2</b> A servant who deals wisely will rule over a son who causes shame, and shall have a part in the inheritance among the brothers.</p>
 <p><b>3</b> The refining pot is for silver, and the furnace for gold, but the LORD tests the hearts.</p>
 <p><b>4</b> An evildoer heeds wicked lips. A liar gives ear to a mischievous tongue.</p>
@@ -101,13 +111,13 @@
 <p><b>17</b> A friend loves at all times; and a brother is born for adversity.</p>
 <p><b>18</b> A man void of understanding strikes hands, and becomes collateral in the presence of his neighbor.</p>
 <p><b>19</b> He who loves disobedience loves strife. One who builds a high gate seeks destruction.</p>
-<p><b>20</b> One who has a perverse heart doesn’t find prosperity, and one who has a deceitful tongue falls into trouble.</p>
+<p><b>20</b> One who has a perverse heart doesn’t find prosperity, and one who has a deceitful tongue falls into trouble.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="second">
-<h2>New Testament</h2>
-<h3>1 Timothy 3:1-16</h3>
-<p class="edition">World English Bible</p><p><b>1</b> This is a faithful saying: someone who seeks to be an overseer desires a good work.</p>
+<h2><span>New Testament</span></h2>
+<h3 class="reference">1 Timothy 3:1-16</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">1 Timothy 3:1-16</h3><p><b>1</b> This is a faithful saying: someone who seeks to be an overseer desires a good work.</p>
 <p><b>2</b> The overseer therefore must be without reproach, the husband of one wife, temperate, sensible, modest, hospitable, good at teaching;</p>
 <p><b>3</b> not a drinker, not violent, not greedy for money, but gentle, not quarrelsome, not covetous;</p>
 <p><b>4</b> one who rules his own house well, having children in subjection with all reverence;</p>
@@ -122,26 +132,62 @@
 <p><b>13</b> For those who have served well gain for themselves a good standing and great boldness in the faith which is in Christ Jesus.</p>
 <p><b>14</b> These things I write to you, hoping to come to you shortly,</p>
 <p><b>15</b> but if I wait long, that you may know how men ought to behave themselves in God’s house, which is the assembly of the living God, the pillar and ground of the truth.</p>
-<p><b>16</b> Without controversy, the mystery of godliness is great: God was revealed in the flesh, justified in the spirit, seen by angels, preached among the nations, believed on in the world, and received up in glory.</p>
+<p><b>16</b> Without controversy, the mystery of godliness is great: God was revealed in the flesh, justified in the spirit, seen by angels, preached among the nations, believed on in the world, and received up in glory.</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
 <div class="passage" id="gospel">
-<h2>Gospel</h2>
-<h3>Matthew 12:43-50</h3>
-<p class="edition">World English Bible</p><p><b>43</b> “When an unclean spirit has gone out of a man, he passes through waterless places seeking rest, and doesn’t find it.</p>
+<h2><span>Gospel</span></h2>
+<h3 class="reference">Matthew 12:43-50</h3>
+<p class="edition">World English Bible</p><div class="text" data-source="web"><h3 class="cite">Matthew 12:43-50</h3><p><b>43</b> “When an unclean spirit has gone out of a man, he passes through waterless places seeking rest, and doesn’t find it.</p>
 <p><b>44</b> Then he says, ‘I will return into my house from which I came;’ and when he has come back, he finds it empty, swept, and put in order.</p>
 <p><b>45</b> Then he goes and takes with himself seven other spirits more evil than he is, and they enter in and dwell there. The last state of that man becomes worse than the first. Even so will it be also to this evil generation.”</p>
 <p><b>46</b> While he was yet speaking to the multitudes, behold, his mother and his brothers stood outside, seeking to speak to him.</p>
 <p><b>47</b> One said to him, “Behold, your mother and your brothers stand outside, seeking to speak to you.”</p>
 <p><b>48</b> But he answered him who spoke to him, “Who is my mother? Who are my brothers?”</p>
 <p><b>49</b> He stretched out his hand toward his disciples, and said, “Behold, my mother and my brothers!</p>
-<p><b>50</b> For whoever does the will of my Father who is in heaven, he is my brother, and sister, and mother.”</p>
+<p><b>50</b> For whoever does the will of my Father who is in heaven, he is my brother, and sister, and mother.”</p></div>
 <a class="back" href="#readings">Back to readings</a>
 </div>
-<h2 id="closing">The Lord’s Prayer</h2>
-<p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p>
-<h2>Gloria</h2>
-<p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p>
+<div class="passage" id="closing">
+<h2><span>The Lord’s Prayer</span></h2>
+
+<div class="text prayer"><p>Our Father in heaven,<br>hallowed be your Name,<br>your kingdom come,<br>your will be done,<br>on earth as in heaven.<br>Give us today our daily bread.<br>Forgive us our sins<br>as we forgive those who sin against us.<br>Save us from the time of trial,<br>and deliver us from evil.<br>For the kingdom, the power, and the glory are yours,<br>now and for ever. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
+<div class="passage" id="gloria">
+<h2><span>Gloria</span></h2>
+
+<div class="text prayer"><p>Glory to the Father, to the Son, and to the Holy Spirit. Amen.</p></div>
+<a class="back" href="#readings">Back to readings</a>
+</div>
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a></div>
+<div id="settings-page">
+<button id="open-reader-button">Open reader</button>
+<p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
+<div class="card"><p class="eyebrow">Preferences</p><h2>Appearance</h2>
+<fieldset class="settings-options theme-options">
+        <legend>Color theme</legend>
+        <label><input type="radio" name="theme" value="light"> <span>Light</span></label>
+        <label><input type="radio" name="theme" value="dark"> <span>Dark</span></label>
+        <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
+      </fieldset>
+<p>System follows your device appearance automatically.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Scripture text</h2>
+<fieldset class="settings-options scripture-options">
+        <legend>Scripture translation</legend>
+        <label><input type="radio" name="scripture-mode" value="off" checked> <span>Off</span></label>
+        <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
+        <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
+      </fieldset>
+<p>Off keeps the citation only. WEB and KJV show the full text.</p></div>
+<div class="card"><p class="eyebrow">Reader</p><h2>Simple Liturgy Psalms</h2>
+<fieldset class="settings-options psalm-options">
+        <legend>Psalm display</legend>
+        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+      </fieldset>
+<p>Psalm text always follows the time of day.</p></div>
+<a href="./?calendar">Calendar</a>
+</div>
 </body>
 </html>
