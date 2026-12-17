@@ -151,13 +151,16 @@ const STAGING_NAVIGATION_HELPER = `async function stagingNavigation(request) {
   // asks it to take control so the open app does not stay on the old shell.
   self.registration.waiting?.postMessage({ type: "SKIP_WAITING" });
   try {
-    const response = await fetch(request, { cache: "no-store" });
+    // A cold start can reuse an earlier navigation even with no-store.
+    // Give each build its own network URL, keeping the offline key stable.
+    const url = new URL(request.url);
+    url.searchParams.set("staging-build", CACHE.slice(CACHE_PREFIX.length));
+    const response = await fetch(url.href, { cache: "no-store" });
     if (response.ok) {
       try {
         const cache = await caches.open(CACHE);
-        const cacheKey = new URL(request.url);
-        cacheKey.search = "";
-        await cache.put(cacheKey.href, response.clone());
+        url.search = "";
+        await cache.put(url.href, response.clone());
       } catch {
         // A fresh response should still render if Cache Storage is unavailable.
       }

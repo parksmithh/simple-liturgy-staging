@@ -1,16 +1,16 @@
-const CACHE = "daily-office-reader-staging-9e20aca485bc3680acce23ba6ab5242111b433ce";
+const CACHE = "daily-office-reader-staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d";
 const CACHE_PREFIX = "daily-office-reader-";
 const RELEASE_MARKER = `?v=${CACHE.slice(CACHE_PREFIX.length)}`;
 const KINDLE_PATH = new URL("./kindle", self.registration.scope).pathname;
 const CONTENT_ROOT = self.registration.scope.endsWith("/web/") ? "../" : "./";
-const PACK_URL = `${CONTENT_ROOT}firmware/circuitpython/readings.active.jsonl?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce`;
-const PACK_INDEX_URL = `${CONTENT_ROOT}firmware/circuitpython/readings.active.idx?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce`;
-const COLLECTS_URL = `${CONTENT_ROOT}data/collects/collects.json?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce`;
-const SCRIPTURE_WEB_URL = `${CONTENT_ROOT}data/scripture/engwebp.json?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce`;
-const SCRIPTURE_KJV_URL = `${CONTENT_ROOT}data/scripture/eng-kjv.json?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce`;
-const RITE_TWO_URL = `${CONTENT_ROOT}data/daily-office/rite-two.json?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce`;
-const FULL_OFFICE_INDEX_URL = "./dor-engine/daily-office-content.index.json?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce";
-const FULL_OFFICE_PACK_URL = "./dor-engine/daily-office-content.active.jsonl?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce";
+const PACK_URL = `${CONTENT_ROOT}firmware/circuitpython/readings.active.jsonl?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d`;
+const PACK_INDEX_URL = `${CONTENT_ROOT}firmware/circuitpython/readings.active.idx?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d`;
+const COLLECTS_URL = `${CONTENT_ROOT}data/collects/collects.json?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d`;
+const SCRIPTURE_WEB_URL = `${CONTENT_ROOT}data/scripture/engwebp.json?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d`;
+const SCRIPTURE_KJV_URL = `${CONTENT_ROOT}data/scripture/eng-kjv.json?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d`;
+const RITE_TWO_URL = `${CONTENT_ROOT}data/daily-office/rite-two.json?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d`;
+const FULL_OFFICE_INDEX_URL = "./dor-engine/daily-office-content.index.json?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d";
+const FULL_OFFICE_PACK_URL = "./dor-engine/daily-office-content.active.jsonl?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d";
 const FULL_OFFICE_CONTENT = [
   RITE_TWO_URL,
   FULL_OFFICE_INDEX_URL,
@@ -32,38 +32,38 @@ const SHELL = [
   "./LICENSE.md",
   "./NOTICE",
   "./CONTRIBUTING.md",
-  "./design-tokens.css?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./app.css?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./app.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./analytics.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./bookmark-engine.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./boundary-timer.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./compline-preference.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./daily-office-content.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./daily-office.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./feast-link-preference.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./feast-wikipedia.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./full-office-lifecycle.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./noonday-preference.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./office-schedule.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./office-document.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./pixel-art.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./prayer-calendar.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./prayer-format-preference.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./psalm-preference.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./reading-pack-loader.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./scripture-pack-loader.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./scripture-preference.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./scripture-reading.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./scripture-resolve.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./theme.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./timed-office-onboarding.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./version.js?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./manifest.webmanifest?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./icon.svg?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./apple-touch-icon.png?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./icon-192.png?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
-  "./icon-512.png?v=staging-9e20aca485bc3680acce23ba6ab5242111b433ce",
+  "./design-tokens.css?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./app.css?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./app.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./analytics.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./bookmark-engine.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./boundary-timer.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./compline-preference.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./daily-office-content.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./daily-office.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./feast-link-preference.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./feast-wikipedia.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./full-office-lifecycle.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./noonday-preference.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./office-schedule.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./office-document.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./pixel-art.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./prayer-calendar.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./prayer-format-preference.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./psalm-preference.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./reading-pack-loader.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./scripture-pack-loader.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./scripture-preference.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./scripture-reading.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./scripture-resolve.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./theme.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./timed-office-onboarding.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./version.js?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./manifest.webmanifest?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./icon.svg?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./apple-touch-icon.png?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./icon-192.png?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
+  "./icon-512.png?v=staging-f0ddf443eca6bf565475d7380c99af1a38e5e04d",
   "./assets/og-simple-liturgy.png?v=3",
   "./assets/liturgical-icons/liturgical-calendar/lit-01-solemnity.svg",
   "./assets/liturgical-icons/liturgical-calendar/lit-02-feast.svg",
@@ -305,13 +305,16 @@ async function stagingNavigation(request) {
   // asks it to take control so the open app does not stay on the old shell.
   self.registration.waiting?.postMessage({ type: "SKIP_WAITING" });
   try {
-    const response = await fetch(request, { cache: "no-store" });
+    // A cold start can reuse an earlier navigation even with no-store.
+    // Give each build its own network URL, keeping the offline key stable.
+    const url = new URL(request.url);
+    url.searchParams.set("staging-build", CACHE.slice(CACHE_PREFIX.length));
+    const response = await fetch(url.href, { cache: "no-store" });
     if (response.ok) {
       try {
         const cache = await caches.open(CACHE);
-        const cacheKey = new URL(request.url);
-        cacheKey.search = "";
-        await cache.put(cacheKey.href, response.clone());
+        url.search = "";
+        await cache.put(url.href, response.clone());
       } catch {
         // A fresh response should still render if Cache Storage is unavailable.
       }

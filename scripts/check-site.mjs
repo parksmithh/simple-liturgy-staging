@@ -402,7 +402,23 @@ await checkAsync("staging copy is rewritten only at deploy time", async () => {
     assert(installListener[0].includes("event.waitUntil(self.skipWaiting())"), "staging install activates before caching");
     assert(!/caches\.|cache\.(?:put|addAll)|cache:\s*"reload"/.test(installListener[0]), "staging install does not touch Cache Storage");
     assert(worker.includes("async function stagingNavigation"), "staging navigations revalidate on open");
-    assert(worker.includes('fetch(request, { cache: "no-store" })'), "staging navigation bypasses the HTTP cache");
+    const scope = "https://example.org/site/";
+    const stored = new Map();
+    const context = {
+      URL,
+      self: { registration: { scope }, location: new URL(scope), addEventListener() {} },
+      caches: { open: async () => ({ put: (key, response) => stored.set(key, response) }) },
+      fetch(input, options) {
+        // A cold start can reuse an old document for the original navigation URL.
+        const url = new URL(input.url || input);
+        return new Response(options.cache === "no-store" && url.searchParams.get("staging-build") === id
+          ? id : "old shell");
+      },
+    };
+    runInNewContext(worker, context);
+    const navigation = await context.stagingNavigation({ url: scope });
+    assert(await navigation.text() === id, "reopening staging must bypass the previous build's homepage");
+    assert(await stored.get(scope)?.text() === id, "save the new shell at the original offline URL");
     assert(worker.includes('self.registration.waiting?.postMessage({ type: "SKIP_WAITING" })'), "an open navigation activates a waiting worker");
     assert(worker.includes('type === "SKIP_WAITING"'), "a waiting worker can be asked to take control");
     assert(worker.includes("client.navigate(next.href).catch"), "staging worker navigates the open app onto the new shell");
