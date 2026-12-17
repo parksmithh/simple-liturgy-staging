@@ -116,7 +116,8 @@
     var links = list.getElementsByTagName("a");
     var parts = [];
     var section = -1;
-    var text, stride, count, current, anchor, touch, label, title;
+    var text, stride, count, current, anchor, label, title;
+    var touch, touchTime, skipTap;
     var kjv, loading;
     var number = document.createElement("span");
     number.className = "number";
@@ -286,16 +287,58 @@
       else showPage(next);
     }
 
+    function activeSelection() {
+      var selection = window.getSelection && window.getSelection();
+      return selection && String(selection) ? selection : null;
+    }
+    function useFooter(direction) {
+      var selection = activeSelection();
+      if (selection && selection.removeAllRanges) selection.removeAllRanges();
+      if (direction) turn(direction);
+      else open(-1);
+    }
+    // Some WebKit browsers send a click for a hold without selecting a word.
+    // Use a real text range so the browser still owns the selection and menu.
+    function selectWord(x, y) {
+      var range = document.caretRangeFromPoint && document.caretRangeFromPoint(x, y);
+      if (!range || !range.expand || !parts[section] || !parts[section].contains(range.startContainer)) return;
+      range.expand("word");
+      var box = range.getBoundingClientRect();
+      if (x < box.left || x > box.right || y < box.top || y > box.bottom) return;
+      var selection = window.getSelection && window.getSelection();
+      if (!selection || !selection.addRange || !selection.removeAllRanges) return;
+      selection.removeAllRanges();
+      selection.addRange(range);
+    }
     function tap(event) {
+      if (skipTap || activeSelection()) {
+        skipTap = false;
+        return;
+      }
       var x = (event || window.event).clientX;
-      if (window.getSelection && String(window.getSelection())) return;
       turn(x < root.clientWidth / 4 ? -1 : 1);
+    }
+    function beginTouch(event) {
+      touch = event.touches.length === 1 ? event.touches[0] : null;
+      touchTime = event.timeStamp;
+      skipTap = !touch || !!activeSelection();
     }
     function swipe(event) {
       if (!touch || event.touches.length) return;
       var end = event.changedTouches[0];
       var dx = end.clientX - touch.clientX;
-      if (Math.abs(dx) < 48 || Math.abs(dx) <= Math.abs(end.clientY - touch.clientY)) return;
+      var dy = end.clientY - touch.clientY;
+      // Leave selection handles and the tap that dismisses them to the browser.
+      if (skipTap || activeSelection()) {
+        skipTap = true;
+        return;
+      }
+      if (event.timeStamp - touchTime >= 450) {
+        skipTap = true;
+        if (Math.abs(dx) < 12 && Math.abs(dy) < 12) selectWord(touch.clientX, touch.clientY);
+        return;
+      }
+      if (Math.abs(dx) < 48 || Math.abs(dx) <= Math.abs(dy)) return;
       if (event.cancelable && event.preventDefault) event.preventDefault();
       turn(dx < 0 ? 1 : -1);
     }
@@ -318,12 +361,12 @@
     document.body.appendChild(hint);
     document.body.appendChild(bar);
     hint.onclick = start;
-    buttons[0].onclick = function () { turn(-1); };
-    buttons[1].onclick = function () { open(-1); };
-    buttons[2].onclick = function () { turn(1); };
+    buttons[0].onclick = function () { useFooter(-1); };
+    buttons[1].onclick = function () { useFooter(0); };
+    buttons[2].onclick = function () { useFooter(1); };
     document.onkeydown = function (event) {
       event = event || window.event;
-      if (event.altKey || event.ctrlKey || event.metaKey) return;
+      if (event.altKey || event.ctrlKey || event.metaKey || activeSelection()) return;
       if (section < 0) {
         if (event.keyCode === 27) close.onclick();
         return;
@@ -343,7 +386,7 @@
       links[i].onclick = start;
       var part = document.getElementById(links[i].hash.slice(1));
       part.onclick = tap;
-      part.ontouchstart = function (event) { touch = event.touches.length === 1 ? event.touches[0] : null; };
+      part.ontouchstart = beginTouch;
       part.ontouchend = swipe;
     }
     for (i = 0; i < parts.length; i++) {

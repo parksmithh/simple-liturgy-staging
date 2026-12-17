@@ -955,7 +955,45 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
   links[0].onclick();
   next.onclick();
   assert(counter.innerHTML.includes("1/2") && blocks[1].scrollLeft === 0, "next reading starts at the beginning");
-  elements.morning.onclick({ clientX: 450 });
+  const psalm = elements.morning;
+  function gesture(duration, distance, onHold) {
+    const start = { clientX: 450, clientY: 180 };
+    psalm.ontouchstart({ touches: [start], timeStamp: 100 });
+    if (onHold) onHold();
+    let prevented = false;
+    psalm.ontouchend({
+      touches: [], changedTouches: [{ ...start, clientX: start.clientX + distance }],
+      timeStamp: 100 + duration, cancelable: true, preventDefault() { prevented = true; },
+    });
+    if (!prevented) psalm.onclick(start);
+    return prevented;
+  }
+  assert(!gesture(900, 0) && blocks[1].scrollLeft === 0, "a long press cannot turn the page on release");
+  assert(!gesture(900, -90) && blocks[1].scrollLeft === 0, "a hold and drag is not a swipe");
+  const selection = {
+    text: "", toString() { return this.text; }, removeAllRanges() { this.text = ""; },
+    addRange(range) { this.text = range.text; },
+  };
+  window.getSelection = () => selection;
+  psalm.contains = node => node === blocks[1];
+  document.caretRangeFromPoint = () => ({
+    startContainer: blocks[1],
+    expand(unit) { this.text = unit === "word" ? "Remember" : ""; },
+    getBoundingClientRect: () => ({ left: 410, right: 490, top: 170, bottom: 195 }),
+  });
+  assert(!gesture(900, 0) && selection.text === "Remember", "a hold selects a word when the browser only sends a click");
+  document.onkeydown({ keyCode: 39, shiftKey: true });
+  assert(selection.text === "Remember" && blocks[1].scrollLeft === 0, "arrow keys stay with the selection");
+  selection.removeAllRanges();
+  assert(!gesture(200, -90, () => { selection.text = "your word"; }) && blocks[1].scrollLeft === 0,
+    "native text selection takes priority over a swipe");
+  assert(!gesture(100, 0, () => selection.removeAllRanges()) && blocks[1].scrollLeft === 0,
+    "dismissing a selection does not turn the page");
+  assert(gesture(200, -90) && blocks[1].scrollLeft === 516, "a quick swipe advances once");
+  selection.text = "your word";
+  previous.onclick();
+  assert(!selection.text, "the footer releases the previous page's selection");
+  gesture(100, 0);
   assert(counter.innerHTML.includes("2/2") && blocks[1].scrollLeft === 516, "tap advances one page");
   next.onclick();
   assert(elements.closing.className.includes("current"), "cross the last page into the next reading");
