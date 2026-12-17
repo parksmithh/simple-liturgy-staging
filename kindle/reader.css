@@ -53,7 +53,8 @@ h3 { font-size: 2.4em; line-height: 1.12; margin-top: .32em; }
 .edition { margin-top: .35em; }
 .text { margin-top: .5em; font-size: 1.45em; line-height: 1.36; }
 .text p { margin: 0 0 .54em; padding-left: 2.1em; orphans: 2; widows: 2; }
-.text b { display: inline-block; font: bold .75em/1 monospace; margin-left: -2.8em; width: 2.4em; }
+/* Keep the space after each number so a long press selects just the first word. */
+.text b { display: inline-block; vertical-align: top; font: bold .75em/1.48 monospace; margin-left: -2.8em; width: 2.5em; }
 .text h3 { font-size: 1.15em; margin: 0 0 .4em; -webkit-column-break-after: avoid; break-after: avoid; }
 .text .cite { font-size: 1.55em; margin-bottom: .38em; }
 .prayer { font-size: 1.8em; line-height: 1.4; }
@@ -80,10 +81,18 @@ h3 { font-size: 2.4em; line-height: 1.12; margin-top: .32em; }
 .continuous .text { overflow: visible; -webkit-column-count: auto; column-count: auto; }
 /* The footer is in normal flow so older browsers can scroll down to it. */
 .reading #turns { display: block; height: 56px; text-align: center; }
-#turns button { width: 32%; height: 100%; vertical-align: middle; font: 38px/1 Arial, sans-serif; }
-#turns button:first-child { float: left; text-align: left; padding-left: 8px; }
-#turns button:last-child { float: right; text-align: right; padding-right: 8px; }
-.contents { display: block; width: 22px; margin: auto; padding: 5px 0; border-top: 2px solid; border-bottom: 2px solid; }
+#turns button { position: relative; width: 32%; height: 100%; vertical-align: top; font-size: 0; }
+#turns button:first-child { float: left; }
+#turns button:last-child { float: right; }
+/* Center the marks without relying on the device font's arrow baseline. */
+#turns button:before, .contents { position: absolute; top: 0; bottom: 0; margin: auto; }
+#turns button:before {
+  width: 11px; height: 11px; border: solid;
+  -webkit-transform: rotate(-45deg); transform: rotate(-45deg);
+}
+#turns button:first-child:before { content: ""; left: 12px; border-width: 3px 0 0 3px; }
+#turns button:last-child:before { content: ""; right: 12px; border-width: 0 3px 3px 0; }
+.contents { left: 0; right: 0; width: 22px; height: 2px; padding: 5px 0; border-top: 2px solid; border-bottom: 2px solid; }
 .contents:before { content: ""; display: block; border-top: 2px solid; }
 .paged #hint { display: block; height: 40px; width: 100%; text-align: center; }
 .reading #hint, .settings #hint { display: none; }

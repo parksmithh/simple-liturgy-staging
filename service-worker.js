@@ -1,16 +1,16 @@
-const CACHE = "daily-office-reader-staging-41882fca22740b80bfc42787a906f4a7d045d3cf";
+const CACHE = "daily-office-reader-staging-e9470578a6cbca62113b7b2913e4172aee7d90fe";
 const CACHE_PREFIX = "daily-office-reader-";
 const RELEASE_MARKER = `?v=${CACHE.slice(CACHE_PREFIX.length)}`;
 const KINDLE_PATH = new URL("./kindle", self.registration.scope).pathname;
 const CONTENT_ROOT = self.registration.scope.endsWith("/web/") ? "../" : "./";
-const PACK_URL = `${CONTENT_ROOT}firmware/circuitpython/readings.active.jsonl?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf`;
-const PACK_INDEX_URL = `${CONTENT_ROOT}firmware/circuitpython/readings.active.idx?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf`;
-const COLLECTS_URL = `${CONTENT_ROOT}data/collects/collects.json?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf`;
-const SCRIPTURE_WEB_URL = `${CONTENT_ROOT}data/scripture/engwebp.json?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf`;
-const SCRIPTURE_KJV_URL = `${CONTENT_ROOT}data/scripture/eng-kjv.json?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf`;
-const RITE_TWO_URL = `${CONTENT_ROOT}data/daily-office/rite-two.json?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf`;
-const FULL_OFFICE_INDEX_URL = "./dor-engine/daily-office-content.index.json?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf";
-const FULL_OFFICE_PACK_URL = "./dor-engine/daily-office-content.active.jsonl?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf";
+const PACK_URL = `${CONTENT_ROOT}firmware/circuitpython/readings.active.jsonl?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe`;
+const PACK_INDEX_URL = `${CONTENT_ROOT}firmware/circuitpython/readings.active.idx?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe`;
+const COLLECTS_URL = `${CONTENT_ROOT}data/collects/collects.json?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe`;
+const SCRIPTURE_WEB_URL = `${CONTENT_ROOT}data/scripture/engwebp.json?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe`;
+const SCRIPTURE_KJV_URL = `${CONTENT_ROOT}data/scripture/eng-kjv.json?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe`;
+const RITE_TWO_URL = `${CONTENT_ROOT}data/daily-office/rite-two.json?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe`;
+const FULL_OFFICE_INDEX_URL = "./dor-engine/daily-office-content.index.json?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe";
+const FULL_OFFICE_PACK_URL = "./dor-engine/daily-office-content.active.jsonl?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe";
 const FULL_OFFICE_CONTENT = [
   RITE_TWO_URL,
   FULL_OFFICE_INDEX_URL,
@@ -32,38 +32,38 @@ const SHELL = [
   "./LICENSE.md",
   "./NOTICE",
   "./CONTRIBUTING.md",
-  "./design-tokens.css?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./app.css?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./app.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./analytics.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./bookmark-engine.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./boundary-timer.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./compline-preference.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./daily-office-content.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./daily-office.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./feast-link-preference.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./feast-wikipedia.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./full-office-lifecycle.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./noonday-preference.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./office-schedule.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./office-document.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./pixel-art.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./prayer-calendar.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./prayer-format-preference.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./psalm-preference.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./reading-pack-loader.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./scripture-pack-loader.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./scripture-preference.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./scripture-reading.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./scripture-resolve.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./theme.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./timed-office-onboarding.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./version.js?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./manifest.webmanifest?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./icon.svg?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./apple-touch-icon.png?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./icon-192.png?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
-  "./icon-512.png?v=staging-41882fca22740b80bfc42787a906f4a7d045d3cf",
+  "./design-tokens.css?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./app.css?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./app.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./analytics.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./bookmark-engine.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./boundary-timer.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./compline-preference.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./daily-office-content.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./daily-office.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./feast-link-preference.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./feast-wikipedia.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./full-office-lifecycle.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./noonday-preference.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./office-schedule.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./office-document.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./pixel-art.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./prayer-calendar.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./prayer-format-preference.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./psalm-preference.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./reading-pack-loader.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./scripture-pack-loader.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./scripture-preference.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./scripture-reading.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./scripture-resolve.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./theme.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./timed-office-onboarding.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./version.js?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./manifest.webmanifest?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./icon.svg?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./apple-touch-icon.png?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./icon-192.png?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
+  "./icon-512.png?v=staging-e9470578a6cbca62113b7b2913e4172aee7d90fe",
   "./assets/og-simple-liturgy.png?v=3",
   "./assets/liturgical-icons/liturgical-calendar/lit-01-solemnity.svg",
   "./assets/liturgical-icons/liturgical-calendar/lit-02-feast.svg",

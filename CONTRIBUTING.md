@@ -37,6 +37,8 @@ Open `/kindle/` to check today's Simple Prayer. The bookmark uses the device's l
 
 Keep the Kindle page solid white in Light and solid black in Dark. Use local fonts so a late font download cannot shift a page break.
 
+Check a wrapped verse in WEB and KJV. The number should line up with the top of the first line, and wrapped lines should start under the first word. Hold that word and check that the selection excludes the number. Both arrows should be level with the center of the contents icon in portrait and landscape.
+
 Press and hold a word in a prayer or a reading. Check that selecting text, dragging the selection and tapping to dismiss it keep the same page. The browser controls the selection menu. Check that a quick tap or swipe still turns one page, and that using a footer arrow releases the previous selection.
 
 The three-dot menu shares the web reader's appearance, Scripture and Psalm preferences. Check that Off shows only citations and Together shows both Psalm appointments in a single step. With WEB or KJV, the Psalm text follows local time, switching to Evening at noon. KJV loads one extra file for the selected date. Page turns should make no network requests.
