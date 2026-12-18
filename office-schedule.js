@@ -1,6 +1,6 @@
-import { commonOffice, cutoffHour } from "./reader-rules.js?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5";
-import { complineServiceAt } from "./compline-preference.js?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5";
-import { noondayServiceAt } from "./noonday-preference.js?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5";
+import { commonOffice, cutoffHour } from "./reader-rules.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0";
+import { complineServiceAt } from "./compline-preference.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0";
+import { noondayServiceAt } from "./noonday-preference.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0";
 
 export function localIsoDate(date = new Date()) {
   const year = date.getFullYear();

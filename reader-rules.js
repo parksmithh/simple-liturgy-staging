@@ -1,6 +1,7 @@
 // Also bundled into the classic Kindle script. The first option is the default.
 export var preferences = {
   theme: { key: "daily-office-theme", choices: ["system", "light", "dark"] },
+  "reading-font": { key: "simple-liturgy.reading-font", choices: ["serif", "sans-serif", "monospace"] },
   "prayer-format": { key: "simple-liturgy.prayer-format", choices: ["simple", "full"] },
   "scripture-mode": { key: "simple-liturgy.scripture", choices: ["off", "web", "kjv"] },
   "psalm-display": { key: "simple-liturgy.psalm-display", choices: ["together", "by-time-of-day"] }

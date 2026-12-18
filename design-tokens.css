@@ -3,7 +3,9 @@
 
   --font-family-ui: ui-monospace, "SFMono-Regular", Consolas, monospace;
   --font-family-display: Georgia, "Times New Roman", serif;
-  --font-family-reader: Bookerly, Georgia, "Times New Roman", serif;
+  --font-family-serif: Bookerly, Georgia, "Times New Roman", serif;
+  --font-family-sans: system-ui, sans-serif;
+  --font-family-reader: var(--font-family-serif);
   --font-weight-regular: 400;
   --font-weight-medium: 500;
   --font-weight-semibold: 600;
@@ -67,6 +69,15 @@
 
   font-family: var(--font-family-ui);
   background: var(--app-background);
+}
+
+:root[data-reading-font="sans-serif"] {
+  --font-family-reader: var(--font-family-sans);
+}
+
+:root[data-reading-font="monospace"] {
+  --font-family-reader: var(--font-family-ui);
+  --font-weight-reader-content: var(--font-weight-extrabold);
 }
 
 :root[data-theme="dark"] {

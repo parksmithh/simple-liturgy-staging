@@ -1770,6 +1770,38 @@ check("scripture settings default Off and auto-fit", () => {
   assert(initializeScripturePreference({ controls, storage }) === "web", "WEB restores");
 });
 
+await checkAsync("reading font restores independently of the color theme", async () => {
+  const { bindReadingFont } = await import("../theme.js");
+  const memory = new Map([["daily-office-theme", "dark"]]);
+  const storage = {
+    getItem: key => memory.get(key) ?? null,
+    setItem: (key, value) => memory.set(key, value),
+  };
+  const choices = [...indexHtml.matchAll(/name="reading-font" value="([^"]+)"/g)].map(match => match[1]);
+  assert(choices.join() === "serif,sans-serif,monospace", "the three reading fonts are available");
+  function open(expected) {
+    const root = { dataset: { theme: "dark" } };
+    const controls = choices.map(value => ({
+      value,
+      addEventListener(event, handler) { this[event] = handler; },
+    }));
+    bindReadingFont({ root, controls, storage });
+    assert(root.dataset.readingFont === expected, "restored reading font");
+    assert(controls.filter(option => option.checked).map(option => option.value).join() === expected, "selected font");
+    return { root, controls };
+  }
+  let page = open("serif");
+  for (const value of ["monospace", "sans-serif", "serif"]) {
+    page.controls.forEach(option => { option.checked = option.value === value; });
+    page.controls.find(option => option.checked).change();
+    assert(page.root.dataset.readingFont === value && page.root.dataset.theme === "dark", "live preview without changing theme");
+    page = open(value);
+  }
+  memory.set("simple-liturgy.reading-font", "unknown");
+  open("serif");
+  assert(memory.get("daily-office-theme") === "dark", "saved theme preserved");
+});
+
 await checkAsync("settings option buttons share one selected token recipe", async () => {
   const tokens = await readText("design-tokens.css");
   const css = await readText("app.css");

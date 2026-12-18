@@ -17,7 +17,7 @@ function fixture() {
   return { storage, session, start };
 }
 
-for (const key of ["daily-office-theme", "simple-liturgy.prayer-format", "simple-liturgy.scripture",
+for (const key of ["daily-office-theme", "simple-liturgy.reading-font", "simple-liturgy.prayer-format", "simple-liturgy.scripture",
   "simple-liturgy.psalm-display", "simple-liturgy.compline-enabled", "simple-liturgy.noonday-enabled",
   "simple-liturgy.feast-links-enabled", "simple-liturgy.prayer-reminders.morning"]) {
   const { start, storage } = fixture();

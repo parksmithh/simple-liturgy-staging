@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <!--
+?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0
+?v=staging-9942d12df60071a7cd28d0da7aa4a5b7ec2ea049
 ?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5
 ?v=staging-8b2ce3f49ed9ccd6d46abb5abe61ef7d9d878c22
 ?v=staging-0a2bc6a6695c258d6eb65fda9e9998b9605d00bf
@@ -215,14 +217,14 @@
   <meta name="twitter:image" content="https://simpleliturgy.com/assets/og-simple-liturgy.png?v=3">
   <meta name="twitter:image:alt" content="Simplified Simple Liturgy reader showing Psalms, Old Testament, New Testament, and Gospel citations">
   <title>Simple Liturgy | BCP 1979 Daily Office Reader</title>
-  <link rel="manifest" href="./manifest.webmanifest?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5">
-  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5">
-  <link rel="icon" href="./icon.svg?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0">
+  <link rel="icon" href="./icon.svg?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0" type="image/svg+xml">
   <!-- Keep the preload scanner from downloading the app during a Kindle redirect. -->
   <template id="app-assets">
-    <link rel="stylesheet" blocking="render" href="./design-tokens.css?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5">
-    <link rel="stylesheet" blocking="render" href="./app.css?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5">
-    <link rel="modulepreload" href="./app.js?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5">
+    <link rel="stylesheet" blocking="render" href="./design-tokens.css?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0">
+    <link rel="stylesheet" blocking="render" href="./app.css?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0">
+    <link rel="modulepreload" href="./app.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0">
   </template>
   <script>
     if (!useKindleReader) document.head.appendChild(document.getElementById("app-assets").content);
@@ -265,6 +267,13 @@
         <label><input type="radio" name="theme" value="system" checked> <span>System</span></label>
       </fieldset>
       <p class="settings-note">System follows your device appearance automatically.</p>
+      <fieldset class="settings-options font-options">
+        <legend>Reading font</legend>
+        <label><input type="radio" name="reading-font" value="serif" checked> <span aria-hidden="true">Aa</span>Serif</label>
+        <label><input type="radio" name="reading-font" value="sans-serif"> <span aria-hidden="true">Aa</span>Sans-serif</label>
+        <label><input type="radio" name="reading-font" value="monospace"> <span aria-hidden="true">Aa</span>Monospace</label>
+      </fieldset>
+      <p class="font-preview">The Lord is my shepherd.</p>
     </section>
 
     <section class="settings-card timed-office-settings" aria-labelledby="liturgies-settings-title">
@@ -646,7 +655,7 @@
   </dialog>
 
   <script type="module">
-    if (!useKindleReader) import("./app.js?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5");
+    if (!useKindleReader) import("./app.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0");
   </script>
 </body>
 </html>

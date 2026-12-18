@@ -1,4 +1,4 @@
-import { preferences, preference } from "./reader-rules.js?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5";
+import { preferences, preference } from "./reader-rules.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0";
 
 const { key: STORAGE_KEY, choices } = preferences["theme"];
 const MODES = new Set(choices);
@@ -7,6 +7,18 @@ function updateControls(controls, mode) {
   controls?.forEach(control => {
     control.checked = control.value === mode;
   });
+}
+
+export function bindReadingFont({ root, controls, storage }) {
+  const { key } = preferences["reading-font"];
+  const saved = preference("reading-font", storage.getItem(key));
+  root.dataset.readingFont = saved;
+  updateControls(controls, saved);
+  controls.forEach(control => control.addEventListener("change", () => {
+    if (!control.checked) return;
+    root.dataset.readingFont = control.value;
+    storage.setItem(key, control.value);
+  }));
 }
 
 function themeColor(context) {

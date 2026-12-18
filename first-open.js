@@ -1,6 +1,6 @@
-import { preference, preferences, timedOffices } from "./reader-rules.js?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5";
-import { PRAYER_TIME_OPTIONS } from "./prayer-calendar.js?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5";
-import { scheduledServiceAt } from "./office-schedule.js?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5";
+import { preference, preferences, timedOffices } from "./reader-rules.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0";
+import { PRAYER_TIME_OPTIONS } from "./prayer-calendar.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0";
+import { scheduledServiceAt } from "./office-schedule.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0";
 
 const KEY = "simple-liturgy.first-open";
 const readerKeys = [
