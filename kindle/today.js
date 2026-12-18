@@ -1,4 +1,4 @@
-import { preferences as options, preference, commonOffice, cutoffHour, scriptureStatus, unavailableNote, pageTurn, swipeDirection, holdDelay, moved } from "../reader-rules.js";
+import { preferences as options, preference, commonOffice, cutoffHour, timedOffices, inOfficeHours, scriptureStatus, unavailableNote, pageTurn, swipeDirection, holdDelay, moved } from "../reader-rules.js";
 
 // Keep the bookmark on /kindle/. Everything linked from here also works
 // without scripts, including the dated page we load into the reader.
@@ -17,8 +17,8 @@ import { preferences as options, preference, commonOffice, cutoffHour, scripture
   }
   function saved(name) {
     var value;
-    try { value = window.localStorage.getItem(options[name].key); } catch (ignored) {}
-    return preference(name, value);
+    try { value = window.localStorage.getItem((timedOffices[name] || options[name]).key); } catch (ignored) {}
+    return timedOffices[name] ? value === "true" : preference(name, value);
   }
   if (document.documentElement) document.documentElement.className = darkMode(saved("theme")) ? "dark" : "light";
   if (/[?&]calendar(?:=|&|$)/.test(location.search)) return;
@@ -33,16 +33,64 @@ import { preferences as options, preference, commonOffice, cutoffHour, scripture
   }
 
   function scheduledOffice() {
-    return commonOffice(new Date(), true);
+    var now = new Date();
+    for (var name in timedOffices) {
+      if (prefs[name] && inOfficeHours(now, timedOffices[name])) return name;
+    }
+    return prefs["prayer-format"] === "full" ? commonOffice(now, true) : "";
+  }
+
+  function officeTitle(service) {
+    return timedOffices[service] ? timedOffices[service].title :
+      service === "morning" ? "Morning Prayer" : service === "evening" ? "Evening Prayer" : "Simple Prayer";
+  }
+
+  function nextBoundary(preview) {
+    var now = new Date();
+    var next = 24;
+    function consider(hour) {
+      if (hour > now.getHours() && hour < next) next = hour;
+    }
+    if (preview && !timedOffices[preview]) {
+      consider(timedOffices.noonday.start);
+      consider(timedOffices.noonday.end);
+      consider(timedOffices.compline.start);
+      return now.setHours(next, 0, 0, 0);
+    }
+    if (!preview) consider(cutoffHour(prefs["prayer-format"] === "full"));
+    for (var name in timedOffices) {
+      var office = timedOffices[name];
+      if (prefs[name]) {
+        consider(office.start);
+        consider(office.end);
+      } else if (name === preview) {
+        consider(name === "noonday" ? 12 : office.start);
+      }
+    }
+    return now.setHours(next, 0, 0, 0);
+  }
+
+  function scheduleRefresh(boundary) {
+    if (officeTimer) window.clearTimeout(officeTimer);
+    if (boundary) officeTimer = window.setTimeout(refreshOffice, boundary - new Date());
+  }
+
+  function syncPreviews() {
+    scheduleRefresh(nextBoundary());
+    var scheduled = scheduledOffice();
+    for (var name in timedOffices) {
+      var button = document.getElementById("preview-" + name);
+      if (button) button.style.display = scheduled === name ? "none" : "";
+    }
   }
 
   var today = localDay();
   var day = today;
   var reader = document.getElementById("reader");
-  var traditional = saved("prayer-format") === "full";
+  var pinned = {};
   var pending, refreshOffice, officeTimer, showSimple, applyTheme, fitHome;
   var kjv, loadingKjv, refreshKjv, changedBuild;
-  var prefs = {};
+  var prefs = { "prayer-format": saved("prayer-format"), noonday: saved("noonday"), compline: saved("compline") };
   if (systemDark && systemDark.addListener) systemDark.addListener(function () {
     if (applyTheme) applyTheme();
   });
@@ -64,8 +112,8 @@ import { preferences as options, preference, commonOffice, cutoffHour, scripture
       day = document.getElementsByTagName("time")[0].getAttribute("datetime");
       var list = document.getElementById("readings");
       var service = list && list.getAttribute("data-service");
-      paginate(service, !!service, location.hash);
-      if (!service && traditional && !location.hash) loadOffice(scheduledOffice());
+      var direct = service || (location.hash && scheduledOffice());
+      paginate(service || "", direct ? pinned : null, location.hash);
     };
     return;
   }
@@ -77,7 +125,7 @@ import { preferences as options, preference, commonOffice, cutoffHour, scripture
   var midnight = new Date();
   midnight.setHours(24, 0, 0, 0);
   window.setTimeout(checkDay, midnight - new Date());
-  loadOffice(traditional ? scheduledOffice() : "", false, location.hash);
+  loadOffice(scheduledOffice(), null, location.hash);
 
   function getText(xhr, file, receive) {
     xhr.open("GET", file + "?v=" + build, true);
@@ -125,8 +173,7 @@ import { preferences as options, preference, commonOffice, cutoffHour, scripture
       return;
     }
     cancelLoad();
-    var link = '<a href="' + file + '">Open ' + (service === "morning" ? "Morning Prayer" :
-      service === "evening" ? "Evening Prayer" : "Simple Prayer") + ' (' + date + ')</a>';
+    var link = '<a href="' + file + '">Open ' + officeTitle(service) + ' (' + date + ')</a>';
     status.innerHTML = "Loading… " + link;
     if (fitHome) fitHome();
     window.scrollTo(0, 0);
@@ -160,27 +207,27 @@ import { preferences as options, preference, commonOffice, cutoffHour, scripture
   }
 
   // Plain controls and classic JS also work on browsers without modules.
-  function preferences(panel, root, service) {
-    var restore = !prefs.theme;
-    prefs["prayer-format"] = service ? "full" : "simple";
+  function preferences(panel, root) {
     var inputs = panel.getElementsByTagName("input");
     function apply() {
       root.className = (darkMode(prefs.theme) ? "dark " : "") + prefs["psalm-display"] + " " + prefs["scripture-mode"] +
         (prefs["prayer-format"] === "full" ? " full" : "");
     }
     function change() {
-      if (!this.checked) return;
+      var timed = timedOffices[this.name];
+      if (!timed && !this.checked) return;
       cancelLoad();
-      prefs[this.name] = this.value;
+      var value = prefs[this.name] = timed ? this.checked : this.value;
       apply();
-      try { window.localStorage.setItem(options[this.name].key, this.value); } catch (ignored) {}
+      if (timed) syncPreviews();
+      try { window.localStorage.setItem((timed || options[this.name]).key, String(value)); } catch (ignored) {}
     }
     for (var i = 0; i < inputs.length; i++) {
       var input = inputs[i];
-      if (restore && !prefs[input.name]) prefs[input.name] = saved(input.name);
+      if (prefs[input.name] == null) prefs[input.name] = saved(input.name);
+      input.checked = timedOffices[input.name] ? prefs[input.name] : prefs[input.name] === input.value;
       input.onchange = change;
     }
-    for (i = 0; i < inputs.length; i++) inputs[i].checked = prefs[inputs[i].name] === inputs[i].value;
     applyTheme = apply;
     apply();
   }
@@ -222,7 +269,9 @@ import { preferences as options, preference, commonOffice, cutoffHour, scripture
     if (!root || !overview || !list || !office || !panel || !menu || !close) return;
     if (day !== today) overview.className += day < today ? " past" : " future";
     var columns = "columnCount" in root.style || "webkitColumnCount" in root.style;
-    preferences(panel, root, service);
+    var timed = timedOffices[service];
+    if (manual === pinned && !timed) prefs["prayer-format"] = service ? "full" : "simple";
+    preferences(panel, root);
     var links = list.getElementsByTagName("a");
     var parts = [];
     var section = -1;
@@ -239,11 +288,12 @@ import { preferences as options, preference, commonOffice, cutoffHour, scripture
     var buttons = bar.getElementsByTagName("button");
     var hint = document.createElement("button");
     hint.id = "hint";
-    hint.innerHTML = service ? "Begin " + (service === "morning" ? "Morning" : "Evening") + " Prayer" : "Tap to focus";
+    hint.innerHTML = service ? "Begin " + officeTitle(service) : "Tap to focus";
 
     // Only one office is read. Together still shows both Psalm citations.
     function simpleSequence(target) {
       var morning = commonOffice(new Date(), false) === "morning";
+      if (manual && manual.psalms) morning = manual.psalms === "morning";
       if (target === "#morning" || target === "#evening") morning = target === "#morning";
       var name = morning ? "Morning" : "Evening";
       if (office.innerHTML !== " · " + name) office.innerHTML = " · " + name;
@@ -256,17 +306,19 @@ import { preferences as options, preference, commonOffice, cutoffHour, scripture
       }
     }
     refreshOffice = function () {
+      if (document.body.className === "paged settings") return syncPreviews();
       if (section >= 0 || pending || document.body.className !== "paged") return;
-      if (service && !manual && scheduledOffice() !== service) return loadOffice(scheduledOffice());
+      if (manual && manual.until && manual.until <= new Date()) manual = null;
+      resume.style.display = manual && (timed || manual.until) ? "" : "none";
+      scheduleRefresh(manual ? manual.until : nextBoundary());
+      if (!manual) {
+        var target = scheduledOffice();
+        if (target !== service) return loadOffice(target);
+      }
       if (!service) simpleSequence();
       fitHome();
     };
     if (officeTimer) window.clearTimeout(officeTimer);
-    if (!manual && commonOffice(new Date(), !!service) === "morning") {
-      var cutoff = new Date();
-      cutoff.setHours(cutoffHour(!!service), 0, 0, 0);
-      officeTimer = window.setTimeout(refreshOffice, cutoff - new Date());
-    }
 
     refreshKjv = function () {
       if (section >= 0 && prefs["scripture-mode"] === "kjv" && text && text.getAttribute("data-source") === "web") {
@@ -490,27 +542,54 @@ import { preferences as options, preference, commonOffice, cutoffHour, scripture
     menu.setAttribute("aria-label", "Settings");
     menu.onclick = function () {
       cancelLoad();
+      syncPreviews();
       document.body.className = "paged settings";
       window.scrollTo(0, 0);
       return false;
     };
     var other = document.getElementById("other-office");
     if (other) other.onclick = function () {
-      loadOffice(service === "morning" ? "evening" : "morning", true);
+      loadOffice(service === "morning" ? "evening" : "morning", manual || pinned);
       return false;
     };
-    close.onclick = function () {
-      if ((prefs["prayer-format"] === "full") !== !!service) {
-        loadOffice(service ? "" : scheduledOffice());
-        return;
-      }
-      open(-1);
-      if (prefs["scripture-mode"] === "kjv") loadKjv();
-    };
-    showSimple = service ? null : function () {
+    function showOverview(selection) {
       cancelLoad();
-      preferences(panel, root, "");
-      close.onclick();
+      manual = selection;
+      open(-1);
+      if (!timed && !pending && prefs["scripture-mode"] === "kjv") loadKjv();
+    }
+    function preview(name, format) {
+      var button = document.getElementById("preview-" + (format ? format + "-" : "") + name);
+      if (button) button.onclick = function () {
+        var simple = format === "simple";
+        var target = simple ? "" : name;
+        var selection = { until: nextBoundary(name), psalms: simple && name };
+        if (target === service) showOverview(selection);
+        else loadOffice(target, selection);
+      };
+    }
+    preview("noonday");
+    preview("compline");
+    preview("morning", "simple");
+    preview("evening", "simple");
+    preview("morning", "traditional");
+    preview("evening", "traditional");
+    var savedNoonday = prefs.noonday;
+    var savedCompline = prefs.compline;
+    close.onclick = function () {
+      var keepTab = manual === pinned && service && !timed && prefs["prayer-format"] === "full" &&
+        savedNoonday === prefs.noonday && savedCompline === prefs.compline;
+      showOverview(keepTab ? pinned : null);
+    };
+    var resume = document.createElement("button");
+    resume.className = "resume";
+    resume.innerHTML = "Return to schedule";
+    resume.onclick = function () { showOverview(null); };
+    overview.insertBefore(resume, list);
+    showSimple = service ? null : function () {
+      prefs["prayer-format"] = "simple";
+      preferences(panel, root);
+      showOverview(pinned);
       return false;
     };
     var holder = reader || document.body;
@@ -551,7 +630,7 @@ import { preferences as options, preference, commonOffice, cutoffHour, scripture
     for (i = 0; i < parts.length; i++) {
       if ("#" + parts[i].id === hash) initial = i;
     }
-    if (prefs["scripture-mode"] === "kjv") loadKjv();
+    if (!timed && (manual || scheduledOffice() === service) && prefs["scripture-mode"] === "kjv") loadKjv();
     open(initial);
   }
 }());

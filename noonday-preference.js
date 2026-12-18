@@ -1,6 +1,7 @@
-import { createBoundaryTimer } from "./boundary-timer.js?v=staging-9d63605a1d184c64f12593f08c86a073d0baefb1";
+import { createBoundaryTimer } from "./boundary-timer.js?v=staging-f33287f1938c85f429beb461567122a060e0a2d4";
+import { timedOffices, inOfficeHours } from "./reader-rules.js?v=staging-f33287f1938c85f429beb461567122a060e0a2d4";
 
-const STORAGE_KEY = "simple-liturgy.noonday-enabled";
+const { key: STORAGE_KEY, start, end } = timedOffices.noonday;
 
 export function initializeNoondayPreference({ control, storage }) {
   const enabled = storage.getItem(STORAGE_KEY) === "true";
@@ -24,9 +25,7 @@ export function bindNoondayPreference({ control, storage, onChange }) {
 }
 
 export function noondayServiceAt(date = new Date(), enabled = true) {
-  if (!enabled) return "daily";
-  const hour = date.getHours();
-  return hour >= 10 && hour < 14 ? "noonday" : "daily";
+  return enabled && inOfficeHours(date, timedOffices.noonday) ? "noonday" : "daily";
 }
 
 export function noondayPreviewRelation(date = new Date()) {
@@ -37,8 +36,8 @@ export function noondayPreviewRelation(date = new Date()) {
 
 export function noondayPreviewPeriodAt(date = new Date(), enabled = true) {
   const hour = date.getHours();
-  if (enabled && hour >= 10 && hour < 14) return "noonday";
-  if (hour < 10 || (!enabled && hour < 12)) return "morning";
+  if (noondayServiceAt(date, enabled) === "noonday") return "noonday";
+  if (hour < start || (!enabled && hour < 12)) return "morning";
   return "evening";
 }
 
@@ -75,12 +74,12 @@ export function shouldShowNoondayPreview(date = new Date(), enabled = true) {
 export function millisecondsUntilNoondayBoundary(date = new Date()) {
   const boundary = new Date(date);
   const hour = date.getHours();
-  if (hour < 10) {
-    boundary.setHours(10, 0, 0, 0);
+  if (hour < start) {
+    boundary.setHours(start, 0, 0, 0);
   } else if (hour < 12) {
     boundary.setHours(12, 0, 0, 0);
-  } else if (hour < 14) {
-    boundary.setHours(14, 0, 0, 0);
+  } else if (hour < end) {
+    boundary.setHours(end, 0, 0, 0);
   } else {
     boundary.setDate(boundary.getDate() + 1);
     boundary.setHours(0, 0, 0, 0);

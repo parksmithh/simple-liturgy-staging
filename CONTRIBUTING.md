@@ -67,15 +67,17 @@ Check a wrapped verse in WEB and KJV. The number should line up with the top of 
 
 Press and hold a word in a prayer or a reading. Check that selecting text, dragging the selection and tapping to dismiss it keep the same page. The browser controls the selection menu. Check that a quick tap or swipe still turns one page, and that using a footer arrow releases the previous selection.
 
-Check that Scripture Off shows only lesson citations. In Simple, Together shows both Psalm appointments in a single step. With WEB or KJV, the Simple Psalm text switches to Evening at noon. Traditional always includes the appointed Rite II Psalter. Check that the bookmark loads only the selected service and that KJV loads one extra file for the selected date. Each dated file must fit within 32 KiB. Page turns should make no network requests.
+Check that Scripture Off shows only lesson citations. In Simple, Together shows both Psalm appointments in a single step. With WEB or KJV, the Simple Psalm text switches to Evening at noon. Traditional always includes the appointed Rite II Psalter. Check that the bookmark loads only the selected service and that Morning and Evening load one extra file for KJV. Each dated file must fit within 32 KiB. Page turns should make no network requests.
 
-Without JavaScript, choose a year and day. Check the links to Simple, Morning Prayer and Evening Prayer at the end of the page. Each dated document includes direct links and full readings, preferring WEB and labeling KJV where it supplies a missing passage. A citation stays visible if neither pack resolves it.
+Enable Noonday Prayer and Compline independently. Check Noonday from 10 a.m. to 2 p.m. and Compline from 9 p.m. to 4 a.m. in device time. Both use the web reader’s dated prayers with no translation download. Cross a boundary while reading and confirm the new office appears when you return to the overview. Preview all four offices, including both Morning and Evening formats, and return to the schedule without changing the saved format.
+
+Without JavaScript, choose a year and day. Check the Noonday and Compline links above the readings and the links to Simple, Morning Prayer and Evening Prayer at the end of the page. Each dated document includes direct links and full readings, preferring WEB and labeling KJV where it supplies a missing passage. A citation stays visible if neither pack resolves it.
 
 When testing the homepage with a Kindle user agent, check the actual network requests. A redirect alone can still let the browser preload the full app. Keep the app styles and module behind the browser check and the Kindle pages outside the service worker's navigation fallback.
 
 Compare web settings, the Kindle bookmark and a direct dated page. All three should show the same full build ID. Keep a Kindle reading open during a staging update. Only the web app should reload. An older Kindle page should offer a direct link if the next day or translation belongs to the new build. Check that retrying an interrupted KJV download keeps the citation and restores the current reading.
 
-The two readers share section order, preferences, office cutoffs and page-turn rules. The web app retains seasonal color, offline packs, Noonday, Compline and feast browsing. The Kindle generator bundles the shared rules into a classic script and keeps the calendar and dated links available without scripting.
+The two readers share all four offices, their schedules, section order, reading preferences and page-turn rules. The web app retains seasonal color, offline packs and feast browsing. The Kindle generator bundles the shared rules into a classic script and keeps the calendar and dated links available without scripting.
 
 ### Look at stacked `main`
 

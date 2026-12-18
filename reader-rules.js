@@ -19,6 +19,17 @@ export function commonOffice(date, traditional) {
   return date.getHours() < cutoffHour(traditional) ? "morning" : "evening";
 }
 
+export var timedOffices = {
+  noonday: { key: "simple-liturgy.noonday-enabled", title: "Noonday Prayer", start: 10, end: 14 },
+  compline: { key: "simple-liturgy.compline-enabled", title: "Compline", start: 21, end: 4 }
+};
+
+export function inOfficeHours(date, office) {
+  var hour = date.getHours();
+  return office.start < office.end ? hour >= office.start && hour < office.end
+    : hour >= office.start || hour < office.end;
+}
+
 export function scriptureStatus(failed) {
   return failed ? "Couldn’t load Scripture." : "Loading Scripture…";
 }

@@ -162,6 +162,13 @@ h3 { font-size: 2.4em; line-height: 1.12; margin-top: .32em; }
 .eyebrow { text-transform: uppercase; font-size: 11px; letter-spacing: .12em; margin-bottom: 5px; }
 #settings-page h2 { font-size: 22px; }
 .card { margin: 10px 0; padding: 10px 14px; border: 1px solid; }
+.hours button { float: right; border: 1px solid; padding: 12px 8px; }
+.hours label { display: block; padding: 10px 0; font-weight: bold; cursor: pointer; }
+.hours input { vertical-align: middle; width: 19px; height: 19px; margin: 0; }
+.prayer-format-card h3 { font: bold 1em monospace; margin-top: 1em; }
+.previews span { display: inline-block; width: 40%; }
+.previews button { width: 30%; min-height: 44px; text-decoration: underline; }
+.resume { min-height: 44px; text-decoration: underline; }
 #open-reader-button, #settings-page a, .settings-options span {
   display: block; text-align: center; font-weight: bold;
   border: 1px solid; padding: 13px 6px;

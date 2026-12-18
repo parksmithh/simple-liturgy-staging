@@ -9,6 +9,7 @@ import {
   model, parseBundle, parseCollects, psalmOfficeIcon, usesNumberedVerseLayout,
 } from "../bookmark-engine.js";
 import { officeSections, prayerHeading, simpleSections, PSALM_OFFICE_LABELS } from "../reader-sections.js";
+import { timedOffices } from "../reader-rules.js";
 import { composeDailyOffice } from "../daily-office.js";
 import { officeDocumentToViewSections } from "../office-document.js";
 import { calendarEventIconAssetPath } from "../pixel-art.js";
@@ -83,19 +84,32 @@ function passage(citation, pack) {
 
 // Use the app's actual controls, including their defaults and stored values.
 function readerSettings(index) {
-  function card(key, title, note) {
+  function card(key, title, note, extra = "") {
     const start = index.indexOf(`<fieldset class="settings-options ${key}-options">`);
     const end = index.indexOf("</fieldset>", start);
     if (start < 0 || end < 0) throw new Error(`Missing ${key} settings`);
     return `<div class="card ${key}-card"><h2>${title}</h2>
 ${index.slice(start, end + "</fieldset>".length)}
-<p>${note}</p></div>`;
+<p>${note}</p>${extra}</div>`;
+  }
+  const previews = ["Simple", "Traditional"].map(format =>
+    `<div class="previews"><span>${format}</span>` + ["Morning", "Evening"].map(time =>
+      `<button id="preview-${format.toLowerCase()}-${time.toLowerCase()}" aria-label="Preview ${format} ${time}">${time}</button>`).join("") + "</div>"
+  ).join("");
+  function timedCard(service, hours) {
+    const title = timedOffices[service].title;
+    return `<div class="card hours">
+<button id="preview-${service}" aria-label="Preview ${title}">Preview</button>
+<label><input id="${service}-enabled" name="${service}" type="checkbox"> Use ${title}</label>
+<p>${hours} local time</p></div>`;
   }
   return `<div id="settings-page">
 <button id="open-reader-button">Open reader</button>
 <p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
 ${card("theme", "Appearance", "System follows your device.")}
-${card("prayer-format", "Morning and Evening Prayer", "Traditional includes the full Rite II office.")}
+${card("prayer-format", "Morning and Evening Prayer", "Traditional includes the full Rite II office.", "<h3>Preview a service</h3>" + previews)}
+${timedCard("noonday", "10 am – 2 pm")}
+${timedCard("compline", "9 pm – 4 am")}
 ${card("scripture", "Scripture text", "Off shows lesson citations. WEB and KJV include the text.")}
 ${card("psalm", "Simple Liturgy Psalms", "Psalm text follows the time of day.")}
 <a href="./?calendar">Calendar</a>
@@ -116,6 +130,7 @@ function officeProse(key, section) {
     const body = escapeHtml(verse ? line.slice(verse[0].length) : line);
     return `<p>${number}${body.replace(/\s*\*\s*(.+)/s, "<strong>$1</strong>")}</p>`;
   });
+  if (section.response) lines.push(`<p><strong>${escapeHtml(section.response)}</strong></p>`);
   if (closingPage) lines.push(`<h3>Gloria</h3><p class="gloria">${escapeHtml(closingPage.replace(/\s*\*\s*/g, " "))}</p>`);
   if (footnote) lines.push(`<p class="source">${escapeHtml(footnote)}</p>`);
   const title = heading ? `<h4>${escapeHtml(heading)}</h4>` : "";
@@ -129,7 +144,7 @@ function traditionalParts(document, scripture) {
   return officeSections(officeDocumentToViewSections(document)).map(({ key, section, label, citation }) => {
     const id = section.documentSectionId.split(".")[1];
     if (citation) return scripture(id, label, citation);
-    return [id, section.label, "", officeProse(key, section)];
+    return [id, section.label, timedOffices[document.service] && section.summary || "", officeProse(key, section)];
   });
 }
 
@@ -164,6 +179,7 @@ function kindleSections(view) {
 
 function dailyPrayer(view, simple, readPassage, icon, settings, kjv, document) {
   const service = document?.service;
+  const timed = timedOffices[service];
   const { date, feast, label, year, prayer, psalms } = view;
   const title = dateFormat.format(new Date(date));
   const prayerText = value => `<div class="text prayer"><p>${escapeHtml(value).replaceAll("\n", "<br>")}</p></div>`;
@@ -206,7 +222,7 @@ function dailyPrayer(view, simple, readPassage, icon, settings, kjv, document) {
     const citation = isPsalm(key) ? `<span class="pair">${psalmPair}</span>` + office(text) : escapeHtml(text);
     return `<div class="passage" id="${key}">
 <h2><span>${label}</span></h2>
-${text ? `<h3 class="reference">${citation}</h3>` : ""}
+${text && !timed ? `<h3 class="reference">${citation}</h3>` : ""}
 ${content}
 <a class="back" href="#readings">Back to readings</a>
 </div>`;
@@ -217,10 +233,11 @@ ${content}
 <div id="overview" data-prev="${view.prev}" data-next="${view.next}"${service ? ' class="traditional"' : ""}>
 <a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
 <h1 id="top"><a href="./" aria-label="Today"><span class="weekday">${weekday.format(day)}</span>${feast ? `<span class="feast">${escapeHtml(feast)}</span>` : ""}
-<br><time datetime="${date}">${shortDate.format(day)}</time><span id="office">${service ? " · Rite II" : ""}</span></a></h1>
+<br><time datetime="${date}">${shortDate.format(day)}</time><span id="office">${timed ? " · " + timed.title : service ? " · Rite II" : ""}</span></a></h1>
 <p class="occasion">${escapeHtml(label)} · ${year === "Year One" ? "Y1" : "Y2"}</p>
 ${icon ? `<img class="icon" src="${icon}" alt="">` : ""}
-${service ? officeTabs(date, service) : ""}
+${service && !timed ? officeTabs(date, service) : ""}
+<div class="back"><a href="${date}.noonday.html">Noonday Prayer</a> · <a href="${date}.compline.html">Compline</a></div>
 <div id="readings" class="links"${service ? ` data-service="${service}"` : ""}>
 ${links}
 </div>
@@ -285,6 +302,10 @@ export async function buildKindle(output = join(root, "kindle")) {
       });
       await writeDay(`.${service}.html`, render(document));
     }
+    for (const service of Object.keys(timedOffices)) {
+      const { officeDocument } = model(bundle, createState(), date, collects, { service });
+      await writeDay(`.${service}.html`, render(officeDocument));
+    }
     await writeDay(".kjv.json", JSON.stringify({ date, build: BUILD_ID, readings: translations }));
     const year = date.slice(0, 4);
     if (!years.has(year)) years.set(year, []);
@@ -310,9 +331,11 @@ ${masthead("./", "Today")}
 
 // Run after channel preparation so the full staging identifier counts too.
 async function verifyRelease(output) {
-  const files = ["index.html", "2026-12-16.html", "2026-12-16.morning.html", "2026-12-16.evening.html"];
-  const [index, day, morning, evening] = await Promise.all(files.map(file => readFile(join(output, file), "utf8")));
-  for (const page of [index, day, morning, evening]) {
+  const files = ["index.html", "2026-12-16.html",
+    ...["morning", "evening", ...Object.keys(timedOffices)].map(service => `2026-12-16.${service}.html`)];
+  const pages = await Promise.all(files.map(file => readFile(join(output, file), "utf8")));
+  const [index, day] = pages;
+  for (const page of pages) {
     if (!page.includes(appVersionLabel()) || !page.includes(`data-build="${BUILD_ID}"`)
       || !page.includes(`today.min.js?v=${BUILD_ID}`) || !page.includes(`reader.min.css?v=${BUILD_ID}`)) {
       throw new Error("Kindle pages must match the web release");
