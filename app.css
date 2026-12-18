@@ -832,3 +832,100 @@ dialog button { width: 100%; border: 1px solid var(--dialog-border); border-radi
 @media (prefers-reduced-motion: reduce) {
   .full-office-loading-bar::after { display: none; animation: none; }
 }
+
+/* A single scrolling page keeps the actions reachable at large text sizes. */
+#first-open {
+  height: 100vh;
+  height: var(--standalone-viewport-height, 100dvh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  color: var(--ink);
+  background: var(--paper);
+  font: 1.125rem/1.4 var(--font-family-display);
+  overflow-wrap: anywhere;
+}
+#first-open form {
+  --gutter: clamp(1.25rem, 6vw, 2.5rem);
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  max-width: 39rem;
+  margin-inline: auto;
+  padding: max(1rem, env(safe-area-inset-top)) max(var(--gutter), env(safe-area-inset-right))
+    max(clamp(1.5rem, 5dvh, 3rem), env(safe-area-inset-bottom)) max(var(--gutter), env(safe-area-inset-left));
+}
+#first-open header, #first-open footer { display: flex; align-items: center; gap: 1rem; }
+#first-open header {
+  justify-content: space-between;
+  font: bold .8125rem var(--font-family-ui);
+  color: var(--eyebrow);
+}
+#first-open progress {
+  appearance: none;
+  width: 100%;
+  height: 3px;
+  border: 0;
+  background: var(--control-deep);
+}
+#first-open progress::-webkit-progress-bar { background: var(--control-deep); }
+#first-open progress::-webkit-progress-value { background: var(--red); }
+#first-open progress::-moz-progress-bar { background: var(--red); }
+#first-open section { margin-block: auto; padding-block: clamp(1.5rem, 4dvh, 3rem); }
+#first-open footer { flex-wrap: wrap; }
+#first-open button {
+  min-height: 3rem;
+  padding: .75rem 1rem;
+  border: none;
+  border-radius: 4px;
+  color: var(--ink);
+  background: transparent;
+  cursor: pointer;
+  font: bold 1.125rem var(--font-family-display);
+}
+#first-open [data-skip] { padding-right: 0; }
+#first-open [type="submit"] { flex: 1 1 9rem; min-height: 3.25rem; background: var(--red); color: var(--paper); }
+#first-open :is(button, input):focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+#first-open h1 {
+  margin: 0 0 1.25rem;
+  font: bold clamp(1.75rem, 6vw, 2.25rem)/1.1 var(--font-family-display);
+  text-wrap: balance;
+  outline: none;
+}
+#first-open p { margin: 0 0 1rem; line-height: 1.4; }
+#first-open .setup-intro { text-align: center; font-size: clamp(1.25rem, 4vw, 1.5rem); text-wrap: pretty; }
+#first-open .setup-intro p { max-width: 34ch; margin: 0 auto; }
+#first-open .setup-intro h1 { font-size: clamp(2.25rem, 9vw, 3.25rem); }
+#first-open svg {
+  display: block;
+  width: clamp(8rem, 25dvh, 14rem);
+  max-width: 65%;
+  margin: 0 auto clamp(1.5rem, 4dvh, 2.5rem);
+  stroke: currentColor;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.5;
+}
+#first-open .setup-rays { stroke: var(--red); }
+#first-open fieldset { padding: 0; border: none; margin: 0; min-width: 0; }
+#first-open legend { font-weight: bold; padding: 1rem 0 .5rem; }
+#first-open label {
+  display: flex;
+  align-items: center;
+  gap: .875rem;
+  padding: .75rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+#first-open label + label { margin-top: .5rem; }
+#first-open label:has(:checked) {
+  border-color: var(--control-selected-border);
+  box-shadow: inset 0 0 0 1px var(--control-selected-border);
+  background: var(--control);
+}
+#first-open input { flex: none; width: 1.125rem; height: 1.125rem; margin: 0; accent-color: var(--red); }
+#first-open small { display: block; font: 1rem/1.35 var(--font-family-display); color: var(--eyebrow); }
+#first-open .setup-psalms small { margin-top: .625rem; }
+#first-open [data-summary] { margin: 1rem 0 .5rem; border-left: 3px solid var(--red); padding-left: .875rem; }

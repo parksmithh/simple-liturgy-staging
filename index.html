@@ -3,8 +3,15 @@
 <head>
   <meta charset="utf-8">
   <!--
+?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5
+?v=staging-8b2ce3f49ed9ccd6d46abb5abe61ef7d9d878c22
+?v=staging-0a2bc6a6695c258d6eb65fda9e9998b9605d00bf
+?v=staging-253f4c8e5b7d39fa2e916ee2427e29de8aa41119
+?v=staging-c79aec4c28f8ca92aebd84460c1688f4998375c9
+?v=staging-2f7641c59e3b6a0da61083f1406a792f0edb0934
 ?v=staging-f33287f1938c85f429beb461567122a060e0a2d4
 ?v=staging-3f4423f8e173fc6e3e9d15f6ba405a3845d0c2f2
+?v=staging-c5ab60fb9beed773c8e3305224a7b5c33dfd8e59
 ?v=staging-29d6bb99b36d0dfd585c992608cbe69b38bb0227
 ?v=staging-9d63605a1d184c64f12593f08c86a073d0baefb1
 ?v=staging-44c9427ab203a5a42824d868728b1220343e7317
@@ -208,14 +215,14 @@
   <meta name="twitter:image" content="https://simpleliturgy.com/assets/og-simple-liturgy.png?v=3">
   <meta name="twitter:image:alt" content="Simplified Simple Liturgy reader showing Psalms, Old Testament, New Testament, and Gospel citations">
   <title>Simple Liturgy | BCP 1979 Daily Office Reader</title>
-  <link rel="manifest" href="./manifest.webmanifest?v=staging-f33287f1938c85f429beb461567122a060e0a2d4">
-  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=staging-f33287f1938c85f429beb461567122a060e0a2d4">
-  <link rel="icon" href="./icon.svg?v=staging-f33287f1938c85f429beb461567122a060e0a2d4" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5">
+  <link rel="icon" href="./icon.svg?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5" type="image/svg+xml">
   <!-- Keep the preload scanner from downloading the app during a Kindle redirect. -->
   <template id="app-assets">
-    <link rel="stylesheet" blocking="render" href="./design-tokens.css?v=staging-f33287f1938c85f429beb461567122a060e0a2d4">
-    <link rel="stylesheet" blocking="render" href="./app.css?v=staging-f33287f1938c85f429beb461567122a060e0a2d4">
-    <link rel="modulepreload" href="./app.js?v=staging-f33287f1938c85f429beb461567122a060e0a2d4">
+    <link rel="stylesheet" blocking="render" href="./design-tokens.css?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5">
+    <link rel="stylesheet" blocking="render" href="./app.css?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5">
+    <link rel="modulepreload" href="./app.js?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5">
   </template>
   <script>
     if (!useKindleReader) document.head.appendChild(document.getElementById("app-assets").content);
@@ -322,7 +329,7 @@
         <label><input type="radio" name="scripture-mode" value="web"> <span>Simple (WEB)</span></label>
         <label><input type="radio" name="scripture-mode" value="kjv"> <span>Traditional (KJV)</span></label>
       </fieldset>
-      <p class="settings-note">Applies to Morning and Evening appointed Psalms and lessons in both Simple and Traditional Prayer. Off keeps the citation only. WEB and KJV stay available offline after install. When Scripture is on, Psalm body text follows morning/evening by time of day; overview grouping still follows your Psalm display setting. Pages auto-fit the screen; tap the edges to turn pages.</p>
+      <p class="settings-note">Choose a translation for Bible readings in both formats and Psalms in Simple Prayer. Off shows references only for these passages. Traditional Prayer always includes the prayer book’s Psalter. WEB and KJV stay available offline after install. Pages auto-fit the screen. Tap the edges to turn pages.</p>
     </section>
 
     <section class="settings-card psalm-settings" aria-labelledby="psalm-settings-title">
@@ -549,6 +556,71 @@
     </nav>
   </section>
 
+  <main id="first-open" aria-label="Set up Simple Liturgy" hidden>
+    <form>
+      <header>
+        <span id="setup-progress"></span>
+        <button type="button" data-skip>Skip</button>
+      </header>
+      <progress aria-hidden="true"></progress>
+      <section class="setup-intro">
+        <svg viewBox="0 0 200 124" aria-hidden="true">
+          <path class="setup-rays" d="M100 4v13m-26-8 5 12M52 23l10 10M38 45l13 5m75-41-5 12m27 2-10 10m24 12-13 5"/>
+          <path class="setup-rays" d="M66 61a34 34 0 0 1 68 0M100 34v24m-9-16h18"/>
+          <path d="M100 78Q70 57 26 64v41q41-7 74 11 33-18 74-11V64q-44-7-74 14v38"/>
+          <path d="M19 70h-5v43q42-6 77 6h18q35-12 77-6V70h-5M37 77q26-3 50 8m-50 2q26-3 50 8m26-10q24-11 50-8m-50 18q24-11 50-8"/>
+        </svg>
+        <h1 tabindex="-1" aria-describedby="setup-progress">Welcome to<br>Simple Liturgy</h1>
+        <p>These prayers draw on the 1979 <em>Book of Common Prayer</em>. You can follow a short form or pray the fuller service.</p>
+      </section>
+      <section class="setup-intro" hidden>
+        <svg viewBox="0 0 200 124" aria-hidden="true">
+          <path class="setup-rays" d="M18 81h68m-57 0a23 23 0 0 1 46 0M52 37v10M26 46l7 8m45-8-7 8M13 63l10 4m68-4-10 4M34 90h36m-26 8h16"/>
+          <path d="M167 76a29 29 0 0 1-38-40 29 29 0 1 0 38 40ZM155 25v18m-9-9h18m9 14v10m-5-5h10"/>
+        </svg>
+        <h1 tabindex="-1" aria-describedby="setup-progress">A rhythm for each day</h1>
+        <p>Morning and Evening Prayer give the day a beginning and an ending. Simple Liturgy finds today’s Psalms and Bible readings for you.</p>
+      </section>
+      <section hidden>
+        <h1 tabindex="-1" aria-describedby="setup-progress">How would you like to pray?</h1>
+        <fieldset aria-label="Prayer format">
+          <label><input type="radio" name="setup-format" value="simple"><span>Simple Prayer<small>Short prayers and the day’s readings.</small></span></label>
+          <label><input type="radio" name="setup-format" value="full"><span>Traditional Prayer<small>The fuller Morning or Evening Prayer service from Rite II.</small></span></label>
+        </fieldset>
+        <fieldset class="setup-psalms">
+          <legend>Psalms in the overview</legend>
+          <label><input type="radio" name="setup-psalms" value="together"><span>Together</span></label>
+          <label><input type="radio" name="setup-psalms" value="by-time-of-day"><span>By time of day</span></label>
+          <small>Show both sets of references or just the current one. Psalm text always follows the time of day.</small>
+        </fieldset>
+      </section>
+      <section hidden>
+        <h1 tabindex="-1" aria-describedby="setup-progress">How would you like to read Scripture?</h1>
+        <p data-scripture-note></p>
+        <fieldset aria-label="Scripture text">
+          <label><input type="radio" name="setup-scripture" value="off"><span>References only<small>Look up the passages in your own Bible.</small></span></label>
+          <label><input type="radio" name="setup-scripture" value="web"><span>World English Bible (WEB)<small>Simple · Modern English</small></span></label>
+          <label><input type="radio" name="setup-scripture" value="kjv"><span>King James Version (KJV)<small>Traditional · Classic English</small></span></label>
+        </fieldset>
+      </section>
+      <section hidden>
+        <h1 tabindex="-1" aria-describedby="setup-progress">Would you like other prayer times?</h1>
+        <p>Each takes the place of your usual prayer during these hours, in your local time.</p>
+        <fieldset aria-label="Optional prayers">
+          <label><input type="checkbox" name="setup-noondayEnabled"><span>Noonday Prayer<small>10 a.m. to 2 p.m.</small></span></label>
+          <label><input type="checkbox" name="setup-complineEnabled"><span>Compline<small>Night prayer · 9 p.m. to 4 a.m.</small></span></label>
+        </fieldset>
+        <p data-summary role="status"></p>
+        <small>You can change these choices anytime in Settings.</small>
+      </section>
+      <small data-draft-warning role="status" hidden>Setup can’t save your progress. An update may interrupt these choices.</small>
+      <footer>
+        <button type="button" data-back hidden>Back</button>
+        <button type="submit">Continue</button>
+      </footer>
+    </form>
+  </main>
+
   <dialog class="onboarding-sheet" id="timed-office-onboarding" aria-labelledby="timed-office-onboarding-title" aria-describedby="timed-office-onboarding-description">
     <form method="dialog">
       <h2 id="timed-office-onboarding-title"></h2>
@@ -574,7 +646,7 @@
   </dialog>
 
   <script type="module">
-    if (!useKindleReader) import("./app.js?v=staging-f33287f1938c85f429beb461567122a060e0a2d4");
+    if (!useKindleReader) import("./app.js?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5");
   </script>
 </body>
 </html>

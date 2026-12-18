@@ -1,6 +1,6 @@
-import { createBoundaryTimer } from "./boundary-timer.js?v=staging-f33287f1938c85f429beb461567122a060e0a2d4";
+import { createBoundaryTimer } from "./boundary-timer.js?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5";
 
-import { preferences, preference, commonOffice, cutoffHour } from "./reader-rules.js?v=staging-f33287f1938c85f429beb461567122a060e0a2d4";
+import { preferences, preference, commonOffice, cutoffHour } from "./reader-rules.js?v=staging-0515b3a9b5626a8dffa18624fab5c28b1bd605b5";
 
 const { key: STORAGE_KEY, choices } = preferences["psalm-display"];
 const MODES = new Set(choices);

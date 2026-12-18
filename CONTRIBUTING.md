@@ -37,6 +37,14 @@ When updating `dor-engine/office-appointments.json`, run `node scripts/build-eve
 
 Run `node scripts/check-site.mjs` after a data refresh. It checks both editions, Psalm alternatives, and feast eves. The [Daily Office Lectionary](https://www.bcponline.org/DOLectionary/concerndolect.html) explains the two-year cycle and optional verses.
 
+### First open
+
+Use a fresh browser profile for each first visit. Check that setup fills the viewport, the reader stays hidden and the progress bar advances. Read the two introductions, then choose Simple Prayer, Together and KJV. Confirm both Psalm references appear and that the Psalm text follows local time. Repeat with Traditional Prayer and WEB. Lessons should use WEB and Psalms should keep the prayer book text. Check that each choice is editable in Settings.
+
+Try Back, Skip and Escape after making changes. Reopen with the same site data and confirm the defaults remain and setup stays closed. At 9 p.m., enable Compline and check the summary and the service that opens. Repeat with it off and check that no second invitation appears. Test keyboard navigation and large text in landscape.
+
+Keep a controlled tab from the previous staging build with untouched defaults and another with saved preferences. Update both without clearing site data. Check the new build ID, the saved choices and direct entry to prayer. On a fresh install, let the worker take control during setup and check that the step and draft survive. After finishing, reopen offline.
+
 ### Web reader
 
 Check the reader in portrait and landscape, with light and dark themes. The bottom arrows change dates on the overview and turn pages inside a service. Swipe in both places and check that a long press, text selection and dismissal all leave the page in place. Return to contents with the center icon, Escape or the up arrow. Tap the date to return to today.

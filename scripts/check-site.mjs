@@ -53,6 +53,8 @@ const REQUIRED_HTML_IDS = [
   "center-control",
   "next-control",
   "timed-office-onboarding",
+  "first-open",
+  "setup-progress",
   "scripture-settings",
   "scripture-settings-title",
 ];
@@ -68,6 +70,7 @@ const SMOKE_PATHS = [
   "/service-worker.js",
   "/version.js",
   "/app.js",
+  "/first-open.js",
   "/app.css",
   "/design-tokens.css",
   "/icon.svg",
@@ -354,6 +357,8 @@ const versionedTextFiles = [
   "manifest.webmanifest",
   ...jsFiles,
 ];
+
+await checkAsync("first open and worker handoff", () => import("./check-first-open.mjs"));
 
 check("production channel is locked", () => {
   assert(APP_CHANNEL === "production", `APP_CHANNEL must be production, got ${APP_CHANNEL}`);
@@ -1727,6 +1732,21 @@ check("prayer reminder calendar can be generated", () => {
   assert(calendar.includes("Evening Prayer"), "evening event");
   assert(!calendar.includes("Noonday Prayer"), "disabled noonday should stay out");
   assert(!calendar.includes("Compline"), "disabled Compline should stay out");
+});
+
+check("first open offers independent Settings choices in the offline reader", () => {
+  const setup = indexHtml.match(/<main id="first-open"[^>]* hidden>[\s\S]*?<\/main>/)?.[0];
+  assert(setup, "first open is a separate page, hidden until a first visit");
+  const groups = { format: "prayer-format", scripture: "scripture-mode", psalms: "psalm-display" };
+  const values = name => [...indexHtml.matchAll(new RegExp(`name="${name}" value="([^"]+)"`, "g"))].map(match => match[1]);
+  for (const [name, setting] of Object.entries(groups)) {
+    const choices = values("setup-" + name);
+    assert(choices.length && choices.join() === values(setting).join(), `setup matches ${setting}`);
+  }
+  for (const [, name] of setup.matchAll(/<input [^>]*name="([^"]+)"/g)) {
+    assert(name.startsWith("setup-"), "setup must not join a Settings radio group");
+  }
+  assert(workerSource.includes(`./first-open.js?v=${APP_VERSION}`), "setup is in the cached shell");
 });
 
 check("scripture settings default Off and auto-fit", () => {
