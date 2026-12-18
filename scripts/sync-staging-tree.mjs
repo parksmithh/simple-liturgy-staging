@@ -13,7 +13,7 @@ function isWorkflow(rel) {
 }
 
 function skipSource(rel) {
-  return rel === ".git" || rel.startsWith(".git/") || rel === "CNAME" || isWorkflow(rel);
+  return rel === "node_modules" || rel === ".git" || rel.startsWith(".git/") || rel === "CNAME" || isWorkflow(rel);
 }
 
 async function listFiles(root, skip) {

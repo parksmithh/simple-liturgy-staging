@@ -1,5 +1,7 @@
-const STORAGE_KEY = "simple-liturgy.scripture";
-const MODES = new Set(["off", "web", "kjv"]);
+import { preferences, preference } from "./reader-rules.js?v=staging-9d63605a1d184c64f12593f08c86a073d0baefb1";
+
+const { key: STORAGE_KEY, choices } = preferences["scripture-mode"];
+const MODES = new Set(choices);
 
 function updateControls(controls, mode) {
   controls?.forEach(control => {
@@ -8,13 +10,9 @@ function updateControls(controls, mode) {
 }
 
 export function initializeScripturePreference({ controls, storage }) {
-  let mode = "off";
-  try {
-    const saved = storage.getItem(STORAGE_KEY);
-    if (MODES.has(saved)) mode = saved;
-  } catch {
-    mode = "off";
-  }
+  let saved;
+  try { saved = storage.getItem(STORAGE_KEY); } catch {}
+  const mode = preference("scripture-mode", saved);
   updateControls(controls, mode);
   return mode;
 }

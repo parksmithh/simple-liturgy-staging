@@ -1,11 +1,7 @@
-const STORAGE_KEY = "simple-liturgy.prayer-format";
-export const SIMPLE_PRAYER_FORMAT = "simple";
-export const FULL_PRAYER_FORMAT = "full";
-const FORMATS = new Set([SIMPLE_PRAYER_FORMAT, FULL_PRAYER_FORMAT]);
+import { preferences, preference } from "./reader-rules.js?v=staging-9d63605a1d184c64f12593f08c86a073d0baefb1";
 
-function normalizedFormat(value) {
-  return FORMATS.has(value) ? value : SIMPLE_PRAYER_FORMAT;
-}
+const { key: STORAGE_KEY, choices } = preferences["prayer-format"];
+export const [SIMPLE_PRAYER_FORMAT, FULL_PRAYER_FORMAT] = choices;
 
 function updateControls(controls, format) {
   controls?.forEach(control => {
@@ -14,13 +10,13 @@ function updateControls(controls, format) {
 }
 
 export function initializePrayerFormatPreference({ controls, storage }) {
-  const format = normalizedFormat(storage.getItem(STORAGE_KEY));
+  const format = preference("prayer-format", storage.getItem(STORAGE_KEY));
   updateControls(controls, format);
   return format;
 }
 
 export function setPrayerFormat({ controls, storage }, format) {
-  const normalized = normalizedFormat(format);
+  const normalized = preference("prayer-format", format);
   updateControls(controls, normalized);
   try {
     storage.setItem(STORAGE_KEY, normalized);

@@ -1,4 +1,4 @@
-import { createBoundaryTimer } from "./boundary-timer.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { createBoundaryTimer } from "./boundary-timer.js?v=staging-9d63605a1d184c64f12593f08c86a073d0baefb1";
 
 const STORAGE_KEY = "simple-liturgy.compline-enabled";
 const COMPLINE_START_HOUR = 21;

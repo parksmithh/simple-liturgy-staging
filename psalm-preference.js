@@ -1,8 +1,10 @@
-import { createBoundaryTimer } from "./boundary-timer.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { createBoundaryTimer } from "./boundary-timer.js?v=staging-9d63605a1d184c64f12593f08c86a073d0baefb1";
 
-const STORAGE_KEY = "simple-liturgy.psalm-display";
+import { preferences, preference, commonOffice, cutoffHour } from "./reader-rules.js?v=staging-9d63605a1d184c64f12593f08c86a073d0baefb1";
+
+const { key: STORAGE_KEY, choices } = preferences["psalm-display"];
+const MODES = new Set(choices);
 const BY_TIME_OF_DAY = "by-time-of-day";
-const MODES = new Set(["together", BY_TIME_OF_DAY]);
 
 function updateControls(controls, mode) {
   controls?.forEach(control => {
@@ -12,7 +14,7 @@ function updateControls(controls, mode) {
 
 export function initializePsalmPreference({ controls, storage }) {
   const saved = storage.getItem(STORAGE_KEY);
-  const mode = MODES.has(saved) ? saved : "together";
+  const mode = preference("psalm-display", saved);
   updateControls(controls, mode);
   return mode;
 }
@@ -33,13 +35,13 @@ export function bindPsalmPreference({ controls, storage, onChange }) {
 }
 
 export function psalmOfficeAt(date = new Date()) {
-  return date.getHours() < 12 ? "morning" : "evening";
+  return commonOffice(date, false);
 }
 
 export function millisecondsUntilPsalmBoundary(date = new Date()) {
   const boundary = new Date(date);
   if (psalmOfficeAt(date) === "morning") {
-    boundary.setHours(12, 0, 0, 0);
+    boundary.setHours(cutoffHour(false), 0, 0, 0);
   } else {
     boundary.setDate(boundary.getDate() + 1);
     boundary.setHours(0, 0, 0, 0);

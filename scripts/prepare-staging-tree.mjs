@@ -41,7 +41,7 @@ async function walkFiles(root, visitor) {
   async function visit(dir) {
     const entries = await readdir(dir, { withFileTypes: true });
     for (const entry of entries) {
-      if (entry.name === ".git") continue;
+      if (entry.name === ".git" || entry.name === "node_modules") continue;
       const path = join(dir, entry.name);
       const rel = relative(root, path).split(sep).join("/");
       if (rel === ".github/workflows" || rel.startsWith(".github/workflows/")) continue;
@@ -127,6 +127,7 @@ const STAGING_ACTIVATE = `self.addEventListener("activate", event => {
     for (const client of windows) {
       if (typeof client.navigate !== "function") continue;
       const next = new URL(client.url);
+      if (isKindlePath(next.pathname)) continue;
       // A new URL cannot be satisfied by the iOS standalone page snapshot.
       // Do not await navigate(): waiting for that load inside activate deadlocks,
       // because the load cannot finish until this worker finishes activating.
@@ -270,8 +271,8 @@ export async function prepareStagingTree(root, { commit, priorCommits } = {}) {
   );
   version = replaceOnce(
     version,
-    "export function appVersionLabel() {\n  return `Version ${APP_VERSION}${APP_CHANNEL === \"staging\" ? \" · Staging\" : \"\"}`;\n}",
-    `export function appVersionLabel() {\n  return \`Version ${id} · Staging\`;\n}`,
+    "export const BUILD_ID = APP_VERSION;",
+    `export const BUILD_ID = "${id}";`,
     "version.js footer",
   );
   await writeFile(versionPath, version);
@@ -393,7 +394,7 @@ export async function prepareStagingTree(root, { commit, priorCommits } = {}) {
   if (!finalVersion.includes('export const APP_CHANNEL = "staging"')) {
     throw new Error("staging channel was not written");
   }
-  if (!finalVersion.includes(`Version ${id} · Staging`)) {
+  if (!finalVersion.includes(`export const BUILD_ID = "${id}";`)) {
     throw new Error("staging footer was not written");
   }
   if (finalVersion.includes('APP_CHANNEL = "production"')) {

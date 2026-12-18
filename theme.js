@@ -1,5 +1,7 @@
-const STORAGE_KEY = "daily-office-theme";
-const MODES = new Set(["light", "dark", "system"]);
+import { preferences, preference } from "./reader-rules.js?v=staging-9d63605a1d184c64f12593f08c86a073d0baefb1";
+
+const { key: STORAGE_KEY, choices } = preferences["theme"];
+const MODES = new Set(choices);
 
 function updateControls(controls, mode) {
   controls?.forEach(control => {
@@ -38,7 +40,7 @@ function applyTheme(context, mode) {
 
 export function initializeTheme({ root, controls, storage, media, meta, statusBarMeta, styles }) {
   const saved = storage.getItem(STORAGE_KEY);
-  const mode = MODES.has(saved) ? saved : "system";
+  const mode = preference("theme", saved);
   applyTheme({ root, controls, media, meta, statusBarMeta, styles }, mode);
   return mode;
 }

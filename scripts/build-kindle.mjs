@@ -1,18 +1,20 @@
 #!/usr/bin/env node
 
+import { build } from "esbuild-wasm";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { basename, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import {
-  createState, escapeHtml, GLORIA_TEXT, LORDS_PRAYER_HEADING, LORDS_PRAYER_TEXT,
+  createState, escapeHtml,
   model, parseBundle, parseCollects, psalmOfficeIcon, usesNumberedVerseLayout,
 } from "../bookmark-engine.js";
+import { officeSections, prayerHeading, simpleSections, PSALM_OFFICE_LABELS } from "../reader-sections.js";
 import { composeDailyOffice } from "../daily-office.js";
 import { officeDocumentToViewSections } from "../office-document.js";
 import { calendarEventIconAssetPath } from "../pixel-art.js";
 import { decorateScriptureVerses, psalmTokensToCitation, scripturePageShowsCitation } from "../scripture-reading.js";
 import { resolveCitation, unavailableNote } from "../scripture-resolve.js";
-import { appVersionLabel } from "../version.js";
+import { BUILD_ID, appVersionLabel } from "../version.js";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const read = path => readFile(join(root, path), "utf8");
@@ -21,17 +23,27 @@ const shortDate = new Intl.DateTimeFormat("en-US", { dateStyle: "medium", timeZo
 const weekday = new Intl.DateTimeFormat("en-US", { weekday: "short", timeZone: "UTC" });
 const monthFormat = new Intl.DateTimeFormat("en-US", { month: "long", timeZone: "UTC" });
 
+// One classic script, including only the common rules used by this reader.
+export async function kindleScript() {
+  const result = await build({
+    entryPoints: [join(root, "kindle/today.js")],
+    define: { READER_BUILD: JSON.stringify(BUILD_ID) },
+    bundle: true, format: "iife", target: "es5", minify: true, write: false,
+  });
+  return result.outputFiles[0].text;
+}
+
 function page(title, body, { dated = false } = {}) {
   // Drop indentation between tags to leave room for the inline Psalm icons.
   return `<!doctype html>
-<html lang="en">
+<html lang="en" data-build="${BUILD_ID}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>${escapeHtml(title)} · Simple Liturgy</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="reader.min.css">${dated ? '\n  <script defer src="today.min.js"></script>' : ""}
+  <link rel="stylesheet" href="reader.min.css?v=${BUILD_ID}">${dated ? `<script defer src="today.min.js?v=${BUILD_ID}"></script>` : ""}
 </head>
 <body>
 ${body}
@@ -87,6 +99,7 @@ ${card("prayer-format", "Morning and Evening Prayer", "Traditional includes the 
 ${card("scripture", "Scripture text", "Off shows lesson citations. WEB and KJV include the text.")}
 ${card("psalm", "Simple Liturgy Psalms", "Psalm text follows the time of day.")}
 <a href="./?calendar">Calendar</a>
+<p class="version">${appVersionLabel()}</p>
 </div>`;
 }
 
@@ -113,9 +126,9 @@ function officeProse(key, section) {
 }
 
 function traditionalParts(document, scripture) {
-  return Object.entries(officeDocumentToViewSections(document)).map(([key, section]) => {
+  return officeSections(officeDocumentToViewSections(document)).map(({ key, section, label, citation }) => {
     const id = section.documentSectionId.split(".")[1];
-    if (/_LESSON_\d+$/.test(key)) return scripture(id, section.label, section.citation);
+    if (citation) return scripture(id, label, citation);
     return [id, section.label, "", officeProse(key, section)];
   });
 }
@@ -140,19 +153,20 @@ function officeTabs(date, service) {
   }).join("") + "</div>";
 }
 
-function dailyPrayer(view, readPassage, icon, settings, kjv, document) {
+function kindleSections(view) {
+  return simpleSections(view).flatMap(part => {
+    if (part.key !== "PS") return [part];
+    return Object.entries(part.psalms).filter(([, text]) => text && text !== "-").map(([id, text]) => ({
+      id, label: PSALM_OFFICE_LABELS[id] + " Psalms", citation: text, reference: psalmTokensToCitation(text),
+    }));
+  });
+}
+
+function dailyPrayer(view, simple, readPassage, icon, settings, kjv, document) {
   const service = document?.service;
-  const { date, feast, label, year, prayer, psalms, values } = view;
+  const { date, feast, label, year, prayer, psalms } = view;
   const title = dateFormat.format(new Date(date));
-  const readings = [
-    ["morning", "Morning Psalms", psalms.morning, psalmTokensToCitation(psalms.morning)],
-    ["evening", "Evening Psalms", psalms.evening, psalmTokensToCitation(psalms.evening)],
-    ["first", "Old Testament", values.OT],
-    ["second", "New Testament", values.NT],
-    ["gospel", "Gospel", values.GS],
-  ].filter(([, , text]) => text && text !== "-");
   const prayerText = value => `<div class="text prayer"><p>${escapeHtml(value).replaceAll("\n", "<br>")}</p></div>`;
-  const heading = prayer.saintName ? `Prayer of ${prayer.saintName}` : `Prayer for ${prayer.title}`;
   const isPsalm = key => key === "morning" || key === "evening";
   function scripture(key, name, text, citation = text) {
     const verses = readPassage(citation);
@@ -164,7 +178,7 @@ function dailyPrayer(view, readPassage, icon, settings, kjv, document) {
     }
     // A Traditional lesson often has the same reading as Simple. Keep just one
     // copy in the day's translation file, including any separate evening lesson.
-    const slot = service ? readings.find(row => row[2] === citation)?.[0] || service + "-" + key : key;
+    const slot = service ? simple.find(row => row.citation === citation)?.id || service + "-" + key : key;
     kjv[slot] = formatted(verses.kjv);
     const edition = verses.web ? "World English Bible" : verses.kjv ? "King James Version" : "";
     const content = formatted(verses.web || verses.kjv);
@@ -172,12 +186,9 @@ function dailyPrayer(view, readPassage, icon, settings, kjv, document) {
     const ref = service ? ` data-reading="${slot}"` : "";
     return [key, name, text, `<p class="edition">${edition}</p><div class="text" data-source="${source}"${ref}>${content}</div>`];
   }
-  const parts = document ? traditionalParts(document, scripture) : [
-    ["opening", "Opening Prayer", "", prayerText(prayer.text), heading],
-    ...readings.map(row => scripture(...row)),
-    ["closing", LORDS_PRAYER_HEADING, "", prayerText(LORDS_PRAYER_TEXT)],
-    ["gloria", "Gloria", "", prayerText(GLORIA_TEXT)],
-  ];
+  const parts = document ? traditionalParts(document, scripture) : simple.map(({ id, label, citation, reference, text }) =>
+    citation ? scripture(id, label, citation, reference)
+      : [id, label, "", prayerText(text), id === "opening" ? prayerHeading(prayer) : label]);
   const links = document ? traditionalLinks(parts) : parts.map(([key, name, text]) => {
     const symbol = isPsalm(key) ? psalmOfficeIcon(key) : "";
     const label = !symbol ? name : `<span class="single">${name}</span>` +
@@ -187,8 +198,8 @@ function dailyPrayer(view, readPassage, icon, settings, kjv, document) {
     const description = symbol ? ` aria-label="${escapeHtml(name)} ${escapeHtml(text)}"` : "";
     return `<a href="#${key}"${description}>${label}${value}</a>`;
   }).join("\n");
-  const psalmPair = readings.filter(([key]) => isPsalm(key))
-    .map(([key, , text]) => `<span>${psalmOfficeIcon(key)}${escapeHtml(text)}</span>`).join("");
+  const psalmPair = service ? "" : simple.filter(part => isPsalm(part.id))
+    .map(({ id, citation }) => `<span>${psalmOfficeIcon(id)}${escapeHtml(citation)}</span>`).join("");
   const sections = parts.map(([key, name, text, content, title = name]) => {
     const office = value => `<span class="one">${escapeHtml(value)}</span>`;
     const label = isPsalm(key) ? '<span class="pair">Psalms</span>' + office(name) : escapeHtml(title);
@@ -240,9 +251,7 @@ export async function buildKindle(output = join(root, "kindle")) {
     return passages.get(citation);
   }
   await mkdir(output, { recursive: true });
-  const script = (await read("kindle/today.js")).split("\n").map(line => line.trimStart())
-    .filter(line => line && !line.startsWith("//")).join("\n");
-  await writeFile(join(output, "today.min.js"), script);
+  await writeFile(join(output, "today.min.js"), await kindleScript());
   const style = (await read("kindle/reader.css")).replace(/\/\*[\s\S]*?\*\//g, "")
     .replace(/\s*([{};,])\s*/g, "$1").replace(/: /g, ":").replace(/;}/g, "}");
   await writeFile(join(output, "reader.min.css"), style);
@@ -266,7 +275,8 @@ export async function buildKindle(output = join(root, "kindle")) {
       await writeFile(join(output, date + suffix), content);
     }
     const dated = { ...view, prev: dates[index - 1] || "", next: dates[index + 1] || "" };
-    const render = document => dailyPrayer(dated, readPassage, icons.get(asset), settings, translations, document);
+    const simple = kindleSections(dated);
+    const render = document => dailyPrayer(dated, simple, readPassage, icons.get(asset), settings, translations, document);
     await writeDay(".html", render());
     const day = bundle.dates.get(date);
     for (const service of ["morning", "evening"]) {
@@ -275,7 +285,7 @@ export async function buildKindle(output = join(root, "kindle")) {
       });
       await writeDay(`.${service}.html`, render(document));
     }
-    await writeDay(".kjv.json", JSON.stringify({ date, readings: translations }));
+    await writeDay(".kjv.json", JSON.stringify({ date, build: BUILD_ID, readings: translations }));
     const year = date.slice(0, 4);
     if (!years.has(year)) years.set(year, []);
     years.get(year).push(date);
@@ -291,10 +301,29 @@ ${masthead("./", "Today")}
 <p id="today"></p>
 <h1>Choose a year</h1>
 <div class="calendar">${links.join(" ")}</div>
-</div>
 <p class="version">${appVersionLabel()}</p>
-<script src="today.min.js"></script>`);
+</div>
+<script src="today.min.js?v=${BUILD_ID}"></script>`);
   await writeFile(join(output, "index.html"), index);
+  await verifyRelease(output);
+}
+
+// Run after channel preparation so the full staging identifier counts too.
+async function verifyRelease(output) {
+  const files = ["index.html", "2026-12-16.html", "2026-12-16.morning.html", "2026-12-16.evening.html"];
+  const [index, day, morning, evening] = await Promise.all(files.map(file => readFile(join(output, file), "utf8")));
+  for (const page of [index, day, morning, evening]) {
+    if (!page.includes(appVersionLabel()) || !page.includes(`data-build="${BUILD_ID}"`)
+      || !page.includes(`today.min.js?v=${BUILD_ID}`) || !page.includes(`reader.min.css?v=${BUILD_ID}`)) {
+      throw new Error("Kindle pages must match the web release");
+    }
+  }
+  const daily = JSON.parse(await readFile(join(output, "2026-12-16.kjv.json"), "utf8"));
+  if (daily.build !== BUILD_ID) throw new Error("Kindle translation build mismatch");
+  const icon = day.match(/<img class="icon" src="([^"]+)"/)[1];
+  const assets = await Promise.all(["today.min.js", "reader.min.css", icon].map(file => readFile(join(output, file))));
+  const size = assets.reduce((sum, asset) => sum + asset.length, Buffer.byteLength(index + day));
+  if (size >= 48 * 1024) throw new Error(`Kindle sample exceeds its budget (${size} bytes)`);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

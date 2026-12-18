@@ -24,7 +24,7 @@ export function createScripturePackLoader({ urls, fetchImpl = globalThis.fetch, 
       });
       if (!response.ok) throw new Error(`Scripture pack ${editionId} failed (${response.status})`);
       const pack = await response.json();
-      if (pack?.schema !== "scripture-pack-v1" || !pack.books || !Object.keys(pack.books).length) {
+      if (pack?.schema !== "scripture-pack-v1" || pack.edition !== editionId || !pack.books || !Object.keys(pack.books).length) {
         throw new Error(`Unsupported scripture pack ${editionId}`);
       }
       packs.set(editionId, pack);

@@ -1,6 +1,7 @@
-import { editionForMode } from "./scripture-preference.js?v=staging-63086943420a54a1a04888c74462f39564855076";
-import { resolveCitation, unavailableNote } from "./scripture-resolve.js?v=staging-63086943420a54a1a04888c74462f39564855076";
-import { psalmChoices } from "./lectionary.js?v=staging-63086943420a54a1a04888c74462f39564855076";
+import { scriptureStatus } from "./reader-rules.js?v=staging-9d63605a1d184c64f12593f08c86a073d0baefb1";
+import { editionForMode } from "./scripture-preference.js?v=staging-9d63605a1d184c64f12593f08c86a073d0baefb1";
+import { resolveCitation, unavailableNote } from "./scripture-resolve.js?v=staging-9d63605a1d184c64f12593f08c86a073d0baefb1";
+import { psalmChoices } from "./lectionary.js?v=staging-9d63605a1d184c64f12593f08c86a073d0baefb1";
 
 // Internal prefix so a continuation starting with a numeral or chapter
 // name stays in the text column. The renderer consumes it before display.
@@ -277,7 +278,7 @@ export function scriptureLessonPages({
   if (!edition) return null;
   if (!pack) {
     return {
-      pages: [packFailed ? "Couldn’t load Scripture." : "Loading Scripture…"],
+      pages: [scriptureStatus(packFailed)],
       retryable: packFailed,
       verses: null,
       citation: String(citation || ""),

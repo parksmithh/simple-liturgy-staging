@@ -1,15 +1,26 @@
+import { preferences as options, preference, commonOffice, cutoffHour, scriptureStatus, unavailableNote, pageTurn, swipeDirection, holdDelay, moved } from "../reader-rules.js";
+
 // Keep the bookmark on /kindle/. Everything linked from here also works
 // without scripts, including the dated page we load into the reader.
 (function () {
+  // READER_BUILD is supplied by the generator, including on staging.
+  var build = READER_BUILD;
+  if (document.documentElement.getAttribute("data-build") !== build) {
+    var message = document.getElementById("today");
+    if (message) message.innerHTML = '<a href="?refresh=' + new Date().getTime() + '">Refresh reader</a>';
+    return;
+  }
   // Use the saved paper color while the selected day is still loading.
   var systemDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)");
   function darkMode(theme) {
     return theme === "dark" || (theme !== "light" && systemDark && systemDark.matches);
   }
-  function saved(key) {
-    try { return window.localStorage.getItem(key); } catch (ignored) {}
+  function saved(name) {
+    var value;
+    try { value = window.localStorage.getItem(options[name].key); } catch (ignored) {}
+    return preference(name, value);
   }
-  if (document.documentElement) document.documentElement.className = darkMode(saved("daily-office-theme")) ? "dark" : "light";
+  if (document.documentElement) document.documentElement.className = darkMode(saved("theme")) ? "dark" : "light";
   if (/[?&]calendar(?:=|&|$)/.test(location.search)) return;
 
   function two(n) {
@@ -22,19 +33,31 @@
   }
 
   function scheduledOffice() {
-    return new Date().getHours() < 14 ? "morning" : "evening";
+    return commonOffice(new Date(), true);
   }
 
   var today = localDay();
   var day = today;
   var reader = document.getElementById("reader");
-  var traditional = saved("simple-liturgy.prayer-format") === "full";
+  var traditional = saved("prayer-format") === "full";
   var pending, refreshOffice, officeTimer, showSimple, applyTheme, fitHome;
-  var kjv, loadingKjv, refreshKjv;
+  var kjv, loadingKjv, refreshKjv, changedBuild;
   var prefs = {};
   if (systemDark && systemDark.addListener) systemDark.addListener(function () {
     if (applyTheme) applyTheme();
   });
+
+  function checkDay() {
+    if (reader && localDay() !== today) location.replace("./");
+    else if (refreshOffice) refreshOffice();
+  }
+  window.onpageshow = checkDay;
+  window.onfocus = checkDay;
+  if (document.addEventListener) {
+    document.addEventListener("visibilitychange", function () {
+      if (!document.hidden) checkDay();
+    }, false);
+  }
 
   if (!reader) {
     window.onload = function () {
@@ -51,21 +74,13 @@
     return;
   }
 
-  function checkDay() {
-    if (localDay() !== today) location.replace("./");
-    else if (refreshOffice) refreshOffice();
-  }
-  window.onpageshow = checkDay;
-  window.onfocus = checkDay;
-  if (document.addEventListener) {
-    document.addEventListener("visibilitychange", function () {
-      if (!document.hidden) checkDay();
-    }, false);
-  }
+  var midnight = new Date();
+  midnight.setHours(24, 0, 0, 0);
+  window.setTimeout(checkDay, midnight - new Date());
   loadOffice(traditional ? scheduledOffice() : "", false, location.hash);
 
   function getText(xhr, file, receive) {
-    xhr.open("GET", file, true);
+    xhr.open("GET", file + "?v=" + build, true);
     // Older WebKit may not enforce XMLHttpRequest.timeout.
     var timer = window.setTimeout(function () {
       xhr.onreadystatechange = null;
@@ -80,9 +95,30 @@
     xhr.send(null);
   }
 
+  function officeFile(date, service) {
+    return date + (service ? "." + service : "") + ".html";
+  }
+
+  // Validate the small HTML response without building a second DOM on Kindle.
+  function completeDay(body) {
+    var required = ["today", "overview", "office", "menu", "settings-page", "open-reader-button"];
+    for (var i = 0; i < required.length; i++) {
+      if (body.indexOf('id="' + required[i] + '"') < 0) return false;
+    }
+    var list = body.match(/<div id="readings"[^>]*>([\s\S]*?)<div class="passage"/);
+    if (!list) return false;
+    var links = /href="#([^"]+)"/g;
+    var match, count = 0;
+    while ((match = links.exec(list[1]))) {
+      if (body.indexOf('class="passage" id="' + match[1] + '"') < 0) return false;
+      count++;
+    }
+    return count > 0;
+  }
+
   function loadOffice(service, manual, hash, date) {
     date = date || day;
-    var file = date + (service ? "." + service : "") + ".html";
+    var file = officeFile(date, service);
     var status = document.getElementById("today");
     if (!window.XMLHttpRequest || !status) {
       location.replace(file);
@@ -100,7 +136,7 @@
       pending = null;
       var body = page.match(/<body>([\s\S]+)<\/body>/);
       var office = page.match(/data-service="([^"]+)"/);
-      if (!body || page.indexOf('datetime="' + date + '"') < 0 || (office ? office[1] : "") !== service) {
+      if (!body || page.indexOf('data-build="' + build + '"') < 0 || page.indexOf('datetime="' + date + '"') < 0 || (office ? office[1] : "") !== service || !completeDay(body[1])) {
         status.innerHTML = "Unable to load. " + link +
           (service ? ' · <a id="use-simple" href="' + date + '.html#readings">Simple Prayer</a>' : "");
         if (service && showSimple) document.getElementById("use-simple").onclick = showSimple;
@@ -111,6 +147,7 @@
       if (day !== date) {
         day = date;
         kjv = null;
+        changedBuild = false;
         if (loadingKjv) loadingKjv.abort();
         loadingKjv = null;
       }
@@ -124,12 +161,6 @@
 
   // Plain controls and classic JS also work on browsers without modules.
   function preferences(panel, root, service) {
-    var keys = {
-      theme: "daily-office-theme",
-      "prayer-format": "simple-liturgy.prayer-format",
-      "scripture-mode": "simple-liturgy.scripture",
-      "psalm-display": "simple-liturgy.psalm-display"
-    };
     var restore = !prefs.theme;
     prefs["prayer-format"] = service ? "full" : "simple";
     var inputs = panel.getElementsByTagName("input");
@@ -142,12 +173,11 @@
       cancelLoad();
       prefs[this.name] = this.value;
       apply();
-      try { window.localStorage.setItem(keys[this.name], this.value); } catch (ignored) {}
+      try { window.localStorage.setItem(options[this.name].key, this.value); } catch (ignored) {}
     }
     for (var i = 0; i < inputs.length; i++) {
       var input = inputs[i];
-      if (input.defaultChecked && !prefs[input.name]) prefs[input.name] = input.value;
-      if (restore && input.name !== "prayer-format" && saved(keys[input.name]) === input.value) prefs[input.name] = input.value;
+      if (restore && !prefs[input.name]) prefs[input.name] = saved(input.name);
       input.onchange = change;
     }
     for (i = 0; i < inputs.length; i++) inputs[i].checked = prefs[inputs[i].name] === inputs[i].value;
@@ -165,6 +195,7 @@
 
   function loadKjv() {
     if (loadingKjv || kjv || !window.XMLHttpRequest || !window.JSON) return;
+    changedBuild = false;
     var xhr = loadingKjv = new XMLHttpRequest();
     getText(xhr, day + ".kjv.json", function (body) {
       if (xhr !== loadingKjv) return;
@@ -172,7 +203,8 @@
       if (body) {
         try {
           var data = JSON.parse(body);
-          if (data.date === day && data.readings) kjv = data.readings;
+          changedBuild = data.build && data.build !== build;
+          if (data.build === build && data.date === day && data.readings) kjv = data.readings;
         } catch (ignored) {}
       }
       refreshKjv();
@@ -195,7 +227,7 @@
     var parts = [];
     var section = -1;
     var text, stride, count, current, anchor, label, title;
-    var touch, touchTime, skipTap;
+    var touch, touchTime, skipTap, enterLast;
     var number = document.createElement("span");
     number.className = "number";
     number.setAttribute("aria-live", "polite");
@@ -211,7 +243,7 @@
 
     // Only one office is read. Together still shows both Psalm citations.
     function simpleSequence(target) {
-      var morning = new Date().getHours() < 12;
+      var morning = commonOffice(new Date(), false) === "morning";
       if (target === "#morning" || target === "#evening") morning = target === "#morning";
       var name = morning ? "Morning" : "Evening";
       if (office.innerHTML !== " · " + name) office.innerHTML = " · " + name;
@@ -230,15 +262,15 @@
       fitHome();
     };
     if (officeTimer) window.clearTimeout(officeTimer);
-    if (service === "morning" && !manual) {
+    if (!manual && commonOffice(new Date(), !!service) === "morning") {
       var cutoff = new Date();
-      cutoff.setHours(14, 0, 0, 0);
+      cutoff.setHours(cutoffHour(!!service), 0, 0, 0);
       officeTimer = window.setTimeout(refreshOffice, cutoff - new Date());
     }
 
     refreshKjv = function () {
       if (section >= 0 && prefs["scripture-mode"] === "kjv" && text && text.getAttribute("data-source") === "web") {
-        open(section);
+        open(section, enterLast);
       }
     };
 
@@ -251,11 +283,30 @@
       if (source === mode && !block.original) return block;
       if (!block.original) block.original = block.innerHTML;
       var verses = source === mode ? block.original : mode === "kjv" && kjv && kjv[service ? block.getAttribute("data-reading") : part.id];
-      if (!verses || typeof verses !== "string") {
-        var message = mode === "kjv" && loadingKjv ? "Loading KJV…" : "Only the citation is available for this reading.";
-        verses = '<h3 class="cite">' + part.getElementsByTagName("h3")[0].innerHTML + '</h3>' + message;
+      if (typeof verses === "string" && verses.trim()) {
+        block.innerHTML = verses;
+        return block;
       }
-      block.innerHTML = verses;
+      // The static page can fall back to a labeled KJV passage when WEB
+      // lacks it. Never present that text as the requested WEB edition.
+      var citation = part.getElementsByTagName("h3")[0].innerHTML;
+      var retry = mode === "kjv" && !loadingKjv;
+      block.innerHTML = '<h3 class="cite">' + citation + '</h3>' +
+        (mode === "web" ? unavailableNote() : scriptureStatus(retry));
+      if (retry && changedBuild) {
+        block.innerHTML += ' <a href="' + officeFile(day, service) + '?refresh=' + new Date().getTime() +
+          '#' + part.id + '">Refresh reader</a>';
+      } else if (retry) {
+        var button = document.createElement("button");
+        button.innerHTML = "Retry";
+        button.onclick = function (event) {
+          (event || window.event).cancelBubble = true;
+          kjv = null;
+          loadKjv();
+          if (loadingKjv) refreshKjv();
+        };
+        block.appendChild(button);
+      }
       return block;
     }
 
@@ -351,6 +402,7 @@
         return;
       }
       section = index;
+      enterLast = last;
       var part = parts[index];
       document.body.className = "paged reading";
       var header = part.getElementsByTagName("h2")[0];
@@ -363,9 +415,9 @@
     }
 
     function turn(direction) {
-      var next = current + direction;
-      if (next < 0 || next >= count) open(section + direction, direction < 0);
-      else showPage(next);
+      var target = pageTurn(section, parts.length, current, count, direction);
+      if (target.section === section) showPage(target.page);
+      else open(target.section, target.last);
     }
 
     function activeSelection() {
@@ -392,6 +444,7 @@
       selection.addRange(range);
     }
     function tap(event) {
+      if (event && event.target && event.target.tagName === "A") return;
       if (skipTap || activeSelection()) {
         skipTap = false;
         return;
@@ -414,15 +467,17 @@
         skipTap = true;
         return;
       }
-      if (event.timeStamp - touchTime >= 450) {
+      if (event.timeStamp - touchTime >= holdDelay) {
         skipTap = true;
-        if (Math.abs(dx) < 12 && Math.abs(dy) < 12) selectWord(touch.clientX, touch.clientY);
+        if (!moved(dx, dy)) selectWord(touch.clientX, touch.clientY);
         return;
       }
-      if (Math.abs(dx) < 48 || Math.abs(dx) <= Math.abs(dy)) return;
+      var direction = swipeDirection(dx, dy);
+      skipTap = moved(dx, dy);
+      if (!direction) return;
       if (event.cancelable !== false && event.preventDefault) event.preventDefault();
-      if (section >= 0) return turn(dx < 0 ? 1 : -1);
-      var date = overview.getAttribute(dx < 0 ? "data-next" : "data-prev");
+      if (section >= 0) return turn(direction);
+      var date = overview.getAttribute(direction > 0 ? "data-next" : "data-prev");
       if (date) loadOffice(service || "", manual, null, date);
     }
     function start() {

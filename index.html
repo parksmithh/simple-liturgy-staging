@@ -3,6 +3,15 @@
 <head>
   <meta charset="utf-8">
   <!--
+?v=staging-9d63605a1d184c64f12593f08c86a073d0baefb1
+?v=staging-44c9427ab203a5a42824d868728b1220343e7317
+?v=staging-a8a1be3f24b1bdea60a45539a6526eec49dd3926
+?v=staging-2a689ead555d5910e9af115c3351f9573fa5c7f8
+?v=staging-07f7daa44bb2f5f7f60c71ab90165e297b482dbf
+?v=staging-d268970fdbd0cadc9b887ddd2f2dcd3f5f1f0924
+?v=staging-8b68c8e8b73c3e09579be889712783db164af16a
+?v=staging-d1784b92fdef1861ff1564c3a5dc94f9655a10d3
+?v=staging-df998a34c3788b9ee34e920dd59f56c08bf91d7d
 ?v=staging-63086943420a54a1a04888c74462f39564855076
 ?v=staging-5a5c5274b20c6ad5049eb912658ccdcb24471a66
 ?v=staging-ff0bbd9ebbe2c9eb30e3358f99eeec63eb3e34c9
@@ -196,14 +205,14 @@
   <meta name="twitter:image" content="https://simpleliturgy.com/assets/og-simple-liturgy.png?v=3">
   <meta name="twitter:image:alt" content="Simplified Simple Liturgy reader showing Psalms, Old Testament, New Testament, and Gospel citations">
   <title>Simple Liturgy | BCP 1979 Daily Office Reader</title>
-  <link rel="manifest" href="./manifest.webmanifest?v=staging-63086943420a54a1a04888c74462f39564855076">
-  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=staging-63086943420a54a1a04888c74462f39564855076">
-  <link rel="icon" href="./icon.svg?v=staging-63086943420a54a1a04888c74462f39564855076" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest?v=staging-9d63605a1d184c64f12593f08c86a073d0baefb1">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=staging-9d63605a1d184c64f12593f08c86a073d0baefb1">
+  <link rel="icon" href="./icon.svg?v=staging-9d63605a1d184c64f12593f08c86a073d0baefb1" type="image/svg+xml">
   <!-- Keep the preload scanner from downloading the app during a Kindle redirect. -->
   <template id="app-assets">
-    <link rel="stylesheet" blocking="render" href="./design-tokens.css?v=staging-63086943420a54a1a04888c74462f39564855076">
-    <link rel="stylesheet" blocking="render" href="./app.css?v=staging-63086943420a54a1a04888c74462f39564855076">
-    <link rel="modulepreload" href="./app.js?v=staging-63086943420a54a1a04888c74462f39564855076">
+    <link rel="stylesheet" blocking="render" href="./design-tokens.css?v=staging-9d63605a1d184c64f12593f08c86a073d0baefb1">
+    <link rel="stylesheet" blocking="render" href="./app.css?v=staging-9d63605a1d184c64f12593f08c86a073d0baefb1">
+    <link rel="modulepreload" href="./app.js?v=staging-9d63605a1d184c64f12593f08c86a073d0baefb1">
   </template>
   <script>
     if (!useKindleReader) document.head.appendChild(document.getElementById("app-assets").content);
@@ -509,6 +518,7 @@
         <circle cx="12" cy="19" r="1.8"/>
       </svg>
     </button>
+    <div id="day-status" role="status" hidden></div>
     <div class="device-screen" id="device-screen">
       <div class="screen-copy" id="screen" aria-live="polite">Loading readings… <a href="./kindle/">Open the Kindle reader</a></div>
     </div>
@@ -561,7 +571,7 @@
   </dialog>
 
   <script type="module">
-    if (!useKindleReader) import("./app.js?v=staging-63086943420a54a1a04888c74462f39564855076");
+    if (!useKindleReader) import("./app.js?v=staging-9d63605a1d184c64f12593f08c86a073d0baefb1");
   </script>
 </body>
 </html>

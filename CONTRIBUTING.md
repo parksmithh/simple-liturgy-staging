@@ -14,7 +14,7 @@ Use `daily-office-reader` only when you are regenerating lectionary or firmware 
 
 1. Open a pull request. Do not push unverified work straight to `main`.
 2. GitHub Actions must report a green **verify** check. That job parses the site, confirms version lockstep, loads today's office, composes Traditional Morning and Evening Prayer, and smoke-tests the Pages file set over HTTP.
-3. Run the same gate locally with `node scripts/check-site.mjs`.
+3. Install the locked Kindle build tool with `npm ci --ignore-scripts`. Run the same gate locally with `node scripts/check-site.mjs`.
 4. After merge, `main` is the ready pile and is published to [staging.simpleliturgy.com](https://staging.simpleliturgy.com). The live site stays on the last GitHub Release / `vX.Y.Z` tag until the next promote.
 
 Require the **verify** status check on `main` in GitHub branch protection so the gate cannot be skipped.
@@ -72,6 +72,10 @@ Check that Scripture Off shows only lesson citations. In Simple, Together shows 
 Without JavaScript, choose a year and day. Check the links to Simple, Morning Prayer and Evening Prayer at the end of the page. Each dated document includes direct links and full readings, preferring WEB and labeling KJV where it supplies a missing passage. A citation stays visible if neither pack resolves it.
 
 When testing the homepage with a Kindle user agent, check the actual network requests. A redirect alone can still let the browser preload the full app. Keep the app styles and module behind the browser check and the Kindle pages outside the service worker's navigation fallback.
+
+Compare web settings, the Kindle bookmark and a direct dated page. All three should show the same full build ID. Keep a Kindle reading open during a staging update. Only the web app should reload. An older Kindle page should offer a direct link if the next day or translation belongs to the new build. Check that retrying an interrupted KJV download keeps the citation and restores the current reading.
+
+The two readers share section order, preferences, office cutoffs and page-turn rules. The web app retains seasonal color, offline packs, Noonday, Compline and feast browsing. The Kindle generator bundles the shared rules into a classic script and keeps the calendar and dated links available without scripting.
 
 ### Look at stacked `main`
 
