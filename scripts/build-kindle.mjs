@@ -6,7 +6,7 @@ import { basename, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import {
   createState, escapeHtml,
-  model, parseBundle, parseCollects, psalmOfficeIcon, readerBanner, usesNumberedVerseLayout,
+  model, parseBundle, parseCollects, psalmOfficeIcon, readerHeader, usesNumberedVerseLayout,
 } from "../bookmark-engine.js";
 import { officeSections, prayerHeading } from "../reader-sections.js";
 import { printSections } from "./print-sections.mjs";
@@ -77,9 +77,11 @@ function passage(citation, pack) {
   const result = resolveCitation(citation, pack);
   if (!result.ok) return null;
   const { verses, chapterHeadings } = decorateScriptureVerses(result.verses);
+  // In HTML a new <p> closes the preceding one. Keep explicit end tags at
+  // chapter boundaries and the end of the passage.
   const html = verses.map(verse => verse.kind === "heading"
     ? `<h3>${escapeHtml(verse.text)}</h3>`
-    : `<p><b>${verse.verse}</b> ${escapeHtml(verse.text)}</p>`).join("\n");
+    : `<p><b>${verse.verse}</b> ${escapeHtml(verse.text)}</p>`).join("").replaceAll("</p><p>", "<p>");
   return { html, chapterHeadings };
 }
 
@@ -172,8 +174,8 @@ function officeTabs(date, service) {
 function dailyPrayer(view, simple, readPassage, icon, settings, kjv, document) {
   const service = document?.service;
   const timed = timedOffices[service];
-  const { date, label, year, prayer, psalms } = view;
-  const feast = readerBanner(view);
+  const { date, prayer, psalms } = view;
+  const { banner, office, meta, description } = readerHeader(view, service);
   const title = dateFormat.format(new Date(date));
   const prayerText = value => `<div class="text prayer"><p>${escapeHtml(value).replaceAll("\n", "<br>")}</p></div>`;
   const isPsalm = key => key === "morning" || key === "evening";
@@ -225,9 +227,8 @@ ${content}
   return page(title, `<div id="today" role="status"></div>
 <div id="overview" data-prev="${view.prev}" data-next="${view.next}"${service ? ' class="traditional"' : ""}>
 <a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
-<h1 id="top"><a href="./" aria-label="Today"><span class="weekday">${weekday.format(day)}</span>${feast ? `<span class="feast">${escapeHtml(feast)}</span>` : ""}
-<br><time datetime="${date}">${shortDate.format(day)}</time><span id="office">${timed ? " · " + timed.title : service ? " · Rite II" : ""}</span></a></h1>
-<p class="occasion">${escapeHtml(label)} · ${year === "Year One" ? "Y1" : "Y2"}</p>
+<h1 id="top"><a href="./" aria-label="Return to today. ${title}. ${escapeHtml(description)}" aria-describedby="office"><span class="weekday">${weekday.format(day)}</span>${banner ? `<span class="feast">${escapeHtml(banner)}</span>` : ""}
+<span class="date-line"><time datetime="${date}">${shortDate.format(day)}</time><span id="office">${office ? " · " + office : ""}</span><span class="occasion"> · ${escapeHtml(meta)}</span></span></a></h1>
 ${icon ? `<img class="icon" src="${icon}" alt="">` : ""}
 ${service && !timed ? officeTabs(date, service) : ""}
 <div class="back"><a href="${date}.noonday.html">Noonday Prayer</a> · <a href="${date}.compline.html">Compline</a></div>

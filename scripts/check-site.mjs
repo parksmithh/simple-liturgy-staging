@@ -1105,11 +1105,19 @@ await checkAsync("Kindle serves one self-contained day and a script-free calenda
     assert(.2126 * r + .7152 * g + .0722 * b >= 128, "dark mode accent stays light after grayscale conversion");
     assert(/@media \(color\),\s*\(min-monochrome:\s*4\)/.test(style) && !style.includes("@import"),
       "the Kindle palette keeps a solid ink fallback without another stylesheet");
-    const sampleBytes = Buffer.byteLength(entry + day + todayScript + style) + icon.length;
-    console.log(`Kindle sample size: ${sampleBytes} bytes`);
-    assert(sampleBytes < 48 * 1024,
-      "the sample Simple bookmark stays below 48 KiB including its script, style and icon");
-    assert(day.includes('class="weekday">Wed</span>') && day.includes("Week of 3 Advent · Y1"), "regular reader date and year");
+    const sample = entry + day + todayScript + style;
+    const stagingId = stagingBuildId("a".repeat(40));
+    const stagedSample = sample.replaceAll(appVersionLabel(), `Version ${stagingId} · Staging`)
+      .replaceAll(APP_VERSION, stagingId);
+    for (const [channel, content] of [["production", sample], ["staging", stagedSample]]) {
+      const bytes = Buffer.byteLength(content) + icon.length;
+      console.log(`Kindle ${channel} sample size: ${bytes} bytes`);
+      assert(bytes < 48 * 1024, `the ${channel} Simple bookmark stays below 48 KiB including its script, style and icon`);
+    }
+    assert(day.includes('class="weekday">Wed</span>') && day.includes('class="feast">Advent</span>')
+      && day.includes('id="office"></span><span class="occasion"> · W3 Y1</span>'), "Kindle shows season and compact week/year");
+    assert((await read("2026-12-16.noonday.html")).includes('id="office"> · Noonday</span><span class="occasion"> · W3 Y1</span>'),
+      "Kindle keeps the office and week/year together without JavaScript");
     assert(day.match(/<script/g).length === 1, "dated pages use the same light reader");
     assert(!/<script/i.test(await read("2028.html")), "year calendar still needs no script");
     const order = ["opening", "morning", "evening", "first", "second", "gospel", "closing", "gloria"];
@@ -1554,6 +1562,25 @@ await checkAsync("reading pack, index, and collects can load today", async () =>
 
   const feasts = upcomingFeastDays(bundle, today);
   assert(Array.isArray(feasts) && feasts.length > 0, "upcoming feast list is empty");
+});
+
+await checkAsync("reader header pairs the feast or season with the office and compact lectionary week", async () => {
+  const bundle = parseBundle(await readText("firmware/circuitpython/readings.active.jsonl"));
+  const collects = parseCollects(await readText("data/collects/collects.json"));
+  for (const [date, banner, meta] of [
+    ["2026-12-19", "Advent", "W3 Y1"],
+    ["2026-12-21", "St. Thomas", "W4 Y1"],
+    ["2026-11-25", "After Pentecost", "W29 Y2"],
+    ["2026-03-29", "Palm Sunday", "Y2"],
+    ["2026-03-31", "Holy Week", "Y2"],
+  ]) {
+    const view = model(bundle, stateForDate(date, date), date, collects);
+    const html = screenHtml(view, { psalmOffice: "evening" });
+    assert(html.includes(`>${banner}</span>`), `reader banner for ${date}`);
+    if (date === "2026-12-19") assert(html.includes("Evening. Advent, Week 3, Year One"), "expand week and year for screen readers");
+    assert(html.includes('class="service-label">Evening</span>') && html.includes(`· </span>${meta}</span>`),
+      `reader office and week/year for ${date}`);
+  }
 });
 
 await checkAsync("Christmas Eve appears in the calendar and reader without replacing Advent IV", async () => {

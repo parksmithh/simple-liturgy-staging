@@ -1,19 +1,19 @@
-import { pageTurn, swipeDirection } from "./reader-rules.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { pageTurn, swipeDirection } from "./reader-rules.js?v=staging-98259448344d48dde2b438ff816e6db90dfd7a57";
 import {
   DAILY_FOCUS_ORDER, GLORIA_TEXT, LORDS_PRAYER_HEADING, LORDS_PRAYER_TEXT,
   PSALM_OFFICE_LABELS, READING_LABELS, isScriptureLesson, normalizedCitation, officeSections,
   prayerHeading, scriptureKeyForNormalizedCitation, simpleSections,
-} from "./reader-sections.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+} from "./reader-sections.js?v=staging-98259448344d48dde2b438ff816e6db90dfd7a57";
 export { DAILY_FOCUS_ORDER, GLORIA_TEXT, LORDS_PRAYER_HEADING, LORDS_PRAYER_TEXT };
-import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
-import { isFullOfficeService } from "./full-office-lifecycle.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
-import { EVE_PSALMS } from "./eve-psalms.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
-import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-98259448344d48dde2b438ff816e6db90dfd7a57";
+import { isFullOfficeService } from "./full-office-lifecycle.js?v=staging-98259448344d48dde2b438ff816e6db90dfd7a57";
+import { EVE_PSALMS } from "./eve-psalms.js?v=staging-98259448344d48dde2b438ff816e6db90dfd7a57";
+import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-98259448344d48dde2b438ff816e6db90dfd7a57";
 import {
   adaptLegacyTimedOffice,
   officeDocumentToViewSections,
-} from "./office-document.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
-import { scripturePageBodyText, scripturePageShowsCitation, VERSE_CONTINUATION } from "./scripture-reading.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+} from "./office-document.js?v=staging-98259448344d48dde2b438ff816e6db90dfd7a57";
+import { scripturePageBodyText, scripturePageShowsCitation, VERSE_CONTINUATION } from "./scripture-reading.js?v=staging-98259448344d48dde2b438ff816e6db90dfd7a57";
 
 export function parseBundle(text) {
   const readings = new Map();
@@ -1183,6 +1183,16 @@ function compactYear(year) {
   return year;
 }
 
+export function readerHeader(view, service) {
+  const banner = readerBanner(view) || seasonalTitleForDay(view) || liturgicalSeason(view.label);
+  const office = { morning: "Morning", evening: "Evening", noonday: "Noonday", compline: "Compline" }[service];
+  // Named weeks such as Holy Week have no number in the lectionary.
+  const week = view.label?.match(/^Week of (?:Proper )?(\d+)\b/)?.[1];
+  const meta = [week && `W${week}`, compactYear(view.year)].filter(Boolean).join(" ");
+  const description = [banner, week && `Week ${week}`, view.year].filter(Boolean).join(", ");
+  return { banner, office, meta, description };
+}
+
 function timedOfficeFocusHtml(section, key) {
   const pageIndex = section.pages?.length > 1 ? ` (${section.page + 1}/${section.pages.length})` : "";
   const isPsalm = /_PSALMS?$/.test(key);
@@ -1271,19 +1281,19 @@ function officeSwitchHtml(service) {
   ).join("")}</div>`;
 }
 
-function readerLeadHtml(view, serviceLabel, occasionType) {
+function readerLeadHtml(view, psalmOffice) {
   if (view.focus) return "";
   const date = new Date(`${view.date}T12:00:00Z`);
   const weekday = new Intl.DateTimeFormat("en-US", { weekday: "short", timeZone: "UTC" }).format(date);
   const mediumDate = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }).format(date);
-  const occasionTypeAttribute = occasionType ? ` data-occasion-type="${occasionType}"` : "";
-  const banner = readerBanner(view);
+  const occasionTypeAttribute = view.occasionType ? ` data-occasion-type="${view.occasionType}"` : "";
+  const service = !view.service || view.service === "daily" ? psalmOffice : view.service;
+  const { banner, office, meta, description } = readerHeader(view, service);
   const feastBanner = banner ? `<span class="feast-banner"${occasionTypeAttribute}>${escapeHtml(banner)}</span>` : "";
   const previewRelation = view.todayRelation === "today"
     ? view.complinePreviewRelation || view.noondayPreviewRelation
     : null;
   const previewTarget = view.complinePreviewRelation ? "Compline" : "noon";
-  const meta = [view.label, compactYear(view.year)].filter(Boolean).join(" · ");
   const beforeToday = view.todayRelation === "past";
   const afterToday = view.todayRelation === "future";
   let relationLabel = "";
@@ -1299,8 +1309,8 @@ function readerLeadHtml(view, serviceLabel, occasionType) {
     : "";
   const weekdayLine = `<span class="weekday-line">${beforeChevron}<span class="weekday">${escapeHtml(weekday)}</span>${afterChevron}</span>`;
   const primaryHeader = `<span class="header-primary">${weekdayLine}${feastBanner}</span>`;
-  const secondaryHeader = `<span class="header-secondary"><span class="date-value">${escapeHtml(mediumDate)}<span class="service-separator" aria-hidden="true">·</span><span class="service-label">${serviceLabel}</span></span>${meta ? `<span class="meta"><span class="meta-separator" aria-hidden="true">· </span>${escapeHtml(meta)}</span>` : ""}</span>`;
-  const dateLine = `<button class="date-line" data-event="TODAY" type="button" aria-label="Return to today.${relationLabel}">${primaryHeader}${secondaryHeader}</button>`;
+  const secondaryHeader = `<span class="header-secondary"><span class="date-value">${escapeHtml(mediumDate)}<span class="service-separator" aria-hidden="true">·</span><span class="service-label">${office}</span></span>${meta ? `<span class="meta"><span aria-hidden="true">· </span>${escapeHtml(meta)}</span>` : ""}</span>`;
+  const dateLine = `<button class="date-line" data-event="TODAY" type="button" aria-label="Return to today.${relationLabel} ${weekday}, ${mediumDate}, ${office}. ${escapeHtml(description)}">${primaryHeader}${secondaryHeader}</button>`;
   return `<div class="screen-header-copy"><div class="header-summary">${dateLine}</div></div><span class="pixel-art-stack" aria-label="Liturgical calendar artwork"></span>`;
 }
 
@@ -1310,14 +1320,7 @@ export function screenHtml(view, { feastLinksEnabled = true, psalmDisplayMode = 
     office: psalmOffice === "evening" ? "evening" : "morning",
   };
   const occasionType = view.occasionType || null;
-  const timedOfficeLabel = {
-    morning: "Rite II",
-    evening: "Rite II",
-    noonday: "Noonday",
-    compline: "Compline",
-  }[view.service];
-  const serviceLabel = timedOfficeLabel || (psalmPresentation.office === "evening" ? "Evening" : "Morning");
-  const screenLead = readerLeadHtml(view, serviceLabel, occasionType);
+  const screenLead = readerLeadHtml(view, psalmPresentation.office);
   const timedOffice = view[view.service] || view.office || view.noonday || view.compline;
   if (["morning", "evening", "noonday", "compline"].includes(view.service) && timedOffice) {
     const sections = timedOffice.sections;
