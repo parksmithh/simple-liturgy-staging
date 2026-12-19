@@ -3,9 +3,19 @@
 <head>
   <meta charset="utf-8">
   <!--
+?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b
+?v=staging-fcbcc21b1e2f7306d01d4b3fba4e72ce4adf7951
+?v=staging-3893c5c101fb59be82651a87c2240f50bbfc3c61
+?v=staging-bfa55b338255a07a3b3048532a0900765a6ee5aa
+?v=staging-5511cda85367d66314a28df045517f06e956ba3c
 ?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659
 ?v=staging-fb1d349c936d21dfa31ad457a302125e6ed56f34
+?v=staging-c7377f7a112ac4d0fc9d370c8164fdd6e1ae4034
 ?v=staging-91054dd01fb0ebfddee69204538b4875e5754654
+?v=staging-ffb44a23c9212176b182989c95463f643f85f886
+?v=staging-b1bddff7f845d6fb0e06b3a5d326543de7ed4bc6
+?v=staging-cc797bd34f3038e8580bb100ee2c3c7a42f280ee
+?v=staging-14a3c2ebed4cd2b0e523d65ae01bdb74dbe6e004
 ?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7
 ?v=staging-0ed08d88444a81de3370f94f21d747e7750a3d9b
 ?v=staging-2e8c90546111f838aab69da842a6bbc5ecaa6c20
@@ -232,14 +242,14 @@
   <meta name="twitter:image" content="https://simpleliturgy.com/assets/og-simple-liturgy.png?v=3">
   <meta name="twitter:image:alt" content="Simplified Simple Liturgy reader showing Psalms, Old Testament, New Testament, and Gospel citations">
   <title>Simple Liturgy | BCP 1979 Daily Office Reader</title>
-  <link rel="manifest" href="./manifest.webmanifest?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659">
-  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659">
-  <link rel="icon" href="./icon.svg?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b">
+  <link rel="icon" href="./icon.svg?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b" type="image/svg+xml">
   <!-- Keep the preload scanner from downloading the app during a Kindle redirect. -->
   <template id="app-assets">
-    <link rel="stylesheet" blocking="render" href="./design-tokens.css?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659">
-    <link rel="stylesheet" blocking="render" href="./app.css?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659">
-    <link rel="modulepreload" href="./app.js?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659">
+    <link rel="stylesheet" blocking="render" href="./design-tokens.css?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b">
+    <link rel="stylesheet" blocking="render" href="./app.css?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b">
+    <link rel="modulepreload" href="./app.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b">
   </template>
   <script>
     if (!useKindleReader) document.head.appendChild(document.getElementById("app-assets").content);
@@ -365,6 +375,18 @@
         <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
       </fieldset>
       <p class="settings-note">Applies to Simple format overview grouping. Midnight to noon shows Morning Psalms; noon to midnight shows Evening Psalms. When WEB or KJV is selected, overview can stay Together while Psalm body text still follows time of day.</p>
+    </section>
+
+    <section class="settings-card epub-settings" aria-labelledby="epub-title">
+      <p class="eyebrow">E-reader downloads</p>
+      <h2 id="epub-title">Simple Prayer 2027</h2>
+      <p>Read one service a day, with morning and evening Psalms and the full Scripture readings. Download a book and transfer it to your e-reader to pray offline.</p>
+      <a href="./epub/simple-liturgy-2027-web.epub" download aria-label="Download Simple Prayer 2027, World English Bible (WEB), EPUB">
+        <span>World English Bible (WEB)</span><span>EPUB ↓</span>
+      </a>
+      <a href="./epub/simple-liturgy-2027-kjv.epub" download aria-label="Download Simple Prayer 2027, King James Version (KJV), EPUB">
+        <span>King James Version (KJV)</span><span>EPUB ↓</span>
+      </a>
     </section>
 
     <section class="settings-card prayer-schedule-settings" aria-labelledby="prayer-schedule-title">
@@ -683,7 +705,7 @@
   </dialog>
 
   <script type="module">
-    if (!useKindleReader) import("./app.js?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659");
+    if (!useKindleReader) import("./app.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b");
   </script>
 </body>
 </html>

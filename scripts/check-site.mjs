@@ -10,7 +10,7 @@ import { extname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { runInNewContext } from "node:vm";
 import { prepareStagingTree, stagingBuildId } from "./prepare-staging-tree.mjs";
-import { redactStagingAuth, stagingAuthorizationHeader, stagingGitEnv } from "./publish-staging-repo.mjs";
+import { stageSite, redactStagingAuth, stagingAuthorizationHeader, stagingGitEnv } from "./publish-staging-repo.mjs";
 import { syncStagingTree } from "./sync-staging-tree.mjs";
 
 register(new URL("./version-query-loader.mjs", import.meta.url));
@@ -534,6 +534,7 @@ await checkAsync("staging copy is rewritten only at deploy time", async () => {
   }
 });
 
+const annualBooks = ["web", "kjv"].map(mode => `epub/simple-liturgy-2027-${mode}.epub`);
 await checkAsync("staging sync preserves workflows and drops CNAME", async () => {
   const root = await mkdtemp(join(tmpdir(), "staging-sync-"));
   const source = join(root, "source");
@@ -544,6 +545,9 @@ await checkAsync("staging sync preserves workflows and drops CNAME", async () =>
     await writeFile(join(source, ".github/workflows/staging.yml"), "source-workflow\n");
     await writeFile(join(dest, ".github/workflows/pages.yml"), "dest-workflow\n");
     await writeFile(join(source, "index.html"), "fresh\n");
+    const { build, writeBooks } = await import("./build-epub.mjs");
+    writeBooks(join(source, "epub"), build());
+    await cp(repoPath(".gitignore"), join(source, ".gitignore"));
     await writeFile(join(source, "CNAME"), "simpleliturgy.com\n");
     await writeFile(join(dest, "CNAME"), "staging.simpleliturgy.com\n");
     await writeFile(join(dest, "old.txt"), "gone\n");
@@ -562,8 +566,11 @@ await checkAsync("staging sync preserves workflows and drops CNAME", async () =>
     assert(!(await stat(join(dest, "CNAME")).then(() => true).catch(() => false)), "CNAME was removed");
     assert(!(await stat(join(dest, "old.txt")).then(() => true).catch(() => false)), "stale file was removed");
     assert(await readFile(join(dest, "index.html"), "utf8") === "fresh\n", "site file was copied");
-    const stage = spawnSync("git", ["add", "-A", "--", ".", ":!.github/workflows"], { cwd: dest, encoding: "utf8" });
-    assert(stage.status === 0, stage.stderr || "git add of the staging tree failed");
+    stageSite("", dest);
+    for (const path of annualBooks) {
+      assert(gitInDest(["ls-files", "--error-unmatch", path]).status === 0, `missing staged ${path}`);
+      assert(indexHtml.includes(`href="./${path}" download`), `missing download ${path}`);
+    }
     const stagedWorkflows = spawnSync("git", ["diff", "--cached", "--name-only", "--", ".github/workflows"], { cwd: dest, encoding: "utf8" });
     assert(stagedWorkflows.status === 0 && !stagedWorkflows.stdout.trim(), stagedWorkflows.stdout || "workflow path was staged");
     const porcelain = spawnSync("git", ["status", "--porcelain", "--", ".github/workflows"], { cwd: dest, encoding: "utf8" });
@@ -758,6 +765,7 @@ await checkAsync("HTML, manifest, and worker assets exist", async () => {
   for (const html of [indexHtml, privacyHtml, termsHtml]) {
     for (const match of html.matchAll(LOCAL_REF)) {
       const path = match[1];
+      if (annualBooks.includes(path.slice(2))) continue; // Generated and staged in the publish test.
       if (!await exists(path.slice(2))) missing.push(path);
     }
   }
@@ -824,7 +832,7 @@ await checkAsync("a production upgrade fetches fresh entry pages before taking c
   assert(!pages.size && activated, "reload all HTML entry points and activate the new worker");
 });
 
-await checkAsync("installed app leaves Kindle pages to the browser", async () => {
+await checkAsync("installed app leaves Kindle pages and EPUB downloads to the browser", async () => {
   const scope = "https://example.org/site/";
   const listeners = {};
   runInNewContext(workerSource, {
@@ -846,7 +854,7 @@ await checkAsync("installed app leaves Kindle pages to the browser", async () =>
     return response;
   }
   assert(await navigate("./") === "cached shell", "ordinary navigation retains the app fallback");
-  for (const path of ["kindle", "kindle/", "kindle/?calendar", "kindle/2026-12-16.html"]) {
+  for (const path of [...annualBooks, "kindle", "kindle/", "kindle/?calendar", "kindle/2026-12-16.html"]) {
     assert(await navigate(path) === undefined, `worker intercepted ${path}`);
   }
 });
@@ -1116,6 +1124,7 @@ await checkAsync("Kindle serves one self-contained day and a script-free calenda
       assert(day.includes(`id="${match[1]}"`), `broken jump to ${match[1]}`);
     }
     for (const workflow of ["staging.yml", "publish-pages.yml"]) {
+      assert((await readText(".github/workflows", workflow)).includes("npm run build:epub"), `EPUBs missing from ${workflow}`);
       assert((await readText(".github/workflows", workflow)).includes("node scripts/build-kindle.mjs"), `Kindle missing from ${workflow}`);
     }
   } finally {

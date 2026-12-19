@@ -52,6 +52,12 @@ function git(token, args, cwd) {
   return result.output;
 }
 
+export function stageSite(token, dest) {
+  git(token, ["add", "-A", "--", ".", ":!.github/workflows"], dest);
+  // Source control ignores build products. Pages needs both annual books.
+  git(token, ["add", "-f", "--", "epub/simple-liturgy-2027-web.epub", "epub/simple-liturgy-2027-kjv.epub"], dest);
+}
+
 async function main() {
   const token = (process.env.STAGING_REPO_TOKEN || "").trim();
   const repository = process.env.STAGING_REPOSITORY || "parksmithh/simple-liturgy-staging";
@@ -79,7 +85,7 @@ async function main() {
     await syncStagingTree(process.cwd(), dest);
     git(token, ["config", "user.name", "github-actions[bot]"], dest);
     git(token, ["config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], dest);
-    git(token, ["add", "-A", "--", ".", ":!.github/workflows"], dest);
+    stageSite(token, dest);
     const stagedWorkflows = git(token, ["diff", "--cached", "--name-only", "--", ".github/workflows"], dest).trim();
     if (stagedWorkflows) throw new Error(`Refusing to push workflow changes:\n${stagedWorkflows}`);
     const dirtyWorkflows = git(token, ["status", "--porcelain", "--", ".github/workflows"], dest).trim();

@@ -8,12 +8,13 @@ import {
   createState, escapeHtml,
   model, parseBundle, parseCollects, psalmOfficeIcon, readerBanner, usesNumberedVerseLayout,
 } from "../bookmark-engine.js";
-import { officeSections, prayerHeading, simpleSections, PSALM_OFFICE_LABELS } from "../reader-sections.js";
+import { officeSections, prayerHeading } from "../reader-sections.js";
+import { printSections } from "./print-sections.mjs";
 import { timedOffices } from "../reader-rules.js";
 import { composeDailyOffice } from "../daily-office.js";
 import { officeDocumentToViewSections } from "../office-document.js";
 import { calendarEventIconAssetPath } from "../pixel-art.js";
-import { decorateScriptureVerses, psalmTokensToCitation, scripturePageShowsCitation } from "../scripture-reading.js";
+import { decorateScriptureVerses, scripturePageShowsCitation } from "../scripture-reading.js";
 import { resolveCitation, unavailableNote } from "../scripture-resolve.js";
 import { BUILD_ID, appVersionLabel } from "../version.js";
 
@@ -168,15 +169,6 @@ function officeTabs(date, service) {
   }).join("") + "</div>";
 }
 
-function kindleSections(view) {
-  return simpleSections(view).flatMap(part => {
-    if (part.key !== "PS") return [part];
-    return Object.entries(part.psalms).filter(([, text]) => text && text !== "-").map(([id, text]) => ({
-      id, label: PSALM_OFFICE_LABELS[id] + " Psalms", citation: text, reference: psalmTokensToCitation(text),
-    }));
-  });
-}
-
 function dailyPrayer(view, simple, readPassage, icon, settings, kjv, document) {
   const service = document?.service;
   const timed = timedOffices[service];
@@ -293,7 +285,7 @@ export async function buildKindle(output = join(root, "kindle")) {
       await writeFile(join(output, date + suffix), content);
     }
     const dated = { ...view, prev: dates[index - 1] || "", next: dates[index + 1] || "" };
-    const simple = kindleSections(dated);
+    const simple = printSections(dated);
     const render = document => dailyPrayer(dated, simple, readPassage, icons.get(asset), settings, translations, document);
     await writeDay(".html", render());
     const day = bundle.dates.get(date);

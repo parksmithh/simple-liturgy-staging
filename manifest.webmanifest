@@ -12,13 +12,13 @@
   "theme_color": "#171716",
   "icons": [
     {
-      "src": "./icon-192.png?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659",
+      "src": "./icon-192.png?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icon-512.png?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659",
+      "src": "./icon-512.png?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"

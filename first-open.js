@@ -1,5 +1,5 @@
-import { preference, preferences, timedOffices } from "./reader-rules.js?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659";
-import { scheduledServiceAt } from "./office-schedule.js?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659";
+import { preference, preferences, timedOffices } from "./reader-rules.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
+import { scheduledServiceAt } from "./office-schedule.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
 
 const KEY = "simple-liturgy.first-open";
 const STEPS = 6;

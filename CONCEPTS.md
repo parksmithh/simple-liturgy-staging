@@ -24,6 +24,9 @@ The follow-up deploy job that publishes a tagged ready-pile commit to GitHub Pag
 ### Simple Prayer
 The default daily office the reader composes as a short sequence of opening prayer, appointed readings, The Lord’s Prayer, and Gloria. User-visible Simple Prayer changes must be confirmed on that overview during a live-site check.
 
+### Simple Prayer EPUB edition
+A year of **Simple Prayer** in one downloadable book with a single Scripture translation. Each date includes both morning and evening Psalms. The book shares its calendar and readings with the web and Kindle readers at publication. The e-reader keeps the reader’s place.
+
 ### Traditional Prayer
 The longer Rite II Morning or Evening office assembled from the full Daily Office corpus. It is a different surface from Simple Prayer; a Simple Prayer promote is not proven by opening Traditional Prayer.
 

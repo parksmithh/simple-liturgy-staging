@@ -137,3 +137,13 @@ By submitting a contribution, you confirm that you have the right to submit it. 
 Submitting a contribution does not require Mount Worth Creative LLC to accept or use it. It also does not grant any right to use the Simple Liturgy name, logo, or associated branding.
 
 See the [Terms & Licensing](https://simpleliturgy.com/terms.html) page for the source-code license and commercial-use policy.
+
+### Simple Prayer EPUBs
+
+Install the locked dependencies with `npm ci --ignore-scripts`. Run `npm run build:epub` to generate and check both 2027 editions in `epub/`. Run this before serving the source directory locally to make both Settings links available. Keep generated books out of the source commit.
+
+For a quick layout check, use `npm run build:epub -- --preview 2027-01-01 --edition web` for one day or `npm run build:epub -- --preview 2027-01-31 --days 7` for a week in both translations. Choose `kjv` for King James only. Samples go to `.cache/epub/` and must stay within 2027.
+
+The independent verse index in `scripts/epub-chapters.json` covers the chapters appointed in 2027. Each number is the last verse in that chapter. Edition-specific entries record different endings or missing numbers. If appointments or numbering change, review those chapters against the source before updating the index. Regenerating it automatically from each new pack would hide dropped verses.
+
+Run `npm run test:epub` for date, text and failure cases. The build checks the archived chapters against the daily readings and validates navigation. Before distribution, also run [EPUBCheck](https://www.w3.org/publishing/epubcheck/) on each book, for example `java -jar /path/to/epubcheck.jar epub/simple-liturgy-2027-web.epub`. Check the source terms in `NOTICE`. Test a midyear jump and the next day's outline at a large font size on a small screen. Replacing a download does not update a copy already on someone's device.

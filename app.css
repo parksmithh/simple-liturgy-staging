@@ -539,6 +539,9 @@ html:not(.settings-open), html:not(.settings-open) body {
 .settings-card h2, .settings-card h3, .settings-card p { margin: 0; }
 .settings-card h2, .settings-card h3 { font: var(--font-weight-semibold) var(--type-section-title) var(--font-family-display); }
 .settings-card a { color: var(--app-text); font-weight: var(--font-weight-bold); text-underline-offset: 3px; }
+.epub-settings a { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; padding: 10px 14px; border: 2px solid var(--line); background: var(--control); color: var(--control-text); text-decoration: none; }
+.epub-settings a span:last-child { white-space: nowrap; font-size: .85em; }
+.epub-settings a:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
 .settings-options { display: grid; gap: 8px; margin: 0; padding: 0; border: 0; }
 .theme-options { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .psalm-options,

@@ -1,0 +1,17 @@
+body { margin: 0 4%; line-height: 1.45; text-align: left; }
+h1, h2, h3, .citation { page-break-after: avoid; line-height: 1.2; }
+h1 { font-size: 1.55em; margin: .6em 0 .35em; }
+h2 { font-size: 1.3em; margin: 1.45em 0 .3em; }
+h3 { font-size: 1.1em; margin: 1em 0 .5em; }
+p { margin: .25em 0; text-indent: 0; }
+.title { text-align: center; margin: 15% auto 0; }
+.year { font-size: 1.1em; letter-spacing: .2em; }
+.occasion { font-style: italic; margin: 0 0 .9em; }
+.credit { font-size: .8em; margin-top: 3em; }
+header { page-break-after: always; }
+header ol { list-style: none; padding: .5em 0; margin: 0; border-top: thin solid; border-bottom: thin solid; }
+header li { margin: .3em 0; page-break-inside: avoid; }
+header span { font-style: italic; }
+#opening h2 { margin-top: .85em; }
+.citation { font-style: italic; margin: 0 0 .75em; }
+sup { font-size: .7em; font-weight: bold; line-height: 0; }
