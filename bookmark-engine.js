@@ -1,19 +1,19 @@
-import { pageTurn, swipeDirection } from "./reader-rules.js?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7";
+import { pageTurn, swipeDirection } from "./reader-rules.js?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659";
 import {
   DAILY_FOCUS_ORDER, GLORIA_TEXT, LORDS_PRAYER_HEADING, LORDS_PRAYER_TEXT,
   PSALM_OFFICE_LABELS, READING_LABELS, isScriptureLesson, normalizedCitation, officeSections,
   prayerHeading, scriptureKeyForNormalizedCitation, simpleSections,
-} from "./reader-sections.js?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7";
+} from "./reader-sections.js?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659";
 export { DAILY_FOCUS_ORDER, GLORIA_TEXT, LORDS_PRAYER_HEADING, LORDS_PRAYER_TEXT };
-import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7";
-import { isFullOfficeService } from "./full-office-lifecycle.js?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7";
-import { EVE_PSALMS } from "./eve-psalms.js?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7";
-import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7";
+import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659";
+import { isFullOfficeService } from "./full-office-lifecycle.js?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659";
+import { EVE_PSALMS } from "./eve-psalms.js?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659";
+import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659";
 import {
   adaptLegacyTimedOffice,
   officeDocumentToViewSections,
-} from "./office-document.js?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7";
-import { scripturePageBodyText, scripturePageShowsCitation, VERSE_CONTINUATION } from "./scripture-reading.js?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7";
+} from "./office-document.js?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659";
+import { scripturePageBodyText, scripturePageShowsCitation, VERSE_CONTINUATION } from "./scripture-reading.js?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659";
 
 export function parseBundle(text) {
   const readings = new Map();
@@ -143,6 +143,14 @@ export function paginatePrayer(text, maximumCharacters = 120) {
     start = end;
   }
   return pages;
+}
+
+export function largestWholePrayerFont(preferredSize, minimumSize, fits) {
+  if (fits(preferredSize)) return preferredSize;
+  for (let size = Math.ceil(preferredSize) - 1; size >= minimumSize; size -= 1) {
+    if (fits(size)) return size;
+  }
+  return null;
 }
 
 export function paginatePrayerByFit(text, fits) {

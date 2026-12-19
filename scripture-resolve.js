@@ -3,7 +3,7 @@
  * Pack shape: data/scripture/{edition}.json (scripture-pack-v1).
  */
 
-import { lessonCitation } from "./lectionary.js?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7";
+import { lessonCitation } from "./lectionary.js?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659";
 
 const MISS = Object.freeze({
   UNKNOWN_BOOK: "unknown_book",
@@ -217,4 +217,4 @@ export function resolveCitation(citation, pack) {
   return { ok: true, verses, citation: normalized };
 }
 
-export { unavailableNote } from "./reader-rules.js?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7";
+export { unavailableNote } from "./reader-rules.js?v=staging-d40e82cbd16d567207c6242c377a7e08caf65659";

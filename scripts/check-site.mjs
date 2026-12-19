@@ -317,6 +317,7 @@ const {
   dateWithOffset,
   handle,
   keyboardEvent,
+  largestWholePrayerFont,
   LORDS_PRAYER_HEADING,
   LORDS_PRAYER_TEXT,
   model,
@@ -1774,6 +1775,13 @@ await checkAsync("Traditional contents jump to each section, short offices start
     assert(started.focus === view.focusOrder[0], `${service} section tap must start at ${view.focusOrder[0]}`);
     assert(started.focusPage === 0, `${service} section tap must start on page 0`);
   }
+});
+
+check("short prayers keep the shared type size and longer ones can shrink to fit", () => {
+  assert(largestWholePrayerFont(25.74, 16, () => true) === 25.74, "keep the exact responsive size");
+  assert(largestWholePrayerFont(25.74, 16, size => size <= 25) === 25, "try the next whole pixel");
+  assert(largestWholePrayerFont(23, 12, size => size <= 12) === 12, "include the Lord's Prayer minimum");
+  assert(largestWholePrayerFont(23, 16, size => size < 16) === null, "paginate below the collect minimum");
 });
 
 await checkAsync("Lord's Prayer typography inherits the shared prayer token", async () => {
