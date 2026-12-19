@@ -67,7 +67,11 @@ Choose Traditional in the three-dot menu, then open the reader. Check Morning Pr
 
 Use the bottom arrows to turn pages in both directions. The center contents button returns to the overview, as does finishing the service. Check that the last line clears the controls in portrait and landscape. Browsers without CSS columns can scroll to the controls after the reading.
 
-Keep the Kindle page solid white in Light and solid black in Dark. Use local fonts so a late font download cannot shift a page break.
+Noonday and Compline have one unnumbered column. With scripts enabled, tapping any of their entries starts at the opening prayer. Without scripts, section links jump to the corresponding anchor.
+
+Keep the Kindle page solid white in Light and solid black in Dark. Try Serif, Sans-serif and Monospace, then reload. The web and Kindle readers share this preference and use local fonts. Check the opening collect, Lord’s Prayer and Gloria at the same size. The first menu open loads the settings stylesheet. The controls should still work if that request fails.
+
+Choose Upcoming feast days from the menu or the script-free overview. The list starts on or after the selected date. Check December 19, 2026 for St. Thomas, then follow More feast days into 2027. Each date opens a dated reader. No calendar download is needed during daily prayer.
 
 On Christmas Day, check the red banner, manger rays, labels and verse numbers. Light uses the web red. Dark uses a slightly brighter red so small numbers stay legible in grayscale. Screens with 16 or more grays can show these accents as tones. On a one-bit screen the filled banner, bold numbers and thick selection borders must still work in plain ink.
 

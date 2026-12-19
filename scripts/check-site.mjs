@@ -917,6 +917,19 @@ await checkAsync("Kindle serves one self-contained day and a script-free calenda
       checkPsalmIcons(section, `Kindle ${office} citations`);
     }
     const calendar = [...bundle.dates.keys()].sort();
+    const feasts = upcomingFeastDays(bundle, "2026-12-19");
+    const firstList = `feasts-${feasts[0].date}.html`;
+    const list = await read(firstList);
+    assert(!list.includes("<script src=") && list.includes(`href="feasts-${feasts[12].date}.html"`), "static feast lists link to the next group without a reader download");
+    const entries = [...list.matchAll(/href="([0-9-]+)\.html">[^<]*<strong>([^<]+)<\/strong>/g)];
+    assert(entries.length === 12 && entries.every(([, date, title], i) =>
+      date === feasts[i].date && plain(title) === feasts[i].title), "feast days follow the web calendar across New Year");
+    for (const suffix of ["", ".morning", ".evening", ".noonday", ".compline"]) {
+      const dated = await read(`2026-12-19${suffix}.html`);
+      assert(dated.split(`href="${firstList}"`).length === 3, "feast links in settings and the script-free overview");
+    }
+    assert((await read("2026-12-21.html")).includes(firstList) && (await read("2026-12-22.html")).includes("feasts-2026-12-24.html"),
+      "include the selected feast and advance on the next day");
     for (const format of ["simple", "traditional"]) {
       for (const time of ["morning", "evening"]) {
         assert(day.includes(`id="preview-${format}-${time}"`), `Preview ${format} ${time}`);
@@ -930,6 +943,7 @@ await checkAsync("Kindle serves one self-contained day and a script-free calenda
         const html = await read(`${date}.${service}.html`);
         const sections = html.split('<div class="passage" id="');
         const intro = sections.shift();
+        assert(!intro.includes('class="traditional"') && !intro.includes("<i>"), "short offices use the single-column outline");
         assert(intro.includes(`data-service="${service}"`) && sections.length === web.focusOrder.length,
           `${date} ${service} has the web office`);
         web.focusOrder.forEach((key, i) => {
@@ -958,7 +972,7 @@ await checkAsync("Kindle serves one self-contained day and a script-free calenda
       "KJV also includes the separate evening appointment");
     assert(!day.includes("Remember the word unto thy servant"), "KJV is separate from the initial page");
     const compact = html => html.replace(/>\s+</g, "><").trim();
-    for (const key of ["theme", "prayer-format", "scripture", "psalm"]) {
+    for (const key of ["theme", "font", "prayer-format", "scripture", "psalm"]) {
       const start = indexHtml.indexOf(`<fieldset class="settings-options ${key}-options">`);
       assert(start !== -1 && compact(day).includes(compact(indexHtml.slice(start, indexHtml.indexOf("</fieldset>", start)))),
         `Kindle shares the app's ${key} options`);
@@ -1152,7 +1166,7 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
   }));
   const counter = { setAttribute() {} };
   const links = ["opening", "morning", "evening", "closing"].map(id => ({ hash: "#" + id, style: {} }));
-  const controls = [...indexHtml.matchAll(/<input type="radio" name="(theme|prayer-format|psalm-display|scripture-mode)" value="([^"]+)"( checked)?>/g)]
+  const controls = [...indexHtml.matchAll(/<input type="radio" name="(theme|reading-font|prayer-format|psalm-display|scripture-mode)" value="([^"]+)"( checked)?>/g)]
     .map(([, name, value, checked]) => ({ name, value, defaultChecked: Boolean(checked) }));
   const noonday = { name: "noonday" };
   const compline = { name: "compline" };
@@ -1180,6 +1194,7 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
     return block;
   });
   const saved = new Map([["daily-office-theme", "dark"]]);
+  const styles = [];
   const children = [elements.readings];
   let alarm, officeResponse, deferred;
   const window = {
@@ -1195,7 +1210,7 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
       insertBefore(node) { children.unshift(node); },
       appendChild(node) { children.push(node); },
     },
-    getElementsByTagName: () => [{ getAttribute: () => "2026-12-16" }],
+    getElementsByTagName: tag => tag === "head" ? [{ appendChild(link) { styles.push(link); } }] : [{ getAttribute: () => "2026-12-16" }],
     getElementById: id => elements[id],
     createElement: tag => tag === "span" ? counter : {
       style: {}, offsetHeight: tag === "div" ? 56 : 40, getElementsByTagName: () => buttons,
@@ -1251,8 +1266,13 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
     input.checked = true;
     input.onchange();
   }
-  assert(document.documentElement.className === "dark together off", "restore the theme and default to citations");
+  assert(document.documentElement.className === "dark together off serif", "restore the theme and default to serif and citations");
+  assert(!styles.length, "opening the reader does not fetch the settings stylesheet");
   elements.menu.onclick();
+  assert(styles.length === 1 && styles[0].href === "settings.min.css?v=" + APP_VERSION, "open the matching menu stylesheet on demand");
+  choose("monospace");
+  assert(document.documentElement.className.includes("monospace") && saved.get("simple-liturgy.reading-font") === "monospace",
+    "Kindle uses the web reading font preference");
   elements["preview-simple-evening"].onclick();
   assert(elements.office.innerHTML.includes("Evening") && !requests.length, "preview Evening from the same Simple document");
   elements.overview.resume.onclick();

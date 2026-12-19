@@ -1,0 +1,45 @@
+/* Loaded the first time the reader menu opens. */
+#settings-page h1, #settings-page h2 { font: bold 28px/1.2 Bookerly, Georgia, serif; letter-spacing: normal; text-transform: none; }
+.eyebrow { text-transform: uppercase; font-size: 11px; letter-spacing: .12em; margin-bottom: 5px; }
+#settings-page h2 { font-size: 22px; }
+.card { margin: 10px 0; padding: 10px 14px; border: 1px solid; }
+.hours button { float: right; border: 1px solid; padding: 12px 8px; }
+.hours label { display: block; padding: 10px 0; font-weight: bold; cursor: pointer; }
+.hours input { vertical-align: middle; width: 19px; height: 19px; margin: 0; }
+.prayer-format-card h3 { font: bold 1em monospace; margin-top: 1em; }
+.previews span { display: inline-block; width: 40%; }
+.previews button { width: 30%; min-height: 44px; text-decoration: underline; }
+#open-reader-button, #settings-page a, .settings-options span {
+  display: block; text-align: center; font-weight: bold;
+  border: 1px solid; padding: 13px 6px;
+}
+#open-reader-button { float: right; margin-top: 4px; padding: 10px; border-width: 1px; }
+#settings-page a { text-decoration: none; }
+.settings-options { padding: 0; border: 0; margin: 4px 0 10px; font-size: 0; min-width: 0; }
+.settings-options label { display: inline-block; font-size: 13px; width: 33.33%; cursor: pointer; vertical-align: top; }
+.settings-options span { margin: 6px 3px 0; }
+.settings-options label:first-of-type span { margin-left: 0; }
+.settings-options label:last-child span { margin-right: 0; }
+@media (max-width: 540px) {
+  .scripture-options label { width: 100%; }
+  .scripture-options span { margin-left: 0; margin-right: 0; }
+}
+.psalm-options label, .prayer-format-options label { width: 50%; }
+.settings-options legend, .settings-options input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.settings-options input:checked + span { border-width: 2px 2px 6px; padding: 12px 5px 8px; }
+.settings-options input:focus-visible + span { outline: 2px solid; }
+
+@media (color), (min-monochrome: 4) {
+  .settings-options input:checked + span { border-color: var(--red); }
+}
+@media (max-width: 500px), (max-height: 700px) {
+  #settings-page h1, #settings-page h2 { font-size: 22px; }
+  .card { margin: 12px 0; padding: 12px; }
+  .settings-options label, #open-reader-button { font-size: 12px; }
+  .eyebrow { font-size: 10px; }
+}
+.font-options label { text-align: center; }
+.font-options span { font-size: 1.35em; }
+.font-options [value="serif"] + span { font-family: Bookerly, Georgia, serif; }
+.font-options [value="sans-serif"] + span { font-family: sans-serif; }
+.font-options [value="monospace"] + span { font-family: monospace; }

@@ -84,6 +84,7 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
     }
   }
 
+  var menuStyle;
   var today = localDay();
   var day = today;
   var reader = document.getElementById("reader");
@@ -210,7 +211,7 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
   function preferences(panel, root) {
     var inputs = panel.getElementsByTagName("input");
     function apply() {
-      root.className = (darkMode(prefs.theme) ? "dark " : "") + prefs["psalm-display"] + " " + prefs["scripture-mode"] +
+      root.className = (darkMode(prefs.theme) ? "dark " : "") + prefs["psalm-display"] + " " + prefs["scripture-mode"] + " " + prefs["reading-font"] +
         (prefs["prayer-format"] === "full" ? " full" : "");
     }
     function change() {
@@ -551,12 +552,19 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
     function start() {
       cancelLoad();
       if (!service) simpleSequence();
-      open(service && this && this.hash ? this.officeIndex : 0);
+      open(service && !timed && this && this.hash ? this.officeIndex : 0);
       return false;
     }
     menu.title = "Settings";
     menu.setAttribute("aria-label", "Settings");
     menu.onclick = function () {
+      if (!menuStyle) {
+        menuStyle = document.createElement("link");
+        menuStyle.rel = "stylesheet";
+        menuStyle.href = "settings.min.css?v=" + build;
+        menuStyle.onerror = function () { menuStyle = null; };
+        document.getElementsByTagName("head")[0].appendChild(menuStyle);
+      }
       cancelLoad();
       syncPreviews();
       document.body.className = "paged settings";

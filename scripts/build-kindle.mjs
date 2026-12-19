@@ -6,11 +6,11 @@ import { basename, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import {
   createState, escapeHtml,
-  model, parseBundle, parseCollects, psalmOfficeIcon, readerHeader, usesNumberedVerseLayout,
+  model, parseBundle, parseCollects, psalmOfficeIcon, readerHeader, upcomingFeastDays, usesNumberedVerseLayout,
 } from "../bookmark-engine.js";
 import { officeSections, prayerHeading } from "../reader-sections.js";
 import { printSections } from "./print-sections.mjs";
-import { timedOffices } from "../reader-rules.js";
+import { preferences, timedOffices } from "../reader-rules.js";
 import { composeDailyOffice } from "../daily-office.js";
 import { officeDocumentToViewSections } from "../office-document.js";
 import { calendarEventIconAssetPath } from "../pixel-art.js";
@@ -73,6 +73,35 @@ ${[...months].map(([name, days]) => `<h2 id="${name}">${name}</h2>${days.join(" 
 </div>`);
 }
 
+// A dated bookmark can open the next dozen observances without fetching
+// the calendar or running JavaScript. Dates between feasts share one list.
+function feastFile(feast) {
+  return feast ? `feasts-${feast.date}.html` : "feasts-end.html";
+}
+
+// Only enhance the paper and font. The list and navigation are plain HTML.
+const feastAppearance = `<script>
+try {
+  var theme = localStorage.getItem("${preferences.theme.key}");
+  var font = localStorage.getItem("${preferences["reading-font"].key}");
+  if (theme === "dark" || theme === "light") document.documentElement.className = theme;
+  if (font === "sans-serif" || font === "monospace") document.body.className = font;
+} catch (ignored) {}
+</script>`;
+
+function feastPage(feasts, start) {
+  const rows = feasts.slice(start, start + 12).map(({ date, title }) => {
+    const day = new Date(date);
+    return `<a href="${date}.html">${weekday.format(day)} · ${shortDate.format(day)}<strong>${escapeHtml(title)}</strong></a>`;
+  });
+  const next = feasts[start + rows.length];
+  return page("Upcoming feast days", `${feastAppearance}${masthead("./", "Today")}
+<h1>Upcoming feast days</h1>
+<div class="links feasts">${rows.join("") || "No more feast days in this calendar."}</div>
+${next ? `<a class="back" href="${feastFile(next)}">More feast days</a>` : ""}
+<a class="back" href="./?calendar">Calendar</a>`);
+}
+
 function passage(citation, pack) {
   const result = resolveCitation(citation, pack);
   if (!result.ok) return null;
@@ -106,15 +135,18 @@ ${index.slice(start, end + "</fieldset>".length)}
 <label><input id="${service}-enabled" name="${service}" type="checkbox"> Use ${title}</label>
 <p>${hours} local time</p></div>`;
   }
-  return `<div id="settings-page">
+  const controls = `<div id="settings-page">
 <button id="open-reader-button">Open reader</button>
 <p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
 ${card("theme", "Appearance", "System follows your device.")}
+${card("font", "Reading font", "Uses fonts on this device.")}
 ${card("prayer-format", "Morning and Evening Prayer", "Traditional includes the full Rite II office.", "<h3>Preview a service</h3>" + previews)}
 ${timedCard("noonday", "10 am – 2 pm")}
 ${timedCard("compline", "9 pm – 4 am")}
 ${card("scripture", "Scripture text", "Off shows lesson citations. WEB and KJV include the text.")}
-${card("psalm", "Simple Liturgy Psalms", "Psalm text follows the time of day.")}
+${card("psalm", "Simple Liturgy Psalms", "Psalm text follows the time of day.")}`;
+  return feastLink => `${controls}
+${feastLink}
 <a href="./?calendar">Calendar</a>
 <p class="version">${appVersionLabel()}</p>
 </div>`;
@@ -200,9 +232,9 @@ function dailyPrayer(view, simple, readPassage, icon, settings, kjv, document) {
   const parts = document ? traditionalParts(document, scripture) : simple.map(({ id, label, citation, reference, text }) =>
     citation ? scripture(id, label, citation, reference)
       : [id, label, "", prayerText(text), id === "opening" ? prayerHeading(prayer) : label]);
-  const links = document ? traditionalLinks(parts) : parts.map(([key, name, text]) => {
+  const links = document && !timed ? traditionalLinks(parts) : parts.map(([key, name, text]) => {
     const symbol = isPsalm(key) ? psalmOfficeIcon(key) : "";
-    const label = !symbol ? name : `<span class="single">${name}</span>` +
+    const label = !symbol ? escapeHtml(name) : `<span class="single">${name}</span>` +
       (key === "morning" || !psalms.morning ? '<span class="both">Psalms</span>' : "");
     const value = text ? `<strong>${symbol}${escapeHtml(text)}</strong>` : "";
     // Only grouped Psalms need a label beyond the visible link text.
@@ -224,14 +256,15 @@ ${content}
   });
 
   const day = new Date(date);
+  const feastLink = `<a href="${view.feastFile}">Upcoming feast days</a>`;
   return page(title, `<div id="today" role="status"></div>
-<div id="overview" data-prev="${view.prev}" data-next="${view.next}"${service ? ' class="traditional"' : ""}>
+<div id="overview" data-prev="${view.prev}" data-next="${view.next}"${service && !timed ? ' class="traditional"' : ""}>
 <a id="menu" class="menu" href="./?calendar" aria-label="Calendar" title="Calendar">Calendar</a>
 <h1 id="top"><a href="./" aria-label="Return to today. ${title}. ${escapeHtml(description)}" aria-describedby="office"><span class="weekday">${weekday.format(day)}</span>${banner ? `<span class="feast">${escapeHtml(banner)}</span>` : ""}
 <span class="date-line"><time datetime="${date}">${shortDate.format(day)}</time><span id="office">${office ? " · " + office : ""}</span><span class="occasion"> · ${escapeHtml(meta)}</span></span></a></h1>
 ${icon ? `<img class="icon" src="${icon}" alt="">` : ""}
 ${service && !timed ? officeTabs(date, service) : ""}
-<div class="back"><a href="${date}.noonday.html">Noonday Prayer</a> · <a href="${date}.compline.html">Compline</a></div>
+<div class="back"><a href="${date}.noonday.html">Noonday Prayer</a> · <a href="${date}.compline.html">Compline</a> · ${feastLink}</div>
 <div id="readings" class="links"${service ? ` data-service="${service}"` : ""}>
 ${links}
 </div>
@@ -239,7 +272,7 @@ ${links}
 ${sections.join("\n")}
 <div class="end"><a href="#top">Back to top</a> · <a href="./">Today</a><br>
 <a href="${date}.html#readings">Simple</a> · <a href="${date}.morning.html">Morning Prayer</a> · <a href="${date}.evening.html">Evening Prayer</a></div>
-${settings}`, { dated: true });
+${settings(feastLink)}`, { dated: true });
 }
 
 // Run on the publishing host. No corpus, module loader or offline cache is
@@ -263,9 +296,16 @@ export async function buildKindle(output = join(root, "kindle")) {
   }
   await mkdir(output, { recursive: true });
   await writeFile(join(output, "today.min.js"), await kindleScript());
-  const style = (await read("kindle/reader.css")).replace(/\/\*[\s\S]*?\*\//g, "")
-    .replace(/\s*([{};,])\s*/g, "$1").replace(/: /g, ":").replace(/;}/g, "}");
-  await writeFile(join(output, "reader.min.css"), style);
+  for (const name of ["reader", "settings"]) {
+    const style = (await read(`kindle/${name}.css`)).replace(/\/\*[\s\S]*?\*\//g, "")
+      .replace(/\s*([{};,])\s*/g, "$1").replace(/: /g, ":").replace(/;}/g, "}");
+    await writeFile(join(output, `${name}.min.css`), style);
+  }
+  const feasts = upcomingFeastDays(bundle, dates[0]);
+  for (let i = 0; i <= feasts.length; i++) {
+    await writeFile(join(output, feastFile(feasts[i])), feastPage(feasts, i));
+  }
+  let nextFeast = 0;
   for (const [index, date] of dates.entries()) {
     const view = model(bundle, createState(), date, collects);
     if (view.error || !view.prayer?.text) throw new Error(`Incomplete Simple Prayer for ${date}`);
@@ -285,7 +325,8 @@ export async function buildKindle(output = join(root, "kindle")) {
       }
       await writeFile(join(output, date + suffix), content);
     }
-    const dated = { ...view, prev: dates[index - 1] || "", next: dates[index + 1] || "" };
+    while (feasts[nextFeast]?.date < date) nextFeast++;
+    const dated = { ...view, feastFile: feastFile(feasts[nextFeast]), prev: dates[index - 1] || "", next: dates[index + 1] || "" };
     const simple = printSections(dated);
     const render = document => dailyPrayer(dated, simple, readPassage, icons.get(asset), settings, translations, document);
     await writeDay(".html", render());

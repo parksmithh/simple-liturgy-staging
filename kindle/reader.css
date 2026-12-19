@@ -54,6 +54,7 @@ h1 a, .links a { text-decoration: none; }
 .links.compact > a { padding: .34em 0; }
 .links strong, h3, .text { font-family: Bookerly, Georgia, serif; }
 .links strong { display: block; font-size: 1.95em; line-height: 1.14; margin-top: .1em; letter-spacing: normal; text-transform: none; }
+.links.feasts strong { font-size: 1.35em; }
 .links svg, .pair svg {
   width: .82em; height: .82em; margin: 0 .19em; vertical-align: -.12em;
   fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
@@ -79,7 +80,7 @@ h3 { font-size: 2.4em; line-height: 1.12; margin-top: .32em; }
 .text h3 { font-size: 1.15em; margin: 0 0 .4em; -webkit-column-break-after: avoid; break-after: avoid; }
 .text button { display: block; padding: .5em; text-decoration: underline; }
 .text .cite { font-size: 1.55em; margin-bottom: .38em; }
-.prayer { font-size: 1.8em; line-height: 1.4; }
+.prayer, .prose { font-size: 1.6em; line-height: 1.4; }
 .prayer p { margin: 0; padding: 0; }
 
 /* Keep both columns in reading order, including on WebKit without CSS Grid. */
@@ -106,8 +107,12 @@ h3 { font-size: 2.4em; line-height: 1.12; margin-top: .32em; }
 .rite strong { display: block; padding-left: .8em; -webkit-column-break-before: avoid; break-before: avoid; }
 .psalter p, .canticle p { -webkit-column-break-inside: avoid; break-inside: avoid; }
 .prose p, .rite .gloria { padding: 0; }
+.rite .gloria { font-size: 1.1em; line-height: 1.4; }
 .canticle p { padding-left: 3em; }
 .canticle b { margin-left: -4em; width: 3.7em; }
+
+.sans-serif .text, .sans-serif h3, .sans-serif .links strong, .sans-serif .traditional .links a { font-family: sans-serif; }
+.monospace .text, .monospace h3, .monospace .links strong, .monospace .traditional .links a { font-family: monospace; }
 
 /* Hide the continuous document only after the page controls are ready. */
 #turns, #settings-page, .paged .back, .paged .end, .paged .passage,
@@ -160,40 +165,10 @@ h3 { font-size: 2.4em; line-height: 1.12; margin-top: .32em; }
 .months, .end { margin: 1em 0; border-top: 1px solid; }
 .calendar h2 { margin: .8em 0 .3em; }
 
-/* Use ordinary labels and :checked on older browsers without grid or :has. */
+/* Keep the native controls usable if the menu stylesheet is unavailable. */
 .settings #settings-page { display: block; font-size: 13px; line-height: 1.45; }
-#settings-page h1, #settings-page h2 { font: bold 28px/1.2 Bookerly, Georgia, serif; letter-spacing: normal; text-transform: none; }
-.eyebrow { text-transform: uppercase; font-size: 11px; letter-spacing: .12em; margin-bottom: 5px; }
-#settings-page h2 { font-size: 22px; }
-.card { margin: 10px 0; padding: 10px 14px; border: 1px solid; }
-.hours button { float: right; border: 1px solid; padding: 12px 8px; }
-.hours label { display: block; padding: 10px 0; font-weight: bold; cursor: pointer; }
-.hours input { vertical-align: middle; width: 19px; height: 19px; margin: 0; }
-.prayer-format-card h3 { font: bold 1em monospace; margin-top: 1em; }
-.previews span { display: inline-block; width: 40%; }
-.previews button { width: 30%; min-height: 44px; text-decoration: underline; }
 .resume { min-height: 44px; text-decoration: underline; }
-#open-reader-button, #settings-page a, .settings-options span {
-  display: block; text-align: center; font-weight: bold;
-  border: 1px solid; padding: 13px 6px;
-}
-#open-reader-button { float: right; margin-top: 4px; padding: 10px; border-width: 1px; }
-#settings-page a { text-decoration: none; }
-.settings-options { padding: 0; border: 0; margin: 4px 0 10px; font-size: 0; min-width: 0; }
-.settings-options label { display: inline-block; font-size: 13px; width: 33.33%; cursor: pointer; vertical-align: top; }
-.settings-options span { margin: 6px 3px 0; }
-.settings-options label:first-of-type span { margin-left: 0; }
-.settings-options label:last-child span { margin-right: 0; }
-@media (max-width: 540px) {
-  .scripture-options label { width: 100%; }
-  .scripture-options span { margin-left: 0; margin-right: 0; }
-}
-.psalm-options label, .prayer-format-options label { width: 50%; }
 .full .psalm-card { display: none; }
-.settings-options legend, .settings-options input { position: absolute; width: 1px; height: 1px; opacity: 0; }
-.settings-options input:checked + span { border-width: 2px 2px 6px; padding: 12px 5px 8px; }
-.settings-options input:focus-visible + span { outline: 2px solid; }
-
 /* Use the web accents in color or as tones on screens with at least 16 grays.
    One-bit screens and older browsers keep the solid ink rules above. */
 @media (color), (min-monochrome: 4) {
@@ -203,7 +178,6 @@ h3 { font-size: 2.4em; line-height: 1.12; margin-top: .32em; }
   .future .weekday { border-left-color: var(--red); }
   .past .weekday { border-right-color: var(--red); }
   #top .feast { background: var(--red); border-color: var(--red); }
-  .settings-options input:checked + span { border-color: var(--red); }
   #overview .icon { -webkit-filter: var(--art); filter: var(--art); }
 }
 
@@ -222,11 +196,7 @@ h3 { font-size: 2.4em; line-height: 1.12; margin-top: .32em; }
   .offices { font-size: .9em; }
   .text { font-size: 1.36em; }
   .text .cite { font-size: 1.44em; }
-  .prayer { font-size: 1.6em; }
-  #settings-page h1, #settings-page h2 { font-size: 22px; }
-  .card { margin: 12px 0; padding: 12px; }
-  .settings-options label, #open-reader-button { font-size: 12px; }
-  .eyebrow { font-size: 10px; }
+  .prayer, .prose { font-size: 1.5em; }
 }
 @media (max-height: 610px) {
   body, .reading { padding-top: 8px; }
