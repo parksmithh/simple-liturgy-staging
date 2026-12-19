@@ -1,17 +1,26 @@
-import { preference, preferences, timedOffices } from "./reader-rules.js?v=staging-5a7d4a6182e13780cb1aea9b07a776860a503d46";
-import { PRAYER_TIME_OPTIONS } from "./prayer-calendar.js?v=staging-5a7d4a6182e13780cb1aea9b07a776860a503d46";
-import { scheduledServiceAt } from "./office-schedule.js?v=staging-5a7d4a6182e13780cb1aea9b07a776860a503d46";
+import { preference, preferences, timedOffices } from "./reader-rules.js?v=staging-25b133da495315002d5e59c20da99177ef49c56f";
+import { scheduledServiceAt } from "./office-schedule.js?v=staging-25b133da495315002d5e59c20da99177ef49c56f";
 
 const KEY = "simple-liturgy.first-open";
-const readerKeys = [
-  ...Object.values(preferences).map(option => option.key),
-  ...Object.keys(PRAYER_TIME_OPTIONS).map(office => `simple-liturgy.prayer-reminders.${office}`),
-  ...Object.values(timedOffices).map(office => office.key),
-  "simple-liturgy.feast-links-enabled", "simple-liturgy.analytics-enabled",
-];
+const STEPS = 6;
+
+function savedChoices(storage) {
+  const choice = name => preference(name, storage?.getItem(preferences[name].key));
+  return {
+    format: choice("prayer-format"),
+    scripture: choice("scripture-mode"),
+    psalms: choice("psalm-display"),
+    noondayEnabled: storage?.getItem(timedOffices.noonday.key) === "true",
+    complineEnabled: storage?.getItem(timedOffices.compline.key) === "true",
+  };
+}
+
+function sameChoices(current, previous) {
+  return Object.keys(current).every(key => current[key] === previous[key]);
+}
 
 function validDraft(draft) {
-  return Number.isInteger(draft?.step) && draft.step >= 1 && draft.step <= 5
+  return Number.isInteger(draft?.step) && draft.step >= 1 && draft.step <= STEPS
     && preferences["prayer-format"].choices.includes(draft.format)
     && preferences["scripture-mode"].choices.includes(draft.scripture)
     && preferences["psalm-display"].choices.includes(draft.psalms)
@@ -19,35 +28,33 @@ function validDraft(draft) {
 }
 
 export function startFirstOpen({ storage, session, controlled, stamp = null, show }) {
-  const hasSettings = () => readerKeys.some(key => storage.getItem(key) !== null);
   let saved;
   try { saved = JSON.parse(session.getItem(KEY)); } catch {}
   try { session.removeItem(KEY); } catch {}
   let takeover = false;
   let attempt;
+  let initial;
   let draft;
   try {
     const marker = storage.getItem(KEY);
-    if (marker === null) {
-      if (controlled || hasSettings()) {
-        try { storage.setItem(KEY, "legacy"); } catch {}
-        return { legacy: true };
-      }
-      // Probe durable storage before interrupting a reader in private mode.
+    // Older builds marked existing readers "legacy" without showing setup.
+    if (marker === "completed" || marker === "skipped") return {};
+    initial = savedChoices(storage);
+    try {
       storage.setItem(KEY + ".probe", "1");
       storage.removeItem(KEY + ".probe");
-      attempt = `active-${Date.now()}-${Math.random()}`;
-      draft = {
-        step: 1, format: preference("prayer-format"),
-        scripture: preference("scripture-mode"), psalms: preference("psalm-display"),
-        noondayEnabled: false, complineEnabled: false,
-      };
-    } else if (marker.startsWith("active-") && saved?.attempt === marker && !hasSettings()
-        && (saved.takeover === true || (stamp && stamp !== saved.stamp)) && validDraft(saved.draft)) {
-      attempt = marker;
+    } catch {
+      // Keep the old timed prayer invitation available in read-only profiles.
+      const settings = [...Object.values(preferences), ...Object.values(timedOffices)];
+      return { legacy: controlled || marker === "legacy" || settings.some(({ key }) => storage.getItem(key) !== null) };
+    }
+    attempt = marker?.startsWith("active-") ? marker : `active-${Date.now()}-${Math.random()}`;
+    draft = { step: 1, ...initial };
+    if (saved?.attempt === attempt && (saved.takeover === true || (stamp && stamp !== saved.stamp))
+        && validDraft(saved.draft) && sameChoices(initial, saved.initial ?? savedChoices())) {
       draft = saved.draft;
-    } else {
-      return { legacy: marker === "legacy" };
+      // Drafts from the five-screen version predate the Kindle introduction.
+      if (!saved.initial && draft.step >= 3 && draft.step <= 5) draft.step++;
     }
     if (!save()) return {};
     show();
@@ -59,7 +66,7 @@ export function startFirstOpen({ storage, session, controlled, stamp = null, sho
 
   function save(workerChanged = false) {
     takeover ||= workerChanged;
-    const snapshot = JSON.stringify({ attempt, stamp, takeover, draft });
+    const snapshot = JSON.stringify({ attempt, stamp, takeover, initial, draft });
     try {
       session.setItem(KEY, snapshot);
       if (session.getItem(KEY) === snapshot) return true;
@@ -71,8 +78,11 @@ export function startFirstOpen({ storage, session, controlled, stamp = null, sho
   function finish(completed) {
     try { session.removeItem(KEY); } catch {}
     try {
-      if (storage.getItem(KEY) !== attempt || hasSettings()) return false;
+      if (storage.getItem(KEY) !== attempt) return false;
+      const unchanged = sameChoices(savedChoices(storage), initial);
       storage.setItem(KEY, completed ? "completed" : "skipped");
+      // Reload newer choices from another tab instead of writing this stale draft.
+      return unchanged;
     } catch {
       // The app can still apply the choices in memory if storage was lost.
     }
@@ -122,7 +132,7 @@ export function offerFirstOpen({ page, storage, session, worker, onExit }) {
   }
 
   function refresh(now = new Date()) {
-    if (draft.step !== 5 || page.hidden) return;
+    if (draft.step !== panels.length || page.hidden) return;
     const text = prayerSummary(draft, now);
     if (summary.textContent !== text) summary.textContent = text;
   }
@@ -148,7 +158,7 @@ export function offerFirstOpen({ page, storage, session, worker, onExit }) {
     progress.textContent = `Step ${step} of ${panels.length}`;
     panels.forEach((panel, index) => { panel.hidden = index !== step - 1; });
     back.hidden = step === 1;
-    next.textContent = step === 5 ? "Begin prayer" : step === 2 ? "Choose how to pray" : "Continue";
+    next.textContent = step === panels.length ? "Begin prayer" : panels[step - 1].dataset.next || "Continue";
     updateChoices();
     panels[step - 1].querySelector("h1").focus({ preventScroll: true });
     page.scrollTop = 0;

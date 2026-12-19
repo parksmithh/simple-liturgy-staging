@@ -22,12 +22,36 @@ for (const key of ["daily-office-theme", "simple-liturgy.reading-font", "simple-
   "simple-liturgy.feast-links-enabled", "simple-liturgy.prayer-reminders.morning"]) {
   const { start, storage } = fixture();
   storage.setItem(key, key.endsWith("enabled") ? "false" : "off");
-  assert.equal(start().legacy, true, key);
+  assert.equal(start().draft.step, 1, key);
 }
-{
-  const { start } = fixture();
-  assert.equal(start({ controlled: true }).legacy, true);
-  assert.equal(start().legacy, true);
+const marker = "simple-liturgy.first-open";
+for (const prior of [null, "legacy", "active-abandoned", "unknown"]) {
+  const { start, storage } = fixture();
+  if (prior) storage.setItem(marker, prior);
+  storage.setItem("simple-liturgy.prayer-format", "full");
+  storage.setItem("simple-liturgy.scripture", "kjv");
+  storage.setItem("simple-liturgy.psalm-display", "by-time-of-day");
+  storage.setItem("simple-liturgy.noonday-enabled", "true");
+  storage.setItem("simple-liturgy.compline-enabled", "false");
+  const visit = start({ controlled: true });
+  assert.deepEqual(visit.draft, { step: 1, format: "full", scripture: "kjv", psalms: "by-time-of-day", noondayEnabled: true, complineEnabled: false });
+  visit.draft.scripture = "web";
+  visit.draft.step = 6;
+  visit.save(true);
+  const resumed = start({ controlled: true });
+  assert.deepEqual(resumed.draft, visit.draft);
+  assert(resumed.finish(false));
+  assert.equal(storage.getItem("simple-liturgy.scripture"), "kjv");
+  assert.equal(storage.getItem(marker), "skipped");
+  assert(!start().draft);
+}
+for (const prior of ["completed", "skipped"]) {
+  const { start, storage } = fixture();
+  storage.setItem(marker, prior);
+  assert(!start().draft);
+  assert(!start({ controlled: true }).draft);
+  storage.removeItem(marker);
+  assert(start({ controlled: true }).draft, "clearing the decision offers setup again");
 }
 {
   const { start } = fixture();
@@ -36,13 +60,13 @@ for (const key of ["daily-office-theme", "simple-liturgy.reading-font", "simple-
   assert(!start({ storage: { getItem: () => null, setItem: fail } }).draft);
   assert(!start({ show: fail }).draft);
   assert.deepEqual(start().draft, { step: 1, format: "simple", scripture: "off", psalms: "together", noondayEnabled: false, complineEnabled: false });
-  assert(!start().draft, "leaving without a worker update ends setup");
+  assert.equal(start().draft.step, 1, "leaving without a decision restarts setup");
   assert(!start().legacy);
 }
 for (const handoff of ["controller", "stamp", "bad step", "bad choice", "different attempt", "ordinary"]) {
   const { start, session, storage } = fixture();
   const first = start();
-  first.draft.step = handoff === "bad step" ? 6 : 4;
+  first.draft.step = handoff === "bad step" ? 7 : 4;
   first.draft.scripture = handoff === "bad choice" ? "other" : "kjv";
   first.save(handoff !== "ordinary" && handoff !== "stamp");
   if (handoff === "different attempt") storage.setItem("simple-liturgy.first-open", "active-other");
@@ -52,8 +76,30 @@ for (const handoff of ["controller", "stamp", "bad step", "bad choice", "differe
     assert.equal(next.finish(true), true);
     assert(!start({ stamp: "567" }).draft);
     assert(!start().legacy);
-  } else assert(!next.draft, handoff);
+  } else {
+    assert.equal(next.draft.step, 1, handoff);
+    assert.equal(next.draft.scripture, "off");
+    next.finish(false);
+  }
   assert.equal(session.getItem("simple-liturgy.first-open"), null);
+}
+{
+  const { start, session } = fixture();
+  const first = start();
+  first.draft.step = 4;
+  first.save(true);
+  const old = JSON.parse(session.getItem(marker));
+  delete old.initial;
+  session.setItem(marker, JSON.stringify(old));
+  assert.equal(start().draft.step, 5, "an upgrade keeps the Scripture screen open");
+}
+{
+  const { start, storage } = fixture();
+  const first = start();
+  const second = start({ session: store() });
+  assert(second.finish(false));
+  assert(!first.finish(true), "another tab's decision wins");
+  assert.equal(storage.getItem(marker), "skipped");
 }
 {
   const { start, storage } = fixture();

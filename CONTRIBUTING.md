@@ -39,11 +39,11 @@ Run `node scripts/check-site.mjs` after a data refresh. It checks both editions,
 
 ### First open
 
-Use a fresh browser profile for each first visit. Check that setup fills the viewport, the reader stays hidden and the progress bar advances. Read the two introductions, then choose Simple Prayer, Together and KJV. Confirm both Psalm references appear and that the Psalm text follows local time. Repeat with Traditional Prayer and WEB. Lessons should use WEB and Psalms should keep the prayer book text. Check that each choice is editable in Settings.
+Use a fresh browser profile for each first visit. Check that setup fills the viewport, the reader stays hidden and the progress bar advances. Read all three introductions, including the Kindle browser tip, then choose Simple Prayer, Together and KJV. Confirm both Psalm references appear and that the Psalm text follows local time. Repeat with Traditional Prayer and WEB. Lessons should use WEB and Psalms should keep the prayer book text. Check that each choice is editable in Settings.
 
 Try Back, Skip and Escape after making changes. Reopen with the same site data and confirm the defaults remain and setup stays closed. At 9 p.m., enable Compline and check the summary and the service that opens. Repeat with it off and check that no second invitation appears. Test keyboard navigation and large text in landscape.
 
-Keep a controlled tab from the previous staging build with untouched defaults and another with saved preferences. Update both without clearing site data. Check the new build ID, the saved choices and direct entry to prayer. On a fresh install, let the worker take control during setup and check that the step and draft survive. After finishing, reopen offline.
+Update a controlled tab without clearing site data. Only a completed or skipped setup should go straight to prayer. A missing decision or the old automatic legacy bypass should show setup with existing choices selected. Check that Skip preserves those choices and that closing without deciding offers setup again. Let the worker take control during setup and check that the step and draft survive. After finishing, reopen offline.
 
 ### Web reader
 

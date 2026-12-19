@@ -1818,6 +1818,8 @@ check("prayer reminder calendar can be generated", () => {
 check("first open offers independent Settings choices in the offline reader", () => {
   const setup = indexHtml.match(/<main id="first-open"[^>]* hidden>[\s\S]*?<\/main>/)?.[0];
   assert(setup, "first open is a separate page, hidden until a first visit");
+  assert(setup.match(/<section\b/g)?.length === 6, "three introductions and three settings screens");
+  assert(setup.includes("Kindle’s web browser") && setup.includes("phone-free") && setup.includes("e-ink"), "describe the Kindle option");
   const groups = { format: "prayer-format", scripture: "scripture-mode", psalms: "psalm-display" };
   const values = name => [...indexHtml.matchAll(new RegExp(`name="${name}" value="([^"]+)"`, "g"))].map(match => match[1]);
   for (const [name, setting] of Object.entries(groups)) {
