@@ -1,19 +1,19 @@
-import { pageTurn, swipeDirection } from "./reader-rules.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
+import { pageTurn, swipeDirection } from "./reader-rules.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
 import {
   DAILY_FOCUS_ORDER, GLORIA_TEXT, LORDS_PRAYER_HEADING, LORDS_PRAYER_TEXT,
   PSALM_OFFICE_LABELS, READING_LABELS, isScriptureLesson, normalizedCitation, officeSections,
   prayerHeading, scriptureKeyForNormalizedCitation, simpleSections,
-} from "./reader-sections.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
+} from "./reader-sections.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
 export { DAILY_FOCUS_ORDER, GLORIA_TEXT, LORDS_PRAYER_HEADING, LORDS_PRAYER_TEXT };
-import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { isFullOfficeService } from "./full-office-lifecycle.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { EVE_PSALMS } from "./eve-psalms.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
+import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { isFullOfficeService } from "./full-office-lifecycle.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { EVE_PSALMS } from "./eve-psalms.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
 import {
   adaptLegacyTimedOffice,
   officeDocumentToViewSections,
-} from "./office-document.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { scripturePageBodyText, scripturePageShowsCitation, VERSE_CONTINUATION } from "./scripture-reading.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
+} from "./office-document.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { scripturePageBodyText, scripturePageShowsCitation, VERSE_CONTINUATION } from "./scripture-reading.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
 
 export function parseBundle(text) {
   const readings = new Map();

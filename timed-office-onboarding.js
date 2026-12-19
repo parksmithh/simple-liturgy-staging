@@ -1,5 +1,5 @@
-import { COMPLINE_END_HOUR } from "./compline-preference.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { localIsoDate, scheduledServiceAt } from "./office-schedule.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
+import { COMPLINE_END_HOUR } from "./compline-preference.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { localIsoDate, scheduledServiceAt } from "./office-schedule.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
 
 const DISMISSAL_KEY_PREFIX = "simple-liturgy.timed-office-onboarding";
 

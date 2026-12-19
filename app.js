@@ -1,49 +1,49 @@
-import { holdDelay, moved } from "./reader-rules.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { offerFirstOpen } from "./first-open.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { initializeAnalytics } from "./analytics.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { controlModel, createState, dateWithOffset, focusPageCounts, focusSwipeEvent, handle, keyboardEvent, largestWholePrayerFont, LORDS_PRAYER_TEXT, model, numberedLiturgicalTextHtml, paginatePrayerByFit, paginateTimedOfficeByFit, parseBundle, parseCollects, prayerAvailableHeight, prayerLineationHtml, remapFocusPageAfterLayout, resolvePrayer, screenClickDecision, screenHtml, scriptureCitationPresentation, stateAfterDateChange, stateForDate, swipeEvent, timedOfficeAvailableHeight, timedOfficeTextHtml, upcomingFeastDays, usesNumberedVerseLayout } from "./bookmark-engine.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { bindComplinePreference, complinePreviewMarkerAt, complinePreviewRelation, createComplineBoundaryTimer, initializeComplinePreference, refreshComplinePreview, setComplineEnabled, shouldShowComplinePreview } from "./compline-preference.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { createDailyOfficeDayLoader, mergeDailyOfficeContent } from "./daily-office-content.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { composeDailyOffice } from "./daily-office.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { bindFeastLinksPreference, initializeFeastLinks } from "./feast-link-preference.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { createFullOfficePreviewController, fullOfficeLoadingHtml, fullOfficeLoadingService, isFullOfficeService } from "./full-office-lifecycle.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { bindNoondayPreference, createNoondayBoundaryTimer, initializeNoondayPreference, noondayPreviewMarkerAt, noondayPreviewRelation, refreshNoondayPreview, setNoondayEnabled, shouldShowNoondayPreview } from "./noonday-preference.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { localIsoDate, officePeriodAt, scheduledServiceAt, timedOfficePreviewToExit } from "./office-schedule.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { calendarEventIconAssetPath, liturgicalColor, paintPixelArtStack } from "./pixel-art.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { bindPrayerFormatPreference, initializePrayerFormatPreference, setPrayerFormat } from "./prayer-format-preference.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { bindPsalmPreference, createPsalmBoundaryTimer, initializePsalmPreference, psalmOfficeAt, refreshPsalmDisplay, setPsalmDisplayMode } from "./psalm-preference.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { bindPrayerReminderSettings } from "./prayer-calendar.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { createReadingPackLoader, loadAroundToday, mergeReadingBundle } from "./reading-pack-loader.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { createScripturePackLoader } from "./scripture-pack-loader.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
+import { holdDelay, moved } from "./reader-rules.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { offerFirstOpen } from "./first-open.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { initializeAnalytics } from "./analytics.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { controlModel, createState, dateWithOffset, focusPageCounts, focusSwipeEvent, handle, keyboardEvent, largestWholePrayerFont, LORDS_PRAYER_TEXT, model, numberedLiturgicalTextHtml, paginatePrayerByFit, paginateTimedOfficeByFit, parseBundle, parseCollects, prayerAvailableHeight, prayerLineationHtml, remapFocusPageAfterLayout, resolvePrayer, screenClickDecision, screenHtml, scriptureCitationPresentation, stateAfterDateChange, stateForDate, swipeEvent, timedOfficeAvailableHeight, timedOfficeTextHtml, upcomingFeastDays, usesNumberedVerseLayout } from "./bookmark-engine.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { bindComplinePreference, complinePreviewMarkerAt, complinePreviewRelation, createComplineBoundaryTimer, initializeComplinePreference, refreshComplinePreview, setComplineEnabled, shouldShowComplinePreview } from "./compline-preference.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { createDailyOfficeDayLoader, mergeDailyOfficeContent } from "./daily-office-content.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { composeDailyOffice } from "./daily-office.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { bindFeastLinksPreference, initializeFeastLinks } from "./feast-link-preference.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { createFullOfficePreviewController, fullOfficeLoadingHtml, fullOfficeLoadingService, isFullOfficeService } from "./full-office-lifecycle.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { bindNoondayPreference, createNoondayBoundaryTimer, initializeNoondayPreference, noondayPreviewMarkerAt, noondayPreviewRelation, refreshNoondayPreview, setNoondayEnabled, shouldShowNoondayPreview } from "./noonday-preference.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { localIsoDate, officePeriodAt, scheduledServiceAt, timedOfficePreviewToExit } from "./office-schedule.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { calendarEventIconAssetPath, liturgicalColor, paintPixelArtStack } from "./pixel-art.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { bindPrayerFormatPreference, initializePrayerFormatPreference, setPrayerFormat } from "./prayer-format-preference.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { bindPsalmPreference, createPsalmBoundaryTimer, initializePsalmPreference, psalmOfficeAt, refreshPsalmDisplay, setPsalmDisplayMode } from "./psalm-preference.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { bindPrayerReminderSettings } from "./prayer-calendar.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { createReadingPackLoader, loadAroundToday, mergeReadingBundle } from "./reading-pack-loader.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { createScripturePackLoader } from "./scripture-pack-loader.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
 import {
   bindScripturePreference,
   editionForMode,
   initializeScripturePreference,
   setScriptureMode,
-} from "./scripture-preference.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
+} from "./scripture-preference.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
 import {
   applyScriptureToSimpleView,
   applyScriptureToTimedOffice,
   paginateScriptureVersesByFit,
   scripturePageShowsCitation,
-} from "./scripture-reading.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { bindReadingFont, initializeTheme, setThemeMode, syncSystemTheme } from "./theme.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { createTimedOfficeOnboardingController } from "./timed-office-onboarding.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { appVersionLabel } from "./version.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
+} from "./scripture-reading.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { bindReadingFont, initializeTheme, setThemeMode, syncSystemTheme } from "./theme.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { createTimedOfficeOnboardingController } from "./timed-office-onboarding.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { appVersionLabel } from "./version.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
 
 const APP_ROOT = new URL(".", window.location.href);
 const CONTENT_ROOT = APP_ROOT.pathname.endsWith("/web/") ? new URL("../", APP_ROOT) : APP_ROOT;
-const PACK_URL = new URL("firmware/circuitpython/readings.active.jsonl?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b", CONTENT_ROOT);
-const PACK_INDEX_URL = new URL("firmware/circuitpython/readings.active.idx?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b", CONTENT_ROOT);
-const COLLECTS_URL = new URL("data/collects/collects.json?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b", CONTENT_ROOT);
+const PACK_URL = new URL("firmware/circuitpython/readings.active.jsonl?v=staging-d06715db3061d06f9b9125c1952316c2770541ce", CONTENT_ROOT);
+const PACK_INDEX_URL = new URL("firmware/circuitpython/readings.active.idx?v=staging-d06715db3061d06f9b9125c1952316c2770541ce", CONTENT_ROOT);
+const COLLECTS_URL = new URL("data/collects/collects.json?v=staging-d06715db3061d06f9b9125c1952316c2770541ce", CONTENT_ROOT);
 const SCRIPTURE_PACK_URLS = {
-  engwebp: new URL("data/scripture/engwebp.json?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b", CONTENT_ROOT),
-  "eng-kjv": new URL("data/scripture/eng-kjv.json?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b", CONTENT_ROOT),
+  engwebp: new URL("data/scripture/engwebp.json?v=staging-d06715db3061d06f9b9125c1952316c2770541ce", CONTENT_ROOT),
+  "eng-kjv": new URL("data/scripture/eng-kjv.json?v=staging-d06715db3061d06f9b9125c1952316c2770541ce", CONTENT_ROOT),
 };
 const FULL_OFFICE_URLS = {
-  riteTwo: new URL("data/daily-office/rite-two.json?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b", CONTENT_ROOT),
-  index: new URL("dor-engine/daily-office-content.index.json?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b", APP_ROOT),
-  pack: new URL("dor-engine/daily-office-content.active.jsonl?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b", APP_ROOT),
+  riteTwo: new URL("data/daily-office/rite-two.json?v=staging-d06715db3061d06f9b9125c1952316c2770541ce", CONTENT_ROOT),
+  index: new URL("dor-engine/daily-office-content.index.json?v=staging-d06715db3061d06f9b9125c1952316c2770541ce", APP_ROOT),
+  pack: new URL("dor-engine/daily-office-content.active.jsonl?v=staging-d06715db3061d06f9b9125c1952316c2770541ce", APP_ROOT),
 };
 const DOUBLE_KEY_WINDOW_MS = 500;
 const INSTALL_TOOLTIP_SESSION_KEY = "simple-liturgy.install-tooltip-dismissed";

@@ -205,11 +205,14 @@ html:not(.settings-open), html:not(.settings-open) body {
 }
 
 .screen-copy {
+  --section-padding: 10px;
+  --section-gap: 6px;
   display: flex;
   flex-direction: column;
   height: 100%;
   line-height: 1.25;
-  gap: clamp(12px, 2.4dvh, 28px);
+  /* The first button contributes the other half of the section padding. */
+  gap: calc(var(--section-gap) + var(--section-padding));
   overflow-y: auto;
   overscroll-behavior: contain;
   touch-action: pan-y pinch-zoom;
@@ -309,11 +312,10 @@ html:not(.settings-open), html:not(.settings-open) body {
 .meta { color: var(--eyebrow); font-weight: var(--font-weight-regular); }
 .grid {
   display: grid;
-  flex: 1 0 auto;
+  flex: none;
   grid-template-columns: 1fr;
   grid-template-rows: repeat(7, auto);
-  align-content: space-evenly;
-  gap: 6px 24px;
+  gap: var(--section-gap) 24px;
   padding-bottom: 12px;
 }
 .reading, .prayer-content {
@@ -326,7 +328,7 @@ html:not(.settings-open), html:not(.settings-open) body {
   padding: 0;
   text-align: left;
 }
-.grid > .reading { align-items: flex-start; justify-content: center; min-height: 36px; cursor: pointer; }
+.grid > .reading { align-items: flex-start; min-height: 36px; padding-block: var(--section-padding); cursor: pointer; }
 .prayer-amen { display: block; }
 .reading span { display: block; }
 .label, .section-number {
@@ -394,9 +396,8 @@ html:not(.settings-open), html:not(.settings-open) body {
 .full-office-grid {
   position: relative;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  grid-template-rows: repeat(var(--section-rows), minmax(min-content, 1fr));
+  grid-template-rows: repeat(var(--section-rows), auto);
   grid-auto-flow: column;
-  align-content: stretch;
   column-gap: clamp(20px, 5vw, 48px);
 }
 .full-office-grid::before {
@@ -409,7 +410,7 @@ html:not(.settings-open), html:not(.settings-open) body {
 .full-office-grid .reading {
   display: grid;
   grid-template-columns: 1.5em minmax(0, 1fr);
-  align-content: center;
+  align-content: start;
   align-items: baseline;
   justify-items: start;
   min-height: 44px;
@@ -747,8 +748,7 @@ dialog button { width: 100%; border: 1px solid var(--dialog-border); border-radi
 }
 
 @media (max-height: 720px) {
-  .screen-copy { gap: 12px; }
-  .grid { row-gap: 4px; }
+  .screen-copy { --section-padding: 7px; --section-gap: 4px; }
   .grid .reading { min-height: 30px; }
   .full-office-grid .reading { min-height: 40px; }
   .pixel-art { width: 32px; }
@@ -787,7 +787,7 @@ dialog button { width: 100%; border: 1px solid var(--dialog-border); border-radi
   .grid { padding-bottom: 4px; }
   .grid .reading { min-height: 28px; }
   .full-office-grid {
-    grid-template-rows: repeat(4, minmax(min-content, 1fr));
+    grid-template-rows: repeat(4, auto);
     grid-auto-columns: minmax(0, 1fr);
     grid-template-columns: repeat(4, minmax(0, 1fr));
     column-gap: 10px;
@@ -801,8 +801,7 @@ dialog button { width: 100%; border: 1px solid var(--dialog-border); border-radi
 }
 
 @media (orientation: landscape) and (max-height: 350px) {
-  .screen-copy { gap: 6px; }
-  .grid { row-gap: 2px; }
+  .screen-copy { --section-padding: 4px; --section-gap: 2px; }
   .grid .cite { margin-top: 1px; font-size: 17px; }
   .full-office-grid .cite { font-size: 13px; }
   .grid .reading { min-height: 24px; }

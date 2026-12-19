@@ -1,5 +1,5 @@
-import { createBoundaryTimer } from "./boundary-timer.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
-import { timedOffices, inOfficeHours } from "./reader-rules.js?v=staging-4e540ed70fba1476b51bfe400556cb10914e839b";
+import { createBoundaryTimer } from "./boundary-timer.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
+import { timedOffices, inOfficeHours } from "./reader-rules.js?v=staging-d06715db3061d06f9b9125c1952316c2770541ce";
 
 const { key: STORAGE_KEY, start, end } = timedOffices.noonday;
 
