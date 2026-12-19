@@ -150,6 +150,7 @@ function overviewSectionButtons(html) {
 
 function assertReaderControls(view, label) {
   const controls = controlModel(view);
+  assert(screenHtml(view).includes('class="weekday"'), `${label} has an even outline today`);
   assert(controls.map(item => item.event).join() === "PREV_DAY,FOCUS,NEXT_DAY", `${label} day controls`);
   assert(controls[1].label.startsWith("Begin "), `${label} play icon has a spoken action`);
   const first = { ...view, focus: view.focusOrder[0], focusPage: 0 };
@@ -163,7 +164,10 @@ function assertReaderControls(view, label) {
     const outline = { ...view, todayRelation };
     const center = controlModel(outline)[1];
     assert(center.event === "TODAY" && center.label === "Today", `${label} offers Today on ${todayRelation} dates`);
-    const button = overviewSectionButtons(screenHtml(outline))[0];
+    const html = screenHtml(outline);
+    const edge = offset < 0 ? "right" : "left";
+    assert(html.includes(`class="weekday weekday-${edge}"`), `${label} marks the edge toward today`);
+    const button = overviewSectionButtons(html)[0];
     const action = button.match(/data-event="([^"]+)"/)[1];
     const focused = handle({ offset, focus: null }, action, { focusOrder: view.focusOrder, section: first.focus });
     assert(focused.offset === offset && focused.focus === first.focus, `${label} enters focus on the chosen date`);
@@ -1806,6 +1810,10 @@ await checkAsync("Traditional contents jump to each section, short offices start
     assert(!view.error, `${service}: ${view.error}`);
     assertOverviewStartsFocusAtBeginning(screenHtml(view), service);
     assertReaderControls(view, service);
+    for (const [relation, edge] of [["past", "left"], ["future", "right"]]) {
+      const preview = { ...view, [`${service}PreviewRelation`]: relation };
+      assert(screenHtml(preview).includes(`class="weekday weekday-${edge}"`), `${service} marks the ${relation} preview`);
+    }
     const laterSection = view.focusOrder.find(key => key !== view.focusOrder[0]);
     const started = handle(idle, laterSection, { focusOrder: view.focusOrder });
     assert(started.focus === view.focusOrder[0], `${service} section tap must start at ${view.focusOrder[0]}`);

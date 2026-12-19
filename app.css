@@ -303,12 +303,15 @@ html:not(.settings-open), html:not(.settings-open) body {
   text-align: left;
   cursor: pointer;
 }
-.header-primary, .weekday-line, .header-secondary, .date-value { display: flex; align-items: center; gap: .65em; }
-.weekday-line { flex: none; gap: .2em; }
+.header-primary, .header-secondary, .date-value { display: flex; align-items: center; gap: .65em; }
 .weekday, .feast-banner { padding: 2px 6px; border: 1px solid; }
+.weekday { flex: none; }
+/* Trade padding for the thicker edge so the date stays put. */
+.weekday-left { border-left: 4px solid var(--reader-accent); padding-left: 3px; }
+.weekday-right { border-right: 4px solid var(--reader-accent); padding-right: 3px; }
 .feast-banner { border-color: var(--reader-accent); background: var(--reader-accent); color: var(--paper); }
 .header-secondary, .date-value { flex-wrap: wrap; gap: 3px .55em; }
-.service-label, .today-chevron { color: var(--reader-accent); }
+.service-label { color: var(--reader-accent); }
 .meta { color: var(--eyebrow); font-weight: var(--font-weight-regular); }
 .grid {
   display: grid;

@@ -1,4 +1,4 @@
-import { preferences, preference } from "./reader-rules.js?v=staging-98259448344d48dde2b438ff816e6db90dfd7a57";
+import { preferences, preference } from "./reader-rules.js?v=staging-5b7d26b33c4b98f9e3ee3e71a9c3a830b9538d82";
 
 const { key: STORAGE_KEY, choices } = preferences["prayer-format"];
 export const [SIMPLE_PRAYER_FORMAT, FULL_PRAYER_FORMAT] = choices;
