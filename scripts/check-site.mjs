@@ -1125,7 +1125,9 @@ await checkAsync("Kindle serves one self-contained day and a script-free calenda
 await checkAsync("Kindle follows Simple Prayer settings, citations and page order", async () => {
   const { kindleScript } = await import("./build-kindle.mjs");
   const script = await kindleScript();
-  const buttons = [{}, {}, {}];
+  const buttons = Array.from({ length: 3 }, () => ({
+    setAttribute(key, value) { this[key] = value; },
+  }));
   const counter = { setAttribute() {} };
   const links = ["opening", "morning", "evening", "closing"].map(id => ({ hash: "#" + id, style: {} }));
   const controls = [...indexHtml.matchAll(/<input type="radio" name="(theme|prayer-format|psalm-display|scripture-mode)" value="([^"]+)"( checked)?>/g)]
@@ -1202,12 +1204,14 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
   });
   window.onload();
   const [previous, overview, next] = buttons;
-  const begin = () => children.findLast(node => node.id === "hint");
+  const begin = () => overview["aria-label"];
   function checkHomeButton(height) {
     const home = elements.overview;
-    const bottom = home.offsetTop + parseFloat(home.style.height) + begin().offsetHeight;
-    assert(bottom > height - 20 && bottom <= height, `${begin().innerHTML} must fit the visible screen before scrolling`);
+    const bottom = home.offsetTop + parseFloat(home.style.height) + children.findLast(node => node.id === "turns").offsetHeight;
+    assert(bottom > height - 20 && bottom <= height, `${begin()} must fit the visible screen before scrolling`);
   }
+  assert(begin() === "Begin Simple Prayer" && overview.innerHTML.includes('class="play"'), "play on today's outline");
+  assert(previous["aria-label"] === "Previous day" && next["aria-label"] === "Next day", "outline arrows change dates");
   checkHomeButton(680);
   elements.overview.scrollHeight = 660;
   elements.overview.clientHeight = 540;
@@ -1375,20 +1379,20 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
   const shortcuts = [links[0], { hash: "#confession", style: {} }];
   elements.readings.getElementsByTagName = () => shortcuts;
   elements["open-reader-button"].onclick();
-  assert(document.body.className === "paged" && begin().innerHTML === "Begin Morning Prayer",
+  assert(document.body.className === "paged" && begin() === "Begin Morning Prayer",
     "a successful switch closes settings and offers Morning Prayer");
   checkHomeButton(720);
   shortcuts[1].onclick();
   assert(elements.confession.className.includes("current"), "a numbered link opens its own section");
   overview.onclick();
-  begin().onclick();
+  overview.onclick();
   assert(elements.opening.className.includes("current"), "Begin starts at the opening sentence");
   overview.onclick();
   assert(alarm.delay === 60000, "the overview schedules a single update at 2 pm");
   clock.setHours(14, 0);
   officeResponse = officePage("evening");
   alarm.fn();
-  assert(requests.at(-1) === "2026-12-16.evening.html" && begin().innerHTML === "Begin Evening Prayer",
+  assert(requests.at(-1) === "2026-12-16.evening.html" && begin() === "Begin Evening Prayer",
     "the open overview switches to Evening Prayer without needing to refocus");
   const beforeSwipe = requests.length;
   assert(!gesture(100, -90, null, elements.overview, 150) && !gesture(600, 90, null, elements.overview)
@@ -1403,21 +1407,40 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
   assert(gesture(150, 90, null, elements.overview) && document.body.innerHTML.includes('datetime="2026-12-15"')
     && requests.slice(-2).join() === "2026-12-15.evening.html,2026-12-15.kjv.json",
     "swiping right displays the previous office and requests its own translation");
+  assert(overview.innerHTML === "Today", "previous date offers Today");
+  const beforeFocus = requests.length;
+  shortcuts[1].onclick();
+  assert(overview.innerHTML.includes('class="contents"') && elements.confession.className.includes("current"),
+    "tap a section on another date to focus it");
+  overview.onclick();
+  assert(overview.innerHTML === "Today" && requests.length === beforeFocus, "return to that date's outline locally");
+  officeResponse = officePage("evening");
+  overview.onclick();
+  assert(begin() === "Begin Evening Prayer" && requests.at(-2) === "2026-12-16.evening.html", "Today opens the scheduled office");
+  officeResponse = officePage("evening", "2026-12-17");
+  next.onclick();
+  assert(overview.innerHTML === "Today" && requests.at(-2) === "2026-12-17.evening.html", "next arrow opens tomorrow");
+  officeResponse = officePage("evening");
+  overview.onclick();
+  assert(begin() === "Begin Evening Prayer", "Today returns from a future date");
+  officeResponse = officePage("evening", "2026-12-15");
+  previous.onclick();
+  assert(overview.innerHTML === "Today" && requests.at(-2) === "2026-12-15.evening.html", "previous arrow follows the dated link");
   elements.menu.onclick();
   officeResponse = "pending";
   elements["preview-compline"].onclick();
   elements["open-reader-button"].onclick();
   officeResponse = officePage("compline", "2026-12-15");
   deferred();
-  assert(begin().innerHTML === "Begin Evening Prayer", "leaving settings cancels a pending preview");
+  assert(begin() === "Today" && document.body.innerHTML.includes('data-service="evening"'), "leaving settings cancels a pending preview");
   elements.menu.onclick();
   elements["preview-compline"].onclick();
-  assert(begin().innerHTML === "Begin Compline" && alarm.delay === 7 * 3600000,
+  assert(begin() === "Today" && document.body.innerHTML.includes('data-service="compline"') && alarm.delay === 7 * 3600000,
     "preview Compline until the next period");
   clock.setHours(21);
   officeResponse = officePage("evening", "2026-12-15");
   alarm.fn();
-  assert(begin().innerHTML === "Begin Evening Prayer" && !saved.has("simple-liturgy.compline-enabled"),
+  assert(begin() === "Today" && document.body.innerHTML.includes('data-service="evening"') && !saved.has("simple-liturgy.compline-enabled"),
     "return from preview without enabling Compline");
 
   function setTimed(control, enabled) {

@@ -267,7 +267,6 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
     var panel = document.getElementById("settings-page");
     var close = document.getElementById("open-reader-button");
     if (!root || !overview || !list || !office || !panel || !menu || !close) return;
-    if (day !== today) overview.className += day < today ? " past" : " future";
     var columns = "columnCount" in root.style || "webkitColumnCount" in root.style;
     var timed = timedOffices[service];
     if (manual === pinned && !timed) prefs["prayer-format"] = service ? "full" : "simple";
@@ -282,13 +281,21 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
     number.setAttribute("aria-live", "polite");
     var bar = document.createElement("div");
     bar.id = "turns";
-    bar.innerHTML = '<button aria-label="Previous page or reading">‹</button>' +
-      '<button aria-label="Return to overview" title="Overview"><span class="contents"></span></button>' +
-      '<button aria-label="Next page or reading">›</button>';
+    bar.innerHTML = '<button>‹</button><button></button><button>›</button>';
     var buttons = bar.getElementsByTagName("button");
-    var hint = document.createElement("button");
-    hint.id = "hint";
-    hint.innerHTML = service ? "Begin " + officeTitle(service) : "Tap to focus";
+    var homeClass = overview.className;
+    function updateFooter() {
+      var reading = section >= 0;
+      var now = localDay();
+      var unit = reading ? " page or reading" : " day";
+      overview.className = homeClass + (day === now ? "" : day < now ? " past" : " future");
+      buttons[0].setAttribute("aria-label", "Previous" + unit);
+      buttons[2].setAttribute("aria-label", "Next" + unit);
+      buttons[0].disabled = !reading && !overview.getAttribute("data-prev");
+      buttons[2].disabled = !reading && !overview.getAttribute("data-next");
+      buttons[1].setAttribute("aria-label", reading ? "Return to outline" : day === now ? "Begin " + officeTitle(service) : "Today");
+      buttons[1].innerHTML = reading ? '<span class="contents"></span>' : day === now ? '<span class="play"></span>' : "Today";
+    }
 
     // Only one office is read. Together still shows both Psalm citations.
     function simpleSequence(target) {
@@ -308,9 +315,10 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
     refreshOffice = function () {
       if (document.body.className === "paged settings") return syncPreviews();
       if (section >= 0 || pending || document.body.className !== "paged") return;
+      updateFooter();
       if (manual && manual.until && manual.until <= new Date()) manual = null;
       resume.style.display = manual && (timed || manual.until) ? "" : "none";
-      scheduleRefresh(manual ? manual.until : nextBoundary());
+      scheduleRefresh(manual && manual.until || nextBoundary());
       if (!manual) {
         var target = scheduledOffice();
         if (target !== service) return loadOffice(target);
@@ -393,11 +401,13 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
 
     // The browser controls can leave less visible space than 100vh.
     var viewport = window.visualViewport;
-    fitHome = function () {
-      if (!hint.offsetHeight) return;
+    function visibleHeight() {
       var height = window.innerHeight || root.clientHeight;
-      if (viewport && viewport.scale === 1) height = Math.min(height, viewport.height);
-      overview.style.height = Math.max(0, height - overview.offsetTop - hint.offsetHeight - 8) + "px";
+      return viewport && viewport.scale === 1 ? Math.min(height, viewport.height) : height;
+    }
+    fitHome = function () {
+      if (section >= 0 || !bar.offsetHeight) return;
+      overview.style.height = Math.max(0, visibleHeight() - overview.offsetTop - bar.offsetHeight - 8) + "px";
       list.className = "links";
       if (overview.scrollHeight > overview.clientHeight) list.className += " compact";
     };
@@ -406,7 +416,7 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
       if (section < 0) return fitHome();
       var part = parts[section];
       part.className = "passage current";
-      var bottom = (window.innerHeight || root.clientHeight) - bar.offsetHeight - 2;
+      var bottom = visibleHeight() - bar.offsetHeight - 2;
       part.style.minHeight = Math.max(0, bottom - part.offsetTop) + "px";
       count = 1;
       if (!text) return showPage(0);
@@ -454,6 +464,7 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
         return;
       }
       section = index;
+      updateFooter();
       enterLast = last;
       var part = parts[index];
       document.body.className = "paged reading";
@@ -479,8 +490,10 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
     function useFooter(direction) {
       var selection = activeSelection();
       if (selection && selection.removeAllRanges) selection.removeAllRanges();
-      if (direction) turn(direction);
-      else open(-1);
+      if (direction) navigate(direction);
+      else if (section >= 0) open(-1);
+      else if (day === localDay()) start();
+      else loadOffice(scheduledOffice(), null, null, localDay());
     }
     // Some WebKit browsers send a click for a hold without selecting a word.
     // Use a real text range so the browser still owns the selection and menu.
@@ -528,6 +541,9 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
       skipTap = moved(dx, dy);
       if (!direction) return;
       if (event.cancelable !== false && event.preventDefault) event.preventDefault();
+      navigate(direction);
+    }
+    function navigate(direction) {
       if (section >= 0) return turn(direction);
       var date = overview.getAttribute(direction > 0 ? "data-next" : "data-prev");
       if (date) loadOffice(service || "", manual, null, date);
@@ -535,7 +551,7 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
     function start() {
       cancelLoad();
       if (!service) simpleSequence();
-      open(service && this.hash ? this.officeIndex : 0);
+      open(service && this && this.hash ? this.officeIndex : 0);
       return false;
     }
     menu.title = "Settings";
@@ -593,11 +609,9 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
       return false;
     };
     var holder = reader || document.body;
-    holder.appendChild(hint);
     holder.appendChild(bar);
-    hint.onclick = start;
-    overview.ontouchstart = hint.ontouchstart = beginTouch;
-    overview.ontouchend = hint.ontouchend = swipe;
+    overview.ontouchstart = bar.ontouchstart = beginTouch;
+    overview.ontouchend = bar.ontouchend = swipe;
     buttons[0].onclick = function () { useFooter(-1); };
     buttons[1].onclick = function () { useFooter(0); };
     buttons[2].onclick = function () { useFooter(1); };
@@ -615,7 +629,7 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
       return false;
     };
     window.onresize = function () { fit(false); };
-    if (viewport) viewport.onresize = fitHome;
+    if (viewport) viewport.onresize = window.onresize;
     var initial = -1;
     if (!service) simpleSequence(hash);
     for (var i = 0; i < links.length; i++) {

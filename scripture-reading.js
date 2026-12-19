@@ -1,7 +1,7 @@
-import { scriptureStatus } from "./reader-rules.js?v=staging-77663452c4c0d54f8bf9a563a4e3abad63a0e1fd";
-import { editionForMode } from "./scripture-preference.js?v=staging-77663452c4c0d54f8bf9a563a4e3abad63a0e1fd";
-import { resolveCitation, unavailableNote } from "./scripture-resolve.js?v=staging-77663452c4c0d54f8bf9a563a4e3abad63a0e1fd";
-import { psalmChoices } from "./lectionary.js?v=staging-77663452c4c0d54f8bf9a563a4e3abad63a0e1fd";
+import { scriptureStatus } from "./reader-rules.js?v=staging-5a7d4a6182e13780cb1aea9b07a776860a503d46";
+import { editionForMode } from "./scripture-preference.js?v=staging-5a7d4a6182e13780cb1aea9b07a776860a503d46";
+import { resolveCitation, unavailableNote } from "./scripture-resolve.js?v=staging-5a7d4a6182e13780cb1aea9b07a776860a503d46";
+import { psalmChoices } from "./lectionary.js?v=staging-5a7d4a6182e13780cb1aea9b07a776860a503d46";
 
 // Internal prefix so a continuation starting with a numeral or chapter
 // name stays in the text column. The renderer consumes it before display.

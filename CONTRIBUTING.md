@@ -59,11 +59,11 @@ Both publish workflows run `node scripts/build-kindle.mjs` in the site copy. For
 
 Open `/kindle/` to check today's prayer. The bookmark uses the device's local date and the web reader's saved Simple or Traditional setting. Simple is the default. Tap any Simple overview entry to begin with the opening prayer.
 
-At 600 × 720, check that “Tap to focus” and the Traditional “Begin” button each fit above the browser controls. Try switching Psalm display modes, rotating the device and increasing text size. If the list needs to scroll, its last entry should be reachable while the button stays visible.
+At 600 × 720, check that the footer fits above the browser controls. On today's outline, Play starts the service. Use the arrows to change dates, then tap an entry to read that day's service. The three-line button returns to the same outline. Today returns to the current date. Check this on both the bookmark and a dated page. Try switching Psalm display modes, rotating the device and increasing text size. If the list needs to scroll, its last entry should be reachable while the footer stays visible.
 
 Swipe left on the overview to see the next day and right for the previous day. Check that the feast banner, readings and KJV text follow the selected date. The chevron by the weekday points toward today. Tap the date to return to today. Inside a reading the same gestures turn pages. Holding text and scrolling vertically should leave the day unchanged.
 
-Choose Traditional in the three-dot menu, then open the reader. Check Morning Prayer before 2 pm local time and Evening Prayer from 2 pm. Switch offices using the two tabs. Begin starts at the opening sentence, and each numbered link opens that part of the service directly. Check that a time change leaves an active reading in place. Switching formats from a calendar date should keep that date.
+Choose Traditional in the three-dot menu, then open the reader. Check Morning Prayer before 2 pm local time and Evening Prayer from 2 pm. Switch offices using the two tabs. Play starts at the opening sentence, and each numbered link opens that part of the service directly. Check that a time change leaves an active reading in place. Switching formats from a calendar date should keep that date.
 
 Use the bottom arrows to turn pages in both directions. The center contents button returns to the overview, as does finishing the service. Check that the last line clears the controls in portrait and landscape. Browsers without CSS columns can scroll to the controls after the reading.
 
