@@ -1,4 +1,4 @@
-import { preferences, preference } from "./reader-rules.js?v=staging-25b133da495315002d5e59c20da99177ef49c56f";
+import { preferences, preference } from "./reader-rules.js?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7";
 
 const { key: STORAGE_KEY, choices } = preferences["theme"];
 const MODES = new Set(choices);

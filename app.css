@@ -913,6 +913,7 @@ dialog button { width: 100%; border: 1px solid var(--dialog-border); border-radi
 #first-open .setup-intro { text-align: center; font-size: clamp(1.25rem, 4vw, 1.5rem); text-wrap: pretty; }
 #first-open .setup-intro p { max-width: 34ch; margin: 0 auto; }
 #first-open .setup-intro h1 { font-size: clamp(2.25rem, 9vw, 3.25rem); }
+#first-open .setup-intro .kindle-title { font-size: clamp(1.875rem, 9vw, 3.25rem); text-wrap: wrap; }
 #first-open svg {
   display: block;
   width: clamp(8rem, 25dvh, 14rem);

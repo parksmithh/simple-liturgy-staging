@@ -1,5 +1,5 @@
-import { preference, preferences, timedOffices } from "./reader-rules.js?v=staging-25b133da495315002d5e59c20da99177ef49c56f";
-import { scheduledServiceAt } from "./office-schedule.js?v=staging-25b133da495315002d5e59c20da99177ef49c56f";
+import { preference, preferences, timedOffices } from "./reader-rules.js?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7";
+import { scheduledServiceAt } from "./office-schedule.js?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7";
 
 const KEY = "simple-liturgy.first-open";
 const STEPS = 6;
@@ -158,7 +158,7 @@ export function offerFirstOpen({ page, storage, session, worker, onExit }) {
     progress.textContent = `Step ${step} of ${panels.length}`;
     panels.forEach((panel, index) => { panel.hidden = index !== step - 1; });
     back.hidden = step === 1;
-    next.textContent = step === panels.length ? "Begin prayer" : panels[step - 1].dataset.next || "Continue";
+    next.textContent = step === panels.length ? "Begin prayer" : "Continue";
     updateChoices();
     panels[step - 1].querySelector("h1").focus({ preventScroll: true });
     page.scrollTop = 0;

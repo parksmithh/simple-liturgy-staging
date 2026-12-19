@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <!--
+?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7
+?v=staging-0ed08d88444a81de3370f94f21d747e7750a3d9b
+?v=staging-2e8c90546111f838aab69da842a6bbc5ecaa6c20
 ?v=staging-25b133da495315002d5e59c20da99177ef49c56f
 ?v=staging-5ea9dfc50595fcfc76ee3e6a469a1f8a52d98ce3
 ?v=staging-5a7d4a6182e13780cb1aea9b07a776860a503d46
@@ -226,14 +229,14 @@
   <meta name="twitter:image" content="https://simpleliturgy.com/assets/og-simple-liturgy.png?v=3">
   <meta name="twitter:image:alt" content="Simplified Simple Liturgy reader showing Psalms, Old Testament, New Testament, and Gospel citations">
   <title>Simple Liturgy | BCP 1979 Daily Office Reader</title>
-  <link rel="manifest" href="./manifest.webmanifest?v=staging-25b133da495315002d5e59c20da99177ef49c56f">
-  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=staging-25b133da495315002d5e59c20da99177ef49c56f">
-  <link rel="icon" href="./icon.svg?v=staging-25b133da495315002d5e59c20da99177ef49c56f" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7">
+  <link rel="icon" href="./icon.svg?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7" type="image/svg+xml">
   <!-- Keep the preload scanner from downloading the app during a Kindle redirect. -->
   <template id="app-assets">
-    <link rel="stylesheet" blocking="render" href="./design-tokens.css?v=staging-25b133da495315002d5e59c20da99177ef49c56f">
-    <link rel="stylesheet" blocking="render" href="./app.css?v=staging-25b133da495315002d5e59c20da99177ef49c56f">
-    <link rel="modulepreload" href="./app.js?v=staging-25b133da495315002d5e59c20da99177ef49c56f">
+    <link rel="stylesheet" blocking="render" href="./design-tokens.css?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7">
+    <link rel="stylesheet" blocking="render" href="./app.css?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7">
+    <link rel="modulepreload" href="./app.js?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7">
   </template>
   <script>
     if (!useKindleReader) document.head.appendChild(document.getElementById("app-assets").content);
@@ -602,14 +605,14 @@
         <h1 tabindex="-1" aria-describedby="setup-progress">A rhythm for each day</h1>
         <p>Morning and Evening Prayer give the day a beginning and an ending. Simple Liturgy finds today’s Psalms and Bible readings for you.</p>
       </section>
-      <section class="setup-intro" data-next="Choose how to pray" hidden>
+      <section class="setup-intro" hidden>
         <svg viewBox="0 0 200 124" aria-hidden="true">
           <rect x="59" y="4" width="82" height="116" rx="7"/>
           <rect x="66" y="12" width="68" height="91" rx="2"/>
           <path class="setup-rays" d="M79 50h42m-34 0a13 13 0 0 1 26 0M100 23v6M80 30l5 5m35-5-5 5"/>
           <path d="M79 63h42m-42 10h42m-42 10h27m-10 28h8"/>
         </svg>
-        <h1 tabindex="-1" aria-describedby="setup-progress">Pray on your Kindle</h1>
+        <h1 class="kindle-title" tabindex="-1" aria-describedby="setup-progress">Distraction-free liturgy.</h1>
         <p>For a phone-free way to pray, open <strong>simpleliturgy.com</strong> in your Kindle’s web browser. Simple Liturgy works beautifully on an e-ink screen.</p>
       </section>
       <section hidden>
@@ -677,7 +680,7 @@
   </dialog>
 
   <script type="module">
-    if (!useKindleReader) import("./app.js?v=staging-25b133da495315002d5e59c20da99177ef49c56f");
+    if (!useKindleReader) import("./app.js?v=staging-6b908f9ffae281a85015287db3f3c0cbad5474d7");
   </script>
 </body>
 </html>
