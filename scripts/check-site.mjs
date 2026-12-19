@@ -151,6 +151,7 @@ function overviewSectionButtons(html) {
 function assertReaderControls(view, label) {
   const controls = controlModel(view);
   assert(controls.map(item => item.event).join() === "PREV_DAY,FOCUS,NEXT_DAY", `${label} day controls`);
+  assert(controls[1].label.startsWith("Begin "), `${label} play icon has a spoken action`);
   const first = { ...view, focus: view.focusOrder[0], focusPage: 0 };
   const focused = screenHtml(first);
   const pager = controlModel(first);
@@ -158,8 +159,21 @@ function assertReaderControls(view, label) {
   assert(!focused.includes("focus-toolbar") && !focused.includes("focus-continue-hint"), `${label} has only one pager`);
   assert(!focused.includes('<button class="reading focus') && !focused.includes('<button class="prayer-content'), `${label} prose allows selection`);
   assert(handle({ offset: 3, focus: first.focus }, pager[0].event, view).focus === null, `${label} back from first page`);
-  const contents = handle({ offset: 3, focus: first.focus, focusPage: 1 }, pager[1].event, view);
-  assert(contents.offset === 3 && !contents.focus && !contents.focusPage, `${label} returns to the chosen date`);
+  for (const [offset, todayRelation] of [[-1, "past"], [3, "future"]]) {
+    const outline = { ...view, todayRelation };
+    const center = controlModel(outline)[1];
+    assert(center.event === "TODAY" && center.label === "Today", `${label} offers Today on ${todayRelation} dates`);
+    const button = overviewSectionButtons(screenHtml(outline))[0];
+    const action = button.match(/data-event="([^"]+)"/)[1];
+    const focused = handle({ offset, focus: null }, action, { focusOrder: view.focusOrder, section: first.focus });
+    assert(focused.offset === offset && focused.focus === first.focus, `${label} enters focus on the chosen date`);
+    const back = controlModel({ ...outline, ...focused })[1];
+    assert(back.event === "OVERVIEW", `${label} offers the outline while focused`);
+    const contents = handle({ ...focused, focusPage: 1 }, back.event, view);
+    assert(contents.offset === offset && !contents.focus && !contents.focusPage, `${label} returns to the chosen date`);
+    const today = handle(contents, controlModel({ ...outline, ...contents })[1].event);
+    assert(today.offset === 0 && !today.focus && !today.focusPage, `${label} Today returns to today's outline`);
+  }
 }
 
 function assertOverviewStartsFocusAtBeginning(html, label) {
@@ -1535,6 +1549,8 @@ check("timed-office schedule helpers stay coherent", () => {
 });
 
 await checkAsync("reader accents follow the displayed office date and its feast", async () => {
+  const css = await readText("app.css");
+  assert(/\.feast-about-link\s*\{[^}]*\bcolor:\s*var\(--reader-accent\)/.test(css), "Wikipedia link follows the reader accent");
   const bundle = parseBundle(await readText("firmware/circuitpython/readings.active.jsonl"));
   const today = "2026-12-17";
   for (const [date, expected] of [

@@ -488,7 +488,7 @@ html:not(.settings-open), html:not(.settings-open) body {
 .timed-office-leader-cue { font-weight: var(--font-weight-regular); }
 .timed-office-closing-text { font-weight: var(--font-weight-regular); }
 .noonday-response { margin-top: 12px; font-size: var(--type-reader-noonday); font-weight: var(--font-weight-reader-content); line-height: 1.16; }
-.feast-about-link { position: relative; z-index: 4; align-self: flex-start; margin-top: 12px; color: var(--red); font-size: var(--type-reader-hint); font-weight: var(--font-weight-semibold); line-height: 1.2; text-underline-offset: .18em; }
+.feast-about-link { position: relative; z-index: 4; align-self: flex-start; margin-top: 12px; color: var(--reader-accent); font-size: var(--type-reader-hint); font-weight: var(--font-weight-semibold); line-height: 1.2; text-underline-offset: .18em; }
 .gloria-text { max-width: 32em; }
 .prayer-measure { position: absolute; visibility: hidden; height: auto; max-height: none; overflow: visible; pointer-events: none; }
 .continuation-ellipsis { display: inline-block !important; padding-right: .14em; font-kerning: none; letter-spacing: -.14em; white-space: nowrap; }
@@ -528,7 +528,10 @@ html:not(.settings-open), html:not(.settings-open) body {
   stroke-width: 2.2;
   fill: none;
 }
-.reader:not(.focus-mode) #center-control svg, .focus-mode #center-control span { display: none; }
+.navigation-controls .play-icon { fill: currentColor; stroke-linejoin: round; }
+#center-control:not([data-event="FOCUS"]) .play-icon,
+#center-control:not([data-event="TODAY"]) span,
+#center-control:not([data-event="OVERVIEW"]) .outline-icon { display: none; }
 
 .settings-card, .app-footer { color: var(--app-text); font-size: var(--type-footer); line-height: 1.55; }
 .settings-card, .install-guide, .faq-guide { border: 1px solid var(--line); border-radius: 0; background: color-mix(in srgb, var(--shell-raised) 78%, transparent); padding: clamp(16px, 4vw, 24px); }

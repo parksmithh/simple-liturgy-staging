@@ -2,8 +2,8 @@ import {
   OFFICE_DOCUMENT_SCHEMA,
   structuralPageAnchor,
   validateOfficeDocument,
-} from "./office-document.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0";
-import { christmasEveningPsalms, lessonCitation, psalmChoices } from "./lectionary.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0";
+} from "./office-document.js?v=staging-b879c0f1a4cb7535330d0d1f280b25f6386da4ae";
+import { christmasEveningPsalms, lessonCitation, psalmChoices } from "./lectionary.js?v=staging-b879c0f1a4cb7535330d0d1f280b25f6386da4ae";
 
 const OFFICE_SOURCE = Object.freeze({
   morning: {

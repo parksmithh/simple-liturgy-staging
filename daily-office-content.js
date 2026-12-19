@@ -1,5 +1,5 @@
-import { selectAppointedPsalms } from "./daily-office.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0";
-import { prioritizedDates } from "./reading-pack-loader.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0";
+import { selectAppointedPsalms } from "./daily-office.js?v=staging-b879c0f1a4cb7535330d0d1f280b25f6386da4ae";
+import { prioritizedDates } from "./reading-pack-loader.js?v=staging-b879c0f1a4cb7535330d0d1f280b25f6386da4ae";
 
 const DEFAULT_CONTENT_URLS = Object.freeze({
   riteTwo: "data/daily-office/rite-two.json",

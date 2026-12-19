@@ -1,19 +1,19 @@
-import { pageTurn, swipeDirection } from "./reader-rules.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0";
+import { pageTurn, swipeDirection } from "./reader-rules.js?v=staging-b879c0f1a4cb7535330d0d1f280b25f6386da4ae";
 import {
   DAILY_FOCUS_ORDER, GLORIA_TEXT, LORDS_PRAYER_HEADING, LORDS_PRAYER_TEXT,
   PSALM_OFFICE_LABELS, READING_LABELS, isScriptureLesson, normalizedCitation, officeSections,
   prayerHeading, scriptureKeyForNormalizedCitation, simpleSections,
-} from "./reader-sections.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0";
+} from "./reader-sections.js?v=staging-b879c0f1a4cb7535330d0d1f280b25f6386da4ae";
 export { DAILY_FOCUS_ORDER, GLORIA_TEXT, LORDS_PRAYER_HEADING, LORDS_PRAYER_TEXT };
-import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0";
-import { isFullOfficeService } from "./full-office-lifecycle.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0";
-import { EVE_PSALMS } from "./eve-psalms.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0";
-import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0";
+import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-b879c0f1a4cb7535330d0d1f280b25f6386da4ae";
+import { isFullOfficeService } from "./full-office-lifecycle.js?v=staging-b879c0f1a4cb7535330d0d1f280b25f6386da4ae";
+import { EVE_PSALMS } from "./eve-psalms.js?v=staging-b879c0f1a4cb7535330d0d1f280b25f6386da4ae";
+import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-b879c0f1a4cb7535330d0d1f280b25f6386da4ae";
 import {
   adaptLegacyTimedOffice,
   officeDocumentToViewSections,
-} from "./office-document.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0";
-import { scripturePageBodyText, scripturePageShowsCitation, VERSE_CONTINUATION } from "./scripture-reading.js?v=staging-70a7ceff1bcbe2ccd63a50e067a4865bf3003ad0";
+} from "./office-document.js?v=staging-b879c0f1a4cb7535330d0d1f280b25f6386da4ae";
+import { scripturePageBodyText, scripturePageShowsCitation, VERSE_CONTINUATION } from "./scripture-reading.js?v=staging-b879c0f1a4cb7535330d0d1f280b25f6386da4ae";
 
 export function parseBundle(text) {
   const readings = new Map();
@@ -389,14 +389,21 @@ export function controlModel(view) {
     const first = view.focus === view.focusOrder[0] && !view.focusPage;
     return [
       { event: "PREV_READING", label: first ? "Return to overview" : "Previous page or reading" },
-      { event: "OVERVIEW", label: "Return to contents" },
+      { event: "OVERVIEW", label: "Return to outline" },
       { event: "NEXT_READING", label: "Next page or reading" },
     ];
   }
-  const begin = { morning: "Begin Morning Prayer", evening: "Begin Evening Prayer" }[view.service];
+  const begin = {
+    morning: "Begin Morning Prayer",
+    evening: "Begin Evening Prayer",
+    noonday: "Begin Noonday Prayer",
+    compline: "Begin Compline",
+  }[view.service] || "Begin Simple Prayer";
   return [
     { event: "PREV_DAY", label: "Previous day" },
-    { event: "FOCUS", label: begin || "Tap to focus" },
+    view.todayRelation === "today"
+      ? { event: "FOCUS", label: begin }
+      : { event: "TODAY", label: "Today" },
     { event: "NEXT_DAY", label: "Next day" },
   ];
 }
