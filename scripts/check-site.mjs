@@ -59,6 +59,7 @@ const REQUIRED_HTML_IDS = [
   "scripture-settings-title",
 ];
 
+const SHARE_IMAGE = "/assets/og-daily-prayer.jpg";
 const SMOKE_PATHS = [
   "/",
   "/index.html",
@@ -77,7 +78,7 @@ const SMOKE_PATHS = [
   "/apple-touch-icon.png",
   "/icon-192.png",
   "/icon-512.png",
-  "/assets/og-simple-liturgy.png",
+  SHARE_IMAGE,
   "/firmware/circuitpython/readings.active.jsonl",
   "/firmware/circuitpython/readings.active.idx",
   "/data/collects/collects.json",
@@ -99,6 +100,7 @@ const MIME = {
   ".html": "text/html; charset=utf-8",
   ".idx": "application/octet-stream",
   ".js": "text/javascript; charset=utf-8",
+  ".jpg": "image/jpeg",
   ".json": "application/json; charset=utf-8",
   ".jsonl": "application/jsonl; charset=utf-8",
   ".md": "text/markdown; charset=utf-8",
@@ -379,6 +381,22 @@ const versionedTextFiles = [
 
 await checkAsync("first open and worker handoff", () => import("./check-first-open.mjs"));
 
+check("link previews match the reader title, description and artwork", () => {
+  const meta = Object.fromEntries(Array.from(
+    indexHtml.matchAll(/<meta (?:property|name)="([^"]+)" content="([^"]+)"/g),
+    match => [match[1], match[2]],
+  ));
+  const title = indexHtml.match(/<title>([^<]+)<\/title>/)?.[1];
+  for (const prefix of ["og", "twitter"]) {
+    assert(title && meta[`${prefix}:title`] === title, `${prefix} title differs from page title`);
+    assert(meta.description && meta[`${prefix}:description`] === meta.description, `${prefix} description differs from page description`);
+  }
+  assert(meta["og:image:alt"] && meta["og:image:alt"] === meta["twitter:image:alt"], "image alt text must match");
+  assert(meta["og:image"] === `https://simpleliturgy.com${SHARE_IMAGE}`, "use the published preview image");
+  assert(meta["og:image"] === meta["twitter:image"], "use the same absolute image URL");
+  assert(MIME[extname(SHARE_IMAGE)] === meta["og:image:type"], "preview image type must match the file");
+});
+
 check("production channel is locked", () => {
   assert(APP_CHANNEL === "production", `APP_CHANNEL must be production, got ${APP_CHANNEL}`);
   assert(/^\d+\.\d+\.\d+$/.test(APP_VERSION), `APP_VERSION must be semver, got ${APP_VERSION}`);
@@ -526,6 +544,9 @@ await checkAsync("staging copy is rewritten only at deploy time", async () => {
       assert(html.includes(`?v=${id}`), `${name} cache-busts with the staging id`);
     }
     const stagedIndex = await readFile(join(temp, "index.html"), "utf8");
+    for (const tag of ["og:image", "twitter:image"]) {
+      assert(stagedIndex.includes(`"${tag}" content="https://parksmithh.github.io/simple-liturgy-staging${SHARE_IMAGE}"`), `${tag} uses staged artwork`);
+    }
     assert(stagedIndex.includes(`?v=staging-${prior}`), "an already-installed worker recognizes this document");
     assert(!stagedIndex.includes("service-worker.js?v="), "the page does not point at a new worker URL");
     const manifest = await readFile(join(temp, "manifest.webmanifest"), "utf8");

@@ -339,6 +339,8 @@ export async function prepareStagingTree(root, { commit, priorCommits } = {}) {
       text = text.replace(charset, `${charset}\n  <meta name="robots" content="noindex, nofollow">`);
     }
     if (rel === "index.html") {
+      // New artwork is available on staging before the production tag exists.
+      text = text.replaceAll('content="https://simpleliturgy.com/assets/', 'content="https://parksmithh.github.io/simple-liturgy-staging/assets/');
       text = replaceOnce(
         text,
         'name="apple-mobile-web-app-title" content="Simple Liturgy"',
