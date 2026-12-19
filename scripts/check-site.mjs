@@ -458,7 +458,7 @@ await checkAsync("staging copy is rewritten only at deploy time", async () => {
     const stored = new Map();
     const listeners = {};
     const context = {
-      URL,
+      URL, Request,
       self: { registration: { scope }, location: new URL(scope), addEventListener(type, fn) { listeners[type] = fn; } },
       caches: { open: async () => ({ put: (key, response) => stored.set(key, response) }) },
       fetch(input, options) {
@@ -796,11 +796,38 @@ check("Kindle opens the light reader before the app starts", () => {
   assert(/<noscript>[\s\S]*?\.\/kindle\//.test(indexHtml), "script-free Kindle entry");
 });
 
+await checkAsync("a production upgrade fetches fresh entry pages before taking control", async () => {
+  const scope = "https://example.org/site/";
+  const pages = new Set(["", "index.html", "privacy.html", "terms.html"].map(path => new URL(path, scope).href));
+  const listeners = {};
+  let activated = false;
+  runInNewContext(workerSource, {
+    URL, Request,
+    self: {
+      registration: { scope }, location: new URL(scope),
+      addEventListener(type, listener) { listeners[type] = listener; },
+      skipWaiting() { activated = true; },
+    },
+    caches: { open: async () => ({
+      addAll(requests) {
+        assert(!activated, "cache the shell before activation");
+        for (const request of requests) {
+          if (request.cache === "reload") pages.delete(request.url);
+        }
+      },
+    }) },
+  });
+  let installation;
+  listeners.install({ waitUntil(promise) { installation = promise; } });
+  await installation;
+  assert(!pages.size && activated, "reload all HTML entry points and activate the new worker");
+});
+
 await checkAsync("installed app leaves Kindle pages to the browser", async () => {
   const scope = "https://example.org/site/";
   const listeners = {};
   runInNewContext(workerSource, {
-    URL,
+    URL, Request,
     self: {
       registration: { scope }, location: new URL(scope),
       addEventListener(type, listener) { listeners[type] = listener; },
@@ -950,6 +977,7 @@ await checkAsync("Kindle serves one self-contained day and a script-free calenda
       assert(!full.includes(service === "morning" ? "Zechariah 3:1-10" : "2 Peter 2:1-10a"), "one office only");
     }
     const christmasEve = await read("2026-12-24.html");
+    assert(christmasEve.includes('<span class="feast">Christmas Eve</span>'), "Kindle labels Christmas Eve");
     assert(christmasEve.includes('href="#evening"') && christmasEve.includes("89:1-29"), "Simple includes Christmas Eve Psalms");
     assert(!(await read("2026-12-21.morning.html")).includes("John 14:1-7")
       && (await read("2026-12-21.evening.html")).includes("John 14:1-7"), "St. Thomas evening Gospel stays in Evening");
@@ -1493,6 +1521,20 @@ await checkAsync("reading pack, index, and collects can load today", async () =>
 
   const feasts = upcomingFeastDays(bundle, today);
   assert(Array.isArray(feasts) && feasts.length > 0, "upcoming feast list is empty");
+});
+
+await checkAsync("Christmas Eve appears in the calendar and reader without replacing Advent IV", async () => {
+  const bundle = parseBundle(await readText("firmware/circuitpython/readings.active.jsonl"));
+  const collects = parseCollects(await readText("data/collects/collects.json"));
+  const feasts = upcomingFeastDays(bundle, "2026-12-23");
+  for (const date of ["2026-12-24", "2028-12-24"]) {
+    assert(feasts.find(day => day.date === date)?.title === "Christmas Eve", `calendar label for ${date}`);
+    const view = model(bundle, stateForDate("2026-12-23", date), "2026-12-23", collects);
+    assert(screenHtml(view).includes('class="feast-banner">Christmas Eve</span>'), `reader label for ${date}`);
+    assert(liturgicalColor(view) === "gold", "Christmas Eve keeps its accent");
+    if (date === "2028-12-24") assert(view.prayer.title === "Fourth Sunday of Advent", "retain the Advent IV collect");
+  }
+  assert(feasts.find(day => day.date === "2026-12-25")?.title === "Christmas Day", "Christmas Day stays distinct");
 });
 
 await checkAsync("traditional Daily Office composes for today", async () => {
@@ -2309,7 +2351,7 @@ await checkAsync("a Scripture retry replaces a damaged offline copy", async () =
   let saved = new Response("truncated");
   let downloads = 0;
   runInNewContext(workerSource, {
-    URL,
+    URL, Request,
     self: {
       registration: { scope }, location: new URL(scope),
       addEventListener(type, listener) { listeners[type] = listener; },

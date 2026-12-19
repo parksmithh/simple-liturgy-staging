@@ -1,19 +1,19 @@
-import { pageTurn, swipeDirection } from "./reader-rules.js?v=staging-b879c0f1a4cb7535330d0d1f280b25f6386da4ae";
+import { pageTurn, swipeDirection } from "./reader-rules.js?v=staging-77663452c4c0d54f8bf9a563a4e3abad63a0e1fd";
 import {
   DAILY_FOCUS_ORDER, GLORIA_TEXT, LORDS_PRAYER_HEADING, LORDS_PRAYER_TEXT,
   PSALM_OFFICE_LABELS, READING_LABELS, isScriptureLesson, normalizedCitation, officeSections,
   prayerHeading, scriptureKeyForNormalizedCitation, simpleSections,
-} from "./reader-sections.js?v=staging-b879c0f1a4cb7535330d0d1f280b25f6386da4ae";
+} from "./reader-sections.js?v=staging-77663452c4c0d54f8bf9a563a4e3abad63a0e1fd";
 export { DAILY_FOCUS_ORDER, GLORIA_TEXT, LORDS_PRAYER_HEADING, LORDS_PRAYER_TEXT };
-import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-b879c0f1a4cb7535330d0d1f280b25f6386da4ae";
-import { isFullOfficeService } from "./full-office-lifecycle.js?v=staging-b879c0f1a4cb7535330d0d1f280b25f6386da4ae";
-import { EVE_PSALMS } from "./eve-psalms.js?v=staging-b879c0f1a4cb7535330d0d1f280b25f6386da4ae";
-import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-b879c0f1a4cb7535330d0d1f280b25f6386da4ae";
+import { wikipediaUrlForFeast } from "./feast-wikipedia.js?v=staging-77663452c4c0d54f8bf9a563a4e3abad63a0e1fd";
+import { isFullOfficeService } from "./full-office-lifecycle.js?v=staging-77663452c4c0d54f8bf9a563a4e3abad63a0e1fd";
+import { EVE_PSALMS } from "./eve-psalms.js?v=staging-77663452c4c0d54f8bf9a563a4e3abad63a0e1fd";
+import { christmasEveningPsalms, lessonCitation, psalmCitation } from "./lectionary.js?v=staging-77663452c4c0d54f8bf9a563a4e3abad63a0e1fd";
 import {
   adaptLegacyTimedOffice,
   officeDocumentToViewSections,
-} from "./office-document.js?v=staging-b879c0f1a4cb7535330d0d1f280b25f6386da4ae";
-import { scripturePageBodyText, scripturePageShowsCitation, VERSE_CONTINUATION } from "./scripture-reading.js?v=staging-b879c0f1a4cb7535330d0d1f280b25f6386da4ae";
+} from "./office-document.js?v=staging-77663452c4c0d54f8bf9a563a4e3abad63a0e1fd";
+import { scripturePageBodyText, scripturePageShowsCitation, VERSE_CONTINUATION } from "./scripture-reading.js?v=staging-77663452c4c0d54f8bf9a563a4e3abad63a0e1fd";
 
 export function parseBundle(text) {
   const readings = new Map();
@@ -509,6 +509,16 @@ export function liturgicalSeason(label) {
   return label;
 }
 
+// Christmas Eve can coincide with Advent IV. Keep the day's appointments
+// and collect independent of the name shown in the calendar and reader.
+function christmasEveTitle(date) {
+  return date.endsWith("-12-24") ? "Christmas Eve" : null;
+}
+
+export function readerBanner(day) {
+  return day.feast || christmasEveTitle(day.date);
+}
+
 function seasonalTitleForDay(day) {
   const weekday = new Date(`${day.date}T12:00:00Z`).getUTCDay();
   if (day.label === "Ash Wednesday and Following" && weekday === 3) return "Ash Wednesday";
@@ -520,7 +530,7 @@ function seasonalTitleForDay(day) {
   if (day.label === "The Day of Pentecost" && weekday === 0) return "Day of Pentecost";
   if (day.label === "Trinity Sunday" && weekday === 0) return "Trinity Sunday";
   if (day.label === "Week of 1 Advent" && weekday === 0) return "First Sunday of Advent";
-  return null;
+  return christmasEveTitle(day.date);
 }
 
 export function upcomingFeastDays(bundle, today) {
@@ -1259,7 +1269,8 @@ function readerLeadHtml(view, serviceLabel, occasionType) {
   const weekday = new Intl.DateTimeFormat("en-US", { weekday: "short", timeZone: "UTC" }).format(date);
   const mediumDate = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }).format(date);
   const occasionTypeAttribute = occasionType ? ` data-occasion-type="${occasionType}"` : "";
-  const feastBanner = view.feast ? `<span class="feast-banner"${occasionTypeAttribute}>${escapeHtml(view.feast)}</span>` : "";
+  const banner = readerBanner(view);
+  const feastBanner = banner ? `<span class="feast-banner"${occasionTypeAttribute}>${escapeHtml(banner)}</span>` : "";
   const previewRelation = view.todayRelation === "today"
     ? view.complinePreviewRelation || view.noondayPreviewRelation
     : null;

@@ -6,7 +6,7 @@ import { basename, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import {
   createState, escapeHtml,
-  model, parseBundle, parseCollects, psalmOfficeIcon, usesNumberedVerseLayout,
+  model, parseBundle, parseCollects, psalmOfficeIcon, readerBanner, usesNumberedVerseLayout,
 } from "../bookmark-engine.js";
 import { officeSections, prayerHeading, simpleSections, PSALM_OFFICE_LABELS } from "../reader-sections.js";
 import { timedOffices } from "../reader-rules.js";
@@ -180,7 +180,8 @@ function kindleSections(view) {
 function dailyPrayer(view, simple, readPassage, icon, settings, kjv, document) {
   const service = document?.service;
   const timed = timedOffices[service];
-  const { date, feast, label, year, prayer, psalms } = view;
+  const { date, label, year, prayer, psalms } = view;
+  const feast = readerBanner(view);
   const title = dateFormat.format(new Date(date));
   const prayerText = value => `<div class="text prayer"><p>${escapeHtml(value).replaceAll("\n", "<br>")}</p></div>`;
   const isPsalm = key => key === "morning" || key === "evening";
