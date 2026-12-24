@@ -30,11 +30,11 @@ for (const prior of [null, "legacy", "active-abandoned", "unknown"]) {
   if (prior) storage.setItem(marker, prior);
   storage.setItem("simple-liturgy.prayer-format", "full");
   storage.setItem("simple-liturgy.scripture", "kjv");
-  storage.setItem("simple-liturgy.psalm-display", "by-time-of-day");
+  storage.setItem("simple-liturgy.psalm-display", "together");
   storage.setItem("simple-liturgy.noonday-enabled", "true");
   storage.setItem("simple-liturgy.compline-enabled", "false");
   const visit = start({ controlled: true });
-  assert.deepEqual(visit.draft, { step: 1, format: "full", scripture: "kjv", psalms: "by-time-of-day", noondayEnabled: true, complineEnabled: false });
+  assert.deepEqual(visit.draft, { step: 1, format: "full", scripture: "kjv", noondayEnabled: true, complineEnabled: false });
   visit.draft.scripture = "web";
   visit.draft.step = 6;
   visit.save(true);
@@ -59,7 +59,7 @@ for (const prior of ["completed", "skipped"]) {
   assert(!start({ storage: { getItem: fail } }).draft);
   assert(!start({ storage: { getItem: () => null, setItem: fail } }).draft);
   assert(!start({ show: fail }).draft);
-  assert.deepEqual(start().draft, { step: 1, format: "simple", scripture: "off", psalms: "together", noondayEnabled: false, complineEnabled: false });
+  assert.deepEqual(start().draft, { step: 1, format: "simple", scripture: "off", noondayEnabled: false, complineEnabled: false });
   assert.equal(start().draft.step, 1, "leaving without a decision restarts setup");
   assert(!start().legacy);
 }

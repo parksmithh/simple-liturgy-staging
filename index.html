@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <!--
+?v=staging-890f3397dbb4d593ec5a25b76562b34de84a217c
+?v=staging-d429f63294909e2c7e0b2c1f98378dd991ac80fa
 ?v=staging-0fa568b6f187be0bdb1c065ba4f5619e3c64c3df
 ?v=staging-cb105340347877e8bdd9c1f78d65ed403c5ce150
 ?v=staging-5de29d8ad3e95599e0d3984d351b7b05757b6a10
@@ -256,14 +258,14 @@
   <meta name="twitter:image" content="https://parksmithh.github.io/simple-liturgy-staging/assets/og-daily-prayer.jpg">
   <meta name="twitter:image:alt" content="Simple Liturgy above a woodcut of a country chapel and a red sun rising over the hills.">
   <title>Simple Liturgy — Morning and Evening Prayer</title>
-  <link rel="manifest" href="./manifest.webmanifest?v=staging-0fa568b6f187be0bdb1c065ba4f5619e3c64c3df">
-  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=staging-0fa568b6f187be0bdb1c065ba4f5619e3c64c3df">
-  <link rel="icon" href="./icon.svg?v=staging-0fa568b6f187be0bdb1c065ba4f5619e3c64c3df" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest?v=staging-890f3397dbb4d593ec5a25b76562b34de84a217c">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=staging-890f3397dbb4d593ec5a25b76562b34de84a217c">
+  <link rel="icon" href="./icon.svg?v=staging-890f3397dbb4d593ec5a25b76562b34de84a217c" type="image/svg+xml">
   <!-- Keep the preload scanner from downloading the app during a Kindle redirect. -->
   <template id="app-assets">
-    <link rel="stylesheet" blocking="render" href="./design-tokens.css?v=staging-0fa568b6f187be0bdb1c065ba4f5619e3c64c3df">
-    <link rel="stylesheet" blocking="render" href="./app.css?v=staging-0fa568b6f187be0bdb1c065ba4f5619e3c64c3df">
-    <link rel="modulepreload" href="./app.js?v=staging-0fa568b6f187be0bdb1c065ba4f5619e3c64c3df">
+    <link rel="stylesheet" blocking="render" href="./design-tokens.css?v=staging-890f3397dbb4d593ec5a25b76562b34de84a217c">
+    <link rel="stylesheet" blocking="render" href="./app.css?v=staging-890f3397dbb4d593ec5a25b76562b34de84a217c">
+    <link rel="modulepreload" href="./app.js?v=staging-890f3397dbb4d593ec5a25b76562b34de84a217c">
   </template>
   <script>
     if (!useKindleReader) document.head.appendChild(document.getElementById("app-assets").content);
@@ -385,8 +387,8 @@
       <h2 id="psalm-settings-title">Simple Liturgy Psalms</h2>
       <fieldset class="settings-options psalm-options">
         <legend>Psalm display</legend>
-        <label><input type="radio" name="psalm-display" value="together" checked> <span>Together</span></label>
-        <label><input type="radio" name="psalm-display" value="by-time-of-day"> <span>By time of day</span></label>
+        <label><input type="radio" name="psalm-display" value="together"> <span>Together</span></label>
+        <label><input type="radio" name="psalm-display" value="by-time-of-day" checked> <span>By time of day</span></label>
       </fieldset>
       <p class="settings-note">Applies to Simple format overview grouping. Midnight to noon shows Morning Psalms; noon to midnight shows Evening Psalms. When WEB or KJV is selected, overview can stay Together while Psalm body text still follows time of day.</p>
     </section>
@@ -660,12 +662,6 @@
           <label><input type="radio" name="setup-format" value="simple"><span>Simple Prayer<small>Short prayers and the day’s readings.</small></span></label>
           <label><input type="radio" name="setup-format" value="full"><span>Traditional Prayer<small>The fuller Morning or Evening Prayer service from Rite II.</small></span></label>
         </fieldset>
-        <fieldset class="setup-psalms">
-          <legend>Psalms in the overview</legend>
-          <label><input type="radio" name="setup-psalms" value="together"><span>Together</span></label>
-          <label><input type="radio" name="setup-psalms" value="by-time-of-day"><span>By time of day</span></label>
-          <small>Show both sets of references or just the current one. Psalm text always follows the time of day.</small>
-        </fieldset>
       </section>
       <section hidden>
         <h1 tabindex="-1" aria-describedby="setup-progress">How would you like to read Scripture?</h1>
@@ -719,7 +715,7 @@
   </dialog>
 
   <script type="module">
-    if (!useKindleReader) import("./app.js?v=staging-0fa568b6f187be0bdb1c065ba4f5619e3c64c3df");
+    if (!useKindleReader) import("./app.js?v=staging-890f3397dbb4d593ec5a25b76562b34de84a217c");
   </script>
 </body>
 </html>

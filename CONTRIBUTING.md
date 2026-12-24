@@ -39,7 +39,7 @@ Run `node scripts/check-site.mjs` after a data refresh. It checks both editions,
 
 ### First open
 
-Use a fresh browser profile for each first visit. Check that setup fills the viewport, the reader stays hidden and the progress bar advances. Read all three introductions, including the Kindle browser tip, then choose Simple Prayer, Together and KJV. Confirm both Psalm references appear and that the Psalm text follows local time. Repeat with Traditional Prayer and WEB. Lessons should use WEB and Psalms should keep the prayer book text. Check that each choice is editable in Settings.
+Use a fresh browser profile for each first visit. Check that setup fills the viewport, the reader stays hidden and the progress bar advances. After the three introductions, check that the prayer format screen offers only Simple Prayer and Traditional Prayer. Choose Simple Prayer and KJV. Confirm that the overview shows Morning Psalms before noon and Evening Psalms from noon. Switch Psalm display to Together in Settings. Both references should appear and the Psalm text should still follow local time. Repeat with Traditional Prayer and WEB. Lessons should use WEB and Psalms should keep the prayer book text.
 
 Try Back, Skip and Escape after making changes. Reopen with the same site data and confirm the defaults remain and setup stays closed. At 9 p.m., enable Compline and check the summary and the service that opens. Repeat with it off and check that no second invitation appears. Test keyboard navigation and large text in landscape.
 

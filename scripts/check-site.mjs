@@ -363,6 +363,7 @@ const {
 } = await import("../scripture-reading.js");
 const { initializeScripturePreference, setScriptureMode } = await import("../scripture-preference.js");
 const { initializePrayerFormatPreference, setPrayerFormat } = await import("../prayer-format-preference.js");
+const { initializePsalmPreference, setPsalmDisplayMode } = await import("../psalm-preference.js");
 
 const indexHtml = await readText("index.html");
 const privacyHtml = await readText("privacy.html");
@@ -1287,17 +1288,21 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
     input.checked = true;
     input.onchange();
   }
-  assert(document.documentElement.className === "dark together off serif", "restore the theme and default to serif and citations");
+  assert(document.documentElement.className === "dark by-time-of-day off serif" && links[2].style.display === "none",
+    "restore the theme and default to serif, citations and the current Psalm appointment");
   assert(!styles.length, "opening the reader does not fetch the settings stylesheet");
   elements.menu.onclick();
   assert(styles.length === 1 && styles[0].href === "settings.min.css?v=" + APP_VERSION, "open the matching menu stylesheet on demand");
   choose("monospace");
+  choose("together");
   assert(document.documentElement.className.includes("monospace") && saved.get("simple-liturgy.reading-font") === "monospace",
     "Kindle uses the web reading font preference");
   elements["preview-simple-evening"].onclick();
   assert(elements.office.innerHTML.includes("Evening") && !requests.length, "preview Evening from the same Simple document");
   elements.overview.resume.onclick();
   assert(elements.office.innerHTML.includes("Morning"), "resume the current appointment");
+  assert(links[2].style.display === "" && saved.get("simple-liturgy.psalm-display") === "together",
+    "Together in Settings restores both Psalm appointments");
   links[2].onclick();
   assert(elements.opening.className.includes("current"), "tapping a citation starts the opening prayer");
   const footer = children.find(node => node.id === "turns");
@@ -1913,7 +1918,8 @@ check("first open offers independent Settings choices in the offline reader", ()
   assert(setup, "first open is a separate page, hidden until a first visit");
   assert(setup.match(/<section\b/g)?.length === 6, "three introductions and three settings screens");
   assert(setup.includes("Kindle’s web browser") && setup.includes("phone-free") && setup.includes("e-ink"), "describe the Kindle option");
-  const groups = { format: "prayer-format", scripture: "scripture-mode", psalms: "psalm-display" };
+  assert(!setup.includes("setup-psalms"), "Psalm display belongs in Settings only");
+  const groups = { format: "prayer-format", scripture: "scripture-mode" };
   const values = name => [...indexHtml.matchAll(new RegExp(`name="${name}" value="([^"]+)"`, "g"))].map(match => match[1]);
   for (const [name, setting] of Object.entries(groups)) {
     const choices = values("setup-" + name);
@@ -1923,6 +1929,23 @@ check("first open offers independent Settings choices in the offline reader", ()
     assert(name.startsWith("setup-"), "setup must not join a Settings radio group");
   }
   assert(workerSource.includes(`./first-open.js?v=${APP_VERSION}`), "setup is in the cached shell");
+});
+
+check("Psalm display defaults to the current office and remembers Together in Settings", () => {
+  const key = "simple-liturgy.psalm-display";
+  const memory = new Map();
+  const storage = { getItem: name => memory.get(name) ?? null, setItem: (name, value) => memory.set(name, value) };
+  const controls = [...indexHtml.matchAll(/name="psalm-display" value="([^"]+)"( checked)?/g)]
+    .map(([, value, checked]) => ({ value, checked: Boolean(checked) }));
+  const selected = () => controls.filter(control => control.checked).map(control => control.value).join();
+  assert(selected() === "by-time-of-day", "Settings starts with By time of day");
+  for (const saved of [null, "obsolete", "together", "by-time-of-day"]) {
+    memory.set(key, saved);
+    const mode = initializePsalmPreference({ controls, storage });
+    assert(mode === (saved === "together" ? saved : "by-time-of-day") && selected() === mode, "restore Psalm grouping");
+  }
+  setPsalmDisplayMode({ controls, storage }, "together");
+  assert(memory.get(key) === "together" && selected() === "together", "Together remains editable");
 });
 
 check("scripture settings default Off and auto-fit", () => {

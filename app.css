@@ -948,5 +948,4 @@ dialog button { width: 100%; border: 1px solid var(--dialog-border); border-radi
 }
 #first-open input { flex: none; width: 1.125rem; height: 1.125rem; margin: 0; accent-color: var(--red); }
 #first-open small { display: block; font: 1rem/1.35 var(--font-family-display); color: var(--eyebrow); }
-#first-open .setup-psalms small { margin-top: .625rem; }
 #first-open [data-summary] { margin: 1rem 0 .5rem; border-left: 3px solid var(--red); padding-left: .875rem; }

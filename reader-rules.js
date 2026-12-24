@@ -4,7 +4,7 @@ export var preferences = {
   "reading-font": { key: "simple-liturgy.reading-font", choices: ["serif", "sans-serif", "monospace"] },
   "prayer-format": { key: "simple-liturgy.prayer-format", choices: ["simple", "full"] },
   "scripture-mode": { key: "simple-liturgy.scripture", choices: ["off", "web", "kjv"] },
-  "psalm-display": { key: "simple-liturgy.psalm-display", choices: ["together", "by-time-of-day"] }
+  "psalm-display": { key: "simple-liturgy.psalm-display", choices: ["by-time-of-day", "together"] }
 };
 
 export function preference(name, value) {

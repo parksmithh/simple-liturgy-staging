@@ -1,5 +1,5 @@
-import { preference, preferences, timedOffices } from "./reader-rules.js?v=staging-0fa568b6f187be0bdb1c065ba4f5619e3c64c3df";
-import { scheduledServiceAt } from "./office-schedule.js?v=staging-0fa568b6f187be0bdb1c065ba4f5619e3c64c3df";
+import { preference, preferences, timedOffices } from "./reader-rules.js?v=staging-890f3397dbb4d593ec5a25b76562b34de84a217c";
+import { scheduledServiceAt } from "./office-schedule.js?v=staging-890f3397dbb4d593ec5a25b76562b34de84a217c";
 
 const KEY = "simple-liturgy.first-open";
 const STEPS = 6;
@@ -9,7 +9,6 @@ function savedChoices(storage) {
   return {
     format: choice("prayer-format"),
     scripture: choice("scripture-mode"),
-    psalms: choice("psalm-display"),
     noondayEnabled: storage?.getItem(timedOffices.noonday.key) === "true",
     complineEnabled: storage?.getItem(timedOffices.compline.key) === "true",
   };
@@ -23,7 +22,6 @@ function validDraft(draft) {
   return Number.isInteger(draft?.step) && draft.step >= 1 && draft.step <= STEPS
     && preferences["prayer-format"].choices.includes(draft.format)
     && preferences["scripture-mode"].choices.includes(draft.scripture)
-    && preferences["psalm-display"].choices.includes(draft.psalms)
     && typeof draft.noondayEnabled === "boolean" && typeof draft.complineEnabled === "boolean";
 }
 
@@ -144,7 +142,6 @@ export function offerFirstOpen({ page, storage, session, worker, onExit }) {
 
   function updateChoices() {
     const simple = draft.format === "simple";
-    page.querySelector(".setup-psalms").hidden = !simple;
     page.querySelector("[data-scripture-note]").textContent = simple
       ? "In Simple Prayer, this choice applies to Bible readings and Psalms."
       : "In Traditional Prayer, this choice applies to Bible readings. The Psalms come from the prayer book.";
