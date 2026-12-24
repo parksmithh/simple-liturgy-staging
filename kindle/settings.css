@@ -43,3 +43,10 @@
 .font-options [value="serif"] + span { font-family: Bookerly, Georgia, serif; }
 .font-options [value="sans-serif"] + span { font-family: sans-serif; }
 .font-options [value="monospace"] + span { font-family: monospace; }
+
+#notice { margin: .65em 0 1em; }
+.zones button {
+  display: block; width: 100%; text-align: left; min-height: 46px; padding: 12px 8px; border-bottom: 1px solid;
+}
+.zones span { float: right; }
+.zones [aria-pressed=true] { font-weight: bold; border-left: 4px solid; }

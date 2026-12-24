@@ -1,3 +1,4 @@
+import { prayerClock, savedZone } from "./clock.js";
 import { preferences as options, preference, commonOffice, cutoffHour, timedOffices, inOfficeHours, scriptureStatus, unavailableNote, pageTurn, swipeDirection, holdDelay, moved } from "../reader-rules.js";
 
 // Keep the bookmark on /kindle/. Everything linked from here also works
@@ -23,17 +24,16 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
   if (document.documentElement) document.documentElement.className = darkMode(saved("theme")) ? "dark" : "light";
   if (/[?&]calendar(?:=|&|$)/.test(location.search)) return;
 
-  function two(n) {
-    return n < 10 ? "0" + n : String(n);
-  }
+  var zone = savedZone();
 
   function localDay() {
-    var now = new Date();
-    return now.getFullYear() + "-" + two(now.getMonth() + 1) + "-" + two(now.getDate());
+    var date = prayerClock(zone).wall;
+    function two(n) { return n < 10 ? "0" + n : String(n); }
+    return date.getUTCFullYear() + "-" + two(date.getUTCMonth() + 1) + "-" + two(date.getUTCDate());
   }
 
   function scheduledOffice() {
-    var now = new Date();
+    var now = prayerClock(zone);
     for (var name in timedOffices) {
       if (prefs[name] && inOfficeHours(now, timedOffices[name])) return name;
     }
@@ -46,7 +46,7 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
   }
 
   function nextBoundary(preview) {
-    var now = new Date();
+    var now = prayerClock(zone);
     var next = 24;
     function consider(hour) {
       if (hour > now.getHours() && hour < next) next = hour;
@@ -55,7 +55,7 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
       consider(timedOffices.noonday.start);
       consider(timedOffices.noonday.end);
       consider(timedOffices.compline.start);
-      return now.setHours(next, 0, 0, 0);
+      return now.atHour(next);
     }
     if (!preview) consider(cutoffHour(prefs["prayer-format"] === "full"));
     for (var name in timedOffices) {
@@ -67,7 +67,7 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
         consider(name === "noonday" ? 12 : office.start);
       }
     }
-    return now.setHours(next, 0, 0, 0);
+    return now.atHour(next);
   }
 
   function scheduleRefresh(boundary) {
@@ -97,7 +97,7 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
   });
 
   function checkDay() {
-    if (reader && localDay() !== today) location.replace("./");
+    if (savedZone() !== zone || (reader && localDay() !== today)) location.replace("./");
     else if (refreshOffice) refreshOffice();
   }
   window.onpageshow = checkDay;
@@ -123,9 +123,7 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
     return;
   }
 
-  var midnight = new Date();
-  midnight.setHours(24, 0, 0, 0);
-  window.setTimeout(checkDay, midnight - new Date());
+  window.setTimeout(checkDay, prayerClock(zone).atHour(24) - new Date());
   loadOffice(scheduledOffice(), null, location.hash);
 
   function getText(xhr, file, receive) {
@@ -300,7 +298,7 @@ import { preferences as options, preference, commonOffice, cutoffHour, timedOffi
 
     // Only one office is read. Together still shows both Psalm citations.
     function simpleSequence(target) {
-      var morning = commonOffice(new Date(), false) === "morning";
+      var morning = commonOffice(prayerClock(zone), false) === "morning";
       if (manual && manual.psalms) morning = manual.psalms === "morning";
       if (target === "#morning" || target === "#evening") morning = target === "#morning";
       var name = morning ? "Morning" : "Evening";

@@ -57,7 +57,7 @@ Check the [seasonal colors](https://www.churchpublishing.org/siteassets/pdf/exce
 
 Both publish workflows run `node scripts/build-kindle.mjs` in the site copy. For a local preview, run it in a disposable copy and serve that directory over HTTP. Keep generated pages, icons and daily KJV files out of the source commit.
 
-Open `/kindle/` to check today's prayer. The bookmark uses the device's local date and the web reader's saved Simple or Traditional setting. Simple is the default. Tap any Simple overview entry to begin with the opening prayer.
+Open `/kindle/` to check today's prayer. The bookmark defaults to the device’s local date and time and the web reader’s saved Simple or Traditional setting. If the browser reports UTC, open Kindle Settings → Time zone and select Central. With Traditional Prayer enabled, verify that 14:00 UTC on December 24 opens Morning Prayer and 01:00 UTC on December 25 still opens December 24 Evening Prayer. Reopen the bookmark, then choose Device time to restore automatic scheduling. The correction is local to that Kindle browser and site. Simple is the default. Tap any Simple overview entry to begin with the opening prayer.
 
 At 600 × 720, check that the footer fits above the browser controls. On today's outline, Play starts the service. Use the arrows to change dates, then tap an entry to read that day's service. The three-line button returns to the same outline. Today returns to the current date. Check this on both the bookmark and a dated page. Try switching Psalm display modes, rotating the device and increasing text size. If the list needs to scroll, its last entry should be reachable while the footer stays visible.
 

@@ -909,6 +909,8 @@ await checkAsync("Kindle serves one self-contained day and a script-free calenda
     assert(entry.includes('href="2028.html"'), "year link");
     assert((await read("2028.html")).includes('href="2028-02-29.html"'), "leap day link");
     const day = await read("2026-12-16.html");
+    assert(day.includes('href="time-zone.html"') && (await read("time-zone.html")).includes("Central"),
+      "the Kindle settings link to a local clock correction");
     const collects = parseCollects(await readText("data/collects/collects.json"));
     const morning = "2026-12-17";
     const simple = model(bundle, { offset: 0, focus: "PS" }, morning, collects);
@@ -1056,7 +1058,7 @@ await checkAsync("Kindle serves one self-contained day and a script-free calenda
     let destination;
     const browser = {
       window, XMLHttpRequest: window.XMLHttpRequest,
-      Date: class extends Date { constructor() { super(clock.getTime()); } },
+      Date: class extends Date { constructor(...args) { super(...(args.length ? args : [clock.getTime()])); } },
       document: { documentElement: reader, getElementById: id => id === "reader" ? reader : id === "today" ? status : null },
       location: { search: "?calendar=&staging-shell=123", replace: target => { destination = target; } },
     };
@@ -1180,6 +1182,50 @@ await checkAsync("Kindle serves one self-contained day and a script-free calenda
   }
 });
 
+await checkAsync("Kindle uses the saved time zone for the date, office and midnight timer", async () => {
+  const { kindleScript } = await import("./build-kindle.mjs");
+  const script = await kindleScript();
+  function open(instant, zone, timed = false) {
+    let file, midnight;
+    const reader = { getAttribute: name => ({ "data-build": APP_VERSION, "data-first": "2025", "data-last": "2037" })[name] };
+    const values = { "simple-liturgy.kindle-zone": zone, "simple-liturgy.prayer-format": "full",
+      "simple-liturgy.noonday-enabled": String(timed), "simple-liturgy.compline-enabled": String(timed) };
+    runInNewContext(script, {
+      Date: class extends Date { constructor(...args) { super(...(args.length ? args : [instant])); } },
+      window: { localStorage: { getItem: key => values[key] }, setTimeout(fn, ms) { midnight = ms; } },
+      document: { documentElement: reader, getElementById: id => id === "reader" ? reader : null },
+      location: { search: "", replace: path => { file = path; } },
+    });
+    return { file, midnight };
+  }
+  const original = process.env.TZ;
+  try {
+    process.env.TZ = "UTC";
+    for (const [instant, expected, hours] of [
+      ["2026-12-24T14:00Z", "2026-12-24.morning", 16],
+      ["2026-12-25T01:00Z", "2026-12-24.evening", 5],
+      ["2026-07-01T18:00Z", "2026-07-01.morning", 11],
+      ["2026-07-01T19:00Z", "2026-07-01.evening", 10],
+      ["2026-03-08T06:00Z", "2026-03-08.morning", 23],
+      ["2026-11-01T05:00Z", "2026-11-01.morning", 25],
+    ]) {
+      const { file, midnight } = open(instant, "6");
+      assert(file === expected + ".html", instant + " opened " + file);
+      assert(midnight === hours * 3600000, instant + " wrong Central midnight");
+    }
+    assert(open("2026-12-24T18:00Z", "6", true).file === "2026-12-24.noonday.html", "Central noon");
+    assert(open("2026-12-25T03:00Z", "6", true).file === "2026-12-24.compline.html", "Central night");
+    assert(open("2026-12-25T01:00Z", "invalid").file === "2026-12-25.morning.html", "invalid zone uses device");
+    process.env.TZ = "America/Chicago";
+    for (const zone of [null, "6"]) {
+      assert(open("2026-12-24T20:00Z", zone).file === "2026-12-24.evening.html", "no double offset");
+    }
+  } finally {
+    if (original === undefined) delete process.env.TZ;
+    else process.env.TZ = original;
+  }
+});
+
 await checkAsync("Kindle follows Simple Prayer settings, citations and page order", async () => {
   const { kindleScript } = await import("./build-kindle.mjs");
   const script = await kindleScript();
@@ -1259,7 +1305,7 @@ await checkAsync("Kindle follows Simple Prayer settings, citations and page orde
   };
   runInNewContext(script, {
     document, window, location: { search: "" }, XMLHttpRequest: window.XMLHttpRequest,
-    Date: class extends Date { constructor() { super(clock.getTime()); } },
+    Date: class extends Date { constructor(...args) { super(...(args.length ? args : [clock.getTime()])); } },
   });
   window.onload();
   const [previous, overview, next] = buttons;

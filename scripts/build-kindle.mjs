@@ -26,9 +26,9 @@ const weekday = new Intl.DateTimeFormat("en-US", { weekday: "short", timeZone: "
 const monthFormat = new Intl.DateTimeFormat("en-US", { month: "long", timeZone: "UTC" });
 
 // One classic script, including only the common rules used by this reader.
-export async function kindleScript() {
+export async function kindleScript(entry = "today") {
   const result = await build({
-    entryPoints: [join(root, "kindle/today.js")],
+    entryPoints: [join(root, "kindle", entry + ".js")],
     define: { READER_BUILD: JSON.stringify(BUILD_ID) },
     bundle: true, format: "iife", target: "es5", minify: true, write: false,
   });
@@ -80,7 +80,7 @@ function feastFile(feast) {
 }
 
 // Only enhance the paper and font. The list and navigation are plain HTML.
-const feastAppearance = `<script>
+const pageAppearance = `<script>
 try {
   var theme = localStorage.getItem("${preferences.theme.key}");
   var font = localStorage.getItem("${preferences["reading-font"].key}");
@@ -95,7 +95,7 @@ function feastPage(feasts, start) {
     return `<a href="${date}.html">${weekday.format(day)} · ${shortDate.format(day)}<strong>${escapeHtml(title)}</strong></a>`;
   });
   const next = feasts[start + rows.length];
-  return page("Upcoming feast days", `${feastAppearance}${masthead("./", "Today")}
+  return page("Upcoming feast days", `${pageAppearance}${masthead("./", "Today")}
 <h1>Upcoming feast days</h1>
 <div class="links feasts">${rows.join("") || "No more feast days in this calendar."}</div>
 ${next ? `<a class="back" href="${feastFile(next)}">More feast days</a>` : ""}
@@ -112,6 +112,18 @@ function passage(citation, pack) {
     ? `<h3>${escapeHtml(verse.text)}</h3>`
     : `<p><b>${verse.verse}</b> ${escapeHtml(verse.text)}</p>`).join("").replaceAll("</p><p>", "<p>");
   return { html, chapterHeadings };
+}
+
+async function timeZonePage() {
+  const zones = [[0, "Device time"], [5, "Eastern"], [6, "Central"], [7, "Mountain"], [8, "Pacific"], [9, "Alaska"]];
+  return page("Time zone", `<link rel="stylesheet" href="settings.min.css?v=${BUILD_ID}">
+${pageAppearance}
+${masthead("./", "Back")}
+<h1>Time zone</h1>
+<p id="notice" role="status">Choose the row that matches your local date and time. US zones adjust for daylight saving.</p>
+<div class="zones">${zones.map(([value, name]) =>
+    `<button value="${value}"><span></span>${name}</button>`).join("")}</div>
+<script>${await kindleScript("time-zone")}</script>`);
 }
 
 // Use the app's actual controls, including their defaults and stored values.
@@ -140,6 +152,7 @@ ${index.slice(start, end + "</fieldset>".length)}
 <p class="eyebrow">BCP 1979 · Daily Office</p><h1>Simple Liturgy</h1>
 ${card("theme", "Appearance", "System follows your device.")}
 ${card("font", "Reading font", "Uses fonts on this device.")}
+<a href="time-zone.html">Time zone</a>
 ${card("prayer-format", "Morning and Evening Prayer", "Traditional includes the full Rite II office.", "<h3>Preview a service</h3>" + previews)}
 ${timedCard("noonday", "10 am – 2 pm")}
 ${timedCard("compline", "9 pm – 4 am")}
@@ -295,6 +308,7 @@ export async function buildKindle(output = join(root, "kindle")) {
     return passages.get(citation);
   }
   await mkdir(output, { recursive: true });
+  await writeFile(join(output, "time-zone.html"), await timeZonePage());
   await writeFile(join(output, "today.min.js"), await kindleScript());
   for (const name of ["reader", "settings"]) {
     const style = (await read(`kindle/${name}.css`)).replace(/\/\*[\s\S]*?\*\//g, "")
